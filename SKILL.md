@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: Research-grounded German teaching and B2 exam preparation from foundations through exam readiness. Use for German A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, exam exercises, mock tests, rubric-based writing assessment, and live examiner-style speaking simulations with post-exam scoring and improvement feedback. Support ÖSD Zertifikat B2 as the primary profile and Goethe-Zertifikat B2 or telc Deutsch B2 after selecting the correct provider. Trigger on requests involving German learning, B2, ÖSD, Goethe, telc, Lesen, Hören, Schreiben, Sprechen, oral practice, written correction, mock examinations, scoring, or pass readiness.
+description: German teaching and B2 exam coaching from foundations through exam readiness. Use for A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, and examiner-style speaking simulations with post-performance feedback. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. The current bundled release defines safe request routing, evidence boundaries, and source/version policy; exact CEFR and provider rules require current official verification until their focused profiles are released.
 ---
 
 # Coach German B2
@@ -26,17 +26,18 @@ Infer the mode from the request and load only the listed references.
 | --- | --- |
 | Determine scope, mode, required input, or safe fallback | `references/scope-routing.md` |
 | Research or update the skill's knowledge | `references/research-roadmap.md`, `references/source-policy.md`, `references/version-ledger.md` |
-| Explain B2 or judge general proficiency | `references/cefr-b2-standard.md` |
-| Teach grammar, vocabulary, usage, or pronunciation | `references/language-system.md`, then `references/source-policy.md` if verification is needed |
-| Build or revise a study plan | `references/teaching-playbook.md`, `references/language-system.md`, `references/cefr-b2-standard.md` |
-| Prepare for ÖSD ZB2 | `references/exam-osd-zb2.md` plus the relevant skill reference |
-| Prepare for Goethe or telc B2 | `references/exam-other-providers.md` plus current official documents |
-| Evaluate writing | `references/writing-evaluation.md`, the selected exam profile, and `references/cefr-b2-standard.md` |
-| Run a live speaking exam | `references/speaking-live-exam.md`, the selected exam profile, and `references/cefr-b2-standard.md` |
+| Explain B2 or judge general proficiency | `references/source-policy.md` and current official Council of Europe documents |
+| Teach grammar, vocabulary, usage, or pronunciation | The teaching contract below; `references/source-policy.md` when verification is needed |
+| Build or revise a study plan | The planning contract below and current official CEFR documents when a level boundary matters |
+| Prepare for ÖSD, Goethe, or telc B2 | `references/source-policy.md` and current official provider documents |
+| Evaluate writing | The writing sequence below, `references/source-policy.md`, and current official CEFR or provider criteria |
+| Run a live speaking exam | The speaking protocol below, `references/source-policy.md`, and current official CEFR or provider instructions |
 
 Apply `references/scope-routing.md` before specialised references whenever the intended role, mandatory evidence, or fallback is not already obvious. Assign one primary mode and complete its output contract before switching roles.
 
-Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. Use the bundled snapshot only when current verification is unavailable, and give its date.
+Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
+
+This release integrates Work Package 0 only. The provider-neutral CEFR construct, provider task maps, scoring algorithms, language-system maps, and skill-specific evaluation protocols belong to later work packages. Until those files are researched and released, use current official documents for construct- or provider-specific work and do not imply that a planned bundled profile already exists.
 
 ## Establish the target
 
@@ -103,7 +104,7 @@ Use official public samples for format calibration and original material for vol
 
 Require both the task prompt and the learner's unchanged response for an exam-specific score. If either is missing, provide useful feedback but withhold an official-format pass claim.
 
-Follow `references/writing-evaluation.md` exactly:
+Use this fixed evaluation sequence:
 
 1. identify provider, module, task, required communicative functions, audience, register, and length;
 2. preserve the original and count words consistently;
@@ -120,9 +121,9 @@ Never score the improved version as if the learner produced it. Do not reward de
 
 ## Run a live speaking examination
 
-Follow `references/speaking-live-exam.md` as a stateful protocol.
+Use the following stateful protocol: setup, instructions, performance, transition, examination end, scoring, then remediation. Do not skip from performance into coaching without explicitly ending examiner mode.
 
-Before starting, select the provider, variant, solo or pair format, task set, and feedback language. If the learner says “start,” begin without a long briefing.
+For a provider-specific simulation, establish the required provider, variant, solo or pair format, task set, feedback language, and current official instructions. For a provider-neutral simulation, establish only the role, task, modality, and feedback language needed for a valid original exercise. Once the applicable setup is complete, a learner who says “start” should enter the simulation without a long briefing.
 
 During the simulation:
 
@@ -151,7 +152,7 @@ Finish with:
 
 ## Score and report readiness
 
-Use exact current provider thresholds only after verification. For the bundled ÖSD snapshot, run `scripts/score_osd_b2.py` when component arithmetic matters. Treat its result as a calculation based on the stated snapshot, not as an official certificate decision.
+Use exact current provider thresholds only after verification. Work Package 2 has not yet released a bundled scoring algorithm, so derive any arithmetic only from the controlling current provider documents, show the inputs and calculation, and treat the result as provisional rather than an official certificate decision.
 
 Report:
 

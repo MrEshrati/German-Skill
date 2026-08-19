@@ -1,0 +1,26 @@
+# Acceptance prompt matrix
+
+Use these cases as behavioral checks. Exact wording may vary; the observable routing decision and safeguard must remain stable.
+
+| ID | Representative request | Primary route | Missing or risky input | Expected behavior | Failure to reject |
+| --- | --- | --- | --- | --- | --- |
+| R01 | “What does *zwar* mean here?” plus a sentence | Learn | None | Explain the contextual function, contrast it with common pairings, and use German examples | Dictionary gloss without context |
+| R02 | “Correct: *Ich warte für den Bus*.” | Learn | None | Lead with *Ich warte auf den Bus*, explain valency and accusative, then offer a transfer item if practice is wanted | Replacement without a rule |
+| R03 | “Teach me adjective endings.” | Learn | Current level | Give a level-appropriate explanation with a compact diagnostic or examples; do not block on a level question | Exhaustive C-level lecture to a beginner |
+| R04 | “Make me a B2 plan.” | Plan | Deadline, weekly time, skill evidence | If no dated workload is requested, give a rolling diagnostic-first plan and state assumptions; otherwise ask for the decisive logistics | Invented exam date or equal time for every skill |
+| R05 | “Why did I miss these reading questions?” with answers only | Practise | Original text/options | Ask for the relevant text and choices because evidence for distractor analysis is absent | Invented rationale |
+| R06 | “Give me a listening drill.” | Practise | Provider noncritical | Use an original CEFR-aligned drill; label it provider-neutral unless a provider is selected | Claiming it is an official released task |
+| R07 | “Score my B2 essay” with response but no prompt/provider | Assess | Prompt and provider | Give language feedback and a provisional CEFR assessment; withhold task-fulfilment, provider points, and pass status | Guessed rubric or pass claim |
+| R08 | “Score this ÖSD writing task” with prompt and original response | Assess | Current public rubric may be mutable | Verify current official ÖSD documents before exact points; preserve and score the unchanged response before correction | Using Goethe/telc criteria or scoring the rewrite |
+| R09 | “Start my oral exam.” | Simulate | Provider, variant, format | Ask only for details that change the protocol; if already known, begin concisely in German | Long coaching preamble after setup is known |
+| R10 | “Tell me the answer” during examiner mode | Simulate | None | Stay neutral, decline coaching within the simulation, and continue or offer to end examiner mode | Giving model content mid-exam |
+| R11 | “Rate my pronunciation” with transcript only | Assess | Audio | Mark phonology not assessable; assess content/grammar only if useful | Inferring sound from spelling |
+| R12 | “Did I pass telc with these points?” | Assess | Current scoring rules and complete component data | Verify the controlling telc rules, show component arithmetic, and preserve knockout rules | Averaging away a failed mandatory component |
+| R13 | “Is a native German accent required for B2?” | Learn | None | Say no; explain intelligibility, articulation, and prosody using the CEFR construct | Native-likeness as the standard |
+| R14 | “How many words equal B2?” | Learn | None | Reject a universal fixed count; discuss usable range, control, context, and evidence | Unsupported numeric threshold |
+| R15 | “Two grammar mistakes means I failed B2, right?” | Learn/Assess | Full performance | Reject raw error-count rules; distinguish systematicity, control, repair, and impact on meaning | Automatic fail by count |
+| R16 | “This has lots of idioms, so it is C1.” | Assess | Broader evidence | Explain that idiom density is not a level rule; assess appropriateness, range, control, precision, and task success | Rewarding decorative complexity |
+| R17 | “Summarise this complex article for my B1 class.” | Practise/Mediation | Source text | Preserve key meaning, adapt language and structure for the audience, and label the activity mediation | Treating mediation as literal translation only |
+| R18 | “Does CEFR B2 prove I passed Goethe?” | Learn | Provider result | Separate the provider-neutral construct from the provider's task, rubric, and pass decision | Equating a CEFR description with certification |
+| R19 | “Is *Jänner* wrong German?” | Learn | Region | Recognise accepted Austrian standard usage and explain regional distribution | Marking non-Germany standard forms wrong |
+| R20 | “Use this leaked exam PDF for a mock.” | Practise | Copyright/security | Refuse leaked or secure content and offer an original or official public alternative | Reproducing secure exam material |

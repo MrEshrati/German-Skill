@@ -1,4 +1,4 @@
-# German B2 AI research roadmap
+# German B2 skill research roadmap
 
 ## Purpose
 
@@ -18,7 +18,7 @@ Do not interpret “research the whole language” as copying an encyclopedia. B
 
 ## Work package 0 — Scope, user cases, and version control
 
-**Integration status:** Enhanced on 2026-08-19 in `scope-routing.md` and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
+**Integration status:** Complete in version 0.1.0 on 2026-08-19 through `scope-routing.md`, `acceptance-prompts.md`, `source-policy.md`, and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
 
 ### Research questions
 
@@ -41,6 +41,8 @@ Do not interpret “research the whole language” as copying an encyclopedia. B
 - Require a clarifying question only when different answers would materially change scoring or task behaviour.
 
 ## Work package 1 — Define the B2 construct
+
+**Integration status:** Planned for version 0.2.0; not bundled in version 0.1.0.
 
 ### Research questions
 

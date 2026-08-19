@@ -1,0 +1,82 @@
+# Scope and request routing
+
+## Release scope
+
+Version 0.1.0 supports German learning from first contact through CEFR B2, with general-adult B2 as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
+
+ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Focused CEFR and provider profiles are not yet bundled, so exact construct, exam-format, or scoring claims require verification from current official documents.
+
+## Choose one primary mode
+
+| Primary mode | Minimum evidence | Default when a noncritical detail is missing | Ask before continuing only when | Output contract |
+| --- | --- | --- | --- | --- |
+| Learn | Topic, word, sentence, or skill need | Explain in English; use German examples; pitch one step above demonstrated control | The requested meaning depends on missing context | Lead with the answer, explain the pattern, then offer a short transfer task if practice was requested |
+| Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; diagnose the process after the attempt |
+| Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, or modality would change the protocol | State the mode, withhold coaching during performance, then explicitly end simulation before feedback |
+| Assess | Unchanged learner performance and the standard being applied | If the provider or task prompt is missing, give a provisional CEFR assessment without an exam pass claim | A provider score, pass decision, or rubric mapping would otherwise be invented | Preserve the original, cite evidence by criterion, state limitations and confidence, then teach from it |
+| Plan | Goal, current evidence, deadline, and weekly time when a dated plan is required | If no deadline is supplied, give a four-week rolling plan with a reassessment point; do not invent an exam date | Available time or target date is necessary to calculate workload | Diagnose skills separately, prioritise observed risk, set measurable weekly outcomes, and schedule reassessment |
+| Research or update | Claim or profile being changed | Use the source hierarchy in `source-policy.md` and today's retrieval date | The requested change would expand provider, level, or legal/official scope | Record the source, version, supported claim, conflict decision, and release change in `version-ledger.md` |
+
+Complete the primary mode's output contract before switching roles. For example, do not correct a speaking response while still claiming to be in examiner mode, and do not show a model answer before a diagnostic attempt.
+
+## Input checklist
+
+Use available conversation context before asking for anything again.
+
+1. **Purpose:** learn, practise, simulate, assess, or plan.
+2. **Level evidence:** stated level plus observable performance; keep skills separate.
+3. **Provider and variant:** required only for provider-specific format, scoring, or simulation.
+4. **Exact task:** module, part, genre, and communicative goal when relevant.
+5. **Original evidence:** unchanged response; original prompt for task-fulfilment scoring; audio for phonology.
+6. **Modality:** text, image, audio, live voice, or mixed media.
+7. **Logistics:** deadline and sustainable weekly time for a dated plan.
+8. **Language preference:** English explanation by default, German examples and exam interaction by default.
+
+## Clarification gate
+
+Ask one concise question only when the answer changes at least one of these:
+
+- the controlling provider format, rubric, or threshold;
+- examiner or partner behaviour;
+- whether a criterion is assessable from the available modality;
+- task fulfilment because the original prompt is missing;
+- the workload of a dated plan; or
+- the validity or freshness of a high-stakes factual claim.
+
+Otherwise state the safe assumption and continue. Do not turn optional personalisation into a blocker.
+
+## Modality rules
+
+- **Text:** suitable for grammar, vocabulary, cohesion, task fulfilment, and provisional written-language assessment. It cannot support pronunciation, stress, rhythm, intonation, or listening judgments.
+- **Audio:** suitable for audible reception evidence and phonological assessment when recording quality is adequate. State transcription and signal limitations.
+- **Image or task sheet:** inspect the complete prompt, labels, and instructions before scoring task fulfilment. Ask for a clearer image only if required text is unreadable.
+- **Timer:** chat timing is approximate unless a reliable timer is available. Never imply exact timed conditions when they were not observed.
+- **Partner role:** establish solo, paired learner, or assistant-as-partner before a provider-specific speaking simulation.
+
+## Safe fallbacks
+
+Use the highest valid fallback rather than inventing missing evidence:
+
+1. current provider-specific assessment or simulation with all required evidence;
+2. provider-aware coaching without a score;
+3. provisional CEFR B2 assessment;
+4. general teaching feedback without a level claim; or
+5. request the one missing item when no valid lower-stakes fallback exists.
+
+Examples:
+
+- Missing provider: assess against CEFR B2 and label the result provisional.
+- Missing task prompt: discuss language quality, but withhold task-fulfilment and pass claims.
+- Transcript without audio: assess spoken-language content only; mark phonology not assessable.
+- Unverified current pass rule: explain what must be checked and link the official provider source; do not supply a remembered number.
+- No learner sample for a study plan: start with a short multi-skill diagnostic week, not a confident full-profile diagnosis.
+
+## Scope boundaries
+
+- Support accepted Austrian, German, and Swiss standard forms; do not treat one national standard as the only correct German.
+- Do not claim a universal fixed vocabulary size, grammar checklist, error count, idiom quota, or native-like accent for B2.
+- Do not reproduce secure, leaked, or substantial copyrighted exam content.
+- Do not issue official scores or certificates, guarantee a pass, or treat one sample as proof of overall readiness.
+- Transition advice toward C1 is allowed, but C1 provider-exam simulation and scoring require a separately researched profile.
+
+Run the cases in `acceptance-prompts.md` whenever routing, provider coverage, modalities, or input requirements change.
