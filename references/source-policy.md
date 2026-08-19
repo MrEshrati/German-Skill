@@ -26,12 +26,13 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.2.0 contains a provider-neutral CEFR B2 construct. Work Package 2 provider profiles and scoring algorithms are not yet bundled. Therefore:
+Version 0.3.0 contains a provider-neutral CEFR B2 construct plus isolated provider profiles and deterministic pass checks for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
-- verify every exact provider task count, duration, word limit, point value, threshold, permitted aid, retake rule, variant, or delivery-mode rule from current official documents before using it;
-- do not describe a remembered number as part of the bundled snapshot;
-- do not combine ÖSD, Goethe, and telc rules; and
-- if live verification is unavailable, state what could not be verified and fall back to provider-aware coaching or provisional CEFR assessment without an exact pass decision.
+- load only the selected provider profile and verify mutable facts from current official documents before consequential use;
+- identify bundled rules by the 2026-08-19 snapshot rather than presenting them as timeless;
+- do not combine ÖSD, Goethe, and telc tasks, rubrics, aids, conversions, or knockout rules;
+- use `scripts/score_b2.py` only with complete, already-established input points; and
+- if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
 ## Verification workflow
 
@@ -74,7 +75,7 @@ Match claims to observable evidence:
 
 ## Public entry points
 
-These are discovery and alignment entry points, not substitutes for the controlling documents needed by later work packages:
+These are discovery and alignment entry points, not substitutes for the controlling documents needed for detailed provider claims:
 
 - Council of Europe CEFR Companion Volume: <https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions>
 - ÖSD Zertifikat B2: <https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/>

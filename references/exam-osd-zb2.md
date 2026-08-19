@@ -1,0 +1,103 @@
+# ÖSD Zertifikat B2 provider profile
+
+**Snapshot:** 2026-08-19
+
+**Profile:** general ÖSD Zertifikat B2 (ZB2), adult or youth variant
+
+**Controlling rule:** use the current general examination regulations together with the current ZB2-specific execution rules, result sheet, and productive-skill rubrics. Recheck them before a consequential decision.
+
+This profile does not cover ZB2 / Pflege und medizinische Berufe or the separately named `/ Österreich` variant. The youth variant uses the same requirements and format with age-adapted topics.
+
+## Task map
+
+| Module | Public task structure | Working time | Points |
+| --- | --- | ---: | ---: |
+| Written: Lesen | Four tasks, 40 response items: multiple choice, heading matching, reconstructed word parts, and one-word cloze | 90 min | 20 |
+| Written: Hören | Two tasks, 40 response items: a twice-heard radio programme and a once-heard information exchange | About 30 min | 20 |
+| Written: Schreiben | Two texts: an approximately 120-word formal or semi-formal complaint and one of two approximately 120-word argumentative opinion tasks | 90 min shared | 30 |
+| Oral: Sprechen 1 | Exchange information, experiences, advice, and suggestions | About 5 min | Part of 30 |
+| Oral: Sprechen 2 | Choose one of three images; justify the choice, describe, interpret, speculate, and answer follow-up questions | About 5 min per candidate | Part of 30 |
+| Oral: Sprechen 3 | Exchange opposing positions and add arguments | About 5 min | Part of 30 |
+
+The written module therefore contains about 210 minutes of working time, excluding breaks. A break of at least 15 minutes follows Hören; a centre may also schedule one after Lesen. Speaking preparation is 15 minutes. The binding task allocation totals about 15 minutes solo or 20 minutes in a pair; the current landing page gives wider centre-facing schedule ranges of 15–20 and 20–25 minutes respectively. `[OSD-EXEC pp. 4–10; OSD-LAND]`
+
+## Variants, materials, and aids
+
+- The Written and Oral modules can be booked and certified separately or together. Paper and digital forms have the same structure and test formats. Digital written responses are entered on the platform; digital Hören uses headphones; digital speaking is conducted virtually by two ÖSD examiners and recorded. `[OSD-EXEC pp. 3, 13–15]`
+- Adult use is recommended from age 16; the youth variant is intended from age 14 and changes topics rather than requirements. `[OSD-LAND; OSD-YOUTH]`
+- An inspected physical monolingual or bilingual dictionary is permitted. Specialist dictionaries, inserted sheets, and notes in the dictionary are prohibited. Personal notes, learning materials, phones, watches, smart devices, and other unauthorised electronics are not permitted. `[OSD-EXEC pp. 4, 7–10; OSD-REG §§8–10]`
+- Paper speaking uses stamped concept paper; brief preparation notes may be used. Digital speaking permits the platform's preparation notes. Drafts are not scored. `[OSD-EXEC pp. 3, 8–10, 14]`
+
+## Scoring map and pass algorithm
+
+| Result | Maximum | Mandatory pass conditions | Predicate bands |
+| --- | ---: | --- | --- |
+| Lesen | 20 | At least 10 | No separate certificate predicate |
+| Hören | 20 | At least 10 | No separate certificate predicate |
+| Schreiben | 30 | At least 15 | No separate certificate predicate |
+| Written module | 70 | Lesen ≥10, Hören ≥10, Schreiben ≥15, **and** total ≥42 | 62–70 very good; 53–61 good; 42–52 pass; otherwise fail |
+| Oral module | 30 | Total ≥18 **and** no zero in a starred global criterion | 27–30 very good; 23–26 good; 18–22 pass; otherwise fail |
+| Combined result | 100 | Both modules pass | 88–100 very good; 75–87 good; 60–74 pass; otherwise fail |
+
+`[OSD-GB; OSD-EXEC pp. 12–13; OSD-SPEAK]`
+
+```text
+written_pass =
+    0 <= lesen <= 20 AND 0 <= hoeren <= 20 AND 0 <= schreiben <= 30
+    AND lesen >= 10 AND hoeren >= 10 AND schreiben >= 15
+    AND lesen + hoeren + schreiben >= 42
+
+oral_pass =
+    0 <= sprechen <= 30 AND sprechen >= 18
+    AND no_starred_global_oral_criterion_is_zero
+
+full_pass = written_pass AND oral_pass
+```
+
+Never let the combined total rescue a failed subtest, module, or oral knockout. The bundled calculator accepts already-established result points; it does not derive productive scores from learner work.
+
+### Receptive conversions
+
+- Lesen Tasks 1 and 2 contribute their correct counts directly, up to 5 each. Task 3 converts 20–18/17–15/14–11/10–7/6–4/3–0 correct to 5/4/3/2/1/0 points. Task 4 converts 10–9/8–7/6–5/4–3/2–1/0 correct to 5/4/3/2/1/0. `[OSD-MODEL pp. 20–22]`
+- Hören Task 1 contributes up to 10 directly; a blank or double-marked item scores zero, and all ten responses marked identically make the task zero. Task 2 first awards measurement points and converts totals 45–43/42–40/39–37/36–33/32–29/28–24/23–19/18–14/13–9/8–4/3–0 to 10/9/8/7/6/5/4/3/2/1/0 result points. `[OSD-MODEL pp. 20–22]`
+
+### Productive criteria and zero gates
+
+Writing uses task fulfilment as a deduction of 0, -1, -2, -3, or not assessable, plus appropriateness, cohesion, vocabulary, and formal accuracy. In Task 1, appropriateness is worth 3 and cohesion 2; in Task 2, appropriateness is worth 2 and cohesion 3. Vocabulary and formal accuracy are worth 5 each in both tasks. A not-assessable task or a starred zero makes that entire task zero. Task 2 below half the requested length is not assessable; for an approximately 120-word instruction, this means below 60 words. The public sheet does not state the same standalone length gate for Task 1. `[OSD-WRITE pp. 1–2]`
+
+Speaking awards up to 3 points for task fulfilment in each of three tasks, then up to 7 each for expression, intelligibility/pronunciation/intonation/fluency, and formal accuracy across the performance. A zero in any starred global criterion fails the Oral module even if its arithmetic total reaches 18. `[OSD-SPEAK p. 1]`
+
+## Examiner behaviour
+
+Two examiners conduct and assess the oral module. One moderates; in a solo examination the interlocutor partners Tasks 1 and 3 and asks follow-up questions after Task 2. A brief opening exchange is not scored. Both rate independently, then agree a result after the candidate leaves; substantial disagreement is checked against the recording. Writing also receives two independent ratings followed by consensus, with a third rating when agreement cannot be reached. `[OSD-EXEC pp. 9–12]`
+
+## Boundary tests
+
+| Case | Inputs | Expected result |
+| --- | --- | --- |
+| Clear pass | L16, H15, W24, S24; no oral zero | Both modules pass; total 79, overall `good` |
+| Clear fail | L8, H9, W12, S14 | Both modules fail |
+| High total, knockout | L9, H20, W30, S30 | Written fails because Lesen <10; total 89 cannot rescue it |
+| Exact boundary | L10, H10, W22, S18; no oral zero | Both modules pass; total 60, overall `pass` |
+
+Mutation check: the boundary case fails the Oral module if any starred global speaking criterion is zero.
+
+## Retakes and certificates
+
+Each module may be repeated without a numerical limit; for this two-module examination the entire Written module, not an individual Lesen/Hören/Schreiben subtest, is repeated. ÖSD recommends waiting at least four weeks after failure, while centres may set an interval. Passing both modules in one sitting yields a combined certificate; results passed within one year at the same centre can also be combined. `[OSD-REG §13; OSD-PATH; OSD-LAND]`
+
+## Official source ledger
+
+All sources were retrieved 2026-08-19.
+
+- **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`.
+- **OSD-REG:** ÖSD, [Prüfungsordnung](https://www.osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gu%E2%95%A0eltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
+- **OSD-EXEC:** ÖSD, [Durchführungsbestimmungen ÖSD Zertifikat B2](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01; printed pp. 3–15.
+- **OSD-MODEL:** ÖSD, [current ZB2 model-set bundle](https://osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz.zip), server version 2026-01; internal model pp. 1–22.
+- **OSD-WRITE:** ÖSD, [Auswertungsbogen Schreiben, version 6.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, pp. 1–2.
+- **OSD-SPEAK:** ÖSD, [Auswertungsbogen Sprechen, version 3.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24, p. 1.
+- **OSD-GB:** ÖSD, [Gesamtbogen, version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05, p. 1.
+- **OSD-YOUTH:** ÖSD, [ÖSD Zertifikat B2 / Jugendliche](https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-jugendliche-zb2-j/), current page.
+- **OSD-PATH:** ÖSD, [Ihr Weg zum ÖSD-Zertifikat](https://osd.at/pruefungen-machen/ihr-weg-zum-oesd-zertifikat/), current page, section 9.
+
+Conflict decisions: the 2026 result sheet controls current minima and bands; the 2024 rubrics replace older model-booklet criteria; the 2026 model replaces older public model files; the August 2026 general regulations replace earlier general regulations. No newer ZB2-specific execution rules were linked or indexed at the snapshot date.

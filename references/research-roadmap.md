@@ -18,7 +18,7 @@ Do not interpret “research the whole language” as copying an encyclopedia. B
 
 ## Work package 0 — Scope, user cases, and version control
 
-**Integration status:** Complete in version 0.1.0 and packaged for use in version 0.2.0 through `scope-routing.md`, `acceptance-prompts.md`, `source-policy.md`, and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
+**Integration status:** Complete in version 0.1.0, packaged for use in version 0.2.0, and retained in later releases through `scope-routing.md`, `acceptance-prompts.md`, `source-policy.md`, and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
 
 ### Research questions
 
@@ -63,7 +63,9 @@ Do not interpret “research the whole language” as copying an encyclopedia. B
 - Include positive descriptors and permitted imperfection.
 - Reject native-like accent, zero grammar errors, idiom density, or a fixed vocabulary size as universal B2 requirements unless an authoritative source explicitly establishes them.
 
-## Work package 2 — Map each exam provider
+## Work package 2 - Map each exam provider
+
+**Integration status:** Complete in version 0.3.0 on 2026-08-19 through `exam-osd-zb2.md`, `exam-goethe-b2.md`, `exam-telc-b2.md`, `scripts/score_b2.py`, and deterministic boundary tests. The three providers remain isolated, numeric claims are source-located, and newer controlling regulations supersede conflicting model-booklet procedures.
 
 Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2.
 

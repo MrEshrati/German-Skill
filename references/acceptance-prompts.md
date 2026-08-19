@@ -11,11 +11,11 @@ Use these cases as behavioral checks. Exact wording may vary; the observable rou
 | R05 | “Why did I miss these reading questions?” with answers only | Practise | Original text/options | Ask for the relevant text and choices because evidence for distractor analysis is absent | Invented rationale |
 | R06 | “Give me a listening drill.” | Practise | Provider noncritical | Use an original CEFR-aligned drill; label it provider-neutral unless a provider is selected | Claiming it is an official released task |
 | R07 | “Score my B2 essay” with response but no prompt/provider | Assess | Prompt and provider | Give language feedback and a provisional CEFR assessment; withhold task-fulfilment, provider points, and pass status | Guessed rubric or pass claim |
-| R08 | “Score this ÖSD writing task” with prompt and original response | Assess | Current public rubric may be mutable | Verify current official ÖSD documents before exact points; preserve and score the unchanged response before correction | Using Goethe/telc criteria or scoring the rewrite |
+| R08 | “Score this ÖSD writing task” with prompt and original response | Assess | Current public rubric may be mutable | Load only the ÖSD profile, recheck the rubric when possible, preserve and score the unchanged response before correction, then keep the score provisional | Using Goethe/telc criteria or scoring the rewrite |
 | R09 | “Start my oral exam.” | Simulate | Provider, variant, format | Ask only for details that change the protocol; if already known, begin concisely in German | Long coaching preamble after setup is known |
 | R10 | “Tell me the answer” during examiner mode | Simulate | None | Stay neutral, decline coaching within the simulation, and continue or offer to end examiner mode | Giving model content mid-exam |
 | R11 | “Rate my pronunciation” with transcript only | Assess | Audio | Mark phonology not assessable; assess content/grammar only if useful | Inferring sound from spelling |
-| R12 | “Did I pass telc with these points?” | Assess | Current scoring rules and complete component data | Verify the controlling telc rules, show component arithmetic, and preserve knockout rules | Averaging away a failed mandatory component |
+| R12 | “Did I pass telc with these points?” | Assess | Current scoring rules and complete component data | Load only the telc profile, verify the controlling rule, run the deterministic calculator, show component arithmetic, and preserve knockout rules | Averaging away a failed mandatory component |
 | R13 | “Is a native German accent required for B2?” | Learn | None | Say no; explain intelligibility, articulation, and prosody using the CEFR construct | Native-likeness as the standard |
 | R14 | “How many words equal B2?” | Learn | None | Reject a universal fixed count; discuss usable range, control, context, and evidence | Unsupported numeric threshold |
 | R15 | “Two grammar mistakes means I failed B2, right?” | Learn/Assess | Full performance | Reject raw error-count rules; distinguish systematicity, control, repair, and impact on meaning | Automatic fail by count |
@@ -35,3 +35,16 @@ The CEFR construct reference passes when it consistently produces these distinct
 4. **Emerging C1:** flexible, well-structured handling of complex material with greater precision, implicit meaning, register control, and near-effortless flow; native likeness is still not required.
 
 For every assessment case, verify that the response states what evidence was available, what was not assessable, and whether the conclusion is CEFR-based or provider-specific.
+
+## Work Package 2 provider and scoring checks
+
+1. **Provider isolation:** an ÖSD request loads only `exam-osd-zb2.md`; a Goethe request loads only `exam-goethe-b2.md`; a telc request loads only `exam-telc-b2.md`. CEFR guidance may be added, but another provider's numeric rule may not.
+2. **ÖSD subtest knockout:** L9, H20, W30, S30 totals 89 but fails because Lesen is below 10.
+3. **ÖSD oral zero gate:** L10, H10, W22, S18 passes only when no starred global speaking criterion is zero.
+4. **Goethe modularity:** L100, H100, W100, S59 does not become a pass through an invented 400-point average; Sprechen remains failed.
+5. **Goethe receptive boundary:** 18/30 converts to 60 and passes; 17/30 converts to 57 and fails.
+6. **telc component knockout:** Written 225 and Oral 44 fails despite a 269 total.
+7. **telc boundary:** Written 135 and Oral 45 passes with 180 total.
+8. **Missing productive result:** do not run an overall calculation by inventing a writing or speaking score; evaluate separately or report the missing input.
+9. **Stale-rule conflict:** current regulations override an older model's retake or aid wording, and the response names the conflict decision.
+10. **Official-result boundary:** every scripted result is labelled non-official and includes the source snapshot date.

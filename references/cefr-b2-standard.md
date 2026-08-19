@@ -94,7 +94,7 @@ Do not turn CEFR descriptors into a raw error-count rule. The central questions 
 
 ## Provider alignment boundary
 
-Current official pages identify [ÖSD Zertifikat B2](https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/), [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/en/m/prf/prf/gzb2.html), and [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/) with B2/CEFR or GER B2. That alignment does not make their task counts, timing, rubrics, points, component thresholds, or pass rules interchangeable. Those facts belong to isolated provider profiles in Work Package 2.
+Current official pages identify [ÖSD Zertifikat B2](https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/), [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/en/m/prf/prf/gzb2.html), and [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/) with B2/CEFR or GER B2. That alignment does not make their task counts, timing, rubrics, points, component thresholds, or pass rules interchangeable. Those facts are kept in the isolated Work Package 2 provider profiles.
 
 ## Printed source map
 

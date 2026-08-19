@@ -1,0 +1,101 @@
+# telc Deutsch B2 provider profile
+
+**Snapshot:** 2026-08-19
+
+**Profile:** general-language, single-level telc Deutsch B2
+
+**Excluded:** B2+ Beruf, Medizin, Pflege, dual-level B1·B2/B2·C1, and specialist examinations
+
+The current examination regulations control administration, aids, misconduct, and retakes. The official model test and handbook supply the public task and scoring detail.
+
+## Task map
+
+| Area | Public task structure | Time | Points |
+| --- | --- | ---: | ---: |
+| Reading | Three parts: global matching, detailed multiple choice, selective matching | Shared 90 min with language elements | 75 |
+| Language elements | Two parts: grammar multiple choice and lexical matching | Shared 90 min with reading | 30 |
+| Listening | Three parts: global, detailed, and selective comprehension; all heard once | About 20 min | 75 |
+| Writing | Choose one of two email tasks; at least 150 words; cover 3 of 4 points or 2 plus one relevant original aspect | 30 min | 45 |
+| Speaking intro | Brief acquaintance exchange | About 1 min | Unscored |
+| Speaking 1 | Talk about experiences | About 5 min | 25 |
+| Speaking 2 | Discuss a text/topic | About 5 min | 25 |
+| Speaking 3 | Plan something jointly | About 5 min | 25 |
+
+The written sitting is 140 minutes without a break. Speaking is normally a pair exam of about 15 minutes after 20 minutes of preparation. A three-candidate exam takes about 25 minutes; if only one candidate appears, an examiner assumes the partner role. `[T-LAND; T-MODEL pp. 5,15–20,32–38]`
+
+## Delivery and aids
+
+- Paper means written work on paper and oral work on site; hybrid means paper written work plus oral video conference; digital means computer written work plus oral video conference. telc describes the content and recognition as equivalent. Availability is centre-specific. `[T-MODES]`
+- Dictionaries, books, personal notes, phones, watches, connected/storage devices, and unauthorised aids are prohibited. Candidates may have writing tools, an eraser/sharpener, a transparent unlabeled drink, and specified hygiene items. Written-exam notes stay in the test booklet; the centre issues stamped paper for oral preparation. `[T-REG §§5,11,20–22]`
+
+## Scoring map and pass algorithm
+
+| Area | Maximum |
+| --- | ---: |
+| Reading | 75 |
+| Language elements | 30 |
+| Listening | 75 |
+| Writing | 45 |
+| **Written component** | **225** |
+| Speaking | 75 |
+| **Overall** | **300** |
+
+`[T-MODEL p. 45]`
+
+Writing has three criteria: task achievement, communicative design, and formal accuracy. Each receives A/B/C/D = 5/3/1/0; the sum is multiplied by 3, for 45 maximum. A wholly unrelated/off-topic response receives D on every criterion. A wrong communicative situation makes task achievement D while the other criteria remain assessable. The public rubric gives a 150-word instruction but no automatic zero solely for being shorter. `[T-MODEL pp. 42–44]`
+
+Each speaking part is scored independently: expression 7/5/3/0, task management 7/5/3/0, formal accuracy 7/5/3/0, and pronunciation/intonation 4/2/1/0. That makes 25 per part and 75 overall. `[T-MODEL pp. 40–41,45]`
+
+Arithmetic derived from those published grids makes the attainable Writing totals 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 39, and 45. The attainable aggregate Speaking totals are 0–73 and 75; 74 cannot be formed because no single part can total 24. The bundled calculator rejects values outside these grids as likely input errors. `[Derived from T-MODEL pp. 40–45]`
+
+```text
+written = reading + language_elements + listening + writing
+oral = speaking
+
+written_pass = 0 <= written <= 225 AND written >= 135
+oral_pass = 0 <= oral <= 75 AND oral >= 45
+full_pass = written_pass AND oral_pass
+
+if full_pass:
+    270–300   very good
+    240–269.5 good
+    210–239.5 satisfactory
+    180–209.5 sufficient/pass
+else:
+    fail
+```
+
+There is no published independent floor for Reading, Language Elements, Listening, Writing, or one speaking part. A total of 180 or more cannot rescue a Written or Oral component below its threshold. `[T-MODEL pp. 45–46]`
+
+The objective item weights can be derived from the official task counts and maxima: Reading Parts 1/2 = 5 points per item and Part 3 = 2.5; Language Elements = 1.5; Listening Parts 1/3 = 5 and Part 2 = 2.5. Label these arithmetic derivations rather than quoted rules. `[T-MODEL pp. 5,45]`
+
+## Examiner behaviour
+
+Two licensed examiners conduct and rate the oral component. One normally moderates while the other observes; both rate independently and then agree the result. Examiner intervention should be limited to balancing participation, restarting a stalled exchange with open prompts, managing transitions/time, or interrupting memorised material to elicit spontaneous language. Candidates primarily interact with each other. In a solo examination, one examiner takes the partner role without changing the criteria. `[T-MODEL pp. 35–38; T-REG §§20–22]`
+
+## Boundary tests
+
+| Case | Written | Oral | Total | Expected result |
+| --- | ---: | ---: | ---: | --- |
+| Clear pass | 180 | 60 | 240 | Pass, `good` |
+| Clear fail | 120 | 30 | 150 | Fail; both component thresholds missed |
+| High total, component fail | 225 | 44 | 269 | Fail; Oral below 45 |
+| Exact boundary | 135 | 45 | 180 | Pass, `sufficient` |
+
+## Retakes and conflicts
+
+A complete exam may be repeated without a numerical limit. After failure, this single-level B2 exam permits repeating the entire Written or entire Oral component, not an individual subtest, within 12 months from issue of the first result sheet. Credit must be requested at registration and the newest component result is used. `[T-REG §7 and Appendix 1]`
+
+The 2021 model's older “same or following calendar year” wording is superseded by the 2025 regulation's 12-month rule. Older preparation guidance that allowed a wristwatch or separate written note paper is also superseded by the current regulations. Treat the landing page's `Teilprüfung` wording as availability language and apply the regulation for eligibility and credit.
+
+## Official source ledger
+
+All sources were retrieved 2026-08-19.
+
+- **T-LAND:** telc gGmbH, [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current sections `Prüfungsaufbau` and `Prüfungsablauf`.
+- **T-MODES:** telc gGmbH, [paper, hybrid, and digital examinations](https://www.telc.net/sprachpruefungen/infos-fuer-pruefungszentren/pruefungen-papierbasiert-hybrid-digital/), current page.
+- **T-REG:** telc gGmbH, [Prüfungsregularien](https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/9994-P00-150010.pdf), valid 2025-04-15; printed pp. 13–16, 19, 23–24, 26.
+- **T-MODEL:** telc gGmbH, [telc Deutsch B2 Übungstest 1 / Modelltest](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), tenth edition 2021; printed pp. 5,15–20,32–46.
+- **T-HANDBOOK:** telc gGmbH, [telc Deutsch B2 Handbuch](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf), eighth revised edition 2019; printed pp. 18,36–47.
+
+The current regulation and latest official model are binding together. Where they conflict on a mutable procedure, the newer regulation controls.

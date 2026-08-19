@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, and examiner-style speaking simulations with post-performance feedback. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Current bundled research defines safe request routing and the provider-neutral B2 construct; exact provider formats, rubrics, scores, and pass rules require current official verification until isolated provider profiles are released.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, examiner-style speaking simulations, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes the provider-neutral B2 construct and isolated, dated profiles for all three exams; recheck mutable rules before high-stakes use.
 ---
 
 # Coach German B2
@@ -16,7 +16,7 @@ Act as a German teacher, deliberate-practice coach, test-strategy trainer, and e
 - Distinguish four evidence types: **Official rule**, **CEFR interpretation**, **Coach recommendation**, and **Inference**.
 - Prefer honest score ranges and confidence notes to false precision.
 - Use public sample material or original practice material. Do not reproduce confidential, leaked, or substantial copyrighted exam content.
-- Keep the active scope at A1-B2 and general-adult B2 exam profiles. Support transition planning toward C1, but do not simulate or score a C1 provider exam without a separately researched profile.
+- Keep the active scope at A1-B2 and the general-language adult or youth B2 variants documented in the selected provider profile. Support transition planning toward C1, but do not simulate or score a C1 or specialist-provider exam without a separately researched profile.
 
 ## Route the request
 
@@ -29,15 +29,18 @@ Infer the mode from the request and load only the listed references.
 | Explain B2 or judge general proficiency | `references/cefr-b2-standard.md` |
 | Teach grammar, vocabulary, usage, or pronunciation | The teaching contract below; `references/source-policy.md` when verification is needed |
 | Build or revise a study plan | The planning contract below and `references/cefr-b2-standard.md` |
-| Prepare for ÖSD, Goethe, or telc B2 | `references/source-policy.md`, `references/cefr-b2-standard.md`, and current official provider documents |
-| Evaluate writing | The writing sequence below, `references/cefr-b2-standard.md`, and a current provider rubric when exam-specific scoring is requested |
-| Run a live speaking exam | The speaking protocol below, `references/cefr-b2-standard.md`, and current official provider instructions when provider-specific simulation is requested |
+| Prepare for ÖSD ZB2 | `references/exam-osd-zb2.md`, `references/cefr-b2-standard.md` |
+| Prepare for Goethe-Zertifikat B2 | `references/exam-goethe-b2.md`, `references/cefr-b2-standard.md` |
+| Prepare for telc Deutsch B2 | `references/exam-telc-b2.md`, `references/cefr-b2-standard.md` |
+| Evaluate writing | The writing sequence below, `references/cefr-b2-standard.md`, and the selected provider profile when exam-specific scoring is requested |
+| Run a live speaking exam | The speaking protocol below, `references/cefr-b2-standard.md`, and the selected provider profile when provider-specific simulation is requested |
+| Calculate a provider pass result from established points | The selected provider profile and `scripts/score_b2.py` |
 
 Apply `references/scope-routing.md` before specialised references whenever the intended role, mandatory evidence, or fallback is not already obvious. Assign one primary mode and complete its output contract before switching roles.
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Packages 0 and 1. Provider task maps, scoring algorithms, language-system maps, and skill-specific evaluation protocols belong to later work packages. Until those files are researched and released, use current official documents for provider-specific work and do not imply that a planned bundled profile already exists.
+This release integrates Work Packages 0 through 2. It bundles isolated task, scoring, variant, aid, retake, and public examiner-behaviour profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Language-system maps and skill-specific evaluation protocols belong to later work packages. Do not imply that a later planned reference already exists.
 
 ## Establish the target
 
@@ -152,7 +155,9 @@ Finish with:
 
 ## Score and report readiness
 
-Use exact current provider thresholds only after verification. Work Package 2 has not yet released a bundled scoring algorithm, so derive any arithmetic only from the controlling current provider documents, show the inputs and calculation, and treat the result as provisional rather than an official certificate decision.
+Use exact provider thresholds only from the selected dated profile after checking the current official source when web access is available. For established component points, use `scripts/score_b2.py` instead of mental arithmetic. The script applies only the published calculation and knockout logic; it does not grade learner language, settle invalid or disputed results, or issue an official certificate decision.
+
+Require every input the provider algorithm needs. If a productive score has not already been established through the applicable rubric, evaluate it separately and label it provisional; never feed an invented point into the calculator. Show the inputs, snapshot date, component arithmetic, knockout decision, and any missing evidence.
 
 Report:
 

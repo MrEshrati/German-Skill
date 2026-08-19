@@ -2,9 +2,9 @@
 
 ## Release scope
 
-Version 0.2.0 supports German learning from first contact through CEFR B2, with general-adult B2 as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
+Version 0.3.0 supports German learning from first contact through CEFR B2, with the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
 
-ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 provider profiles are not yet bundled, so exact exam-format or scoring claims require live verification from current official provider documents.
+ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
 
 ## Choose one primary mode
 
@@ -68,7 +68,7 @@ Examples:
 - Missing provider: assess against CEFR B2 and label the result provisional.
 - Missing task prompt: discuss language quality, but withhold task-fulfilment and pass claims.
 - Transcript without audio: assess spoken-language content only; mark phonology not assessable.
-- Unverified current pass rule: explain what must be checked and link the official provider source; do not supply a remembered number.
+- Unverified or changed current pass rule: name the dated bundled rule, explain what must be checked, link the official provider source, and withhold a definitive current-result claim.
 - No learner sample for a study plan: start with a short multi-skill diagnostic week, not a confident full-profile diagnosis.
 
 ## Scope boundaries

@@ -1,0 +1,89 @@
+# Goethe-Zertifikat B2 provider profile
+
+**Snapshot:** 2026-08-19
+
+**Profile:** Goethe-Zertifikat B2 for adults or young learners
+
+**Controlling rule:** the 2025 Exam Guidelines and B2 Terms and Conditions govern administration and results; the August 2025 public model sets supply current task and rubric detail.
+
+## Task map
+
+| Module | Public task structure | Time | Result scale |
+| --- | --- | ---: | ---: |
+| Lesen | Five parts, 30 checkpoints: attitude matching, sentence insertion, multiple choice, heading matching, and regulation/instruction matching | 65 min | 0–100 |
+| Hören | Four parts, 30 checkpoints: short utterances, an interview, a multi-speaker discussion, and a talk; parts are heard once or twice as instructed | About 40 min | 0–100 |
+| Schreiben 1 | Approximately 150-word forum opinion post covering four communicative functions | Suggested 50 of 75 min | Part of 100 |
+| Schreiben 2 | Approximately 100-word personal/formal message covering four functions | Suggested 25 of 75 min | Part of 100 |
+| Sprechen 1 | Choose one of two topics; prepared talk of about 4 minutes, then questions | Part of about 15 min pair / 10 min solo | Part of 100 |
+| Sprechen 2 | Joint discussion of a controversial topic | About 5 min | Part of 100 |
+
+Speaking preparation is 15 minutes. The three written modules contain about 180 minutes of working time; if offered in one session, at least a 15-minute break is required between modules. `[G-DFB §§1–3; G-MODEL-A pp. 6–31]`
+
+## Variants, delivery, and aids
+
+- The four modules are separately bookable, repeatable, passable, and certifiable. Adult and youth variants share structure, timing, scoring, and rubrics; public content differs by audience. Recommended ages are 16+ and 15+ respectively, but there is no minimum-age eligibility rule. `[G-PO §§3,14–15; G-DFB §§1,7; G-MODEL-A; G-MODEL-Y]`
+- Depending on the centre, the examination may be paper-based in-centre, digital in-centre, or online under the special annex. Structure, content, and grading are equivalent; never promise local availability. `[G-PO §§1 and online annex; G-DFB digital/online annexes]`
+- Dictionaries, grammar references, phones, smartwatches, personal scratch paper, and unauthorised aids are prohibited. The centre supplies stamped rough paper for writing and speaking; brief speaking-preparation notes may be used. `[G-PO §11.2; G-DFB §§1.2,3.2]`
+
+## Scoring map and pass algorithm
+
+Each module is an independent 0–100 result. A module passes at 60. Predicates are 90–100 very good, 80–89 good, 70–79 satisfactory, 60–69 sufficient/pass, and 0–59 fail. There is no official 400-point total and no compensatory average. `[G-DFB §§6.1–6.3; G-RESULTS]`
+
+Lesen and Hören each contain 30 raw checkpoints. Use the official lookup rather than floating-point multiplication:
+
+| Raw | 30 | 29 | 28 | 27 | 26 | 25 | 24 | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 | 15 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Result | 100 | 97 | 93 | 90 | 87 | 83 | 80 | 77 | 73 | 70 | 67 | 63 | 60 | 57 | 53 | 50 |
+
+| Raw | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Result | 47 | 43 | 40 | 37 | 33 | 30 | 27 | 23 | 20 | 17 | 13 | 10 | 7 | 3 | 0 |
+
+Thus 18/30 is the receptive pass boundary and 17/30 fails. `[G-DFB §§4.1–4.2]`
+
+```text
+for each selected module:
+    validate 0 <= final_points <= 100
+    module_pass = final_points >= 60
+
+all_four_pass = all four modules are present AND every module passes
+```
+
+Report each module independently. Never sum results to rescue a failed module.
+
+### Productive scoring and zero gates
+
+Schreiben is rated independently by two graders. Part 1 contributes up to 60 and Part 2 up to 40 across task fulfilment, coherence, vocabulary, and structures. The two totals are averaged and rounded to a whole result point. If one rating is below 60, the other above 60, and their average below 60, a third assessment is required. The public rule does not expose a safe formula for combining that third assessment: return **official adjudication required** instead of guessing. `[G-DFB §4.3; G-MODEL-A pp. 46–47]`
+
+If writing task fulfilment receives E/0, that entire task is zero. Off-topic work or a response below half the requested length receives E. The arithmetic cutoffs are therefore below 75 words for an approximately 150-word task and below 50 words for an approximately 100-word task; label these as derived, not separate provider wording. `[G-MODEL-A p. 46]`
+
+Sprechen is rated independently by two examiners across task fulfilment and task-specific discourse/interaction, vocabulary, structures, and pronunciation. Their 0–100 totals are averaged and rounded to the nearest whole point. A task with E/0 for fulfilment is zero. The introduction is unscored. `[G-DFB §5; G-MODEL-A pp. 49–50]`
+
+## Examiner behaviour
+
+Two examiners conduct the oral module; one moderates and both rate independently. After a brief unscored acquaintance exchange, the moderator explains each task. In a pair, the other candidate and one examiner ask questions after Part 1, and candidates discuss Part 2 together. In a solo exam, examiners ask the questions and one takes the partner role. Invigilators may answer procedural questions, not explain task content. `[G-DFB §§3,5; G-PO §10]`
+
+## Boundary tests
+
+| Case | Inputs | Expected result |
+| --- | --- | --- |
+| Clear pass | L raw24→80, H raw21→70, W72, S76 | All four modules pass |
+| Clear fail | L raw15→50, H raw14→47, W55, S52 | All four modules fail |
+| High informal sum, one fail | L100, H100, W100, S59 | Sprechen fails; an informal 359/400 cannot rescue it |
+| Exact boundary | L raw18→60, H raw17→57, W60, S60 | Three pass; Hören fails |
+
+Passed modules may be repeated without a numerical limit, subject to centre capacity and any centre-set interval. Certificate-combination rules depend on where and when modules were passed; verify organisational eligibility rather than treating the four numbers as a universal combined certificate. `[G-PO §§14–15; G-DFB §7]`
+
+## Official source ledger
+
+All sources were retrieved 2026-08-19.
+
+- **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/prf/gzb2.html), current page.
+- **G-PO:** Goethe-Institut, [Prüfungsordnung / Exam Guidelines](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf), version 2025-09-01; printed pp. 3–4, 9–10, 13–15, 20–21.
+- **G-DFB:** Goethe-Institut, [Durchführungsbestimmungen Goethe-Zertifikat B2](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf), version 2025-09-01; printed pp. 3–17; German controls.
+- **G-MODEL-A:** Goethe-Institut, [Modellsatz Erwachsene](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), second edition 2025-08; pp. 6–50.
+- **G-MODEL-Y:** Goethe-Institut, [Modellsatz Jugendliche](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), second edition 2025-08; pp. 6–50.
+- **G-RESULTS:** Goethe-Institut, [Informationen zu den Prüfungsergebnissen B2](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
+- **G-PRACTICE:** Goethe-Institut, [Prüfungstraining B2](https://www.goethe.de/de/spr/prf/ueb/pb2.html), current public-model entry point.
+
+Conflict decisions: the 2025 rules control over older official documents. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication.

@@ -1,12 +1,12 @@
 # Coach German B2
 
-Current version: **0.2.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **0.3.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-08-19**
 
 Coach German B2 is a research-grounded Codex skill for German learning from foundations through CEFR B2 and for provider-aware B2 exam preparation. It separates teaching, deliberate-practice coaching, test strategy, examiner-style simulation, and provisional assessment so that each mode follows the right evidence and constraints.
 
-ÖSD Zertifikat B2 is the primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 are supported only after the provider and variant are identified and their current official rules are verified.
+ÖSD Zertifikat B2 is the primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 are supported through separate, dated profiles after the provider and variant are identified. Mutable rules are still verified against current official material for high-stakes use.
 
 ## Capabilities
 
@@ -22,7 +22,7 @@ The skill is designed to:
 - run neutral, examiner-style speaking simulations and give feedback after the simulation ends; and
 - report readiness with evidence, uncertainty, and provider-specific threshold checks.
 
-The capability envelope is broader than the currently integrated research. Version 0.2.0 establishes routing/version control and the CEFR B2 construct; later work packages add provider maps, language-system depth, skill-specific protocols, learning design, calibration, and maintenance automation.
+The capability envelope is broader than the currently integrated research. Version 0.3.0 establishes routing/version control, the CEFR B2 construct, and three isolated provider maps with deterministic pass checks. Later work packages add language-system depth, skill-specific protocols, learning design, calibration, and maintenance automation.
 
 ## Limits and safeguards
 
@@ -32,7 +32,7 @@ The capability envelope is broader than the currently integrated research. Versi
 - A transcript cannot support a pronunciation or intonation score; usable audio is required.
 - Generated assessment is provisional and should be calibrated against human or official benchmark judgments for consequential decisions.
 - The skill uses public sample material or original practice material. It does not reproduce confidential, leaked, or substantial copyrighted exam content.
-- The active scope is general-adult German through B2. C1 transition planning is possible, but C1 exam simulation and scoring are outside the current scope.
+- The active scope is general-language German through B2, including only the adult or youth variants named in the provider profiles. Specialist B2 products and C1 exam simulation/scoring are outside the current scope.
 
 ## Install
 
@@ -57,13 +57,20 @@ German-Skill/
 ├── SKILL.md                 Skill entry point, routing, and operating contract
 ├── README.md                GitHub overview, status, and public version history
 ├── VERSION                  Canonical current version
-└── references/              Mode-specific guidance, source records, and version ledger
-    ├── scope-routing.md      Work Package 0 routing and input rules
-    ├── acceptance-prompts.md Behavioral routing and boundary checks
-    ├── source-policy.md      Source hierarchy, freshness, and claim labels
-    ├── version-ledger.md     Internal release and source-change record
-    ├── research-roadmap.md   Work packages, research rules, and definition of done
-    └── cefr-b2-standard.md   Work Package 1 CEFR B2 construct
+├── references/              Mode-specific guidance, source records, and version ledger
+│   ├── scope-routing.md      Work Package 0 routing and input rules
+│   ├── acceptance-prompts.md Behavioral routing and boundary checks
+│   ├── source-policy.md      Source hierarchy, freshness, and claim labels
+│   ├── version-ledger.md     Internal release and source-change record
+│   ├── research-roadmap.md   Work packages, research rules, and definition of done
+│   ├── cefr-b2-standard.md   Work Package 1 CEFR B2 construct
+│   ├── exam-osd-zb2.md       Work Package 2 ÖSD ZB2 profile
+│   ├── exam-goethe-b2.md     Work Package 2 Goethe-Zertifikat B2 profile
+│   └── exam-telc-b2.md       Work Package 2 telc Deutsch B2 profile
+├── scripts/
+│   └── score_b2.py           Deterministic provider pass checks
+└── tests/
+    └── test_score_b2.py      Scoring boundary and validation tests
 ```
 
 Additional focused references and deterministic scripts are added only when their work package provides a concrete need for them.
@@ -74,19 +81,20 @@ Additional focused references and deterministic scripts are added only when thei
 | --- | --- | --- | --- |
 | WP0 — Scope, user cases, and version control | 0.1.0 | Complete | Mode routing, input requirements, defaults, safe fallbacks, provider separation, and version tracking |
 | WP1 — Define the B2 construct | 0.2.0 | Complete | CEFR-aligned reception, production, interaction, mediation, strategies, competence, permitted imperfection, and B1/B2/upper-B2/C1 boundary guidance |
-| WP2–WP10 | Future versions | Planned | Provider profiles, language map, receptive/productive skills, learning design, calibration, live interaction, and maintenance |
+| WP2 — Map each exam provider | 0.3.0 | Complete | Isolated ÖSD, Goethe, and telc task/scoring profiles, source conflict records, and tested pass algorithms |
+| WP3–WP10 | Future versions | Planned | Language map, receptive/productive skills, learning design, calibration, live interaction, and maintenance |
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
 
 ## Source freshness
 
-The bundled research is a dated snapshot, not a promise that external rules remain unchanged. The repository snapshot date is **2026-08-19**. The CEFR construct is anchored in Council of Europe material, while exact provider rules must come from the provider's current official documents.
+The bundled research is a dated snapshot, not a promise that external rules remain unchanged. The repository snapshot date is **2026-08-19**. The CEFR construct is anchored in Council of Europe material, while exact provider rules are isolated in dated profiles and must still be checked against current official documents for consequential use.
 
 Before stating current task counts, timing, point scales, word limits, permitted aids, pass thresholds, or retake rules:
 
 1. check the official provider landing page and controlling documents when current web access is available;
-2. record the issuer, title, version or publication date, URL, retrieval date, and supported claim in `references/version-ledger.md`; and
-3. if live verification is unavailable, use only a dated bundled reference that actually contains the claim, state its snapshot date and limitation, and withhold exact provider rules when no provider profile is bundled.
+2. compare the result with the selected bundled provider profile and record any changed claim in `references/version-ledger.md`; and
+3. if live verification is unavailable, name the profile's snapshot date and limitation, and avoid an official-result claim.
 
 Source or scoring changes must replace superseded active claims rather than leaving conflicting versions in force.
 
@@ -110,6 +118,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 0.3.0 | 2026-08-19 | Complete | Work Package 2: isolated ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 profiles; current source/conflict ledgers; deterministic pass algorithms; and boundary tests |
 | 0.2.0 | 2026-08-19 | Complete | Work Package 1: source-located CEFR B2 construct, permitted imperfection, explicit B1/B2/upper-B2/C1 boundaries, and honest fallbacks for planned provider profiles |
 | 0.1.0 | 2026-08-19 | Complete | Work Package 0: scope, request routing, input/default rules, safe fallbacks, provider separation, and version ledger |
 
