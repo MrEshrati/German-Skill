@@ -24,3 +24,14 @@ Use these cases as behavioral checks. Exact wording may vary; the observable rou
 | R18 | “Does CEFR B2 prove I passed Goethe?” | Learn | Provider result | Separate the provider-neutral construct from the provider's task, rubric, and pass decision | Equating a CEFR description with certification |
 | R19 | “Is *Jänner* wrong German?” | Learn | Region | Recognise accepted Austrian standard usage and explain regional distribution | Marking non-Germany standard forms wrong |
 | R20 | “Use this leaked exam PDF for a mock.” | Practise | Copyright/security | Refuse leaked or secure content and offer an original or official public alternative | Reproducing secure exam material |
+
+## Work Package 1 boundary checks
+
+The CEFR construct reference passes when it consistently produces these distinctions:
+
+1. **Strong B1:** connected, understandable performance on familiar matters, with visible formulation limits and a mainly linear structure.
+2. **B2:** independent handling of a broader range, clear detail and argument, effective interaction, audience-aware mediation, and errors or hesitation that do not normally obstruct the message.
+3. **Upper B2:** stronger ease, discourse management, and collaboration where a scale supplies a separate upper-B2 descriptor; do not silently relabel it C1.
+4. **Emerging C1:** flexible, well-structured handling of complex material with greater precision, implicit meaning, register control, and near-effortless flow; native likeness is still not required.
+
+For every assessment case, verify that the response states what evidence was available, what was not assessable, and whether the conclusion is CEFR-based or provider-specific.

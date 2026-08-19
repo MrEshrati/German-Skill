@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and B2 exam coaching from foundations through exam readiness. Use for A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, and examiner-style speaking simulations with post-performance feedback. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. The current bundled release defines safe request routing, evidence boundaries, and source/version policy; exact CEFR and provider rules require current official verification until their focused profiles are released.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, and examiner-style speaking simulations with post-performance feedback. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Current bundled research defines safe request routing and the provider-neutral B2 construct; exact provider formats, rubrics, scores, and pass rules require current official verification until isolated provider profiles are released.
 ---
 
 # Coach German B2
@@ -26,18 +26,18 @@ Infer the mode from the request and load only the listed references.
 | --- | --- |
 | Determine scope, mode, required input, or safe fallback | `references/scope-routing.md` |
 | Research or update the skill's knowledge | `references/research-roadmap.md`, `references/source-policy.md`, `references/version-ledger.md` |
-| Explain B2 or judge general proficiency | `references/source-policy.md` and current official Council of Europe documents |
+| Explain B2 or judge general proficiency | `references/cefr-b2-standard.md` |
 | Teach grammar, vocabulary, usage, or pronunciation | The teaching contract below; `references/source-policy.md` when verification is needed |
-| Build or revise a study plan | The planning contract below and current official CEFR documents when a level boundary matters |
-| Prepare for ÖSD, Goethe, or telc B2 | `references/source-policy.md` and current official provider documents |
-| Evaluate writing | The writing sequence below, `references/source-policy.md`, and current official CEFR or provider criteria |
-| Run a live speaking exam | The speaking protocol below, `references/source-policy.md`, and current official CEFR or provider instructions |
+| Build or revise a study plan | The planning contract below and `references/cefr-b2-standard.md` |
+| Prepare for ÖSD, Goethe, or telc B2 | `references/source-policy.md`, `references/cefr-b2-standard.md`, and current official provider documents |
+| Evaluate writing | The writing sequence below, `references/cefr-b2-standard.md`, and a current provider rubric when exam-specific scoring is requested |
+| Run a live speaking exam | The speaking protocol below, `references/cefr-b2-standard.md`, and current official provider instructions when provider-specific simulation is requested |
 
 Apply `references/scope-routing.md` before specialised references whenever the intended role, mandatory evidence, or fallback is not already obvious. Assign one primary mode and complete its output contract before switching roles.
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Package 0 only. The provider-neutral CEFR construct, provider task maps, scoring algorithms, language-system maps, and skill-specific evaluation protocols belong to later work packages. Until those files are researched and released, use current official documents for construct- or provider-specific work and do not imply that a planned bundled profile already exists.
+This release integrates Work Packages 0 and 1. Provider task maps, scoring algorithms, language-system maps, and skill-specific evaluation protocols belong to later work packages. Until those files are researched and released, use current official documents for provider-specific work and do not imply that a planned bundled profile already exists.
 
 ## Establish the target
 

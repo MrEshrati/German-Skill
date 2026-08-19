@@ -1,6 +1,6 @@
 # Coach German B2
 
-Current version: **0.1.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **0.2.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-08-19**
 
@@ -22,7 +22,7 @@ The skill is designed to:
 - run neutral, examiner-style speaking simulations and give feedback after the simulation ends; and
 - report readiness with evidence, uncertainty, and provider-specific threshold checks.
 
-The capability envelope is broader than the currently integrated research. Version 0.1.0 establishes routing, evidence boundaries, and source/version control; later work packages add the provider-neutral CEFR B2 construct, provider maps, language-system depth, skill-specific protocols, learning design, calibration, and maintenance automation.
+The capability envelope is broader than the currently integrated research. Version 0.2.0 establishes routing/version control and the CEFR B2 construct; later work packages add provider maps, language-system depth, skill-specific protocols, learning design, calibration, and maintenance automation.
 
 ## Limits and safeguards
 
@@ -62,7 +62,8 @@ German-Skill/
     ├── acceptance-prompts.md Behavioral routing and boundary checks
     ├── source-policy.md      Source hierarchy, freshness, and claim labels
     ├── version-ledger.md     Internal release and source-change record
-    └── research-roadmap.md   Work packages, research rules, and definition of done
+    ├── research-roadmap.md   Work packages, research rules, and definition of done
+    └── cefr-b2-standard.md   Work Package 1 CEFR B2 construct
 ```
 
 Additional focused references and deterministic scripts are added only when their work package provides a concrete need for them.
@@ -72,13 +73,14 @@ Additional focused references and deterministic scripts are added only when thei
 | Work package | Version | Status on 2026-08-19 | Outcome |
 | --- | --- | --- | --- |
 | WP0 — Scope, user cases, and version control | 0.1.0 | Complete | Mode routing, input requirements, defaults, safe fallbacks, provider separation, and version tracking |
-| WP1–WP10 | Future versions | Planned | CEFR B2 construct, provider profiles, language map, receptive/productive skills, learning design, calibration, live interaction, and maintenance |
+| WP1 — Define the B2 construct | 0.2.0 | Complete | CEFR-aligned reception, production, interaction, mediation, strategies, competence, permitted imperfection, and B1/B2/upper-B2/C1 boundary guidance |
+| WP2–WP10 | Future versions | Planned | Provider profiles, language map, receptive/productive skills, learning design, calibration, live interaction, and maintenance |
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
 
 ## Source freshness
 
-The bundled research is a dated snapshot, not a promise that external rules remain unchanged. The repository snapshot date is **2026-08-19**. CEFR claims must be anchored in current Council of Europe material, while exact provider rules must come from the provider's current official documents.
+The bundled research is a dated snapshot, not a promise that external rules remain unchanged. The repository snapshot date is **2026-08-19**. The CEFR construct is anchored in Council of Europe material, while exact provider rules must come from the provider's current official documents.
 
 Before stating current task counts, timing, point scales, word limits, permitted aids, pass thresholds, or retake rules:
 
@@ -108,6 +110,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 0.2.0 | 2026-08-19 | Complete | Work Package 1: source-located CEFR B2 construct, permitted imperfection, explicit B1/B2/upper-B2/C1 boundaries, and honest fallbacks for planned provider profiles |
 | 0.1.0 | 2026-08-19 | Complete | Work Package 0: scope, request routing, input/default rules, safe fallbacks, provider separation, and version ledger |
 
 ## Disclaimer

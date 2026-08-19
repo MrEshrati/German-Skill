@@ -2,9 +2,9 @@
 
 ## Release scope
 
-Version 0.1.0 supports German learning from first contact through CEFR B2, with general-adult B2 as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
+Version 0.2.0 supports German learning from first contact through CEFR B2, with general-adult B2 as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
 
-ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Focused CEFR and provider profiles are not yet bundled, so exact construct, exam-format, or scoring claims require verification from current official documents.
+ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 provider profiles are not yet bundled, so exact exam-format or scoring claims require live verification from current official provider documents.
 
 ## Choose one primary mode
 

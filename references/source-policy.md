@@ -26,7 +26,7 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.1.0 contains routing, evidence boundaries, and source/version policy. The Work Package 1 provider-neutral CEFR B2 construct and Work Package 2 provider profiles and scoring algorithms are not yet bundled. Therefore:
+Version 0.2.0 contains a provider-neutral CEFR B2 construct. Work Package 2 provider profiles and scoring algorithms are not yet bundled. Therefore:
 
 - verify every exact provider task count, duration, word limit, point value, threshold, permitted aid, retake rule, variant, or delivery-mode rule from current official documents before using it;
 - do not describe a remembered number as part of the bundled snapshot;

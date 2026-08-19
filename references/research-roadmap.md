@@ -18,7 +18,7 @@ Do not interpret “research the whole language” as copying an encyclopedia. B
 
 ## Work package 0 — Scope, user cases, and version control
 
-**Integration status:** Complete in version 0.1.0 on 2026-08-19 through `scope-routing.md`, `acceptance-prompts.md`, `source-policy.md`, and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
+**Integration status:** Complete in version 0.1.0 and packaged for use in version 0.2.0 through `scope-routing.md`, `acceptance-prompts.md`, `source-policy.md`, and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
 
 ### Research questions
 
@@ -42,7 +42,7 @@ Do not interpret “research the whole language” as copying an encyclopedia. B
 
 ## Work package 1 — Define the B2 construct
 
-**Integration status:** Planned for version 0.2.0; not bundled in version 0.1.0.
+**Integration status:** Complete in version 0.2.0 on 2026-08-19 through `cefr-b2-standard.md`. The construct is paraphrased from the Council of Europe CEFR Companion Volume (2020), uses printed scale/page locations, preserves B1/B2/upper-B2/C1 boundaries, and separates provider alignment from provider-specific rules.
 
 ### Research questions
 
