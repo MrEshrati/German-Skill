@@ -91,7 +91,9 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - Include a one-page task map, scoring map, pass algorithm, and source ledger.
 - Test the algorithm on clear pass, clear fail, component-fail-despite-high-total, and boundary cases.
 
-## Work package 3 — Build the A1-to-B2 German language map
+## Work package 3 - Build the A1-to-B2 German language map
+
+**Integration status:** Complete in version 0.4.0 on 2026-08-19 through `language-system-map.md`, `lexical-entry-contract.md`, `error-taxonomy.md`, and the expanded behavioral checks in `acceptance-prompts.md`. Level placement is explicitly a curriculum synthesis rather than a universal CEFR grammar list; lexical entries are sense-specific, regional standard variation is preserved, and rule knowledge is separated from available and timed control.
 
 ### Research questions
 

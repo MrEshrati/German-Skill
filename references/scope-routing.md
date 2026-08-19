@@ -2,7 +2,7 @@
 
 ## Release scope
 
-Version 0.3.0 supports German learning from first contact through CEFR B2, with the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
+Version 0.4.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
 
 ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
 
@@ -10,7 +10,7 @@ Version 0.3.0 supports German learning from first contact through CEFR B2, with 
 
 | Primary mode | Minimum evidence | Default when a noncritical detail is missing | Ask before continuing only when | Output contract |
 | --- | --- | --- | --- | --- |
-| Learn | Topic, word, sentence, or skill need | Explain in English; use German examples; pitch one step above demonstrated control | The requested meaning depends on missing context | Lead with the answer, explain the pattern, then offer a short transfer task if practice was requested |
+| Learn | Topic, word, sentence, or skill need | Explain in English; use German examples; pitch one step above demonstrated control | The requested sense or governing pattern depends on missing context | Lead with the answer, explain the sense-specific pattern, distinguish rule knowledge from available/timed control, then offer a short novel-context task if practice was requested |
 | Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; diagnose the process after the attempt |
 | Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, or modality would change the protocol | State the mode, withhold coaching during performance, then explicitly end simulation before feedback |
 | Assess | Unchanged learner performance and the standard being applied | If the provider or task prompt is missing, give a provisional CEFR assessment without an exam pass claim | A provider score, pass decision, or rubric mapping would otherwise be invented | Preserve the original, cite evidence by criterion, state limitations and confidence, then teach from it |
@@ -75,6 +75,7 @@ Examples:
 
 - Support accepted Austrian, German, and Swiss standard forms; do not treat one national standard as the only correct German.
 - Do not claim a universal fixed vocabulary size, grammar checklist, error count, idiom quota, or native-like accent for B2.
+- Treat A1-B2 form placement as a labelled curriculum choice. Do not infer CEFR level from one structure, dictionary frequency, or course-list item.
 - Do not reproduce secure, leaked, or substantial copyrighted exam content.
 - Do not issue official scores or certificates, guarantee a pass, or treat one sample as proof of overall readiness.
 - Transition advice toward C1 is allowed, but C1 provider-exam simulation and scoring require a separately researched profile.

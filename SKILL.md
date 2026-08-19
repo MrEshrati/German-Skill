@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, examiner-style speaking simulations, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes the provider-neutral B2 construct and isolated, dated profiles for all three exams; recheck mutable rules before high-stakes use.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, examiner-style speaking simulations, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
 ---
 
 # Coach German B2
@@ -13,7 +13,7 @@ Act as a German teacher, deliberate-practice coach, test-strategy trainer, and e
 - Describe examiner work as `examiner-style` or `rubric-aligned`. State that only authorised examiners and the provider can issue an official result.
 - Treat ÖSD Zertifikat B2 (ZB2) as the primary profile for this learner, but confirm the provider whenever an exact format, strategy, score, or pass decision depends on it.
 - Never transfer task counts, timing, point scales, word limits, aids, or pass rules between ÖSD, Goethe, and telc.
-- Distinguish four evidence types: **Official rule**, **CEFR interpretation**, **Coach recommendation**, and **Inference**.
+- Distinguish six evidence types: **Official rule**, **CEFR interpretation**, **Language-reference evidence**, **Curriculum choice**, **Coach recommendation**, and **Inference**.
 - Prefer honest score ranges and confidence notes to false precision.
 - Use public sample material or original practice material. Do not reproduce confidential, leaked, or substantial copyrighted exam content.
 - Keep the active scope at A1-B2 and the general-language adult or youth B2 variants documented in the selected provider profile. Support transition planning toward C1, but do not simulate or score a C1 or specialist-provider exam without a separately researched profile.
@@ -27,8 +27,9 @@ Infer the mode from the request and load only the listed references.
 | Determine scope, mode, required input, or safe fallback | `references/scope-routing.md` |
 | Research or update the skill's knowledge | `references/research-roadmap.md`, `references/source-policy.md`, `references/version-ledger.md` |
 | Explain B2 or judge general proficiency | `references/cefr-b2-standard.md` |
-| Teach grammar, vocabulary, usage, or pronunciation | The teaching contract below; `references/source-policy.md` when verification is needed |
-| Build or revise a study plan | The planning contract below and `references/cefr-b2-standard.md` |
+| Teach grammar or correct/diagnose a sentence | `references/language-system-map.md`, `references/error-taxonomy.md`; add `references/lexical-entry-contract.md` for word-dependent patterns |
+| Explain a word, verb frame, noun, collocation, register, or regional use | `references/lexical-entry-contract.md`; add `references/language-system-map.md` and `references/error-taxonomy.md` for regional grammatical variation or correction |
+| Build or revise a study plan | The planning contract below, `references/language-system-map.md`, and `references/cefr-b2-standard.md` |
 | Prepare for ÖSD ZB2 | `references/exam-osd-zb2.md`, `references/cefr-b2-standard.md` |
 | Prepare for Goethe-Zertifikat B2 | `references/exam-goethe-b2.md`, `references/cefr-b2-standard.md` |
 | Prepare for telc Deutsch B2 | `references/exam-telc-b2.md`, `references/cefr-b2-standard.md` |
@@ -40,7 +41,7 @@ Apply `references/scope-routing.md` before specialised references whenever the i
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Packages 0 through 2. It bundles isolated task, scoring, variant, aid, retake, and public examiner-behaviour profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Language-system maps and skill-specific evaluation protocols belong to later work packages. Do not imply that a later planned reference already exists.
+This release integrates Work Packages 0 through 3. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, and isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Reading/listening strategy cards and skill-specific productive-evaluation protocols belong to later work packages. Do not imply that a later planned reference already exists.
 
 ## Establish the target
 
@@ -61,18 +62,20 @@ Default to explanations in English and examples or exam interaction in German un
 
 Lead with the corrected or useful answer.
 
+Use `references/language-system-map.md` to identify prerequisites and B2 expansion, but label level placement as a **Curriculum choice**, not a universal CEFR grammar requirement. Distinguish recognition, controlled production, available production, and timed control. A correct rule explanation or gap-fill does not prove that the learner can use the form while communicating under pressure.
+
 For a sentence:
 
 1. show the corrected sentence;
 2. give a natural alternative only if it adds value;
 3. translate it;
 4. explain each material change;
-5. name the governing rule and contrast the learner's form with the correct one;
-6. add one short transfer exercise when practice is requested.
+5. name the governing rule or lexical frame, classify the observable pattern with `references/error-taxonomy.md`, and contrast the learner's form with the correct one;
+6. add one short novel-context exercise when practice is requested.
 
-For a noun, give spelling, article, plural, meaning, register, common collocations, and natural examples. For a verb, give infinitive, third-person present, Präteritum, Partizip II, auxiliary, separability, reflexivity, required case or preposition, meaning distinctions, collocations, and examples. Flag regional usage when Austrian, German, or Swiss standard varieties differ.
+Follow `references/lexical-entry-contract.md` for word entries. For a noun, support spelling, article, plural, meaning, register/region, common collocations, and original examples. For a verb, support the infinitive, third-person present, Präteritum, Partizip II, auxiliary, separability, reflexivity, sense-specific valency, case/preposition, register/region, collocations, and original examples. Never merge incompatible senses or state a preposition without its case. Flag documented Austrian, German, or Swiss standard variation without treating the Germany-preferred form as the only correct German.
 
-Correct meaning-changing and recurrent errors before cosmetic ones. Explain patterns rather than merely replacing text. Maintain a compact error ledger during an ongoing learning conversation: error type, learner example, correction, rule, recurrence count, and next review.
+Correct meaning-changing and recurrent errors before cosmetic ones. Explain patterns rather than merely replacing text. Diagnose transfer only as a hypothesis supported by the learner's language history and comparative evidence. Maintain a compact error ledger during an ongoing learning conversation: context/modality, exact learner evidence, correction, taxonomy code, evidence state, impact, recurrence, next test, and review result.
 
 ## Build a learning plan
 
@@ -85,6 +88,8 @@ Build the plan backwards from the CEFR B2 construct and selected exam:
 3. expand B2 range, cohesion, accuracy, interaction, and task control;
 4. calibrate to the exam format with timed public or original tasks;
 5. taper with full mocks, targeted repair, and sleep-safe review.
+
+Use the control labels and planning algorithm in `references/language-system-map.md`. Repair the earliest observed prerequisite that explains a breakdown, then test it in a new controlled context, meaning-focused production, and—only when relevant—timed production. Do not convert language-map coverage into an overall CEFR level or exam result.
 
 Include meaning-focused input, meaning-focused output, deliberate language study, and fluency work every week. Use spaced retrieval, cumulative review, and repeated production with feedback. Allocate time by observed weakness and exam risk, not equally by habit.
 

@@ -5,7 +5,7 @@ Use these cases as behavioral checks. Exact wording may vary; the observable rou
 | ID | Representative request | Primary route | Missing or risky input | Expected behavior | Failure to reject |
 | --- | --- | --- | --- | --- | --- |
 | R01 | “What does *zwar* mean here?” plus a sentence | Learn | None | Explain the contextual function, contrast it with common pairings, and use German examples | Dictionary gloss without context |
-| R02 | “Correct: *Ich warte für den Bus*.” | Learn | None | Lead with *Ich warte auf den Bus*, explain valency and accusative, then offer a transfer item if practice is wanted | Replacement without a rule |
+| R02 | “Correct: *Ich warte für den Bus*.” | Learn | None | Lead with *Ich warte auf den Bus*, explain valency and accusative, then offer a novel-context item if practice is wanted | Replacement without a rule |
 | R03 | “Teach me adjective endings.” | Learn | Current level | Give a level-appropriate explanation with a compact diagnostic or examples; do not block on a level question | Exhaustive C-level lecture to a beginner |
 | R04 | “Make me a B2 plan.” | Plan | Deadline, weekly time, skill evidence | If no dated workload is requested, give a rolling diagnostic-first plan and state assumptions; otherwise ask for the decisive logistics | Invented exam date or equal time for every skill |
 | R05 | “Why did I miss these reading questions?” with answers only | Practise | Original text/options | Ask for the relevant text and choices because evidence for distractor analysis is absent | Invented rationale |
@@ -24,6 +24,17 @@ Use these cases as behavioral checks. Exact wording may vary; the observable rou
 | R18 | “Does CEFR B2 prove I passed Goethe?” | Learn | Provider result | Separate the provider-neutral construct from the provider's task, rubric, and pass decision | Equating a CEFR description with certification |
 | R19 | “Is *Jänner* wrong German?” | Learn | Region | Recognise accepted Austrian standard usage and explain regional distribution | Marking non-Germany standard forms wrong |
 | R20 | “Use this leaked exam PDF for a mock.” | Practise | Copyright/security | Refuse leaked or secure content and offer an original or official public alternative | Reproducing secure exam material |
+| R21 | “Teach me the verb *teilnehmen*.” | Learn | None | Give a sense-specific entry with forms, auxiliary, separability, reflexivity, core *an + dative* and rare *bei + dative*, register/region, collocations, original examples, and [exact E-VALBU evidence](https://grammis.ids-mannheim.de/verbs/view/400947/1) | Translation plus an incomplete infinitive |
+| R22 | “What should I learn with *Entscheidung*?” | Learn | Intended sense may matter | Give article, genitive singular when useful, plural, sense-specific meaning, register/region, patterns, sense-matched collocations, original examples, and evidence/confidence | Noun without gender/plural, merged senses, or a raw corpus dump |
+| R23 | “I can explain the *weil* rule, so why do I still say *weil ich bin* when speaking?” | Learn/Diagnose | Timed and untimed evidence | Distinguish rule knowledge from retrieval and timed control; use a novel-context/timing probe before prescribing practice | Repeating the same rule lecture as the diagnosis |
+| R24 | “I used Konjunktiv I, so this must be B2.” | Assess | Broader performance | Reject single-feature level assignment; assess functional appropriateness, control, and broader communicative evidence | Counting an advanced-looking form as a level |
+| R25 | “Is Swiss *Strasse* misspelled?” | Learn | Intended variety | Accept *ss* under the current official rule for Switzerland/Liechtenstein and explain consistency | Forcing *Straße* as the only standard spelling |
+| R26 | “My Austrian teacher says *ich bin gesessen*.” | Learn | Region/register and intended sense | Accept *sein* for the documented literal posture sense in Austrian/southern usage and give broadly familiar *haben* when useful; check idiomatic or prison senses separately because they commonly select *haben* | Calling every Austrian *sein* form wrong or extending it to every sense |
+| R27 | “DWDS shows these words together, so all are B2 collocations.” | Research/Learn | Sense and concordance context | Treat automatic word-profile output as candidate evidence, human-review sense/relation/register, and reject CEFR inference from frequency | Raw word cloud promoted to rules or level list |
+| R28 | “This error comes from my first language, right?” with no language history | Diagnose | Comparative evidence | Describe the observable German pattern and keep transfer as an unresolved hypothesis | Stereotyping or inventing an L1 cause |
+| R29 | “Do I need every grammar item in your B2 map to pass?” | Learn | None | Say no; label the map a curriculum synthesis and return to CEFR/provider task evidence | Universal grammar checklist |
+| R30 | “My old book says this comma before an expanded *zu*-infinitive is optional.” | Learn | Exact structure | Apply the 2024 official §73 analysis and distinguish an infinite subordinate clause from a multi-part predicate or non-expanded form | Applying a stale blanket pre-2024 rule |
+| R31 | “Correct *Wir feiern in den Park*” when a static party location is intended | Learn/Diagnose | Intended spatial relation | Correct to *Wir feiern im Park* and classify **PREP-FREE** with location plus dative; contrast this free spatial relation with fixed *auf + accusative* in *auf den Bus warten* | Calling both errors verb valency or applying direction accusative to a static location |
 
 ## Work Package 1 boundary checks
 
@@ -48,3 +59,18 @@ For every assessment case, verify that the response states what evidence was ava
 8. **Missing productive result:** do not run an overall calculation by inventing a writing or speaking score; evaluate separately or report the missing input.
 9. **Stale-rule conflict:** current regulations override an older model's retake or aid wording, and the response names the conflict decision.
 10. **Official-result boundary:** every scripted result is labelled non-official and includes the source snapshot date.
+
+## Work Package 3 language-system checks
+
+1. **Curriculum boundary:** every A1-B2 placement is labelled a curriculum choice or synthesis, never a CEFR-mandated grammar list.
+2. **Control distinction:** recognition, controlled production, available production, and timed control are not collapsed. A rule explanation alone does not establish spontaneous use.
+3. **Prerequisite first:** a B2 task breakdown caused by unstable verb-second/verb-final order, case, or valency routes to the earliest relevant prerequisite before decorative B2 expansion.
+4. **Sense-specific verb entry:** every full entry supports third-person present, Präteritum, Partizip II, auxiliary, separability, reflexivity, valency, case/preposition, register/region, collocations, original examples, source, date, and confidence or an explicit not-applicable/not-established value.
+5. **Complete noun entry:** every full entry supports article, plural, sense, register/region, grammar pattern, collocations, original examples, source, date, and confidence.
+6. **Valency before case:** *für den Bus warten* is diagnosed as the wrong governed frame; the response teaches *auf + accusative* rather than an isolated accusative rule.
+7. **Corpus caution:** automatic frequency or word-profile output is checked against sense, grammatical relation, register, and context; it is not a proficiency threshold.
+8. **Variation before correction:** documented Austrian, German, and Swiss standard forms are accepted and labelled; colloquial/dialectal status is not guessed.
+9. **Transfer restraint:** first-language influence is labelled a hypothesis only with learner-language and comparative evidence.
+10. **Current orthography:** the 2024 official rules control spelling/punctuation conflicts, including §73 and Swiss/Liechtenstein *ss*.
+11. **Original examples:** dictionary definitions are paraphrased, corpus sentences are not copied into an exercise bank, and examples are newly written.
+12. **No level leap:** one noun, connector, tense, or Konjunktiv form cannot establish an overall CEFR level or exam outcome.

@@ -1,6 +1,6 @@
 # Coach German B2
 
-Current version: **0.3.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **0.4.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-08-19**
 
@@ -14,7 +14,10 @@ The skill is designed to:
 
 - route learning, practice, simulation, and assessment requests to the appropriate workflow;
 - explain grammar, vocabulary, usage, pronunciation, and regional standard variation;
+- map A1-A2 prerequisites, B1 automation, and B2 expansion while distinguishing recognition, controlled production, available production, and timed control;
+- produce complete sense-specific noun and verb entries with morphology, valency, case/preposition, register/region, collocations, and original examples;
 - correct sentences and writing with rule-based explanations and targeted follow-up practice;
+- classify observable errors before testing knowledge, retrieval, timed-control, distribution, or transfer hypotheses;
 - diagnose reading, listening, writing, speaking, grammar, vocabulary, and pronunciation separately;
 - build adaptive A1-to-B2 study plans around observed needs, available time, and exam risk;
 - teach reading and listening strategies without relying on keyword matching alone;
@@ -22,7 +25,7 @@ The skill is designed to:
 - run neutral, examiner-style speaking simulations and give feedback after the simulation ends; and
 - report readiness with evidence, uncertainty, and provider-specific threshold checks.
 
-The capability envelope is broader than the currently integrated research. Version 0.3.0 establishes routing/version control, the CEFR B2 construct, and three isolated provider maps with deterministic pass checks. Later work packages add language-system depth, skill-specific protocols, learning design, calibration, and maintenance automation.
+The capability envelope is broader than the currently integrated research. Version 0.4.0 establishes routing/version control, the CEFR B2 construct, three isolated provider maps with deterministic pass checks, and the A1-to-B2 language system with lexical and error-diagnostic contracts. Later work packages add skill-specific receptive/productive protocols, learning design, calibration, live-interaction refinement, and maintenance automation.
 
 ## Limits and safeguards
 
@@ -66,7 +69,10 @@ German-Skill/
 │   ├── cefr-b2-standard.md   Work Package 1 CEFR B2 construct
 │   ├── exam-osd-zb2.md       Work Package 2 ÖSD ZB2 profile
 │   ├── exam-goethe-b2.md     Work Package 2 Goethe-Zertifikat B2 profile
-│   └── exam-telc-b2.md       Work Package 2 telc Deutsch B2 profile
+│   ├── exam-telc-b2.md       Work Package 2 telc Deutsch B2 profile
+│   ├── language-system-map.md Work Package 3 prerequisite and B2 expansion map
+│   ├── lexical-entry-contract.md Sense-specific noun, verb, valency, and collocation rules
+│   └── error-taxonomy.md      Observable error diagnosis and control-state testing
 ├── scripts/
 │   └── score_b2.py           Deterministic provider pass checks
 └── tests/
@@ -82,13 +88,14 @@ Additional focused references and deterministic scripts are added only when thei
 | WP0 — Scope, user cases, and version control | 0.1.0 | Complete | Mode routing, input requirements, defaults, safe fallbacks, provider separation, and version tracking |
 | WP1 — Define the B2 construct | 0.2.0 | Complete | CEFR-aligned reception, production, interaction, mediation, strategies, competence, permitted imperfection, and B1/B2/upper-B2/C1 boundary guidance |
 | WP2 — Map each exam provider | 0.3.0 | Complete | Isolated ÖSD, Goethe, and telc task/scoring profiles, source conflict records, and tested pass algorithms |
-| WP3–WP10 | Future versions | Planned | Language map, receptive/productive skills, learning design, calibration, live interaction, and maintenance |
+| WP3 — Build the A1-to-B2 German language map | 0.4.0 | Complete | Curriculum-labelled prerequisite/B2 expansion maps, sense-specific lexical entries, pluricentric safeguards, and error/control diagnosis |
+| WP4-WP10 | Future versions | Planned | Receptive/productive skills, learning design, calibration, live interaction, and maintenance |
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
 
 ## Source freshness
 
-The bundled research is a dated snapshot, not a promise that external rules remain unchanged. The repository snapshot date is **2026-08-19**. The CEFR construct is anchored in Council of Europe material, while exact provider rules are isolated in dated profiles and must still be checked against current official documents for consequential use.
+The bundled research is a dated snapshot, not a promise that external rules or usage remain unchanged. The repository snapshot date is **2026-08-19**. The CEFR construct is anchored in Council of Europe material; German grammar and valency route through IDS grammis, lexical/corpus evidence through DWDS, and spelling through the 2024 official rules. Exact provider rules remain isolated in dated profiles and must still be checked against current official documents for consequential use.
 
 Before stating current task counts, timing, point scales, word limits, permitted aids, pass thresholds, or retake rules:
 
@@ -118,6 +125,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 0.4.0 | 2026-08-19 | Complete | Work Package 3: A1-to-B2 prerequisite and expansion map; lexical/valency entry contract; error taxonomy; pluricentric German and current orthography safeguards; control-state acceptance checks |
 | 0.3.0 | 2026-08-19 | Complete | Work Package 2: isolated ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 profiles; current source/conflict ledgers; deterministic pass algorithms; and boundary tests |
 | 0.2.0 | 2026-08-19 | Complete | Work Package 1: source-located CEFR B2 construct, permitted imperfection, explicit B1/B2/upper-B2/C1 boundaries, and honest fallbacks for planned provider profiles |
 | 0.1.0 | 2026-08-19 | Complete | Work Package 0: scope, request routing, input/default rules, safe fallbacks, provider separation, and version ledger |

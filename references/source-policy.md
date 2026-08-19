@@ -6,10 +6,12 @@ Label a consequential statement by the kind of evidence that supports it:
 
 - **Official rule:** a provider's current regulation, execution rule, task sheet, rubric, or other controlling publication.
 - **CEFR interpretation:** a faithful application of Council of Europe descriptors or explanatory text to the evidence at hand.
+- **Language-reference evidence:** an attested grammar, valency, meaning, orthography, collocation, register, or regional-usage claim from an authoritative language resource or corpus.
+- **Curriculum choice:** a pedagogical placement or sequence selected for a learner or course; it is not a universal CEFR requirement.
 - **Coach recommendation:** a pedagogical or test-strategy choice, not a provider requirement.
 - **Inference:** a conclusion drawn from incomplete or indirect evidence; state the reasoning and uncertainty.
 
-Do not present a coach recommendation or inference as an official rule. Provider statements that an examination is aligned to CEFR B2 do not make the provider's task format, scoring, or pass rule part of the provider-neutral CEFR construct.
+Do not present a curriculum choice, coach recommendation, or inference as an official rule. Provider statements that an examination is aligned to CEFR B2 do not make the provider's task format, scoring, or pass rule part of the provider-neutral CEFR construct. A corpus association supports investigation of usage; it does not by itself establish a fixed collocation, standard status, learner level, or pedagogical sequence.
 
 ## Source hierarchy
 
@@ -26,11 +28,13 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.3.0 contains a provider-neutral CEFR B2 construct plus isolated provider profiles and deterministic pass checks for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 0.4.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, and deterministic pass checks for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
 - identify bundled rules by the 2026-08-19 snapshot rather than presenting them as timeless;
 - do not combine ÖSD, Goethe, and telc tasks, rubrics, aids, conversions, or knockout rules;
+- label A1-B2 placement of German forms as a curriculum choice and never as a universal CEFR checklist;
+- use IDS grammis for grammar/valency, DWDS for current lexical and corpus evidence, and the 2024 official rules for orthography; date usage-evolving lookups and preserve source limitations;
 - use `scripts/score_b2.py` only with complete, already-established input points; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
@@ -47,6 +51,21 @@ Before publishing or using a mutable high-stakes claim:
 7. label any remaining ambiguity and reduce confidence rather than resolving it by guesswork.
 
 For CEFR claims, cite the scale title and printed page number in the 2020 Companion Volume. PDF viewer indices may differ from printed pagination.
+
+## Language-reference workflow
+
+Before making a consequential or disputed German-language claim:
+
+1. identify the exact lemma, sense, clause, register, region, and learner context;
+2. check the governing structure in IDS grammis or another primary linguistic resource;
+3. for verbs, keep principal forms, auxiliary, separability, reflexivity, complements, case, and governed preposition together and separate materially different senses;
+4. for nouns, keep article, plural, meaning, register/region, and sense-matched collocations together;
+5. use DWDS editorial data for current meaning and usage, and human-review automatic word-profile/corpus results before calling a combination conventional;
+6. apply the 2024 official spelling rules for orthography and punctuation; do not rely on a stale pre-2024 comma rule;
+7. verify regional status before correcting Austrian or Swiss usage, and distinguish standard, colloquial, dialectal, dated, and rare; and
+8. paraphrase definitions and write original examples rather than reproducing dictionary entries or corpus sentences.
+
+If an authoritative resource does not cover the item, say so. Absence from a selected dictionary is not proof that the form is invalid.
 
 ## Freshness classes
 
@@ -75,11 +94,16 @@ Match claims to observable evidence:
 
 ## Public entry points
 
-These are discovery and alignment entry points, not substitutes for the controlling documents needed for detailed provider claims:
+Use these public entry points for discovery, then cite the exact provider document, grammar entry, dictionary zone, corpus tool, rule section, or curriculum page that supports the detailed claim:
 
 - Council of Europe CEFR Companion Volume: <https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions>
 - ÖSD Zertifikat B2: <https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/>
 - Goethe-Zertifikat B2: <https://www.goethe.de/ins/de/en/m/prf/prf/gzb2.html>
 - telc Deutsch B2: <https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/>
+- IDS grammis: <https://grammis.ids-mannheim.de/>
+- DWDS: <https://www.dwds.de/>
+- Official Rules of German Orthography 2024: <https://grammis.ids-mannheim.de/orthos/>
+- ÖIF current A1-B2 curricula: <https://www.integrationsfonds.at/sprache/deutschlernen/curricula-fuer-deutschkurse/>
+- DVV/vhs-Lernportal topic and grammar maps: <https://www.vhs-lernportal.de/wws/anleitungen-und-handreichungen.php>
 
 Record the exact documents actually used, rather than citing only these landing pages for detailed claims.
