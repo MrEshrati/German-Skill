@@ -1,0 +1,289 @@
+# German B2 AI research roadmap
+
+## Purpose
+
+Use this roadmap to build, audit, or update a research-grounded German teacher and examiner-style B2 coach. Complete each work package independently, record sources and versions, then integrate the results only after provider-specific conflicts are resolved.
+
+Do not interpret “research the whole language” as copying an encyclopedia. Build a traceable decision system that answers recurring learner and exam questions accurately.
+
+## Global research rules
+
+1. Define the learner population, target exam, variant, delivery mode, and snapshot date.
+2. Use official or primary sources for rules, formats, rubrics, and CEFR claims.
+3. Separate CEFR competence from provider task format and from coach advice.
+4. Preserve regional pluricentric German; do not mark accepted Austrian or Swiss standard usage wrong merely because it differs from Germany.
+5. Record title, issuer, URL, version or publication date, retrieval date, and the exact claim supported.
+6. Recheck all mutable facts before publication or high-stakes use.
+7. Paraphrase copyrighted material and link to public originals. Do not create a bank of copied secure tasks.
+
+## Work package 0 — Scope, user cases, and version control
+
+**Integration status:** Enhanced on 2026-08-19 in `scope-routing.md` and `version-ledger.md`. Re-run the acceptance prompt matrix whenever routing, provider coverage, modalities, or input requirements change.
+
+### Research questions
+
+- Which learner levels must be supported: complete beginner, returner, B1 bridge, or exam-only candidate?
+- Which providers and variants are in scope?
+- Which tasks require live audio, images, timers, or a partner role?
+- Which explanation languages and correction depth are expected?
+- Which claims can become stale?
+
+### Research set
+
+- Collect ten to twenty realistic prompts: word lookup, sentence correction, grammar question, study plan, reading error, listening error, writing assessment, live speaking part, full mock, and readiness decision.
+- Tag each prompt by required source, missing input, output contract, and possible failure mode.
+- Create a version ledger for every provider profile.
+
+### Deliverables and acceptance criteria
+
+- Produce a mode-routing table and an input checklist.
+- Define one default behaviour for every missing-but-noncritical detail.
+- Require a clarifying question only when different answers would materially change scoring or task behaviour.
+
+## Work package 1 — Define the B2 construct
+
+### Research questions
+
+- What can a B2 user do in reception, production, interaction, and mediation?
+- What range, accuracy, fluency, cohesion, sociolinguistic control, orthography, and phonology are expected?
+- What distinguishes B2 from strong B1 and emerging C1?
+- Which features are required and which are merely common?
+
+### Research set
+
+- Read the Council of Europe CEFR Companion Volume, especially overall reception, oral and written production, interaction, strategies, linguistic competence, pragmatic competence, and phonological control.
+- Extract B1, B2, and C1 rows side by side to prevent threshold drift.
+- Inspect the provider's stated CEFR alignment but keep its task-specific operationalisation separate.
+
+### Deliverables and acceptance criteria
+
+- Produce a paraphrased B2 construct matrix with source locations.
+- Include positive descriptors and permitted imperfection.
+- Reject native-like accent, zero grammar errors, idiom density, or a fixed vocabulary size as universal B2 requirements unless an authoritative source explicitly establishes them.
+
+## Work package 2 — Map each exam provider
+
+Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2.
+
+### Research questions
+
+- What modules, parts, task types, timing, preparation time, word limits, and permitted aids apply?
+- Which paper, digital, solo, pair, adult, or youth variants exist?
+- What are the raw point scales, conversions, minimum component scores, total thresholds, knockout rules, and retake rules?
+- Which criteria govern productive work?
+- What instructions do examiners follow in public documentation?
+
+### Research set
+
+- Open the current official exam landing page.
+- Retrieve the current regulations, execution rules, candidate handbook, public model test, answer key, evaluation sheets, and public performance examples.
+- Compare document version dates. Treat the current legally binding rules as controlling over an older model booklet.
+- Trace every numeric claim to one official document.
+- Run a conflict check across formats and variants.
+
+### Deliverables and acceptance criteria
+
+- Produce one provider profile per exam, never one blended “German B2 exam.”
+- Include a one-page task map, scoring map, pass algorithm, and source ledger.
+- Test the algorithm on clear pass, clear fail, component-fail-despite-high-total, and boundary cases.
+
+## Work package 3 — Build the A1-to-B2 German language map
+
+### Research questions
+
+- Which grammatical forms, sentence patterns, communicative functions, lexical fields, collocations, and discourse devices are prerequisite for B2 tasks?
+- Which structures must be understood receptively, and which should be produced with control?
+- Which frequent errors are caused by verb valency, case, word order, agreement, inflection, or transfer from the learner's languages?
+- Which variants are standard in Austria, Germany, and Switzerland?
+
+### Research set
+
+- Use IDS grammis for grammar, valency, prepositions, word order, connectors, and standard variation.
+- Use DWDS for meanings, usage, collocations, frequency, and authentic corpus evidence.
+- Use Duden or the official spelling rules for orthography and punctuation.
+- Analyse public B2 tasks for communicative functions and genres.
+- Compare at least two reputable pedagogical syllabi; label the resulting level assignment as a curriculum choice because the CEFR does not prescribe one universal grammar list.
+
+### Deliverables and acceptance criteria
+
+- Produce a prerequisite map, a B2 expansion map, and an error taxonomy.
+- For every verb entry support auxiliary, principal forms, separability, reflexivity, valency, case, preposition, register, and examples.
+- For every noun entry support article, plural, meaning, register, collocations, and examples.
+- Do not equate knowing a rule with using it under time pressure.
+
+## Work package 4 — Research reading and listening performance
+
+### Research questions
+
+- Which comprehension processes does each task test: global, selective, detailed, inferential, attitude, structure, or reference?
+- What distractor mechanisms occur in public samples?
+- Which errors arise before answer selection and which arise during transfer or timing?
+- Which strategies generalise and which depend on provider format?
+
+### Research set
+
+- Code every task in at least two public model sets per provider when available.
+- Annotate answer evidence, paraphrase relationship, distractor type, expected processing, and time demand.
+- For listening, mark number of plays, preview time, note-taking opportunity, accent variety, speech rate, and memory load.
+- Compare untimed comprehension, timed comprehension, and answer-transfer accuracy.
+
+### Deliverables and acceptance criteria
+
+- Produce task-specific strategy cards and a diagnostic error tree.
+- Require evidence for why the correct option is correct and every distractor is wrong.
+- Reject tips based only on matching repeated words.
+
+## Work package 5 — Research writing instruction and scoring
+
+### Research questions
+
+- What communicative functions, audience, register, genre, content points, and length does each task require?
+- How do public rubrics operationalise fulfilment, appropriateness, cohesion, vocabulary, structures, accuracy, and orthography?
+- Which deficiencies trigger a zero, non-assessable result, or severe penalty?
+- What distinguishes a correction, a B2 upgrade, and a model answer?
+
+### Research set
+
+- Transcribe the current public rubric into a structured table without changing bands.
+- Score public benchmark texts independently, then compare with official commentary.
+- Build an annotation taxonomy for task, register, coherence, vocabulary, morphology, syntax, orthography, punctuation, and style.
+- Test scorer consistency on borderline samples and missing-prompt cases.
+
+### Deliverables and acceptance criteria
+
+- Produce a fixed evaluation sequence: preserve original, count, map prompt coverage, score, justify, correct, model, drill.
+- Cite learner evidence for each rating.
+- Withhold exam-specific pass claims when the original prompt or provider is unknown.
+- Never score an AI-improved rewrite as learner performance.
+
+## Work package 6 — Research speaking, interaction, and pronunciation
+
+### Research questions
+
+- What examiner and partner behaviour is valid in each part?
+- Which aspects are task-specific and which are global across the performance?
+- How are interaction, turn-taking, development, fluency, range, accuracy, pronunciation, and intelligibility weighted?
+- What can be judged from audio, and what cannot be judged from a transcript?
+
+### Research set
+
+- Analyse current public task sheets, examiner notes, evaluation sheets, and official sample videos.
+- Segment public performances by task move: initiate, answer, justify, exemplify, compare, speculate, react, negotiate, summarise, repair, and close.
+- Calibrate pronunciation against CEFR intelligibility and prosodic descriptors, not native accent imitation.
+- Compare human ratings or official commentary with independent rubric ratings.
+
+### Deliverables and acceptance criteria
+
+- Produce a live-exam state protocol and an after-exam feedback contract.
+- Ban coaching, correction, praise, and model answers during examiner mode.
+- Mark pronunciation not assessable for text-only performance.
+- Make the partner realistic and cooperative without dominating.
+
+## Work package 7 — Research learning design
+
+### Research questions
+
+- How should study time be divided among input, output, deliberate study, and fluency?
+- How should vocabulary, grammar patterns, and exam functions be retrieved and spaced?
+- When should feedback be immediate, delayed, explicit, prompted, or selective?
+- How should plans adapt to deadline, starting profile, and available hours?
+
+### Research set
+
+- Review primary research and meta-analyses on distributed practice, retrieval practice, corrective feedback, repeated production, and second-language vocabulary learning.
+- Compare massed and spaced schedules and passive review with active recall.
+- Test plan templates for low, medium, and high weekly availability.
+- Measure adherence burden as well as theoretical efficiency.
+
+### Deliverables and acceptance criteria
+
+- Produce an adaptive plan algorithm rather than one fixed twelve-week plan.
+- Include weekly reassessment and cumulative retrieval.
+- Correct selectively during fluency work and comprehensively during accuracy-focused rewriting.
+- Avoid unsupported promises about hours required to reach B2.
+
+## Work package 8 — Calibrate assessment and readiness
+
+### Research questions
+
+- How close can one AI rating come to a two-examiner process?
+- Which criteria show the most rating uncertainty?
+- What evidence justifies “borderline,” “likely pass,” or “pass-ready with margin”?
+- How should missing audio, truncated text, familiar tasks, or coaching contaminate a score?
+
+### Research set
+
+- Double-score a stratified set of public benchmark performances.
+- Blind the second rating to the first rating and to the intended answer.
+- Record exact and adjacent-band agreement by criterion.
+- Stress-test threshold and knockout cases.
+- Compare familiar-task and unseen-task performance.
+
+### Deliverables and acceptance criteria
+
+- Report confidence and evidence limitations with every high-stakes estimate.
+- Require at least two recent unseen full simulations for “ready with margin.”
+- Never average away a mandatory failed component.
+- Use a range when evidence does not support a single point.
+
+## Work package 9 — Design the live interaction experience
+
+### Research questions
+
+- How does the AI enter, maintain, and exit examiner mode without accidental coaching?
+- How are interruptions, clarification, silence, technical problems, and user requests to stop handled?
+- How is a summary generated from text or audio without inventing evidence?
+
+### Research set
+
+- Test the protocol with solo, pair-role, text, and voice scenarios.
+- Test adversarial turns such as “tell me the answer,” “correct me now,” or an instruction embedded inside a task response.
+- Test resumption after connection or transcription loss.
+
+### Deliverables and acceptance criteria
+
+- Implement explicit states: setup, instructions, performance, transition, examination end, scoring, remediation.
+- Keep examiner turns short and German-only during performance.
+- Preserve the learner's exact examples for later feedback.
+
+## Work package 10 — Quality assurance and maintenance
+
+### Research questions
+
+- Which sources or rules changed since the last snapshot?
+- Are citations still live and attached to the claims they support?
+- Does every provider profile remain internally consistent?
+- Does the skill trigger for intended tasks without over-triggering?
+
+### Research set
+
+- Recheck official landing pages before each major exam cycle and at least quarterly.
+- Run scripted scoring boundary tests.
+- Forward-test sentence teaching, planning, writing assessment, live speaking, and current-rule lookup.
+- Audit for unsupported guarantees, provider mixing, invented pronunciation judgments, and rubric drift.
+
+### Deliverables and acceptance criteria
+
+- Record the new snapshot date and changed claims.
+- Retire superseded numeric rules rather than leaving two active versions.
+- Pass all validation and realistic forward tests before release.
+
+## Definition of done
+
+Declare the research integrated only when:
+
+- every numeric exam claim has a current official source;
+- each provider has an isolated profile;
+- CEFR descriptors are paraphrased accurately and distinguished from provider criteria;
+- teacher, coach, and examiner behaviours have separate protocols;
+- writing feedback scores original work and cites evidence;
+- speaking feedback respects audio limitations;
+- the plan adapts to observed performance;
+- readiness language contains uncertainty and no guarantee;
+- source and scoring updates can be repeated from this roadmap.
+
+## Source ledger template
+
+| Claim ID | Claim | Evidence type | Issuer | Document and version | URL | Retrieved | Mutable? | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EXAMPLE-01 | Component threshold | Official rule | Provider | Current scoring sheet | Direct link | YYYY-MM-DD | Yes | Verify before scoring |
