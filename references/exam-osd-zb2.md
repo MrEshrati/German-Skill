@@ -1,12 +1,14 @@
 # ÖSD Zertifikat B2 provider profile
 
-**Snapshot:** 2026-08-19
+**Profile baseline snapshot:** 2026-08-19; receptive-source recheck: 2026-08-22
 
 **Profile:** general ÖSD Zertifikat B2 (ZB2), adult or youth variant
 
 **Controlling rule:** use the current general examination regulations together with the current ZB2-specific execution rules, result sheet, and productive-skill rubrics. Recheck them before a consequential decision.
 
 This profile does not cover ZB2 / Pflege und medizinische Berufe or the separately named `/ Österreich` variant. The youth variant uses the same requirements and format with age-adapted topics.
+
+For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
 
 ## Task map
 
@@ -88,16 +90,16 @@ Each module may be repeated without a numerical limit; for this two-module exami
 
 ## Official source ledger
 
-All sources were retrieved 2026-08-19.
+Sources were originally retrieved 2026-08-19; the provider landing pages and receptive model links were rechecked 2026-08-22.
 
-- **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`.
+- **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`. The former `/die-pruefungen/osd-prufungen/` landing URL returned 404 on 2026-08-22 and was replaced.
 - **OSD-REG:** ÖSD, [Prüfungsordnung](https://www.osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gu%E2%95%A0eltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
 - **OSD-EXEC:** ÖSD, [Durchführungsbestimmungen ÖSD Zertifikat B2](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01; printed pp. 3–15.
 - **OSD-MODEL:** ÖSD, [current ZB2 model-set bundle](https://osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz.zip), server version 2026-01; internal model pp. 1–22.
 - **OSD-WRITE:** ÖSD, [Auswertungsbogen Schreiben, version 6.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, pp. 1–2.
 - **OSD-SPEAK:** ÖSD, [Auswertungsbogen Sprechen, version 3.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24, p. 1.
 - **OSD-GB:** ÖSD, [Gesamtbogen, version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05, p. 1.
-- **OSD-YOUTH:** ÖSD, [ÖSD Zertifikat B2 / Jugendliche](https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-jugendliche-zb2-j/), current page.
+- **OSD-YOUTH:** ÖSD, [ÖSD Zertifikat B2 / Jugendliche](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), current page.
 - **OSD-PATH:** ÖSD, [Ihr Weg zum ÖSD-Zertifikat](https://osd.at/pruefungen-machen/ihr-weg-zum-oesd-zertifikat/), current page, section 9.
 
 Conflict decisions: the 2026 result sheet controls current minima and bands; the 2024 rubrics replace older model-booklet criteria; the 2026 model replaces older public model files; the August 2026 general regulations replace earlier general regulations. No newer ZB2-specific execution rules were linked or indexed at the snapshot date.

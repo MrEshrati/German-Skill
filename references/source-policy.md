@@ -28,13 +28,16 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.4.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, and deterministic pass checks for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 0.5.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, and task-specific reading/listening cards with an evidence-graded diagnostic protocol for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
-- identify bundled rules by the 2026-08-19 snapshot rather than presenting them as timeless;
+- identify bundled claims by their recorded retrieval dates and the current 2026-08-22 release snapshot rather than presenting them as timeless;
 - do not combine ÖSD, Goethe, and telc tasks, rubrics, aids, conversions, or knockout rules;
 - label A1-B2 placement of German forms as a curriculum choice and never as a universal CEFR checklist;
 - use IDS grammis for grammar/valency, DWDS for current lexical and corpus evidence, and the 2024 official rules for orthography; date usage-evolving lookups and preserve source limitations;
+- treat public model sets as format-calibration evidence, not a basis for estimating distractor frequency in secure live forms; record when fewer than two complete public sets are available;
+- preserve paper/digital response procedures, plays, preview, option-reuse rules, and transfer windows by provider and task; never generalise a tactic across incompatible formats;
+- require a proposition-level rationale for the key and every distractor, and grade diagnostic confidence from complete artifact through novel timed transfer rather than inferring a stable trait from one item;
 - use `scripts/score_b2.py` only with complete, already-established input points; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
@@ -83,6 +86,8 @@ Match claims to observable evidence:
 - A transcript supports wording, grammar, vocabulary, coherence, and some interactional content; it does not support sound articulation, stress, rhythm, intonation, rate, or listening accuracy.
 - One polished text does not establish a learner's reading, listening, spontaneous speaking, or overall B2 profile.
 - A familiar or coached task is practice evidence, not an unseen readiness check.
+- A replayed, transcript-revealed, or reworked item supports same-item analysis, not independent listening/reading control; confirm hypotheses on novel matched items.
+- Transcript success after audio failure supports an aural-access hypothesis but does not by itself identify segmentation, attention, regional colouring, lexical access, or processing speed.
 - Missing parts, poor recording quality, translation assistance, or interrupted timing must lower confidence or make a criterion not assessable.
 
 ## Copyright and exam security
@@ -97,7 +102,7 @@ Match claims to observable evidence:
 Use these public entry points for discovery, then cite the exact provider document, grammar entry, dictionary zone, corpus tool, rule section, or curriculum page that supports the detailed claim:
 
 - Council of Europe CEFR Companion Volume: <https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions>
-- ÖSD Zertifikat B2: <https://www.osd.at/die-pruefungen/osd-prufungen/oesd-zertifikat-b2-zb2/>
+- ÖSD Zertifikat B2: <https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/>
 - Goethe-Zertifikat B2: <https://www.goethe.de/ins/de/en/m/prf/prf/gzb2.html>
 - telc Deutsch B2: <https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/>
 - IDS grammis: <https://grammis.ids-mannheim.de/>

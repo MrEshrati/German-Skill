@@ -1,12 +1,14 @@
 # telc Deutsch B2 provider profile
 
-**Snapshot:** 2026-08-19
+**Profile baseline snapshot:** 2026-08-19; receptive-source recheck: 2026-08-22
 
 **Profile:** general-language, single-level telc Deutsch B2
 
 **Excluded:** B2+ Beruf, Medizin, Pflege, dual-level B1·B2/B2·C1, and specialist examinations
 
 The current examination regulations control administration, aids, misconduct, and retakes. The official model test and handbook supply the public task and scoring detail.
+
+For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
 
 ## Task map
 
@@ -90,7 +92,7 @@ The 2021 model's older “same or following calendar year” wording is supersed
 
 ## Official source ledger
 
-All sources were retrieved 2026-08-19.
+Sources were originally retrieved 2026-08-19; the public receptive model, handbook, guide, and current rules were rechecked 2026-08-22.
 
 - **T-LAND:** telc gGmbH, [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current sections `Prüfungsaufbau` and `Prüfungsablauf`.
 - **T-MODES:** telc gGmbH, [paper, hybrid, and digital examinations](https://www.telc.net/sprachpruefungen/infos-fuer-pruefungszentren/pruefungen-papierbasiert-hybrid-digital/), current page.

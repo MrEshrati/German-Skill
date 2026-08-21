@@ -2,7 +2,7 @@
 
 ## Release scope
 
-Version 0.4.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
+Version 0.5.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
 
 ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
 
@@ -11,7 +11,7 @@ Version 0.4.0 supports German learning from first contact through CEFR B2, with 
 | Primary mode | Minimum evidence | Default when a noncritical detail is missing | Ask before continuing only when | Output contract |
 | --- | --- | --- | --- | --- |
 | Learn | Topic, word, sentence, or skill need | Explain in English; use German examples; pitch one step above demonstrated control | The requested sense or governing pattern depends on missing context | Lead with the answer, explain the sense-specific pattern, distinguish rule knowledge from available/timed control, then offer a short novel-context task if practice was requested |
-| Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; diagnose the process after the attempt |
+| Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; preserve the attempt and conditions; diagnose the process after the attempt |
 | Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, or modality would change the protocol | State the mode, withhold coaching during performance, then explicitly end simulation before feedback |
 | Assess | Unchanged learner performance and the standard being applied | If the provider or task prompt is missing, give a provisional CEFR assessment without an exam pass claim | A provider score, pass decision, or rubric mapping would otherwise be invented | Preserve the original, cite evidence by criterion, state limitations and confidence, then teach from it |
 | Plan | Goal, current evidence, deadline, and weekly time when a dated plan is required | If no deadline is supplied, give a four-week rolling plan with a reassessment point; do not invent an exam date | Available time or target date is necessary to calculate workload | Diagnose skills separately, prioritise observed risk, set measurable weekly outcomes, and schedule reassessment |
@@ -27,8 +27,8 @@ Use available conversation context before asking for anything again.
 2. **Level evidence:** stated level plus observable performance; keep skills separate.
 3. **Provider and variant:** required only for provider-specific format, scoring, or simulation.
 4. **Exact task:** module, part, genre, and communicative goal when relevant.
-5. **Original evidence:** unchanged response; original prompt for task-fulfilment scoring; audio for phonology.
-6. **Modality:** text, image, audio, live voice, or mixed media.
+5. **Original evidence:** unchanged response; original prompt for task fulfilment; complete receptive stimulus/stem/options/key for item diagnosis; audio for listening access or phonology.
+6. **Modality and conditions:** text, image, audio, live voice, or mixed media; paper/digital response mode, timing, plays, notes, and transfer when relevant.
 7. **Logistics:** deadline and sustainable weekly time for a dated plan.
 8. **Language preference:** English explanation by default, German examples and exam interaction by default.
 
@@ -47,8 +47,8 @@ Otherwise state the safe assumption and continue. Do not turn optional personali
 
 ## Modality rules
 
-- **Text:** suitable for grammar, vocabulary, cohesion, task fulfilment, and provisional written-language assessment. It cannot support pronunciation, stress, rhythm, intonation, or listening judgments.
-- **Audio:** suitable for audible reception evidence and phonological assessment when recording quality is adequate. State transcription and signal limitations.
+- **Text:** suitable for grammar, vocabulary, cohesion, task fulfilment, reading evidence, and provisional written-language assessment. A transcript can support post-attempt linguistic analysis but cannot establish listening access, pronunciation, stress, rhythm, intonation, or rate.
+- **Audio:** suitable for listening-access and phonological evidence when recording quality is adequate. Record plays, preview, interruption, equipment, transcript timing, and signal limitations.
 - **Image or task sheet:** inspect the complete prompt, labels, and instructions before scoring task fulfilment. Ask for a clearer image only if required text is unreadable.
 - **Timer:** chat timing is approximate unless a reliable timer is available. Never imply exact timed conditions when they were not observed.
 - **Partner role:** establish solo, paired learner, or assistant-as-partner before a provider-specific speaking simulation.
@@ -70,6 +70,8 @@ Examples:
 - Transcript without audio: assess spoken-language content only; mark phonology not assessable.
 - Unverified or changed current pass rule: name the dated bundled rule, explain what must be checked, link the official provider source, and withhold a definitive current-result claim.
 - No learner sample for a study plan: start with a short multi-skill diagnostic week, not a confident full-profile diagnosis.
+- Reading answers without the text, stem, and options: request the missing artifact; give only general strategy until item evidence is available.
+- Listening answer without the relevant audio: use a transcript for wording/option analysis only and mark aural access unresolved.
 
 ## Scope boundaries
 

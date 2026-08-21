@@ -117,7 +117,9 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - For every noun entry support article, plural, meaning, register, collocations, and examples.
 - Do not equate knowing a rule with using it under time pressure.
 
-## Work package 4 — Research reading and listening performance
+## Work package 4 - Research reading and listening performance
+
+**Integration status:** Complete in version 0.5.0 on 2026-08-22 through `reading-strategy-cards.md`, `listening-strategy-cards.md`, `receptive-diagnostics.md`, and the expanded behavioral checks in `acceptance-prompts.md`. Public adult/youth sets were coded separately for ÖSD and Goethe; telc's one-complete-free-set limit is explicit. The protocol separates comprehension, option mapping, timed control, and response recording; every item rationale must support the key and reject every distractor at proposition level.
 
 ### Research questions
 

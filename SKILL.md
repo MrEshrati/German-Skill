@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, reading and listening strategy, original exam practice, provisional writing assessment, examiner-style speaking simulations, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, evidence-based reading and listening strategy or diagnosis, original exam practice, provisional writing assessment, examiner-style speaking simulations, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, receptive-skill diagnostics, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
 ---
 
 # Coach German B2
@@ -30,6 +30,8 @@ Infer the mode from the request and load only the listed references.
 | Teach grammar or correct/diagnose a sentence | `references/language-system-map.md`, `references/error-taxonomy.md`; add `references/lexical-entry-contract.md` for word-dependent patterns |
 | Explain a word, verb frame, noun, collocation, register, or regional use | `references/lexical-entry-contract.md`; add `references/language-system-map.md` and `references/error-taxonomy.md` for regional grammatical variation or correction |
 | Build or revise a study plan | The planning contract below, `references/language-system-map.md`, and `references/cefr-b2-standard.md` |
+| Coach or diagnose reading | `references/reading-strategy-cards.md`, `references/receptive-diagnostics.md`; add the selected provider profile when task mechanics matter |
+| Coach or diagnose listening | `references/listening-strategy-cards.md`, `references/receptive-diagnostics.md`; add the selected provider profile when task mechanics matter |
 | Prepare for ÖSD ZB2 | `references/exam-osd-zb2.md`, `references/cefr-b2-standard.md` |
 | Prepare for Goethe-Zertifikat B2 | `references/exam-goethe-b2.md`, `references/cefr-b2-standard.md` |
 | Prepare for telc Deutsch B2 | `references/exam-telc-b2.md`, `references/cefr-b2-standard.md` |
@@ -41,7 +43,7 @@ Apply `references/scope-routing.md` before specialised references whenever the i
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Packages 0 through 3. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, and isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Reading/listening strategy cards and skill-specific productive-evaluation protocols belong to later work packages. Do not imply that a later planned reference already exists.
+This release integrates Work Packages 0 through 4. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, and evidence-first reading/listening cards with a shared diagnostic tree. Skill-specific productive-evaluation protocols belong to later work packages. Do not imply that a later planned reference already exists.
 
 ## Establish the target
 
@@ -50,7 +52,7 @@ Identify from the prompt and available conversation context:
 1. the mode: learn, practise, simulate, or assess;
 2. the exam provider and variant, if relevant;
 3. the exact task or Teil;
-4. the input modality: text, audio, image, or official task sheet;
+4. the input modality and conditions: text, audio, image, task sheet, delivery mode, timing, plays, notes, and response surface when relevant;
 5. the deadline and available weekly time, if building a plan;
 6. the preferred explanation language.
 
@@ -101,12 +103,16 @@ Call a learner **exam-ready with a margin** only after at least two recent, unse
 
 Use official public samples for format calibration and original material for volume practice.
 
-- Separate global, selective, detailed, inferential, attitude, and text-structure comprehension.
-- Make the learner justify an answer with evidence and explain why each distractor is wrong.
-- Diagnose whether an error came from vocabulary, grammar parsing, reference tracking, inference, attention, timing, or answer-transfer procedure.
-- Practise a first-pass purpose, a second-pass evidence check, and time limits appropriate to the selected provider.
-- For listening, distinguish failure to hear, segment, recognise, retain, infer, and map to an option.
-- Never recommend keyword matching without checking meaning, negation, contrast, speaker stance, and paraphrase.
+Load `references/reading-strategy-cards.md` or `references/listening-strategy-cards.md` and use `references/receptive-diagnostics.md` after an attempt.
+
+- Require the complete artifact and unchanged response before explaining an item. With answers only, request the text/options or relevant audio; do not invent a rationale.
+- Separate provider-stated task purpose from analyst process codes. Global, selective, detailed, inferential, attitude, reference, and structure labels may overlap and do not establish isolated traits.
+- Before options, ask for the required proposition and evidence. Then require why the key is supported and why every distractor fails by actor, polarity, time, scope, degree, relation, stance, reference, or evidential support.
+- Diagnose in phases: scored recording, task rule, input access, lexical/syntactic/reference processing, discourse model or inference, evidence location, option mapping, timed control, then transfer to novel tasks.
+- Preserve attempt conditions. A transcript cannot establish listening access; replay success establishes first-pass condition sensitivity, not a precise memory or attention cause; same-item correction is not unseen readiness.
+- Use provider-specific plays, previews, option-reuse rules, response surfaces, and transfer procedures. Never invent a second listen, a transfer window, or a speech-rate value.
+- Treat notes, dictionary use, question-first navigation, and other tactics as testable coach recommendations. Keep them only when they improve matched novel performance.
+- Reject keyword-only matching. Check meaning, negation, contrast, speaker ownership, stance, paraphrase, and the complete proposition.
 
 ## Evaluate writing
 
@@ -181,6 +187,7 @@ Never average away a failed mandatory component. Never score pronunciation from 
 - Score the original response before teaching from it.
 - Avoid giving the intended answer before a diagnostic attempt.
 - Use unseen tasks for readiness checks and familiar tasks for deliberate practice.
+- Treat replayed, transcript-revealed, or reworked receptive items as supported same-item evidence; confirm the diagnosis and improvement on novel matched items.
 - Separate task coaching from examiner simulation; announce the mode change.
 - Use ranges when audio is incomplete, the prompt is missing, a public rubric is ambiguous, or only one AI rating is available.
 - Compare repeated performances by criterion, not by vague impressions.

@@ -1,10 +1,12 @@
 # Goethe-Zertifikat B2 provider profile
 
-**Snapshot:** 2026-08-19
+**Profile baseline snapshot:** 2026-08-19; receptive-source recheck: 2026-08-22
 
 **Profile:** Goethe-Zertifikat B2 for adults or young learners
 
 **Controlling rule:** the 2025 Exam Guidelines and B2 Terms and Conditions govern administration and results; the August 2025 public model sets supply current task and rubric detail.
+
+For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
 
 ## Task map
 
@@ -76,7 +78,7 @@ Passed modules may be repeated without a numerical limit, subject to centre capa
 
 ## Official source ledger
 
-All sources were retrieved 2026-08-19.
+Sources were originally retrieved 2026-08-19; the public receptive models and B2 Terms and Conditions were rechecked 2026-08-22.
 
 - **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/prf/gzb2.html), current page.
 - **G-PO:** Goethe-Institut, [Prüfungsordnung / Exam Guidelines](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf), version 2025-09-01; printed pp. 3–4, 9–10, 13–15, 20–21.
