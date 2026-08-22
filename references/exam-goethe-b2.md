@@ -91,5 +91,6 @@ Sources were originally retrieved 2026-08-19; the public receptive models, writi
 - **G-MODEL-Y:** Goethe-Institut, [Modellsatz Jugendliche](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), second edition 2025-08; pp. 6–50.
 - **G-RESULTS:** Goethe-Institut, [Informationen zu den Prüfungsergebnissen B2](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
 - **G-PRACTICE:** Goethe-Institut, [Prüfungstraining B2](https://www.goethe.de/de/spr/prf/ueb/pb2.html), current public-model entry point.
+- **G-BFU:** Goethe-Institut, [legacy accessible writing portal](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and [legacy help](https://bfu.goethe.de/b2_mod_2MX6/hilfe.php), ©2018; superseded for conflicting length and delivery wording.
 
-Conflict decisions: the 2025 rules and model PDFs control over the obsolete pre-modular B2 handbook and conflicting delivery/length wording on the accessible ©2018 practice portal. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication.
+Conflict decisions: the 2025 rules and model PDFs control over the obsolete pre-modular B2 handbook and conflicting delivery/length wording on the accessible ©2018 practice portal. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication. `[G-BFU]`
