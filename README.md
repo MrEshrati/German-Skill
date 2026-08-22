@@ -1,6 +1,6 @@
 # Coach German B2
 
-Current version: **0.5.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **0.6.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-08-22**
 
@@ -22,11 +22,12 @@ The skill is designed to:
 - build adaptive A1-to-B2 study plans around observed needs, available time, and exam risk;
 - teach task-specific reading and listening strategies with proposition-level evidence, explicit distractor rejection, and provider-accurate plays, preview, timing, response, and transfer rules;
 - diagnose receptive errors through an evidence ladder that separates task rules, input access, language parsing, discourse/inference, option mapping, timed control, response recording, and novel transfer;
-- evaluate writing against CEFR B2 or a verified provider rubric when the required evidence is available;
+- evaluate unchanged writing through a fixed preserve/count/prompt-map/gate/criterion-evidence sequence against CEFR B2 or one verified provider rubric;
+- keep the original score separate from a minimal correction, disclosed B2 upgrade, fresh model, targeted drills, and unseen transfer evidence;
 - run neutral, examiner-style speaking simulations and give feedback after the simulation ends; and
 - report readiness with evidence, uncertainty, and provider-specific threshold checks.
 
-The capability envelope is broader than the currently integrated research. Version 0.5.0 establishes routing/version control, the CEFR B2 construct, three isolated provider maps with deterministic pass checks, the A1-to-B2 language system with lexical and error-diagnostic contracts, and Work Package 4 reading/listening cards with a shared receptive diagnostic tree. Later work packages add productive-skill protocols, learning design, calibration, live-interaction refinement, and maintenance automation.
+The capability envelope is broader than the currently integrated research. Version 0.6.0 establishes routing/version control, the CEFR B2 construct, three isolated provider maps with deterministic pass checks, the A1-to-B2 language system with lexical and error-diagnostic contracts, Work Package 4 reading/listening cards with a shared receptive diagnostic tree, and Work Package 5 writing evaluation with isolated provider rubric cards and transfer checks. Later work packages add speaking calibration, learning design, readiness calibration, live-interaction refinement, and maintenance automation.
 
 ## Limits and safeguards
 
@@ -76,7 +77,9 @@ German-Skill/
 │   ├── error-taxonomy.md      Observable error diagnosis and control-state testing
 │   ├── reading-strategy-cards.md Work Package 4 task-specific reading procedures
 │   ├── listening-strategy-cards.md Work Package 4 task-specific listening procedures
-│   └── receptive-diagnostics.md Shared receptive evidence ladder and diagnostic tree
+│   ├── receptive-diagnostics.md Shared receptive evidence ladder and diagnostic tree
+│   ├── writing-provider-cards.md Work Package 5 isolated provider tasks, rubrics, gates, and sample limits
+│   └── writing-evaluation-protocol.md Evidence, scoring, correction, modelling, and transfer sequence
 ├── scripts/
 │   └── score_b2.py           Deterministic provider pass checks
 └── tests/
@@ -94,13 +97,14 @@ Additional focused references and deterministic scripts are added only when thei
 | WP2 — Map each exam provider | 0.3.0 | Complete | Isolated ÖSD, Goethe, and telc task/scoring profiles, source conflict records, and tested pass algorithms |
 | WP3 — Build the A1-to-B2 German language map | 0.4.0 | Complete | Curriculum-labelled prerequisite/B2 expansion maps, sense-specific lexical entries, pluricentric safeguards, and error/control diagnosis |
 | WP4 — Research reading and listening performance | 0.5.0 | Complete | Provider/task strategy cards, proposition-level answer rationales, distractor taxonomy, paper/digital procedure boundaries, and evidence-graded receptive diagnosis |
-| WP5-WP10 | Future versions | Planned | Productive skills, learning design, calibration, live interaction, and maintenance |
+| WP5 — Research writing instruction and scoring | 0.6.0 | Complete | Unchanged-response evidence contract, transparent count/prompt map, isolated rubric/gate cards, criterion justification, correction/model separation, calibration limits, and novel transfer checks |
+| WP6–WP10 | Future versions | Planned | Speaking, learning design, readiness calibration, live interaction, and maintenance |
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
 
 ## Source freshness
 
-The bundled research is a dated snapshot, not a promise that external rules or usage remain unchanged. The repository snapshot date is **2026-08-22**. The CEFR construct is anchored in Council of Europe material; German grammar and valency route through IDS grammis, lexical/corpus evidence through DWDS, spelling through the 2024 official rules, and receptive diagnostics through public provider models plus peer-reviewed diagnostic and strategy research. Exact provider rules remain isolated in dated profiles and must still be checked against current official documents for consequential use.
+The bundled research is a dated snapshot, not a promise that external rules or usage remain unchanged. The repository snapshot date is **2026-08-22**. The CEFR construct is anchored in Council of Europe material; German grammar and valency route through IDS grammis, lexical/corpus evidence through DWDS, spelling through the 2024 official rules, receptive diagnostics through public provider models plus peer-reviewed diagnostic/strategy research, and writing feedback through current public rubrics plus rater/corrective-feedback research with explicit population limits. Exact provider rules remain isolated in dated profiles and must still be checked against current official documents for consequential use.
 
 Before stating current task counts, timing, point scales, word limits, permitted aids, pass thresholds, or retake rules:
 
@@ -130,6 +134,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 0.6.0 | 2026-08-22 | Complete | Work Package 5: fixed original-evidence writing sequence; exact isolated ÖSD, Goethe, and telc rubric/gate cards; criterion-specific score justification; correction/upgrade/model separation; public-sample calibration boundaries; targeted drills and novel transfer checks |
 | 0.5.0 | 2026-08-22 | Complete | Work Package 4: reading and listening strategy cards for every documented provider task; evidence/distractor proof contract; paper/digital, play, preview, note, timing, and transfer controls; shared diagnostic tree and novel-transfer checks |
 | 0.4.0 | 2026-08-19 | Complete | Work Package 3: A1-to-B2 prerequisite and expansion map; lexical/valency entry contract; error taxonomy; pluricentric German and current orthography safeguards; control-state acceptance checks |
 | 0.3.0 | 2026-08-19 | Complete | Work Package 2: isolated ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 profiles; current source/conflict ledgers; deterministic pass algorithms; and boundary tests |
