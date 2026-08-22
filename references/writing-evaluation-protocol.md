@@ -194,7 +194,7 @@ Use this order and omit a scoring field only when it is explicitly marked not as
 6. **Arithmetic and provisional outcome:** permitted points, threshold relevance, and exact limitation on any pass language.
 7. **Priority annotations:** codes, impacts, minimal fixes, pattern explanation.
 8. **Minimal correction `C1`:** ideas preserved; missing content not invented.
-9. **Separate B2 upgrade `U1` or model `M1`:** clearly labelled, with additions disclosed.
+9. **Optional B2 upgrade `U1`, then separate model `M1`:** label both clearly, disclose additions in `U1`, and always keep `M1` distinct from learner performance.
 10. **Drill and novel retest:** two to four priorities plus the condition for reassessment.
 
 Lock items 1–6 before producing items 7–10. Never revise the original score upward because the correction or model is stronger.
