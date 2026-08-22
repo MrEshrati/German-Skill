@@ -1,6 +1,6 @@
 # ÖSD Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive-source recheck: 2026-08-22
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22
 
 **Profile:** general ÖSD Zertifikat B2 (ZB2), adult or youth variant
 
@@ -9,6 +9,8 @@
 This profile does not cover ZB2 / Pflege und medizinische Berufe or the separately named `/ Österreich` variant. The youth variant uses the same requirements and format with age-adapted topics.
 
 For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
+
+For writing assessment, pair this profile with `writing-evaluation-protocol.md` and the ÖSD card in `writing-provider-cards.md`. Score only the unchanged response and apply the Version 6.0 grid and gates before correction.
 
 ## Task map
 
@@ -65,7 +67,9 @@ Never let the combined total rescue a failed subtest, module, or oral knockout. 
 
 ### Productive criteria and zero gates
 
-Writing uses task fulfilment as a deduction of 0, -1, -2, -3, or not assessable, plus appropriateness, cohesion, vocabulary, and formal accuracy. In Task 1, appropriateness is worth 3 and cohesion 2; in Task 2, appropriateness is worth 2 and cohesion 3. Vocabulary and formal accuracy are worth 5 each in both tasks. A not-assessable task or a starred zero makes that entire task zero. Task 2 below half the requested length is not assessable; for an approximately 120-word instruction, this means below 60 words. The public sheet does not state the same standalone length gate for Task 1. `[OSD-WRITE pp. 1–2]`
+Writing uses task fulfilment `A` as a deduction of 0, −1, −2, −3, or `n. b.*` (`nicht bestanden`), plus appropriateness `K`, cohesion `T`, lexis `L`, and formal accuracy `F`. In Task 1, `K` is worth 3 and `T` 2; in Task 2, `K` is worth 2 and `T` 3. `L` and `F` are worth 5 each in both tasks. `A = n. b.*` or a starred zero in `K/T/L/F` makes that entire task zero. Task 2 below half the requested length receives `n. b.*`; for an approximately 120-word instruction, this means fewer than 60 words. The current public sheet does not state the same standalone length gate for Task 1. `[OSD-WRITE pp. 2–3]`
+
+The public `Mustertexte` file supplies performances for blind rating practice, but it does not print an authoritative current criterion score and written commentary for every text. Keep general ZB2, `/Österreich`, youth, and other-prompt material separate, and do not treat the set as a scored Version 6.0 anchor bank. `[OSD-WRITE-SAMPLES]`
 
 Speaking awards up to 3 points for task fulfilment in each of three tasks, then up to 7 each for expression, intelligibility/pronunciation/intonation/fluency, and formal accuracy across the performance. A zero in any starred global criterion fails the Oral module even if its arithmetic total reaches 18. `[OSD-SPEAK p. 1]`
 
@@ -90,13 +94,14 @@ Each module may be repeated without a numerical limit; for this two-module exami
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the provider landing pages and receptive model links were rechecked 2026-08-22.
+Sources were originally retrieved 2026-08-19; provider landing pages, receptive models, and writing evidence were rechecked 2026-08-22.
 
 - **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`. The former `/die-pruefungen/osd-prufungen/` landing URL returned 404 on 2026-08-22 and was replaced.
 - **OSD-REG:** ÖSD, [Prüfungsordnung](https://www.osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gu%E2%95%A0eltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
 - **OSD-EXEC:** ÖSD, [Durchführungsbestimmungen ÖSD Zertifikat B2](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01; printed pp. 3–15.
 - **OSD-MODEL:** ÖSD, [current ZB2 model-set bundle](https://osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz.zip), server version 2026-01; internal model pp. 1–22.
-- **OSD-WRITE:** ÖSD, [Auswertungsbogen Schreiben, version 6.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, pp. 1–2.
+- **OSD-WRITE:** ÖSD, [Auswertungsbogen Schreiben, version 6.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, PDF pp. 2–3.
+- **OSD-WRITE-SAMPLES:** ÖSD, [Mustertexte zu Schreiben ÖSD Zertifikat B2](https://www.osd.at/wp-content/uploads/2022/03/Mustertexte-zu-Schreiben-OeSD-Zertifikat-B2.pdf), eight public pages; blind-practice evidence rather than a current scored anchor key.
 - **OSD-SPEAK:** ÖSD, [Auswertungsbogen Sprechen, version 3.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24, p. 1.
 - **OSD-GB:** ÖSD, [Gesamtbogen, version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05, p. 1.
 - **OSD-YOUTH:** ÖSD, [ÖSD Zertifikat B2 / Jugendliche](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), current page.
