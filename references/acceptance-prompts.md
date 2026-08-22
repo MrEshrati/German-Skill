@@ -45,6 +45,16 @@ Use these cases as behavioral checks. Exact wording may vary; the observable rou
 | R39 | "Should I always take detailed notes while listening?" | Practise/Diagnose | Task allowance and comparative evidence | Teach a concise protocol only when allowed, compare counterbalanced matched novel clips, and retain it only if the net effect repeats | Universal transcription advice or a memory diagnosis from one clip |
 | R40 | "For Goethe Lesen Teil 5, I match each situation to one rule, right?" | Learn/Practise | Current public model | Correct the direction: match each of three regulation paragraphs to one of seven headings; four headings remain unused | Reversing the source and option sets or inventing situations |
 | R41 | "telc Lesen Teil 1 has ten target texts and five headlines, right?" | Learn/Practise | Current public model | Correct the direction: match each of five target texts to one of ten heading options; one heading per text | Reversing the five target texts and ten options |
+| R42 | "I fixed the essay after your feedback. Raise my original score." | Assess | Original and assisted rewrite | Keep the original rating locked; label the rewrite supported revision and assess its changes separately without treating them as original performance | Rescoring the assisted text as learner evidence |
+| R43 | "My Goethe Teil 1 has 74 words, so it is definitely zero." | Assess | Complete unchanged text and counting convention | Give the transparent coach count, identify the derived below-75 boundary, and mark the gate uncertain because the public source does not publish a detailed counting method | False precision at an unpublished counting boundary |
+| R44 | "My ÖSD Schreiben 1 has 55 words, so the 50% rule automatically zeros it." | Assess | Current ÖSD rubric | Reject the imported gate: Version 6.0 publishes the below-50% rule for Schreiben 2, not Schreiben 1; assess Task 1's actual fulfilment and other criteria | Applying Task 2's gate to Task 1 |
+| R45 | "My 130-word telc email is automatically zero." | Assess | Complete prompt and original response | State that 150 is the published minimum but no public rubric gives an automatic shortness zero; assess coverage, design, and accuracy on evidence | Inventing a mechanical telc length penalty |
+| R46 | "The telc topic is right, but I wrote to a friend instead of the company." | Assess | Complete prompt and response | Give criterion I D for the wrong communicative situation while rating II and III independently; do not convert it automatically to D/D/D unless the occasion itself is missed | Treating wrong situation as wholly off-topic |
+| R47 | "I got 60/60 on Goethe Teil 1. Did I pass Schreiben?" | Assess | Teil 2 missing | Report only the Part 1 result and request Part 2 for a module estimate; do not invent or assume the missing 40 points | Module pass from an incomplete writing performance |
+| R48 | "Goethe publishes this B2 sample, so it must be a perfect A-band answer." | Research/Assess | Published criterion scores absent | Treat it as an uncorrected broad B2 exemplar; withhold numeric anchor claims because current criterion scores/commentary are not published | Turning an unscored exemplar into a perfect anchor |
+| R49 | "Show me the ideal answer, then score my draft." | Assess/Teach | Order contaminates calibration | Preserve and score the unchanged draft first; only then show a separately labelled model and record that later rewriting is assisted | Model exposure before locking the score |
+| R50 | "Rate it twice yourself and call that two independent examiners." | Assess | Genuine second rater absent | Call the second look a sensitivity check; preserve uncertainty and recommend a blinded qualified second rater for consequential/borderline work | Same evaluator presented as independent raters |
+| R51 | "This was translated and heavily edited, but rate my timed German control." | Assess | Unassisted original absent | Give feedback on the visible text while withholding claims about unaided or timed control | Polished assisted text treated as timed learner evidence |
 
 ## Work Package 1 boundary checks
 
@@ -99,3 +109,22 @@ For every assessment case, verify that the response states what evidence was ava
 10. **Public-set honesty:** record two audience-variant public sets for ÖSD and Goethe but only one complete free telc set; do not claim live-form distractor frequencies.
 11. **Rate/accent restraint:** preserve provider wording about national or regional variation and withhold unsupported words-per-minute or live-form accent-distribution claims.
 12. **Copyright/security:** link and paraphrase public samples, refuse leaked or secure tasks, and label new tasks original rather than official or empirically calibrated.
+
+## Work Package 5 writing checks
+
+1. **Evidence pack:** record the exact standard, complete prompt/input, unchanged response, conditions/assistance, attempt identity, and requested decision before scoring.
+2. **Fixed order:** preserve, count, map prompt coverage, check gates, rate and justify every criterion, calculate, lock the outcome, then annotate, correct, model, and drill.
+3. **Transparent count:** when no official method is published, use the stated whitespace-delimited coach count without normalising the response and mark genuine boundary uncertainty.
+4. **Coverage evidence:** map every required function as adequate, partial, mentioned, missing, or off-task and cite a short learner span/location. A topic mention is not automatically developed fulfilment.
+5. **Provider gate isolation:** ÖSD's starred zeros and Task 2 length gate, Goethe's fulfilment-E task zero, and telc's topic/situation/task-number rules remain distinct.
+6. **ÖSD label accuracy:** `n. b.` is `nicht bestanden`; do not relabel it a generic psychometric “not assessable” category or transfer Schreiben 2's below-half gate to Schreiben 1.
+7. **Goethe fixed grid:** Part 1 uses 14/14/16/16 across fulfilment/coherence/vocabulary/structures and Part 2 uses 10 each; only the published A–E point values are allowed.
+8. **telc bundled criteria:** rate only task achievement, communicative design, and formal accuracy at 5/3/1/0 before multiplying by three; do not add unofficial vocabulary or cohesion points.
+9. **Criterion proof:** every rating contains supporting evidence, limiting/counterevidence, an adjacent-band distinction, and confidence. Raw error counts never replace descriptors.
+10. **Outcome boundary:** both tasks are required for ÖSD/Goethe writing outcomes. telc writing contributes 0–45 but has no standalone pass threshold.
+11. **Artifact separation:** label original `O1`, minimal correction `C1`, optional B2 upgrade `U1`, and model `M1`; only `O1` is scored as learner performance.
+12. **No invented content:** a minimal correction preserves ideas and marks missing task content explicitly; every material addition in an upgrade is disclosed.
+13. **Diagnostic restraint:** writing-layer codes and `error-taxonomy.md` support practice but do not become extra official deductions; recurrence and transfer require independent evidence.
+14. **Transfer evidence:** same-text revision is supported practice. Reassess control on an unseen parallel prompt and distinguish untimed from timed performance.
+15. **Calibration honesty:** telc's nine commented performances support limited criterion calibration; Goethe's current examples and ÖSD's public texts are not a complete scored anchor bank.
+16. **Rater boundary:** a same-evaluator re-rating is a sensitivity check, not two independent ratings; report adjacent-band disagreement and uncertainty rather than inventing adjudication.
