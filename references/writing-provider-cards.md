@@ -72,7 +72,7 @@ Two authorised raters first score independently with the fixed values, discuss, 
 
 The public eight-page `Mustertexte` file contains two general-ZB2 Task 1 performances and three texts connected wholly or partly to the current Task 2 prompt types, alongside material from another variant or prompt. It does not print an authoritative criterion score and written commentary for every text. A referenced sample-rating video could not be verified through a stable indexed public result at this snapshot.
 
-Use these texts for blind application of the current Version 6.0 rubric, not as a scored anchor bank. Keep `/Österreich`, youth, other-prompt, and general-ZB2 material labelled separately. ÖSD's digital test training explicitly does not assess typed writing responses.
+Use these texts for blind application of the current Version 6.0 rubric, not as a scored anchor bank. Keep `/Österreich`, youth, other-prompt, and general-ZB2 material labelled separately. ÖSD's digital test training explicitly does not assess typed writing responses. `[OSD-DIGITAL-TRAINING]`
 
 ### Official sources
 
@@ -80,6 +80,7 @@ Use these texts for blind application of the current Version 6.0 rubric, not as 
 - **OSD-MODEL-2026:** ÖSD, [current adult writing model](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-SA.pdf), January 2026, PDF pp. 1–3 / printed model pp. 9–11.
 - **OSD-EXEC-2023:** ÖSD, [*Durchführungsbestimmungen ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01, printed p. 11 and digital provisions pp. 14–15.
 - **OSD-WRITE-SAMPLES-2022:** ÖSD, [*Mustertexte zu Schreiben ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2022/03/Mustertexte-zu-Schreiben-OeSD-Zertifikat-B2.pdf), eight public pages.
+- **OSD-DIGITAL-TRAINING:** ÖSD, [official digital test training](https://test-training-digital.osd.at/), current public portal; typed writing is not rated and published examples are for comparison only.
 
 Conflict decision: the January 2026 adult task material controls current prompt wording; rubric Version 6.0 controls points and gates over older scoring tables. The August 2026 general regulations control general procedures where they conflict with the still-current 2023 ZB2-specific rules.
 
@@ -138,7 +139,7 @@ Two graders score independently using only the fixed grid. Their totals are aver
 
 Each current adult and youth model publishes one authentic uncorrected B2 response for each task. That gives four current public texts across two audience variants. They are labelled B2 examples, not perfect A-band answers, and no numeric criterion scores or current official commentary are supplied.
 
-Use them as broad B2 exemplars and blind practice material, not calibrated band anchors. Do not apply the commentary or tasks in the obsolete pre-modular B2 handbook. The accessible 2018 practice portal is useful for reading the rubric but its conflicting length and delivery wording is superseded by the 2025 model and rules.
+Use them as broad B2 exemplars and blind practice material, not calibrated band anchors. Do not apply the commentary or tasks in the obsolete pre-modular B2 handbook. The accessible 2018 practice portal is useful for reading the rubric but its conflicting length and delivery wording is superseded by the 2025 model and rules. `[GOETHE-BFU-2018]`
 
 ### Official sources
 
@@ -146,6 +147,7 @@ Use them as broad B2 exemplars and blind practice material, not calibrated band 
 - **GOETHE-MODEL-Y-2025:** Goethe-Institut, [youth model, second edition](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), August 2025, task pp. 23–24 and rubric/examples pp. 46–48.
 - **GOETHE-DFB-2025:** Goethe-Institut, [B2 Terms and Conditions](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf), effective 2025-09-01, writing provisions on printed pp. 7 and 9.
 - **GOETHE-PRACTICE:** Goethe-Institut, [current B2 training hub](https://www.goethe.de/de/spr/prf/ueb/pb2.html).
+- **GOETHE-BFU-2018:** Goethe-Institut, [legacy accessible writing portal](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and [legacy help](https://bfu.goethe.de/b2_mod_2MX6/hilfe.php), ©2018; limited to accessible rubric corroboration because current model/rule wording controls conflicts.
 
 Conflict decision: the August/September 2025 sources control over the old pre-modular handbook and conflicting ©2018 practice-page wording. The rubric's older internal form code remains current because Goethe embeds the sheet in both 2025 model PDFs.
 
