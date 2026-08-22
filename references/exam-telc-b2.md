@@ -1,6 +1,6 @@
 # telc Deutsch B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive-source recheck: 2026-08-22
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22
 
 **Profile:** general-language, single-level telc Deutsch B2
 
@@ -9,6 +9,8 @@
 The current examination regulations control administration, aids, misconduct, and retakes. The official model test and handbook supply the public task and scoring detail.
 
 For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
+
+For writing assessment, pair this profile with `writing-evaluation-protocol.md` and the telc card in `writing-provider-cards.md`. Score only the unchanged response, keep telc's three bundled criteria intact, and do not invent a standalone Writing pass threshold.
 
 ## Task map
 
@@ -44,7 +46,9 @@ The written sitting is 140 minutes without a break. Speaking is normally a pair 
 
 `[T-MODEL p. 45]`
 
-Writing has three criteria: task achievement, communicative design, and formal accuracy. Each receives A/B/C/D = 5/3/1/0; the sum is multiplied by 3, for 45 maximum. A wholly unrelated/off-topic response receives D on every criterion. A wrong communicative situation makes task achievement D while the other criteria remain assessable. The public rubric gives a 150-word instruction but no automatic zero solely for being shorter. `[T-MODEL pp. 42–44]`
+Writing has three criteria: task achievement, communicative design, and formal accuracy. Each receives A/B/C/D = 5/3/1/0; the sum is multiplied by 3, for 45 maximum. A wholly unrelated/off-topic response receives D on every criterion. If the topic remains but the communicative situation is wrong, task achievement is D while the other criteria remain assessable. The public rubric gives a minimum-150-word instruction but no automatic zero or fixed band cap solely for being shorter. In paper delivery, however, a missing or different writing-task number is expressly unratable and makes the subtest zero; do not transfer that manual-entry gate to a digital interface that fixes task selection. `[T-MODEL pp. 42–44; T-TIPS pp. 14–15; T-REG p. 25]`
+
+Two licensed telc raters assess writing. The public model/guide states that the second rating confirms or modifies the first and overrides it when different; central sampling may occur and telc determines the valid result. The official preparation guide publishes nine commented performances from one prompt pair, with A–D judgments for all three criteria. Use them for blinded criterion calibration, but not as a representative anchor corpus or evidence that a coach estimate is official. `[T-TIPS pp. 19–30; T-REG pp. 20,23–24]`
 
 Each speaking part is scored independently: expression 7/5/3/0, task management 7/5/3/0, formal accuracy 7/5/3/0, and pronunciation/intonation 4/2/1/0. That makes 25 per part and 75 overall. `[T-MODEL pp. 40–41,45]`
 
@@ -92,12 +96,13 @@ The 2021 model's older “same or following calendar year” wording is supersed
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the public receptive model, handbook, guide, and current rules were rechecked 2026-08-22.
+Sources were originally retrieved 2026-08-19; the public receptive and writing model, handbook, guide, and current rules were rechecked 2026-08-22.
 
 - **T-LAND:** telc gGmbH, [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current sections `Prüfungsaufbau` and `Prüfungsablauf`.
 - **T-MODES:** telc gGmbH, [paper, hybrid, and digital examinations](https://www.telc.net/sprachpruefungen/infos-fuer-pruefungszentren/pruefungen-papierbasiert-hybrid-digital/), current page.
 - **T-REG:** telc gGmbH, [Prüfungsregularien](https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/9994-P00-150010.pdf), valid 2025-04-15; printed pp. 13–16, 19, 23–24, 26.
 - **T-MODEL:** telc gGmbH, [telc Deutsch B2 Übungstest 1 / Modelltest](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), tenth edition 2021; printed pp. 5,15–20,32–46.
 - **T-HANDBOOK:** telc gGmbH, [telc Deutsch B2 Handbuch](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf), eighth revised edition 2019; printed pp. 18,36–47.
+- **T-TIPS:** telc gGmbH, [Tipps zur Prüfungsvorbereitung: telc Deutsch B2](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf), sixth fully revised edition 2020; writing procedure/rubric pp. 14–21 and nine annotated performances pp. 22–30.
 
 The current regulation and latest official model are binding together. Where they conflict on a mutable procedure, the newer regulation controls.
