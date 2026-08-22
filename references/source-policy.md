@@ -28,7 +28,7 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.5.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, and task-specific reading/listening cards with an evidence-graded diagnostic protocol for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 0.6.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, and an evidence-preserving writing evaluation/correction/transfer protocol with isolated rubric cards for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
 - identify bundled claims by their recorded retrieval dates and the current 2026-08-22 release snapshot rather than presenting them as timeless;
@@ -38,6 +38,10 @@ Version 0.5.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 - treat public model sets as format-calibration evidence, not a basis for estimating distractor frequency in secure live forms; record when fewer than two complete public sets are available;
 - preserve paper/digital response procedures, plays, preview, option-reuse rules, and transfer windows by provider and task; never generalise a tactic across incompatible formats;
 - require a proposition-level rationale for the key and every distractor, and grade diagnostic confidence from complete artifact through novel timed transfer rather than inferring a stable trait from one item;
+- require the complete prompt and unchanged response before provider writing points; preserve the original as the sole scoring object, cite supporting and limiting learner evidence for every criterion, and lock the score before correction or modelling;
+- keep ÖSD starred zeros and Task 2 length logic, Goethe fulfilment-E task zeros, and telc topic/situation/task-number rules isolated; use a transparent coach count and uncertainty note where the provider publishes no detailed counting convention;
+- distinguish a minimal correction, disclosed B2 upgrade, and fresh model, and treat same-text improvement as supported revision rather than independent transfer or readiness;
+- use official writing samples only to the calibration extent their published scores/commentary support: telc's nine commented texts come from one prompt pair, while current Goethe and public ÖSD sets are not complete scored criterion-anchor banks;
 - use `scripts/score_b2.py` only with complete, already-established input points; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
@@ -85,7 +89,9 @@ Match claims to observable evidence:
 
 - A transcript supports wording, grammar, vocabulary, coherence, and some interactional content; it does not support sound articulation, stress, rhythm, intonation, rate, or listening accuracy.
 - One polished text does not establish a learner's reading, listening, spontaneous speaking, or overall B2 profile.
+- A provider writing score requires the complete task input and unchanged response. A translated, generated, corrected, or heavily assisted text can be described, but it cannot establish the learner's unaided or timed writing control.
 - A familiar or coached task is practice evidence, not an unseen readiness check.
+- A corrected rewrite supports revision evidence only; confirm writing transfer on an unseen matched prompt and keep untimed and timed control separate.
 - A replayed, transcript-revealed, or reworked item supports same-item analysis, not independent listening/reading control; confirm hypotheses on novel matched items.
 - Transcript success after audio failure supports an aural-access hypothesis but does not by itself identify segmentation, attention, regional colouring, lexical access, or processing speed.
 - Missing parts, poor recording quality, translation assistance, or interrupted timing must lower confidence or make a criterion not assessable.
