@@ -1,12 +1,14 @@
 # Goethe-Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive-source recheck: 2026-08-22
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22
 
 **Profile:** Goethe-Zertifikat B2 for adults or young learners
 
 **Controlling rule:** the 2025 Exam Guidelines and B2 Terms and Conditions govern administration and results; the August 2025 public model sets supply current task and rubric detail.
 
 For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
+
+For writing assessment, pair this profile with `writing-evaluation-protocol.md` and the Goethe card in `writing-provider-cards.md`. Score only the unchanged response and apply the current fixed grid and task-zero gates before correction.
 
 ## Task map
 
@@ -15,7 +17,7 @@ For receptive-task coaching, pair this profile with `reading-strategy-cards.md` 
 | Lesen | Five parts, 30 checkpoints: attitude matching, sentence insertion, multiple choice, heading matching, and regulation/instruction matching | 65 min | 0–100 |
 | Hören | Four parts, 30 checkpoints: short utterances, an interview, a multi-speaker discussion, and a talk; parts are heard once or twice as instructed | About 40 min | 0–100 |
 | Schreiben 1 | Approximately 150-word forum opinion post covering four communicative functions | Suggested 50 of 75 min | Part of 100 |
-| Schreiben 2 | Approximately 100-word personal/formal message covering four functions | Suggested 25 of 75 min | Part of 100 |
+| Schreiben 2 | Approximately 100-word formal workplace message covering four functions | Suggested 25 of 75 min | Part of 100 |
 | Sprechen 1 | Choose one of two topics; prepared talk of about 4 minutes, then questions | Part of about 15 min pair / 10 min solo | Part of 100 |
 | Sprechen 2 | Joint discussion of a controversial topic | About 5 min | Part of 100 |
 
@@ -55,9 +57,11 @@ Report each module independently. Never sum results to rescue a failed module.
 
 ### Productive scoring and zero gates
 
-Schreiben is rated independently by two graders. Part 1 contributes up to 60 and Part 2 up to 40 across task fulfilment, coherence, vocabulary, and structures. The two totals are averaged and rounded to a whole result point. If one rating is below 60, the other above 60, and their average below 60, a third assessment is required. The public rule does not expose a safe formula for combining that third assessment: return **official adjudication required** instead of guessing. `[G-DFB §4.3; G-MODEL-A pp. 46–47]`
+Schreiben is rated independently by two graders. Part 1 contributes 60: task fulfilment 14, coherence 14, vocabulary 16, and structures 16. Part 2 contributes 40, with 10 for each of the same four criteria. Only the fixed A/B/C/D/E grid values are permitted. Each grader totals the module; the two 0–100 ratings are averaged and rounded to a whole result point. If one rating is below 60, the other above 60, and their average below 60, a third assessment is required. The public rule does not expose a safe formula for combining that third assessment: return **official adjudication required** instead of guessing. `[G-DFB §4.3; G-MODEL-A pp. 46–47]`
 
-If writing task fulfilment receives E/0, that entire task is zero. Off-topic work or a response below half the requested length receives E. The arithmetic cutoffs are therefore below 75 words for an approximately 150-word task and below 50 words for an approximately 100-word task; label these as derived, not separate provider wording. `[G-MODEL-A p. 46]`
+If writing task fulfilment receives E/0, that entire task is zero. Off-topic work or a response below half the requested length receives E. The arithmetic cutoffs are therefore fewer than 75 words for an approximately 150-word task and fewer than 50 words for an approximately 100-word task; label these as derived because Goethe does not publish a detailed counting convention in these sources. A Part 1 zero caps the module at 40 and therefore fails; a Part 2 zero caps it at 60. `[G-MODEL-A p. 46]`
+
+The current adult and youth models each publish one uncorrected B2 response for each writing task, but no numeric criterion scores or current official commentary. Treat the four texts as broad B2 exemplars, not calibrated A-band answers or a scored anchor bank. `[G-MODEL-A p. 48; G-MODEL-Y p. 48]`
 
 Sprechen is rated independently by two examiners across task fulfilment and task-specific discourse/interaction, vocabulary, structures, and pronunciation. Their 0–100 totals are averaged and rounded to the nearest whole point. A task with E/0 for fulfilment is zero. The introduction is unscored. `[G-DFB §5; G-MODEL-A pp. 49–50]`
 
@@ -78,7 +82,7 @@ Passed modules may be repeated without a numerical limit, subject to centre capa
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the public receptive models and B2 Terms and Conditions were rechecked 2026-08-22.
+Sources were originally retrieved 2026-08-19; the public receptive models, writing evidence, and B2 Terms and Conditions were rechecked 2026-08-22.
 
 - **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/prf/gzb2.html), current page.
 - **G-PO:** Goethe-Institut, [Prüfungsordnung / Exam Guidelines](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf), version 2025-09-01; printed pp. 3–4, 9–10, 13–15, 20–21.
@@ -88,4 +92,4 @@ Sources were originally retrieved 2026-08-19; the public receptive models and B2
 - **G-RESULTS:** Goethe-Institut, [Informationen zu den Prüfungsergebnissen B2](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
 - **G-PRACTICE:** Goethe-Institut, [Prüfungstraining B2](https://www.goethe.de/de/spr/prf/ueb/pb2.html), current public-model entry point.
 
-Conflict decisions: the 2025 rules control over older official documents. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication.
+Conflict decisions: the 2025 rules and model PDFs control over the obsolete pre-modular B2 handbook and conflicting delivery/length wording on the accessible ©2018 practice portal. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication.
