@@ -141,7 +141,9 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - Require evidence for why the correct option is correct and every distractor is wrong.
 - Reject tips based only on matching repeated words.
 
-## Work package 5 — Research writing instruction and scoring
+## Work package 5 - Research writing instruction and scoring
+
+**Integration status:** Complete in version 0.6.0 on 2026-08-22 through `writing-evaluation-protocol.md`, `writing-provider-cards.md`, the three provider profiles, and the expanded behavioral checks in `acceptance-prompts.md`. The protocol preserves the unchanged scoring object, uses a transparent coach count where provider counting methods are unpublished, requires criterion-specific learner evidence, isolates every provider gate, and separates minimal correction, disclosed B2 upgrade, model, and novel transfer evidence. Public calibration limits remain explicit: telc publishes nine commented performances from one prompt pair, while current Goethe and public ÖSD materials do not supply a complete scored criterion-anchor bank.
 
 ### Research questions
 
@@ -153,7 +155,7 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 ### Research set
 
 - Transcribe the current public rubric into a structured table without changing bands.
-- Score public benchmark texts independently, then compare with official commentary.
+- Score public benchmark texts independently, then compare with official commentary where it is published; record unscored exemplars and missing commentary rather than inventing an anchor.
 - Build an annotation taxonomy for task, register, coherence, vocabulary, morphology, syntax, orthography, punctuation, and style.
 - Test scorer consistency on borderline samples and missing-prompt cases.
 
