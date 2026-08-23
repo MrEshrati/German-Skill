@@ -108,6 +108,7 @@ They demonstrate flow, roles, and delivery. No public completed Version 3.0 scor
 - **OSD-RESULT-2026:** [*Gesamtbogen*, Version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05.
 - **OSD-REG-2026:** [*Prüfungsordnung*](https://osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gueltig-ab-01.08.2026.pdf), effective 2026-08-01.
 - **OSD-MODEL-2026:** [current oral model set](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-MA.pdf), January 2026.
+- **OSD-SPEAK-VIDEOS:** [pair-performance example](https://www.youtube.com/watch?v=nFQljN4Oeio), [digital oral-format demonstration](https://www.youtube.com/watch?v=AnBadVsFSu4), and [digital solo example](https://www.youtube.com/watch?v=3H8VMowHb-o), current landing-page links; format and role evidence only, without completed Version 3.0 score forms.
 - **OSD-SPEAK-TRIAL-2025:** [public trial-rating form](https://www.osd.at/wp-content/uploads/2025/02/EQ_ZB2_Name_Vorname_m_27_02_25.pdf), 2025-02-27; blank calibration exercise, not a key.
 
 The Version 3.0 rubric controls over Version 2.0; the October 2023 execution rules control over the 2019 edition; the August 2026 general rules control general administration. The later final Version 3.0 web rubric controls any wording difference with the August individual sheet.
