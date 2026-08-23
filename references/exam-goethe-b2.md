@@ -1,6 +1,6 @@
 # Goethe-Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23
 
 **Profile:** Goethe-Zertifikat B2 for adults or young learners
 
@@ -9,6 +9,8 @@
 For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
 
 For writing assessment, pair this profile with `writing-evaluation-protocol.md` and the Goethe card in `writing-provider-cards.md`. Score only the unchanged response and apply the current fixed grid and task-zero gates before correction.
+
+For speaking simulation or assessment, pair this profile with `speaking-exam-protocol.md` and the Goethe card in `speaking-provider-cards.md`. Require both parts and usable audio before a complete 0-100 estimate or module pass claim.
 
 ## Task map
 
@@ -63,11 +65,15 @@ If writing task fulfilment receives E/0, that entire task is zero. Off-topic wor
 
 The current adult and youth models each publish one uncorrected B2 response for each writing task, but no numeric criterion scores or current official commentary. Treat the four texts as broad B2 exemplars, not calibrated A-band answers or a scored anchor bank. `[G-MODEL-A p. 48; G-MODEL-Y p. 48]`
 
-Sprechen is rated independently by two examiners across task fulfilment and task-specific discourse/interaction, vocabulary, structures, and pronunciation. Their 0–100 totals are averaged and rounded to the nearest whole point. A task with E/0 for fulfilment is zero. The introduction is unscored. `[G-DFB §5; G-MODEL-A pp. 49–50]`
+Each speaking examiner rates Part 1 up to 44: task fulfilment, coherence/fluency, vocabulary, and structures each use 8/6/4/2/0, while questions/answers uses 12/9/6/3/0. Part 2 contributes 40: task fulfilment, interaction/register, vocabulary, and structures each use 10/7.5/5/2.5/0. Pronunciation across both parts uses 16/12/8/4/0. Only these fixed values are valid. A part with E/0 for task fulfilment is zero; E in another criterion zeros only that criterion. `[G-MODEL-A pp. 49-50]`
+
+The two independent 0-100 examiner totals are averaged and rounded to a whole point, with `.50` rounded up. The speaking rules publish no writing-style third-rating procedure and no separate minimum for either part. Pronunciation covers sentence melody, word stress, individual sounds, and comprehension impact; without usable audio, a transcript cannot support the 16 pronunciation points, complete fluency evidence, a final total, or a pass claim. `[G-DFB §5; G-MODEL-A pp. 49-50]`
 
 ## Examiner behaviour
 
-Two examiners conduct the oral module; one moderates and both rate independently. After a brief unscored acquaintance exchange, the moderator explains each task. In a pair, the other candidate and one examiner ask questions after Part 1, and candidates discuss Part 2 together. In a solo exam, examiners ask the questions and one takes the partner role. Invigilators may answer procedural questions, not explain task content. `[G-DFB §§3,5; G-PO §10]`
+Two examiners conduct the oral module; one moderates and both rate independently. After a brief unscored acquaintance exchange, the moderator explains each task. In a pair, candidates present sequentially; the other candidate and one examiner ask questions after each Part 1 talk, and candidates discuss Part 2 together. In a solo exam, examiners ask the questions and one takes the Part 2 partner role. Part 2 requires a final for/against summary but not an unpublished consensus. Adult material uses `Sie`; youth material uses `du/ihr`. Invigilators may answer procedural questions, not explain task content. `[G-DFB §§3,5; G-PO §10; G-MODEL-A; G-MODEL-Y]`
+
+The official practice page's 16:13 adult pair demonstration has no public completed score form or criterion commentary, and the current model books contain no scored speaking performance. Use the video for format and role behaviour, not as a numeric anchor. `[G-SPEAK-VIDEO; G-MODEL-A; G-MODEL-Y]`
 
 ## Boundary tests
 
@@ -82,7 +88,7 @@ Passed modules may be repeated without a numerical limit, subject to centre capa
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the public receptive models, writing evidence, and B2 Terms and Conditions were rechecked 2026-08-22.
+Sources were originally retrieved 2026-08-19; the public receptive models, writing evidence, and B2 Terms and Conditions were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23.
 
 - **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/prf/gzb2.html), current page.
 - **G-PO:** Goethe-Institut, [Prüfungsordnung / Exam Guidelines](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf), version 2025-09-01; printed pp. 3–4, 9–10, 13–15, 20–21.
@@ -91,6 +97,7 @@ Sources were originally retrieved 2026-08-19; the public receptive models, writi
 - **G-MODEL-Y:** Goethe-Institut, [Modellsatz Jugendliche](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), second edition 2025-08; pp. 6–50.
 - **G-RESULTS:** Goethe-Institut, [Informationen zu den Prüfungsergebnissen B2](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
 - **G-PRACTICE:** Goethe-Institut, [Prüfungstraining B2](https://www.goethe.de/de/spr/prf/ueb/pb2.html), current public-model entry point.
+- **G-SPEAK-VIDEO:** Goethe-Institut, [official B2 practice-material page](https://www.goethe.de/ins/de/de/prf/prf/gzb2/ue9.html), current page; embedded 16:13 adult pair demonstration without public criterion scores.
 - **G-BFU:** Goethe-Institut, [legacy accessible writing portal](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and [legacy help](https://bfu.goethe.de/b2_mod_2MX6/hilfe.php), ©2018; superseded for conflicting length and delivery wording.
 
 Conflict decisions: the 2025 rules and model PDFs control over the obsolete pre-modular B2 handbook and conflicting delivery/length wording on the accessible ©2018 practice portal. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication. `[G-BFU]`
