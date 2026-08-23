@@ -28,10 +28,10 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.6.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, and an evidence-preserving writing evaluation/correction/transfer protocol with isolated rubric cards for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 0.7.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, an evidence-preserving writing evaluation/correction/transfer protocol, and a stateful speaking simulation/assessment protocol with isolated provider cards for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
-- identify bundled claims by their recorded retrieval dates and the current 2026-08-22 release snapshot rather than presenting them as timeless;
+- identify bundled claims by their recorded retrieval dates and the current 2026-08-23 release snapshot rather than presenting them as timeless;
 - do not combine ÖSD, Goethe, and telc tasks, rubrics, aids, conversions, or knockout rules;
 - label A1-B2 placement of German forms as a curriculum choice and never as a universal CEFR checklist;
 - use IDS grammis for grammar/valency, DWDS for current lexical and corpus evidence, and the 2024 official rules for orthography; date usage-evolving lookups and preserve source limitations;
@@ -42,6 +42,11 @@ Version 0.6.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 - keep ÖSD starred zeros and Task 2 length logic, Goethe fulfilment-E task zeros, and telc topic/situation/task-number rules isolated; use a transparent coach count and uncertainty note where the provider publishes no detailed counting convention;
 - distinguish a minimal correction, disclosed B2 upgrade, and fresh model, and treat same-text improvement as supported revision rather than independent transfer or readiness;
 - use official writing samples only to the calibration extent their published scores/commentary support: telc's nine commented texts come from one prompt pair, while current Goethe and public ÖSD sets are not complete scored criterion-anchor banks;
+- route speaking work through `speaking-exam-protocol.md` and only the selected card in `speaking-provider-cards.md`; keep setup, unscored warm-up, scored performance, rating lock, and feedback as distinct states;
+- require the complete provider/variant task set, speaker labels, conditions/assistance record, and usable audio before a complete speaking total or pass estimate; missing evidence is not assessable rather than zero;
+- use transcripts only for text-visible content, interaction moves, lexis, and grammar; pronunciation, prosody, actual timing, pause/hesitation load, overlap, sound-based intelligibility, and complete fluency claims require usable audio;
+- keep ÖSD global-zero gates, Goethe task-fulfilment zeros and two-rater averaging, and telc per-part bundled criteria isolated; never import examiner, partner, timing, variant, or scoring rules across providers;
+- limit official speaking demonstrations to the calibration evidence actually published: format and role behaviour where no completed score form exists, and only documented criterion comments where they do;
 - use `scripts/score_b2.py` only with complete, already-established input points; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
