@@ -103,7 +103,7 @@ Each module may be repeated without a numerical limit; for this two-module exami
 Sources were originally retrieved 2026-08-19; provider landing pages, receptive models, and writing evidence were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23.
 
 - **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`. The former `/die-pruefungen/osd-prufungen/` landing URL returned 404 on 2026-08-22 and was replaced.
-- **OSD-REG:** ÖSD, [Prüfungsordnung](https://www.osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gu%E2%95%A0eltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
+- **OSD-REG:** ÖSD, [Prüfungsordnung](https://osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gueltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
 - **OSD-EXEC:** ÖSD, [Durchführungsbestimmungen ÖSD Zertifikat B2](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01; printed pp. 3–15.
 - **OSD-MODEL:** ÖSD, [current ZB2 model-set bundle](https://osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz.zip), server version 2026-01; internal model pp. 1–22.
 - **OSD-WRITE:** ÖSD, [Auswertungsbogen Schreiben, version 6.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, PDF pp. 2–3.
