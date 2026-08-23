@@ -1,6 +1,6 @@
 # telc Deutsch B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23
 
 **Profile:** general-language, single-level telc Deutsch B2
 
@@ -11,6 +11,8 @@ The current examination regulations control administration, aids, misconduct, an
 For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
 
 For writing assessment, pair this profile with `writing-evaluation-protocol.md` and the telc card in `writing-provider-cards.md`. Score only the unchanged response, keep telc's three bundled criteria intact, and do not invent a standalone Writing pass threshold.
+
+For speaking simulation or assessment, pair this profile with `speaking-exam-protocol.md` and the telc card in `speaking-provider-cards.md`. Preserve the four bundled criteria in every part and require usable audio before a complete 0-75 score or Oral pass claim.
 
 ## Task map
 
@@ -25,7 +27,7 @@ For writing assessment, pair this profile with `writing-evaluation-protocol.md` 
 | Speaking 2 | Discuss a text/topic | About 5 min | 25 |
 | Speaking 3 | Plan something jointly | About 5 min | 25 |
 
-The written sitting is 140 minutes without a break. Speaking is normally a pair exam of about 15 minutes after 20 minutes of preparation. A three-candidate exam takes about 25 minutes; if only one candidate appears, an examiner assumes the partner role. `[T-LAND; T-MODEL pp. 5,15–20,32–38]`
+The written sitting is 140 minutes without a break. Speaking is normally a pair exam of about 15 minutes after 20 minutes of preparation for Parts 2 and 3; Part 1 is normally prepared in advance from seven published experience themes. A three-candidate exam takes about 25 minutes; if only one candidate appears, an examiner assumes the partner role. No separate solo duration is published. `[T-LAND; T-MODEL pp. 5,15-24,32-38]`
 
 ## Delivery and aids
 
@@ -50,7 +52,9 @@ Writing has three criteria: task achievement, communicative design, and formal a
 
 Two licensed telc raters assess writing. The public model/guide states that the second rating confirms or modifies the first and overrides it when different; central sampling may occur and telc determines the valid result. The official preparation guide publishes nine commented performances from one prompt pair, with A–D judgments for all three criteria. Use them for blinded criterion calibration, but not as a representative anchor corpus or evidence that a coach estimate is official. `[T-TIPS pp. 19–30; T-REG pp. 20,23–24]`
 
-Each speaking part is scored independently: expression 7/5/3/0, task management 7/5/3/0, formal accuracy 7/5/3/0, and pronunciation/intonation 4/2/1/0. That makes 25 per part and 75 overall. `[T-MODEL pp. 40–41,45]`
+Each speaking part is scored independently: expression 7/5/3/0, task management 7/5/3/0, formal accuracy 7/5/3/0, and pronunciation/intonation 4/2/1/0. That makes 25 per part and 75 overall. Fluency is bundled into task management; do not invent a fifth criterion. There is no published knockout for one part, one criterion, pronunciation, off-topic content, or memorisation. A zero part can be offset: `25 + 20 + 0 = 45` passes Oral, while `25 + 19 + 0 = 44` fails. `[T-MODEL pp. 40-41,45]`
+
+A complete speaker-labelled transcript can support visible content, interaction moves, expression, and syntax/morphology, but not pronunciation/intonation, actual rate, pauses, overlap, sound-based intelligibility, or the full fluency evidence bundled into task management. Without usable audio, report only criterion-level text evidence and limitations; do not issue a complete score or Oral pass verdict.
 
 Arithmetic derived from those published grids makes the attainable Writing totals 0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 39, and 45. The attainable aggregate Speaking totals are 0–73 and 75; 74 cannot be formed because no single part can total 24. The bundled calculator rejects values outside these grids as likely input errors. `[Derived from T-MODEL pp. 40–45]`
 
@@ -79,6 +83,8 @@ The objective item weights can be derived from the official task counts and maxi
 
 Two licensed examiners conduct and rate the oral component. One normally moderates while the other observes; both rate independently and then agree the result. Examiner intervention should be limited to balancing participation, restarting a stalled exchange with open prompts, managing transitions/time, or interrupting memorised material to elicit spontaneous language. Candidates primarily interact with each other. In a solo examination, one examiner takes the partner role without changing the criteria. `[T-MODEL pp. 35–38; T-REG §§20–22]`
 
+The 2020 official preparation guide provides incomplete excerpts and 24 criterion decisions/comments for two successful candidates, but no underlying public audio. The official 2014 video labels both candidates B2 and describes candidate B as stronger, particularly in formal accuracy, but supplies no complete criterion-by-part grid and uses older task labels. Use both only for limited process or criterion comparison, not as a current multi-band audiovisual anchor bank. `[T-TIPS pp. 30-38; T-SPEAK-VIDEO]`
+
 ## Boundary tests
 
 | Case | Written | Oral | Total | Expected result |
@@ -96,13 +102,14 @@ The 2021 model's older “same or following calendar year” wording is supersed
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the public receptive and writing model, handbook, guide, and current rules were rechecked 2026-08-22.
+Sources were originally retrieved 2026-08-19; the public receptive and writing model, handbook, guide, and current rules were rechecked 2026-08-22; speaking task, rubric, examiner, and public-sample evidence was rechecked 2026-08-23.
 
 - **T-LAND:** telc gGmbH, [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current sections `Prüfungsaufbau` and `Prüfungsablauf`.
 - **T-MODES:** telc gGmbH, [paper, hybrid, and digital examinations](https://www.telc.net/sprachpruefungen/infos-fuer-pruefungszentren/pruefungen-papierbasiert-hybrid-digital/), current page.
 - **T-REG:** telc gGmbH, [Prüfungsregularien](https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/9994-P00-150010.pdf), valid 2025-04-15; printed pp. 13–16, 19, 23–24, 26.
 - **T-MODEL:** telc gGmbH, [telc Deutsch B2 Übungstest 1 / Modelltest](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), tenth edition 2021; printed pp. 5,15–20,32–46.
 - **T-HANDBOOK:** telc gGmbH, [telc Deutsch B2 Handbuch](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf), eighth revised edition 2019; printed pp. 18,36–47.
-- **T-TIPS:** telc gGmbH, [Tipps zur Prüfungsvorbereitung: telc Deutsch B2](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf), sixth fully revised edition 2020; writing procedure/rubric pp. 14–21 and nine annotated performances pp. 22–30.
+- **T-TIPS:** telc gGmbH, [Tipps zur Prüfungsvorbereitung: telc Deutsch B2](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf), sixth fully revised edition 2020; writing procedure/rubric pp. 14-21 and nine annotated performances pp. 22-30.
+- **T-SPEAK-VIDEO:** telc gGmbH, [Mündliche Prüfung telc Deutsch B2](https://www.youtube.com/watch?v=D2epCDXIZ2g), published 2014-07-21; official legacy demonstration without a complete public score grid.
 
 The current regulation and latest official model are binding together. Where they conflict on a mutable procedure, the newer regulation controls.
