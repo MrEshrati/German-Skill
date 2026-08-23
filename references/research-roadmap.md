@@ -168,6 +168,8 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 
 ## Work package 6 — Research speaking, interaction, and pronunciation
 
+**Integration status:** Complete in version 0.7.0 on 2026-08-23 through `speaking-exam-protocol.md`, `speaking-provider-cards.md`, the three provider profiles, and the expanded behavioral checks in `acceptance-prompts.md`. The protocol separates setup, unscored warm-up, scored performance, rating lock, and feedback; keeps examiner and partner behavior distinct; attributes interaction evidence to the learner without ignoring co-construction; and prevents transcript-only pronunciation, full-fluency, total-score, or pass claims. Current provider grids and gates remain isolated, while official demonstrations without completed public score forms are limited to format or documented criterion calibration.
+
 ### Research questions
 
 - What examiner and partner behaviour is valid in each part?
