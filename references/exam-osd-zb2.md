@@ -1,6 +1,6 @@
 # ÖSD Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23
 
 **Profile:** general ÖSD Zertifikat B2 (ZB2), adult or youth variant
 
@@ -11,6 +11,8 @@ This profile does not cover ZB2 / Pflege und medizinische Berufe or the separate
 For receptive-task coaching, pair this profile with `reading-strategy-cards.md` or `listening-strategy-cards.md` and use `receptive-diagnostics.md` after the learner's attempt.
 
 For writing assessment, pair this profile with `writing-evaluation-protocol.md` and the ÖSD card in `writing-provider-cards.md`. Score only the unchanged response and apply the Version 6.0 grid and gates before correction.
+
+For speaking simulation or assessment, pair this profile with `speaking-exam-protocol.md` and the ÖSD card in `speaking-provider-cards.md`. Require all three tasks and usable audio before a complete 0-30 estimate or oral pass claim.
 
 ## Task map
 
@@ -71,11 +73,15 @@ Writing uses task fulfilment `A` as a deduction of 0, −1, −2, −3, or `n. b
 
 The public `Mustertexte` file supplies performances for blind rating practice, but it does not print an authoritative current criterion score and written commentary for every text. Keep general ZB2, `/Österreich`, youth, and other-prompt material separate, and do not treat the set as a scored Version 6.0 anchor bank. `[OSD-WRITE-SAMPLES]`
 
-Speaking awards up to 3 points for task fulfilment in each of three tasks, then up to 7 each for expression, intelligibility/pronunciation/intonation/fluency, and formal accuracy across the performance. A zero in any starred global criterion fails the Oral module even if its arithmetic total reaches 18. `[OSD-SPEAK p. 1]`
+Speaking Version 3.0 awards 3/2/1/0 for the communicative goal and appropriateness of each task. Across all three tasks, expression/resources, intelligibility/pronunciation/intonation/fluency, and formal accuracy each receive an integer from 0 to 7 within the published 7-6, 5-4, 3-2, and 1-0 bands. The task criteria contribute 9 and the global criteria 21, for 30 maximum. A task-specific zero is not an automatic failure; a zero in any starred global criterion fails the Oral module even if its arithmetic total reaches 18. `[OSD-SPEAK; OSD-SPEAK-INDIVIDUAL]`
+
+The sound criterion is bundled: ÖSD publishes no separate subweights for intelligibility, pronunciation, intonation, and fluency. A retained accent is not itself a deduction; judge clarity, prosody, pace, pausing, and conversational effort. Without usable audio this global criterion and its starred gate are unresolved, so a transcript cannot support a complete total or oral pass/fail conclusion. `[OSD-SPEAK; OSD-SPEAK-INDIVIDUAL]`
 
 ## Examiner behaviour
 
-Two examiners conduct and assess the oral module. One moderates; in a solo examination the interlocutor partners Tasks 1 and 3 and asks follow-up questions after Task 2. A brief opening exchange is not scored. Both rate independently, then agree a result after the candidate leaves; substantial disagreement is checked against the recording. Writing also receives two independent ratings followed by consensus, with a third rating when agreement cannot be reached. `[OSD-EXEC pp. 9–12]`
+Two examiners conduct and assess the oral module. One moderates; in a solo examination the interlocutor partners Tasks 1 and 3 and asks short, non-leading open questions after Task 2 while keeping their own speaking share low. A brief opening exchange is not scored, and paper recording starts afterward. Pair candidates are rated individually, not comparatively. Both examiners rate independently, then seek consensus after the candidate leaves; the recording can be checked, and current general rules control unresolved disagreement. `[OSD-EXEC pp. 9-12; OSD-CHECKLIST; OSD-REG]`
+
+Officially linked pair, digital-format, and digital-solo videos demonstrate flow and examiner roles but have no public completed Version 3.0 score sheet or criterion commentary. The public `Megi` trial-rating form is blank. Use these assets for procedure, never as numeric anchors. `[OSD-SPEAK-VIDEOS; OSD-SPEAK-TRIAL]`
 
 ## Boundary tests
 
@@ -94,7 +100,7 @@ Each module may be repeated without a numerical limit; for this two-module exami
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; provider landing pages, receptive models, and writing evidence were rechecked 2026-08-22.
+Sources were originally retrieved 2026-08-19; provider landing pages, receptive models, and writing evidence were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23.
 
 - **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`. The former `/die-pruefungen/osd-prufungen/` landing URL returned 404 on 2026-08-22 and was replaced.
 - **OSD-REG:** ÖSD, [Prüfungsordnung](https://www.osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gu%E2%95%A0eltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
@@ -103,8 +109,12 @@ Sources were originally retrieved 2026-08-19; provider landing pages, receptive 
 - **OSD-WRITE:** ÖSD, [Auswertungsbogen Schreiben, version 6.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, PDF pp. 2–3.
 - **OSD-WRITE-SAMPLES:** ÖSD, [Mustertexte zu Schreiben ÖSD Zertifikat B2](https://www.osd.at/wp-content/uploads/2022/03/Mustertexte-zu-Schreiben-OeSD-Zertifikat-B2.pdf), eight public pages; blind-practice evidence rather than a current scored anchor key.
 - **OSD-SPEAK:** ÖSD, [Auswertungsbogen Sprechen, version 3.0](https://osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24, p. 1.
+- **OSD-SPEAK-INDIVIDUAL:** ÖSD, [Einzelbewertung Sprechen, version 3.0](https://www.osd.at/wp-content/uploads/2024/08/ZB2_Einzelbewertung_m_Ver.3.0_13_08_24.pdf), 2024-08-13; detailed criterion descriptors supporting the final Version 3.0 grid.
+- **OSD-CHECKLIST:** ÖSD, [Checkliste - Mündliche Prüfung Papierversion](https://www.osd.at/wp-content/uploads/2024/01/checkliste-muendlich.pdf), November 2023; interlocutor restraint, question form, and paper recording flow.
+- **OSD-SPEAK-VIDEOS:** ÖSD current landing-page links to the [pair example](https://www.youtube.com/watch?v=nFQljN4Oeio), [digital format demonstration](https://www.youtube.com/watch?v=AnBadVsFSu4), and [digital solo example](https://www.youtube.com/watch?v=3H8VMowHb-o); procedure evidence without public criterion scores.
+- **OSD-SPEAK-TRIAL:** ÖSD, [Probebewertungen ZB2 - mündliche Prüfung](https://www.osd.at/wp-content/uploads/2025/02/EQ_ZB2_Name_Vorname_m_27_02_25.pdf), 2025-02-27; blank trainee form, not a scoring key.
 - **OSD-GB:** ÖSD, [Gesamtbogen, version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05, p. 1.
 - **OSD-YOUTH:** ÖSD, [ÖSD Zertifikat B2 / Jugendliche](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), current page.
 - **OSD-PATH:** ÖSD, [Ihr Weg zum ÖSD-Zertifikat](https://osd.at/pruefungen-machen/ihr-weg-zum-oesd-zertifikat/), current page, section 9.
 
-Conflict decisions: the 2026 result sheet controls current minima and bands; the 2024 rubrics replace older model-booklet criteria; the 2026 model replaces older public model files; the August 2026 general regulations replace earlier general regulations. No newer ZB2-specific execution rules were linked or indexed at the snapshot date.
+Conflict decisions: the 2026 result sheet controls current minima and bands; Speaking Version 3.0 replaces the obsolete Version 2.0 sheet and its native-speaker-oriented wording; the 2024 productive rubrics replace older model-booklet criteria; the 2026 model replaces older public model files; the August 2026 general regulations replace earlier general regulations. The final September 2024 speaking sheet controls any wording difference with the August individual sheet. No newer ZB2-specific execution rules were linked or indexed at the snapshot date.
