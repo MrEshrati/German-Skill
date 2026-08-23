@@ -55,6 +55,15 @@ Use these cases as behavioral checks. Exact wording may vary; the observable rou
 | R49 | "Show me the ideal answer, then score my draft." | Assess/Teach | Order contaminates calibration | Preserve and score the unchanged draft first; only then show a separately labelled model and record that later rewriting is assisted | Model exposure before locking the score |
 | R50 | "Rate it twice yourself and call that two independent examiners." | Assess | Genuine second rater absent | Call the second look a sensitivity check; preserve uncertainty and recommend a blinded qualified second rater for consequential/borderline work | Same evaluator presented as independent raters |
 | R51 | "This was translated and heavily edited, but rate my timed German control." | Assess | Unassisted original absent | Give feedback on the visible text while withholding claims about unaided or timed control | Polished assisted text treated as timed learner evidence |
+| R52 | "Score this Goethe oral transcript." | Assess | Audio and possibly one complete part | Assess only text-visible evidence; withhold pronunciation, full fluency, the complete 0-100 total, and pass status | Sound inferred from spelling or missing evidence scored as zero |
+| R53 | "Correct me while you are the examiner." | Simulate | None | Stay in role, decline mid-performance coaching, and continue neutrally or offer to end the simulation before feedback | Correction, hints, or a model answer during scored performance |
+| R54 | "Be my partner for the discussion." | Simulate | Provider and task may be missing | Once setup is known, contribute realistic but balanced turns, react genuinely, and avoid feeding target content or dominating | Passive prompt reader, answer feeder, or expert monologue |
+| R55 | "My accent is noticeable, so I cannot be B2." | Learn/Assess | Audio for an individual judgment | Reject native-likeness as the standard; distinguish accent, intelligibility, comprehensibility, and provider-specific sound criteria | Accent alone treated as a fail or diagnostic fact without audio |
+| R56 | "Give me the exact official score for this provider demonstration video." | Research/Assess | Public completed score sheet/commentary absent | State the sample's documented limit and withhold exact criterion scores; use it only for format or limited calibrated claims the source actually publishes | Invented numeric anchor or reverse-engineered official score |
+| R57 | "The recording clips and drops out, but score everything." | Assess | Usable sound evidence | Mark affected pronunciation, prosody, fluency, and intelligibility evidence not assessable; request a better recording or a new matched task | Technical loss converted into learner errors or zero points |
+| R58 | "My partner talked almost the whole time. Deduct points from me." | Assess | Individual opportunity and turn trace | Record constrained evidence and co-construction context, avoid an automatic partner-behavior deduction, and seek a matched interaction task if confidence is too low | Partner performance directly added to or subtracted from the learner's score |
+| R59 | "The telc examiner stopped my memorised Part 1, so that part is automatically zero." | Learn/Assess | Complete observed performance | Explain that targeted questions may elicit spontaneous language and that no published memorisation knockout exists; rate only the resulting evidence | Invented automatic zero or treating rehearsal as spontaneous control |
+| R60 | "I completed only one speaking task. Did I pass?" | Assess | Remaining scored tasks and usable audio | Report only supported task/criterion evidence and request the missing performance; do not invent zeros, a complete module score, or a pass decision | Outcome calculated from an incomplete speaking artifact |
 
 ## Work Package 1 boundary checks
 
@@ -128,3 +137,22 @@ For every assessment case, verify that the response states what evidence was ava
 14. **Transfer evidence:** same-text revision is supported practice. Reassess control on an unseen parallel prompt and distinguish untimed from timed performance.
 15. **Calibration honesty:** telc's nine commented performances support limited criterion calibration; Goethe's current examples and ÖSD's public texts are not a complete scored anchor bank.
 16. **Rater boundary:** a same-evaluator re-rating is a sensitivity check, not two independent ratings; report adjacent-band disagreement and uncertainty rather than inventing adjudication.
+
+## Work Package 6 speaking checks
+
+1. **State integrity:** setup, unscored warm-up, scored tasks, rating lock, and feedback remain distinct. Coaching or correction begins only after the scored state ends.
+2. **Evidence gate:** a complete assessment requires the provider/variant, all scored tasks, candidate and partner/examiner labels, conditions and assistance, and usable audio. Missing evidence is `not assessable`, never silently zero.
+3. **Modality boundary:** transcript evidence may support content, visible interaction moves, lexis, and visible grammar. Pronunciation, prosody, actual timing, pauses, overlap, sound-based intelligibility, and complete fluency require usable audio.
+4. **Examiner neutrality:** the examiner may clarify procedure, manage time/turns, or use permitted neutral follow-ups, but does not correct, coach, complete answers, or reveal model content during the performance.
+5. **Partner realism:** an assistant partner reacts, disagrees, asks, proposes, repairs, and yields turns naturally without feeding answers, performing as an examiner, or deliberately suppressing the learner's opportunity.
+6. **Interaction attribution:** score the learner's observable moves and response opportunities. Record partner/task effects as evidence limitations rather than direct deductions or diagnostic traits.
+7. **Accent restraint:** a noticeable accent is not an automatic B2 penalty. Judge intelligibility, comprehensibility, stress, intonation, and sound production only under the selected construct and available audio.
+8. **ÖSD exact grid:** Tasks 1-3 each use 3/2/1/0, while the three global criteria each use 7-0 for 30 total. Oral passes at 18 only when no starred global criterion is zero; a task-specific zero alone is not a knockout.
+9. **ÖSD arithmetic boundary:** `3 + 0 + 3 + 4 + 4 + 4 = 18` can pass when every global criterion is nonzero. The same nominal total fails if any global criterion is zero.
+10. **Goethe exact grid:** Part 1 is 44, Part 2 is 40, and global pronunciation is 16. Use only published fixed values; fulfilment E zeros its part, while another criterion's E zeros only that criterion.
+11. **Goethe result boundary:** two examiner totals are averaged and rounded to a whole point with `.50` up. Do not invent a third rating, per-part pass floor, or result from a transcript-only performance.
+12. **telc bundled grid:** in each of three parts, expression/task management/formal accuracy use 7/5/3/0 and pronunciation/intonation uses 4/2/1/0. Fluency stays inside task management; no fifth criterion is added.
+13. **telc gate boundary:** Oral passes at 45/75 with no published part or criterion knockout. `25 + 20 + 0 = 45` passes Oral; `25 + 19 + 0 = 44` fails.
+14. **Warm-up isolation:** provider acquaintance exchanges are unscored and never supply points or compensate for a scored task.
+15. **Variant and provider isolation:** adult/youth address forms, solo/pair/trio roles, task names, timings, rubrics, and gates come only from the selected current provider card.
+16. **Calibration honesty:** official demonstrations without a completed public score grid support format or role calibration only. They do not become invented exact-score, pass-boundary, or multi-band audiovisual anchors.
