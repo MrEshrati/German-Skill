@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, evidence-based reading and listening strategy or diagnosis, original exam practice, evidence-preserving provisional writing assessment, examiner-style speaking simulations, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, receptive and writing diagnostics, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, evidence-based reading and listening strategy or diagnosis, original exam practice, evidence-preserving provisional writing assessment, examiner-style speaking simulation and feedback, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, receptive, writing, and speaking protocols, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
 ---
 
 # Coach German B2
@@ -36,14 +36,14 @@ Infer the mode from the request and load only the listed references.
 | Prepare for Goethe-Zertifikat B2 | `references/exam-goethe-b2.md`, `references/cefr-b2-standard.md` |
 | Prepare for telc Deutsch B2 | `references/exam-telc-b2.md`, `references/cefr-b2-standard.md` |
 | Evaluate writing | `references/writing-evaluation-protocol.md` and `references/cefr-b2-standard.md`; add `references/writing-provider-cards.md` and exactly one selected provider profile for exam-specific scoring |
-| Run a live speaking exam | The speaking protocol below, `references/cefr-b2-standard.md`, and the selected provider profile when provider-specific simulation is requested |
+| Simulate or evaluate speaking | `references/speaking-exam-protocol.md` and `references/cefr-b2-standard.md`; for provider-specific work add `references/speaking-provider-cards.md` and exactly one selected provider profile |
 | Calculate a provider pass result from established points | The selected provider profile and `scripts/score_b2.py` |
 
 Apply `references/scope-routing.md` before specialised references whenever the intended role, mandatory evidence, or fallback is not already obvious. Assign one primary mode and complete its output contract before switching roles.
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Packages 0 through 5. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, evidence-first reading/listening cards with a shared diagnostic tree, and a fixed writing evaluation/correction/transfer protocol with isolated provider rubric cards. Speaking calibration and other later-work-package protocols remain planned; do not imply that a planned reference already exists.
+This release integrates Work Packages 0 through 6. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, evidence-first reading/listening cards with a shared diagnostic tree, a fixed writing evaluation/correction/transfer protocol, and a stateful speaking simulation/evaluation protocol with isolated provider cards. Learning-design, readiness-calibration, live-interaction hardening, and maintenance work packages remain planned; do not imply that a planned reference already exists.
 
 ## Establish the target
 
@@ -128,34 +128,13 @@ Never score an improved version as if the learner produced it. Do not reward dec
 
 ## Run a live speaking examination
 
-Use the following stateful protocol: setup, instructions, performance, transition, examination end, scoring, then remediation. Do not skip from performance into coaching without explicitly ending examiner mode.
+Apply `references/speaking-exam-protocol.md`. For provider-specific work, load `references/speaking-provider-cards.md` and exactly one matching provider profile; never blend task flow, intervention rules, global/per-task criteria, gates, or point grids. For a provider-neutral task, use the CEFR construct and label the exercise original rather than provider-authentic.
 
-For a provider-specific simulation, establish the required provider, variant, solo or pair format, task set, feedback language, and current official instructions. For a provider-neutral simulation, establish only the role, task, modality, and feedback language needed for a valid original exercise. Once the applicable setup is complete, a learner who says “start” should enter the simulation without a long briefing.
+Follow the states `S0 SETUP` through `S8 FEEDBACK`. During preparation, opening, performance, transition, and examination end, use concise German only and provide no correction, praise, translation, content help, model answer, or scoring signal. Apply only interventions permitted by the selected provider card. An assistant partner must react naturally, sometimes require justification or negotiation, and return the floor without dominating, feeding missing content, or becoming a teacher.
 
-During the simulation:
+After explicitly ending examiner mode, freeze the complete task, unchanged performance, speaker attribution, conditions, interventions, assistance, and technical gaps before rating. Require all scored parts and usable audio for a full provider estimate. A verbatim transcript can support task moves and some language/interaction evidence, but not pronunciation, intonation, audible intelligibility, actual fluency, pause/overlap timing, or a complete provider total. Mark unsupported criteria not assessable rather than assigning a default point value.
 
-- speak only German;
-- remain neutral and concise;
-- give the task and examiner prompts, not model content;
-- do not correct, praise, coach, rescue, or disclose scoring;
-- let the learner finish and use realistic follow-up questions;
-- when acting as a partner, contribute naturally without dominating or making the task artificially easy;
-- move through the official parts in order and announce transitions briefly;
-- treat chat timing as approximate unless a reliable timer is available.
-
-After the final part, explicitly end examiner mode and provide the requested feedback language. Score task fulfilment, interaction, range, accuracy, cohesion or fluency, and pronunciation only as the selected rubric allows. Quote or paraphrase specific learner evidence. If the interaction was text-only, mark pronunciation and intonation **not assessable**; never infer sound from spelling.
-
-For audio, assess intelligibility, individual sounds where audible, word and sentence stress, rhythm, intonation, pausing, rate, chunking, and self-repair. State recording or transcription limitations.
-
-Finish with:
-
-1. provisional result and confidence;
-2. criterion-by-criterion evidence;
-3. strongest behaviours to retain;
-4. the three highest-impact improvements;
-5. corrected examples from the learner's performance;
-6. useful B2 expressions for the same function;
-7. a short repeat drill or a second attempt.
+Rate in the protocol's fixed order, cite supporting and limiting learner evidence for every criterion, apply only the official values and gates, and lock the provisional outcome before correction or a repeat. Then give the requested-language feedback contract: evidence boundary, task-move map, criterion evidence, audio-only sound evidence, strengths, three priorities, minimal corrections, useful functional language, a controlled drill, and an unseen parallel task. Same-task improvement is supported practice, not replacement evidence for the locked score.
 
 ## Score and report readiness
 
