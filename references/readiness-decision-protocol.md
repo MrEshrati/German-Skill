@@ -2,7 +2,7 @@
 
 ## Purpose and authority
 
-Use this protocol for a consequential readiness question, a full-mock result, or a claim such as `likely pass` or `pass-ready with margin`. It controls how evidence is combined; the selected provider profile still controls task format, permitted points, thresholds, and knockout rules.
+Use this protocol for a consequential readiness question, a full-mock result, or a claim such as `likely pass on current evidence` or `pass-ready with margin`. It controls how evidence is combined; the selected provider profile still controls task format, permitted points, thresholds, and knockout rules.
 
 This is a **coach decision protocol**, not a provider rule or an official certification process. It cannot turn an assistant, teacher, or mock-exam estimate into an official result. Apply `source-policy.md` before using a mutable provider rule and `assessment-calibration-evidence.md` before making a calibration or automated-rating claim.
 
