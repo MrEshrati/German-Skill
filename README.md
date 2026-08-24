@@ -1,8 +1,8 @@
 # Coach German B2
 
-Current version: **0.7.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **0.8.0** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-08-23**
+Source snapshot: **2026-08-24**
 
 Coach German B2 is a research-grounded Codex skill for German learning from foundations through CEFR B2 and for provider-aware B2 exam preparation. It separates teaching, deliberate-practice coaching, test strategy, examiner-style simulation, and provisional assessment so that each mode follows the right evidence and constraints.
 
@@ -19,7 +19,7 @@ The skill is designed to:
 - correct sentences and writing with rule-based explanations and targeted follow-up practice;
 - classify observable errors before testing knowledge, retrieval, timed-control, distribution, or transfer hypotheses;
 - diagnose reading, listening, writing, speaking, grammar, vocabulary, and pronunciation separately;
-- build adaptive A1-to-B2 study plans around observed needs, available time, and exam risk;
+- build evidence-responsive A1-to-B2 study plans with ordinal priorities, a reliable core and removable optional work, cumulative retrieval, feedback by mode, fresh transfer checks, weekly reassessment, and disruption recovery;
 - teach task-specific reading and listening strategies with proposition-level evidence, explicit distractor rejection, and provider-accurate plays, preview, timing, response, and transfer rules;
 - diagnose receptive errors through an evidence ladder that separates task rules, input access, language parsing, discourse/inference, option mapping, timed control, response recording, and novel transfer;
 - evaluate unchanged writing through a fixed preserve/count/prompt-map/gate/criterion-evidence sequence against CEFR B2 or one verified provider rubric;
@@ -28,7 +28,7 @@ The skill is designed to:
 - assess complete speaking performances with isolated ÖSD, Goethe, or telc grids while separating text-visible interaction/language evidence from audio-dependent pronunciation, prosody, intelligibility, and full-fluency evidence; and
 - report readiness with evidence, uncertainty, and provider-specific threshold checks.
 
-The capability envelope is broader than the currently integrated research. Version 0.7.0 establishes routing/version control, the CEFR B2 construct, three isolated provider maps with deterministic pass checks, the A1-to-B2 language system with lexical and error-diagnostic contracts, reading/listening cards with a shared receptive diagnostic tree, writing evaluation with isolated provider rubric cards and transfer checks, and a stateful speaking protocol with exact provider cards and explicit audio/calibration limits. Later work packages add learning design, readiness calibration, broader live-interaction testing, and maintenance automation.
+The capability envelope is broader than the currently integrated research. Version 0.8.0 establishes routing/version control, the CEFR B2 construct, three isolated provider maps with deterministic pass checks, the A1-to-B2 language system with lexical and error-diagnostic contracts, reading/listening cards with a shared receptive diagnostic tree, writing evaluation with isolated provider rubric cards and transfer checks, a stateful speaking protocol with exact provider cards and explicit audio/calibration limits, and adaptive learning design with bounded research evidence. Later work packages add readiness calibration, broader live-interaction testing, and maintenance automation.
 
 ## Limits and safeguards
 
@@ -37,6 +37,7 @@ The capability envelope is broader than the currently integrated research. Versi
 - Mutable exam facts must be checked against current official provider material before high-stakes use.
 - A transcript cannot support pronunciation, prosody, sound-based intelligibility, actual timing/pauses/overlap, a complete fluency rating, or a full provider speaking result; usable audio and all scored tasks are required.
 - Generated assessment is provisional and should be calibrated against human or official benchmark judgments for consequential decisions.
+- Study hours, teaching-unit estimates, app streaks, flashcard scores, and calendar completion do not establish a personal B2 date or guaranteed result.
 - The skill uses public sample material or original practice material. It does not reproduce confidential, leaked, or substantial copyrighted exam content.
 - The active scope is general-language German through B2, including only the adult or youth variants named in the provider profiles. Specialist B2 products and C1 exam simulation/scoring are outside the current scope.
 
@@ -82,7 +83,9 @@ German-Skill/
 │   ├── writing-provider-cards.md Work Package 5 isolated provider tasks, rubrics, gates, and sample limits
 │   ├── writing-evaluation-protocol.md Evidence, scoring, correction, modelling, and transfer sequence
 │   ├── speaking-provider-cards.md Work Package 6 isolated tasks, roles, grids, gates, and sample limits
-│   └── speaking-exam-protocol.md Stateful simulation, evidence, assessment, and feedback sequence
+│   ├── speaking-exam-protocol.md Stateful simulation, evidence, assessment, and feedback sequence
+│   ├── adaptive-learning-plan.md Work Package 7 adaptive planning, retrieval, feedback, reassessment, and recovery
+│   └── learning-design-evidence.md Bounded research cards for allocation, spacing, feedback, repetition, and adherence
 ├── scripts/
 │   └── score_b2.py           Deterministic provider pass checks
 └── tests/
@@ -93,7 +96,7 @@ Additional focused references and deterministic scripts are added only when thei
 
 ## Roadmap status
 
-| Work package | Version | Status on 2026-08-23 | Outcome |
+| Work package | Version | Status on 2026-08-24 | Outcome |
 | --- | --- | --- | --- |
 | WP0 — Scope, user cases, and version control | 0.1.0 | Complete | Mode routing, input requirements, defaults, safe fallbacks, provider separation, and version tracking |
 | WP1 — Define the B2 construct | 0.2.0 | Complete | CEFR-aligned reception, production, interaction, mediation, strategies, competence, permitted imperfection, and B1/B2/upper-B2/C1 boundary guidance |
@@ -102,13 +105,14 @@ Additional focused references and deterministic scripts are added only when thei
 | WP4 — Research reading and listening performance | 0.5.0 | Complete | Provider/task strategy cards, proposition-level answer rationales, distractor taxonomy, paper/digital procedure boundaries, and evidence-graded receptive diagnosis |
 | WP5 — Research writing instruction and scoring | 0.6.0 | Complete | Unchanged-response evidence contract, transparent count/prompt map, isolated rubric/gate cards, criterion justification, correction/model separation, calibration limits, and novel transfer checks |
 | WP6 — Research speaking, interaction, and pronunciation | 0.7.0 | Complete | Stateful live-exam and after-feedback protocol, examiner/partner controls, interaction attribution, intelligibility-focused phonology, audio/transcript boundaries, isolated provider grids/gates, and honest public-sample limits |
-| WP7–WP10 | Future versions | Planned | Learning design, readiness calibration, live-interaction refinement, and maintenance |
+| WP7 — Research learning design | 0.8.0 | Complete | P0-P8 adaptive planning, ordinal risk/capacity decisions, four-function coverage audit, performance-responsive cumulative retrieval, feedback by mode, repeated-production transfer checks, short weekly reassessment, and adherence-aware recovery without hours-to-B2 promises |
+| WP8–WP10 | Future versions | Planned | Readiness calibration, live-interaction refinement, and maintenance |
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
 
 ## Source freshness
 
-The bundled research is a dated snapshot, not a promise that external rules or usage remain unchanged. The repository snapshot date is **2026-08-23**. The CEFR construct is anchored in Council of Europe material; German grammar and valency route through IDS grammis, lexical/corpus evidence through DWDS, spelling through the 2024 official rules, receptive diagnostics through public provider models plus peer-reviewed diagnostic/strategy research, writing feedback through current public rubrics plus rater/corrective-feedback research, and speaking through current task/rubric/examiner sources plus limited interaction and pronunciation research. Population and calibration limits remain explicit. Exact provider rules remain isolated in dated profiles and must still be checked against current official documents for consequential use.
+The bundled research is a dated snapshot, not a promise that external rules or usage remain unchanged. The repository snapshot date is **2026-08-24**. The CEFR construct is anchored in Council of Europe material; German grammar and valency route through IDS grammis, lexical/corpus evidence through DWDS, spelling through the 2024 official rules, receptive diagnostics through public provider models plus peer-reviewed diagnostic/strategy research, writing feedback through current public rubrics plus rater/corrective-feedback research, speaking through current task/rubric/examiner sources plus limited interaction and pronunciation research, and learning design through bounded L2 syntheses and primary studies on allocation, spacing, retrieval, feedback, repetition, self-regulation, and adherence. Population, task, delay, transfer, and calibration limits remain explicit. Exact provider rules remain isolated in dated profiles and must still be checked against current official documents for consequential use.
 
 Before stating current task counts, timing, point scales, word limits, permitted aids, pass thresholds, or retake rules:
 
@@ -138,6 +142,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 0.8.0 | 2026-08-24 | Complete | Work Package 7: adaptive P0-P8 planning; ordinal priority and capacity tiers; four-function coverage without a fixed ratio; cumulative performance-responsive retrieval; mode-specific feedback; repetition/transfer boundaries; weekly reassessment; adherence-aware recovery; hours-to-B2 safeguards; behavioural checks |
 | 0.7.0 | 2026-08-23 | Complete | Work Package 6: stateful speaking simulation and assessment; examiner/partner role controls; interaction attribution; pronunciation, intelligibility, and audio-evidence safeguards; exact isolated ÖSD, Goethe, and telc grids/gates; public-video calibration boundaries; behavioural checks |
 | 0.6.0 | 2026-08-22 | Complete | Work Package 5: fixed original-evidence writing sequence; exact isolated ÖSD, Goethe, and telc rubric/gate cards; criterion-specific score justification; correction/upgrade/model separation; public-sample calibration boundaries; targeted drills and novel transfer checks |
 | 0.5.0 | 2026-08-22 | Complete | Work Package 4: reading and listening strategy cards for every documented provider task; evidence/distractor proof contract; paper/digital, play, preview, note, timing, and transfer controls; shared diagnostic tree and novel-transfer checks |
