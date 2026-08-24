@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, evidence-based reading and listening strategy or diagnosis, original exam practice, evidence-preserving provisional writing assessment, examiner-style speaking simulation and feedback, and provider-specific score checks. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, receptive, writing, and speaking protocols, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, evidence-based reading and listening strategy or diagnosis, original exam practice, evidence-preserving provisional writing assessment, examiner-style speaking simulation and feedback, provider-specific score checks, and evidence-graded full-mock or readiness decisions. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, receptive, writing, speaking, learning-plan, and readiness protocols, bounded calibration evidence, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
 ---
 
 # Coach German B2
@@ -38,12 +38,13 @@ Infer the mode from the request and load only the listed references.
 | Evaluate writing | `references/writing-evaluation-protocol.md` and `references/cefr-b2-standard.md`; add `references/writing-provider-cards.md` and exactly one selected provider profile for exam-specific scoring |
 | Simulate or evaluate speaking | `references/speaking-exam-protocol.md` and `references/cefr-b2-standard.md`; for provider-specific work add `references/speaking-provider-cards.md` and exactly one selected provider profile |
 | Calculate a provider pass result from established points | The selected provider profile and `scripts/score_b2.py` |
+| Assess a full mock or future readiness | `references/readiness-decision-protocol.md` and exactly one selected provider profile; add the applicable receptive/writing/speaking protocols for unestablished scores and `references/assessment-calibration-evidence.md` for rater, automated-score, public-anchor, or calibration claims |
 
 Apply `references/scope-routing.md` before specialised references whenever the intended role, mandatory evidence, or fallback is not already obvious. Assign one primary mode and complete its output contract before switching roles.
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Packages 0 through 7. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, evidence-first reading/listening cards with a shared diagnostic tree, fixed writing and speaking protocols with isolated provider cards, and an evidence-responsive adaptive learning-plan protocol with bounded spacing, retrieval, feedback, repetition, reassessment, and adherence rules. Readiness calibration, broader live-interaction hardening, and maintenance work packages remain planned; do not imply that a planned reference already exists.
+This release integrates Work Packages 0 through 8. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, evidence-first reading/listening cards with a shared diagnostic tree, fixed writing and speaking protocols with isolated provider cards, an evidence-responsive adaptive learning-plan protocol, and an auditable readiness protocol with bounded rater research and a blinded nine-text telc writing case audit. Broader live-interaction hardening and maintenance work packages remain planned; do not imply that a planned reference already exists.
 
 ## Establish the target
 
@@ -91,7 +92,7 @@ Publish a detailed next week plus revisable later phases, a reliable core and re
 
 Preserve fluency during fluency work by delaying and selecting nonblocking correction. In accuracy practice, prompt retrievable forms once, then give a concise model or explanation and elicit a complete meaningful replay. Comprehensive correction is permitted after an accuracy-focused rewrite or for final-product editing, but it does not establish unaided control.
 
-Call a learner **exam-ready with a margin** only after at least two recent, unseen, full-format simulations under realistic conditions show all required component thresholds plus a safety buffer. Report the evidence and remaining risks; do not convert this into a guarantee.
+A learning plan cannot itself establish readiness. Route any readiness label through `references/readiness-decision-protocol.md`; hours, completed sessions, same-task gains, or one successful mock remain insufficient for `pass-ready with margin`.
 
 ## Train reading and listening
 
@@ -132,21 +133,26 @@ Rate in the protocol's fixed order, cite supporting and limiting learner evidenc
 
 ## Score and report readiness
 
-Use exact provider thresholds only from the selected dated profile after checking the current official source when web access is available. For established component points, use `scripts/score_b2.py` instead of mental arithmetic. The script applies only the published calculation and knockout logic; it does not grade learner language, settle invalid or disputed results, or issue an official certificate decision.
+Apply `references/readiness-decision-protocol.md` from `R0` through `R7`. Keep an artifact rating, one-simulation result, and future-readiness forecast separate. Load `references/assessment-calibration-evidence.md` for a rater, automated-score, public-anchor, agreement, or calibration claim.
 
-Require every input the provider algorithm needs. If a productive score has not already been established through the applicable rubric, evaluate it separately and label it provisional; never feed an invented point into the calculator. Show the inputs, snapshot date, component arithmetic, knockout decision, and any missing evidence.
+Use exact provider thresholds only from the selected dated profile after checking the current official source when web access is available. For complete established point inputs, use `scripts/score_b2.py` instead of mental arithmetic. The script applies only published arithmetic and knockout logic; it does not grade language, propagate judgment ranges, settle invalid/disputed results, or issue a certificate decision.
+
+Freeze every original artifact, prompt, modality, condition, assistance record, and rating before feedback. Require every input the provider decision needs. If a productive score has not already been established through the applicable rubric, evaluate it separately and label it provisional. A sole general-purpose automated productive rating must remain an ordered range unless task/rubric-specific calibration or a blind qualified independent review supports an exact value. Never feed an invented value or a range midpoint into the calculator.
 
 Report:
 
-- provider, exam variant, document version or retrieval date;
-- evidence available and missing;
-- raw component scores before percentages;
-- mandatory subthresholds and knockout rules;
-- result: below standard, borderline, likely pass, or pass-ready with margin;
-- confidence: low, medium, or high, with one-sentence justification;
-- next action that most reduces failure risk.
+- provider, variant, delivery mode, requested scope, and controlling version/date;
+- dated attempt register, conditions, assistance, and `E0–E4` eligibility state;
+- raw criterion/component values or ranges, with unsupported criteria not assessable;
+- every mandatory threshold, gate, knockout, and attainable lower/upper decision;
+- one scoped label: `below threshold on observed evidence`, `not assessable / insufficient evidence`, `borderline`, `threshold-safe on this simulation`, `likely pass on current evidence`, or `pass-ready with margin`;
+- completeness, fidelity, independence, recency/replication, rating-quality, and decision-stability confidence, capped by the weakest decisive dimension;
+- rating provenance, retained disagreement/failed attempts, evidence limits, and the next disconfirming test; and
+- the boundary that the forecast is provisional and not a guarantee or official result.
 
-Never average away a failed mandatory component. Never score pronunciation from a transcript. Never present a generated mock as a previously released official paper.
+Use `threshold-safe on this simulation` for one complete unseen passing attempt. `Likely pass on current evidence` requires at least two threshold-safe recent unseen simulations on different prompts and occasions. `Pass-ready with margin` additionally requires every lower bound to be strictly above every numeric cutoff, no plausible gate/knockout, no material contamination or instability, and genuinely independent qualified review of every productive performance. Do not invent a universal point buffer or numeric pass probability.
+
+Never average away a failed or uncertain mandatory component. Never let missing unrelated evidence hide a conclusive mandatory failure. Never score audio-dependent criteria from a transcript, discard an eligible recent failure, or present an original/generated mock as a previously released official paper.
 
 ## Preserve calibration integrity
 
@@ -155,6 +161,9 @@ Never average away a failed mandatory component. Never score pronunciation from 
 - Use unseen tasks for readiness checks and familiar tasks for deliberate practice.
 - Treat replayed, transcript-revealed, or reworked receptive items as supported same-item evidence; confirm the diagnosis and improvement on novel matched items.
 - Separate task coaching from examiner simulation; announce the mode change.
-- Use ranges when audio is incomplete, the prompt is missing, a public rubric is ambiguous, or only one AI rating is available.
+- Mark decisive missing evidence not assessable; do not manufacture a range from an absent prompt, task, or required modality.
+- Use ordered ranges for plausible rating uncertainty and for a sole general-purpose automated productive rating; propagate every attainable value through component thresholds and nonlinear gates rather than using a midpoint.
 - Compare repeated performances by criterion, not by vague impressions.
-- Prefer two independent ratings for high-stakes productive-skill calibration when possible.
+- Treat repeated runs from one model/context as sensitivity evidence, not independent examiners; record model/interface/version/settings/date when available and retain all runs.
+- For consequential productive work, prefer a blind second human with documented modality and exact-rubric training or calibration; preserve disagreement unless a predeclared qualified adjudication process exists.
+- Separate published-provider anchors, published CEFR anchors, unkeyed rater consistency, deterministic gate tests, and learner-readiness evidence. Never pool them into one calibration score.
