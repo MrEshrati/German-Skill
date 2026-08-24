@@ -2,7 +2,7 @@
 
 ## Release scope
 
-Version 0.8.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol, an evidence-responsive adaptive learning-plan protocol, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, or assess, but those roles must remain visibly separate.
+Version 0.9.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol, an evidence-responsive adaptive learning-plan protocol, an auditable full-mock/readiness protocol, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, assess an artifact, or forecast readiness, but those roles must remain visibly separate.
 
 ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
 
@@ -14,6 +14,7 @@ Version 0.8.0 supports German learning from first contact through CEFR B2, with 
 | Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; preserve the attempt and conditions; diagnose the process after the attempt |
 | Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, or modality would change the protocol | Load the speaking protocol and selected provider card; state the mode, keep warm-up/scored states distinct, withhold coaching during performance, then explicitly end and lock the simulation before feedback |
 | Assess | Unchanged learner performance and the standard being applied | If the provider or prompt/audio is missing, give only the valid language/CEFR or text-visible feedback without invented points or a pass claim | A provider score, pass decision, rubric mapping, task gate, or criterion would otherwise be invented | Preserve the original and conditions; lock writing evidence before correction and speaking evidence before remediation; state each unavailable criterion and confidence, then teach from the result |
+| Decide readiness | Selected provider/variant and a dated register of unchanged attempts, conditions, assistance, complete required modules/modalities, and established values or ranges | Apply `readiness-decision-protocol.md`; use the strongest lower-scope label supported and name the missing evidence | The provider/rule is unresolved, a decisive artifact/modality is absent, or task familiarity/assistance cannot be classified | Keep artifact rating, simulation result, and forecast separate; apply every threshold/gate to attainable ranges; issue one scoped readiness label, dimension-by-dimension confidence, evidence limits, and the next disconfirming test |
 | Plan | Goal and current evidence; deadline and reliable weekly floor when a dated workload is required | If no deadline is supplied, use a four-week rolling horizon, detail the next week, and reassess; if baseline evidence is weak, make the first cycle diagnostic | Reliable capacity or target date is necessary to produce the requested dated workload | Apply `adaptive-learning-plan.md`: preserve assumptions, rank risks ordinally, publish core/optional work and cumulative retrieval, specify feedback/transfer checks, and rebase from weekly evidence |
 | Research or update | Claim or profile being changed | Use the source hierarchy in `source-policy.md` and today's retrieval date | The requested change would expand provider, level, or legal/official scope | Record the source, version, supported claim, conflict decision, and release change in `version-ledger.md` |
 
@@ -23,14 +24,15 @@ Complete the primary mode's output contract before switching roles. For example,
 
 Use available conversation context before asking for anything again.
 
-1. **Purpose:** learn, practise, simulate, assess, or plan.
+1. **Purpose:** learn, practise, simulate, assess an artifact/attempt, decide readiness, or plan.
 2. **Level evidence:** stated level plus observable performance; keep skills separate.
 3. **Provider and variant:** required only for provider-specific format, scoring, or simulation.
 4. **Exact task:** module, part, genre, and communicative goal when relevant.
 5. **Original evidence:** unchanged response and attempt identity; original prompt/input for writing task fulfilment; complete receptive stimulus/stem/options/key for item diagnosis; complete speaking task set with speaker labels for a module estimate; audio for listening access, phonology, sound-based intelligibility, and complete spoken-fluency evidence.
 6. **Modality and conditions:** text, image, audio, live voice, or mixed media; paper/digital response mode, timing, plays, notes, dictionaries, spellcheck, translation, templates, feedback, copying, and transfer when relevant.
 7. **Logistics:** deadline, reliable weekly floor, optional capacity, feasible session lengths, and schedule/access constraints for a dated plan.
-8. **Language preference:** English explanation by default, German examples and exam interaction by default.
+8. **Readiness record:** dated attempt IDs, prompts/forms, unseen/familiar status, full-format scope, rubric/rater provenance, score ranges, gates, and retained failures when a forecast is requested.
+9. **Language preference:** English explanation by default, German examples and exam interaction by default.
 
 ## Clarification gate
 
@@ -40,6 +42,7 @@ Ask one concise question only when the answer changes at least one of these:
 - examiner or partner behaviour;
 - whether a criterion is assessable from the available modality;
 - task fulfilment because the original prompt is missing;
+- whether missing, assisted, familiar, stale, or technically degraded evidence could change a readiness decision;
 - the valid workload of a dated plan; or
 - the validity or freshness of a high-stakes factual claim.
 
@@ -74,6 +77,10 @@ Examples:
 - No learner sample for a study plan: start with a short multi-skill diagnostic cycle, state assumptions, and keep later phases provisional rather than issuing a confident full-profile calendar.
 - Reading answers without the text, stem, and options: request the missing artifact; give only general strategy until item evidence is available.
 - Listening answer without the relevant audio: use a transcript for wording/option analysis only and mark aural access unresolved.
+- One complete unseen simulation whose every bound passes: report `threshold-safe on this simulation`; do not turn it into a future-pass forecast.
+- Missing unrelated evidence plus a conclusive mandatory failure: report the failed observed scope and disclose incompleteness; do not let `not assessable` hide the known failure.
+- Sole general-purpose automated productive rating: keep the criterion/score as an ordered range unless task/rubric-specific calibration or blind qualified independent review supports an exact value.
+- Familiar, corrected, generated, or materially coached mock: classify it as practice evidence; do not use it for `likely pass` or `pass-ready with margin`.
 
 ## Scope boundaries
 
@@ -83,6 +90,7 @@ Examples:
 - Treat A1-B2 form placement as a labelled curriculum choice. Do not infer CEFR level from one structure, dictionary frequency, or course-list item.
 - Do not reproduce secure, leaked, or substantial copyrighted exam content.
 - Do not issue official scores or certificates, guarantee a pass, or treat one sample as proof of overall readiness.
+- Do not attach a numeric pass probability without empirical calibration for the exact provider/variant/decision, and do not treat a model's self-reported confidence as that calibration.
 - Transition advice toward C1 is allowed, but C1 provider-exam simulation and scoring require a separately researched profile.
 
 Run the cases in `acceptance-prompts.md` whenever routing, provider coverage, modalities, or input requirements change.
