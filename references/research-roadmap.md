@@ -218,9 +218,11 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 
 ## Work package 8 — Calibrate assessment and readiness
 
+**Integration status:** Complete in version 0.9.0 on 2026-08-24 through `readiness-decision-protocol.md`, `assessment-calibration-evidence.md`, the readiness route in `SKILL.md` and `scope-routing.md`, the calibration rules in `source-policy.md`, the learning-plan handoff, and the R81-R97 plus WP8 checks in `acceptance-prompts.md`. The release separates artifact rating, one-simulation results, and future forecasts; classifies evidence from E0 not assessable through E4 replicated; propagates ordered uncertainty through every provider gate; defines scoped outcome labels and six confidence dimensions; and preserves rating provenance and five distinct calibration streams. Its procedurally blinded but non-sealed telc writing case audit used all nine published responses from one prompt pair: 17/27 criterion ratings matched exactly, 7/27 were adjacent, 3/27 differed by more than one band, 2/9 totals matched exactly, 4/9 published totals fell inside frozen sensitivity ranges, and the sole positive content-gate case was missed. Those nine artifacts are now familiar, telc has no standalone writing pass cutoff, and no current public speaking asset supplies a complete official keyed audiovisual bank; the audit therefore establishes neither reliability, automated-rater replacement, speaking accuracy, cross-provider or CEFR calibration, subgroup fairness, nor pass probability.
+
 ### Research questions
 
-- How close can one AI rating come to a two-examiner process?
+- How close can one general-purpose automated rating come to a two-examiner process?
 - Which criteria show the most rating uncertainty?
 - What evidence justifies “borderline,” “likely pass,” or “pass-ready with margin”?
 - How should missing audio, truncated text, familiar tasks, or coaching contaminate a score?
