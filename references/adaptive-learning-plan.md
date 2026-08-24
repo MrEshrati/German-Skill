@@ -172,7 +172,7 @@ Missed optional work creates no debt. After a disrupted week, start from current
 - **Phase transition:** advance only when the named evidence appears in a new or delayed target-matched sample. Completion of the calendar is not a transition criterion.
 - **Taper:** reduce new targets, preserve retrieval and valid full-task evidence, and protect sleep/recovery; do not promise that tapering guarantees a result.
 
-Readiness language remains controlled by the evidence rules in `SKILL.md` and the later calibration work package. WP7 can report plan progress and local transfer; it cannot upgrade incomplete evidence into `exam-ready with a margin`.
+Readiness language is controlled by `readiness-decision-protocol.md`. WP7 can report plan adherence, retention, and local transfer, but it cannot turn hours, completed sessions, a familiar-task gain, or one successful simulation into `likely pass on current evidence` or `pass-ready with margin`. Route every forecast through the dated eligibility, range, gate, replication, independence, and confidence checks in that protocol.
 
 ## Invalid shortcuts
 
