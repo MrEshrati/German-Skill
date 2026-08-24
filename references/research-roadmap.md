@@ -233,12 +233,12 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - Blind the second rating to the first rating and to the intended answer.
 - Record exact and adjacent-band agreement by criterion.
 - Stress-test threshold and knockout cases.
-- Compare familiar-task and unseen-task performance.
+- Compare familiar-task and unseen-task performance only with an eligible independent bank; WP8 records this comparison as not assessable because all nine keyed public texts were first rated unseen and are now familiar.
 
 ### Deliverables and acceptance criteria
 
 - Report confidence and evidence limitations with every high-stakes estimate.
-- Require at least two recent unseen full simulations for “ready with margin.”
+- Require at least two recent unseen full simulations on different prompts and occasions, every mandatory lower bound strictly above every numeric cutoff, no plausible gate or instability, and qualified independent review of every productive performance for “pass-ready with margin.”
 - Never average away a mandatory failed component.
 - Use a range when evidence does not support a single point.
 
