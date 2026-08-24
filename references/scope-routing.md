@@ -80,7 +80,7 @@ Examples:
 - One complete unseen simulation whose every bound passes: report `threshold-safe on this simulation`; do not turn it into a future-pass forecast.
 - Missing unrelated evidence plus a conclusive mandatory failure: report the failed observed scope and disclose incompleteness; do not let `not assessable` hide the known failure.
 - Sole general-purpose automated productive rating: keep the criterion/score as an ordered range unless task/rubric-specific calibration or blind qualified independent review supports an exact value.
-- Familiar, corrected, generated, or materially coached mock: classify it as practice evidence; do not use it for `likely pass` or `pass-ready with margin`.
+- Familiar, corrected, generated, or materially coached mock: classify it as practice evidence; do not use it for `likely pass on current evidence` or `pass-ready with margin`.
 
 ## Scope boundaries
 
