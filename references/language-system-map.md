@@ -162,7 +162,9 @@ German standard usage can vary by country and region. Before correcting a suspec
 
 Source-located examples include Austrian *Jänner* beside *Januar*, Swiss *parkieren* beside Germany/Austria *parken*, regional perfect auxiliaries with posture verbs in their literal sense, and Swiss/Liechtenstein *ss* in place of *ß*. These examples do not license every regional spoken form as formal standard; verify the exact item and sense.
 
-## Planning algorithm
+## Language-prerequisite diagnostic loop
+
+Use this loop inside `P1 BASELINE` through `P4 BUILD THE LEARNING LOOP` in `adaptive-learning-plan.md`. That protocol controls whole-plan priorities, capacity, retrieval, feedback, reassessment, and recovery; this loop only connects an observed language breakdown to the earliest plausible prerequisite and a valid retest.
 
 1. Sample the target skill in a meaning-focused task.
 2. Classify the observed breakdown with `error-taxonomy.md`.
