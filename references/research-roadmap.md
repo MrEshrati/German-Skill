@@ -224,7 +224,7 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 
 - How close can one general-purpose automated rating come to a two-examiner process?
 - Which criteria show the most rating uncertainty?
-- What evidence justifies “borderline,” “likely pass,” or “pass-ready with margin”?
+- What evidence justifies “borderline,” “likely pass on current evidence,” or “pass-ready with margin”?
 - How should missing audio, truncated text, familiar tasks, or coaching contaminate a score?
 
 ### Research set
