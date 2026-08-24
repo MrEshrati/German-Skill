@@ -88,7 +88,7 @@ The evidence does not validate a general-purpose automated rater as a replacemen
 
 ### CAL-HAO-2025 — preparation gains do not automatically transfer
 
-- **Source:** Hao, Baird, El Masri, and Double, “The Impact of Test Preparation on Performance of Large-Scale Educational Tests: A Meta-analysis of Experimental Studies,” *Review of Educational Research*, 2025. <https://doi.org/10.3102/00346543251360775>
+- **Source:** Hao, Baird, El Masri, and Double, "The Impact of Test Preparation on Performance of Large-Scale Educational Tests: A Meta-analysis of Experimental Studies," *Review of Educational Research*, first published online 2025-09-15. <https://doi.org/10.3102/00346543251360775>
 - **Evidence:** 28 experimental or quasi-experimental studies and 92 effects showed a small average tested-score benefit with high heterogeneity; evidence for transfer to a different test was sparse and not statistically secure.
 - **Operational rule:** use this broad preparation finding only as support for the conservative familiarity safeguard; apply the direct oral/written task-repetition evidence in `learning-design-evidence.md` when distinguishing practised performance from fresh-task transfer.
 - **Limit:** mixed educational tests and populations, with only a small transfer subset; no German-B2 readiness effect or universal contamination penalty.
@@ -99,15 +99,15 @@ Keep the evidence types separate. Link to public materials; do not bundle learne
 
 | Asset | What is public | Valid calibration use | Decisive limit |
 | --- | --- | --- | --- |
-| telc 2020 writing guide | Nine complete responses from one prompt pair; all three A–D criterion ratings and comments | Blinded comparison with the 2020 published reference and gate-interpretation audit | Tiny, one prompt pair, no raw double ratings/adjudication, not a representative corpus |
-| telc 2020 speaking guide | Text excerpts for two B2 candidates with criterion decisions/comments | Partial text-visible familiarisation | Excerpts omit material and audio; no pronunciation, tempo, full total, or failed/borderline range |
-| telc 2014 speaking video | Full audiovisual B2 demonstration | Format and unkeyed rater-consistency exercise | No complete criterion-by-part official grid; do not splice it to the 2020 excerpts without official linkage |
-| Goethe 2025 adult/youth writing models | Four authentic uncorrected texts broadly labelled B2 | Broad B2 exemplar and unkeyed consistency | No criterion bands, points, or comments; keep adult/youth separate |
-| Goethe current adult speaking video | Full pair demonstration | Format/role familiarisation and unkeyed consistency | No completed score sheet/commentary; no current youth video |
-| ÖSD public writing texts | Eight-page mixed set of prompts/variants | Blind rubric practice | No complete current criterion key/commentary; cleaned youth models are not unchanged performances |
-| ÖSD current speaking demonstrations | Pair, digital-format, and digital-solo videos | Format/role familiarisation and unkeyed consistency | No completed current score sheet, criterion commentary, or adjudicated key |
-| FEI German CEFR oral example | Two adolescent learners classified around B2/B2+ with commentary | Small CEFR familiarisation exercise | Generic CEFR, only two learners, not adult/provider numeric calibration |
-| Historical Council/Goethe writing examples | One old scored/commented response in each obsolete context | Historical illustration only | Superseded task/rubric; exclude from current-provider agreement metrics |
+| telc 2020 writing guide (`TELC-TIPS-2020`) | Nine complete responses from one prompt pair; all three A-D criterion ratings and comments | Procedurally blinded comparison with the 2020 published reference and gate-interpretation audit | Tiny, one prompt pair, no raw double ratings/adjudication, not a representative corpus |
+| telc 2020 speaking guide (`TELC-TIPS-2020`) | Incomplete excerpts for two successful candidates; three parts and 24 criterion decisions/comments | Partial text-visible familiarisation | Omitted speech and no public audio; no pronunciation, tempo, full total, or failed/borderline range |
+| telc 2014 speaking video (`TELC-SPEAK-VIDEO-2014`) | Full audiovisual B2 demonstration with legacy task labels | Format and unkeyed rater-consistency exercise | No complete criterion-by-part official grid and no located official link to the 2020 Magda/Masood excerpts; do not splice the assets |
+| Goethe 2025 adult/youth writing models (`GOETHE-MODEL-A-2025`; `GOETHE-MODEL-Y-2025`) | Four authentic uncorrected texts broadly labelled B2 | Broad B2 exemplar and unkeyed consistency | No criterion bands, points, or comments; keep adult/youth separate |
+| Goethe current adult speaking video (`GOETHE-SPEAK-VIDEO`) | Full pair demonstration | Format/role familiarisation and unkeyed consistency | No completed score sheet/commentary; no current youth video |
+| ÖSD writing assets (`OSD-WRITE-SAMPLES-2022`; `OSD-ZB2J-CLEANED-MODEL-2024`) | Eight-page mixed prompt/text set plus an explicitly cleaned youth model | Blind rubric practice on unchanged texts; cleaned language illustration only | No complete current criterion key/commentary; the cleaned youth model is not an unchanged performance |
+| ÖSD current speaking demonstrations (`OSD-SPEAK-VIDEOS`) | Pair, digital-format, and digital-solo videos | Format/role familiarisation and unkeyed consistency | No completed current score sheet, criterion commentary, or adjudicated key |
+| FEI German CEFR oral example (`CEFR-SPEAK-TEEN-DE-2008`) | Two 15-year-old learners published together under a B2/B2+ heading; production, interaction, and commentary | Small global CEFR familiarisation exercise | Only two adolescent learners; global classification rather than a score for each segment; no complete verbatim transcript; not adult/provider numeric calibration |
+| Historical Council/Goethe writing examples (`CEFR-WRITE-PILOT-2005`; `GOETHE-B2-LEGACY-HANDBOOK-2007`) | One old scored/commented response in each obsolete context | Historical illustration only | Superseded task/rubric; exclude from current-provider agreement metrics |
 
 No current public asset in this inventory supports a full official-key speaking agreement study. Unkeyed rater-to-rater agreement is **consistency**, not correctness or accuracy.
 
@@ -123,9 +123,11 @@ No current public asset in this inventory supports a full official-key speaking 
 - **Configuration limit:** the development runtime did not expose a stable external model/interface/version identifier suitable for future replication, and no independent timestamp or cryptographic packet/scorecard hash was created. Provenance rests on the ordered retained agent messages and the deterministic crosswalk recorded below. This makes the audit a dated one-run case study and prevents a model-version or tamper-evident reliability claim.
 - **Copyright:** no prompt, response, key, or substantial commentary is stored here. The full nine-text set is now familiar to the WP8 development context and must not be relabelled unseen in a rerun.
 
-### Re-auditable noncopyrighted result matrix
+### Arithmetically re-auditable noncopyrighted result matrix
 
-For published and blind totals, telc bands map `A/B/C/D` to `5/3/1/0`; add I–III and multiply by three. The later signed-severity analysis uses the separate ordinal coding `A/B/C/D = 3/2/1/0` only to describe direction and category distance.
+For published and blind totals, telc bands map `A/B/C/D` to `5/3/1/0`; add I-III and multiply by three. The later signed-severity analysis uses the separate ordinal coding `A/B/C/D = 3/2/1/0` only to describe direction and category distance.
+
+Here `adjacent` means one neighboring category step in the ordered `A-B-C-D` scale, not raw-point `±1`. The matrix supports recomputation of the reported arithmetic; it does not reproduce the rating event, procedural blindness, or unavailable runtime provenance.
 
 | ID | Prompt | Published I/II/III; total | Blind I/II/III; total | Frozen sensitivity; total range | Topic miss P/B | Wrong situation P/B | No developed point P/B | Under 150 | Task-number evidence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -154,7 +156,25 @@ Published rows were compared with the frozen blind primary bands.
 | III `Formale Richtigkeit` | 5/9 | 4/9 | 0/9 |
 | **All cells** | **17/27 (63.0%)** | **7/27 (25.9%)** | **3/27 (11.1%)** |
 
-Exact criterion triplets matched for 2/9 responses. Exact 0–45 task totals also matched for 2/9. The published total fell inside the blind rater's frozen sensitivity range for 4/9 responses; the published criterion band fell inside the frozen primary-or-adjacent sensitivity set for 19/27 cells. These ranges are judgment sensitivity bounds, not confidence intervals.
+The complete criterion-by-category confusion record is below. Rows are published categories and columns are frozen blind primary categories.
+
+| Criterion | Published | Blind A | Blind B | Blind C | Blind D | Row total |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| I | A | 2 | 0 | 0 | 0 | 2 |
+| I | B | 0 | 3 | 0 | 0 | 3 |
+| I | C | 2 | 1 | 0 | 0 | 3 |
+| I | D | 0 | 1 | 0 | 0 | 1 |
+| II | A | 1 | 0 | 0 | 0 | 1 |
+| II | B | 0 | 3 | 0 | 0 | 3 |
+| II | C | 0 | 2 | 3 | 0 | 5 |
+| II | D | 0 | 0 | 0 | 0 | 0 |
+| III | A | 0 | 0 | 0 | 0 | 0 |
+| III | B | 0 | 2 | 3 | 0 | 5 |
+| III | C | 0 | 0 | 2 | 1 | 3 |
+| III | D | 0 | 0 | 0 | 1 | 1 |
+| **Combined** | **All** | **5** | **12** | **8** | **2** | **27** |
+
+Exact criterion triplets matched for 2/9 responses. Exact 0-45 task totals also matched for 2/9. The published total fell inside the blind rater's frozen sensitivity range for 4/9 responses; the published criterion band fell inside the frozen primary-or-adjacent sensitivity set for 19/27 cells. These ranges are judgment sensitivity bounds, not confidence intervals.
 
 ### Signed differences and task interaction
 
