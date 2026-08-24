@@ -29,7 +29,7 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.8.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, and an adaptive learning-plan protocol with bounded research evidence for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 0.9.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, an adaptive learning-plan protocol with bounded research evidence, and an auditable readiness protocol with bounded assessment-calibration evidence for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
 - identify bundled claims by their recorded retrieval dates and the current 2026-08-24 release snapshot rather than presenting them as timeless;
@@ -53,6 +53,14 @@ Version 0.8.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 - separate process completion, same-item repair, practised-task improvement, delayed retention, near transfer, and far transfer; never convert hours, streaks, flashcard scores, or calendar completion into a personal B2 date;
 - use flexible performance-responsive retrieval bands rather than presenting one fixed day ladder, repetition quota, or expanding schedule as scientifically optimal;
 - preserve simulation and fluency runs, use selective delayed correction for nonblocking fluency errors, and reserve comprehensive post-attempt correction for accuracy/product work while keeping later independent transfer separate;
+- route full-mock results and future-readiness forecasts through `readiness-decision-protocol.md`; keep an artifact rating, one-simulation result, and future forecast separate;
+- freeze every dated attempt, condition, assistance record, unseen/familiar state, rubric/rater provenance, criterion range, gate, and retained failure before a readiness decision;
+- use `threshold-safe on this simulation` for one complete unseen passing attempt; require at least two different recent unseen prompts and occasions before `likely pass on current evidence`;
+- reserve `pass-ready with margin` for replicated eligible evidence whose every quantitative lower bound is strictly above every controlling cutoff, with no plausible knockout/instability and genuinely independent qualified review of productive performances;
+- treat a sole general-purpose automated productive rating as an ordered range unless task/rubric-specific calibration or blind qualified independent review supports an exact value; repeated runs from one system/context remain sensitivity evidence;
+- preserve published-provider anchors, published CEFR anchors, unkeyed rater consistency, deterministic gate tests, and learner-readiness evidence as separate streams; never pool agreement counts or providers;
+- report exact, adjacent, greater-than-adjacent, signed-severity, gate, and cutoff decisions with counts/denominators; correlation or exact-plus-adjacent agreement alone never establishes equivalence;
+- treat the WP8 nine-text telc writing audit as a dated one-prompt-pair case study whose material is now familiar, not as reliability, speaking calibration, a provider-rater replacement study, or a pass-probability model;
 - use `scripts/score_b2.py` only with complete, already-established input points; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
@@ -100,6 +108,22 @@ Before making or revising a consequential learning-design claim:
 
 Weekly reassessment, flexible interval bands, one self-repair opportunity, and core/optional workload tiers are operational coach choices informed by evidence and adherence constraints; they are not experimentally proven universal optima.
 
+## Assessment-calibration workflow
+
+Before making or revising a consequential rater, agreement, or readiness claim:
+
+1. predeclare the provider, variant, task, rubric version, modality, intended decision, cutoffs, gates, and false-ready/false-not-ready consequence;
+2. preserve the complete unchanged evidence and hide first ratings, published keys/commentary, intended answers, outcomes, and feedback until every comparison rating is frozen;
+3. record human role/training or automated model, interface, version, settings, prompt/context, date, technical access limits, and whether independence is qualified, procedural only, or not established;
+4. stratify cases around clear-below, cutoff-adjacent, clear-above, gate/knockout, and degraded-evidence conditions; keep providers and incompatible rubric versions separate;
+5. report the full confusion record, exact/adjacent/>1 disagreement, signed severity, assessability/gate disagreement, and exact mandatory-cut decision by task/criterion/condition, using counts and denominators when samples are small;
+6. reserve `false-ready` and `false-not-ready` for disagreement relative to a declared reference, not ground truth; unkeyed comparisons support directional disagreement only;
+7. distinguish one-rater repeatability, inter-rater consistency, published-reference agreement, construct validity, fairness, decision stability across tasks/occasions, and learner readiness;
+8. permanently mark a revealed benchmark familiar, retain all runs and disagreements, and recheck comparability after a material rubric/provider/rater-system change; and
+9. reject a universal agreement threshold, model self-reported confidence, or numeric pass probability unless an adequate exact-use validation study supports it.
+
+Use `assessment-calibration-evidence.md` for active bounded evidence cards, the public-asset inventory, and the re-auditable WP8 case matrix. Public samples may be linked and paraphrased but not bundled.
+
 ## Freshness classes
 
 | Class | Examples | Treatment |
@@ -108,6 +132,7 @@ Weekly reassessment, flexible interval bands, one self-repair opportunity, and c
 | Provider-mutable | Format, timing, scoring, thresholds, aids, variants, regulations | Verify at the point of high-stakes use and during each provider-profile release |
 | Usage-evolving | Register, frequency, collocation, regional usage | Prefer current authoritative dictionaries/corpora and date the lookup when material |
 | Research-developing | Learning and feedback recommendations | Record study design and limits; do not turn a single study into a universal rule |
+| Calibration-developing | Rater behaviour, automated scoring, agreement, fairness, task/occasion stability | Record complete configuration and decision use; recheck after material change and never transfer an aggregate metric into individual certainty |
 
 ## Evidence and modality
 
@@ -117,6 +142,9 @@ Match claims to observable evidence:
 - One polished text does not establish a learner's reading, listening, spontaneous speaking, or overall B2 profile.
 - A provider writing score requires the complete task input and unchanged response. A translated, generated, corrected, or heavily assisted text can be described, but it cannot establish the learner's unaided or timed writing control.
 - A familiar or coached task is practice evidence, not an unseen readiness check.
+- One complete unseen simulation can establish only that attempt's threshold result; a future-readiness claim requires replicated prompts/occasions and exact provider-gate review.
+- A second run from the same automated model/context is not an independent examiner. A different model is not automatically a qualified provider rater.
+- An eligible recent failure or decisive limited-scope weakness cannot be omitted merely because another full attempt passed.
 - Planned hours, app streaks, completed cards, and finished calendar blocks are process evidence; they do not establish CEFR level, durable retrieval, spontaneous control, or exam readiness.
 - One immediate retrieval success does not establish retention. Keep delayed and fresh-context evidence separate, and record cueing, feedback, and actual review dates.
 - A corrected rewrite supports revision evidence only; confirm writing transfer on an unseen matched prompt and keep untimed and timed control separate.
