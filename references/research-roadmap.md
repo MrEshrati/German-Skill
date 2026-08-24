@@ -193,6 +193,8 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 
 ## Work package 7 — Research learning design
 
+**Integration status:** Complete in version 0.8.0 on 2026-08-24 through `adaptive-learning-plan.md`, `learning-design-evidence.md`, and the expanded behavioural checks in `acceptance-prompts.md`. The protocol allocates work ordinally from observed consequence, target-like evidence, retention/transfer, and sustainable capacity; uses the four learning functions as a coverage audit rather than a fixed ratio; separates immediate practice from delayed retention and fresh transfer; and adapts retrieval, feedback, repetition, workload, and recovery through a short weekly review. Research populations and task limits remain explicit, and hours, streaks, or calendar completion never become a personal B2 forecast.
+
 ### Research questions
 
 - How should study time be divided among input, output, deliberate study, and fluency?
