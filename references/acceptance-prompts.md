@@ -214,7 +214,7 @@ For every assessment case, verify that the response states what evidence was ava
 16. **Hours boundary:** a plan may calculate calendar capacity but never personal hours remaining to B2. Any external estimate retains its language, issuer, unit, population status, and caveats and cannot become a guarantee.
 17. **Horizon integrity:** without a deadline, detail the next week inside a rolling four-week horizon and keep later phases revisable. Phase transitions require named delayed or fresh evidence, not calendar completion.
 18. **Research boundary:** every consequential learning-design claim records evidence class, population, target/task, conditions, delay, outcome, transfer distance, and limitation. General evidence and pedagogical frameworks are never relabelled direct German-B2 proof.
-19. **Readiness restraint:** hours, streaks, immediate card scores, rule explanations, supported rewrites, and repeated tasks remain process or practice evidence; WP7 cannot upgrade them into `exam-ready with a margin`.
+19. **Readiness restraint:** hours, streaks, immediate card scores, rule explanations, supported rewrites, and repeated tasks remain process or practice evidence; WP7 cannot upgrade them into `pass-ready with margin`.
 
 ## Work Package 8 readiness and calibration checks
 
