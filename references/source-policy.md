@@ -141,7 +141,7 @@ Before continuing, summarising, or scoring an interrupted speaking session:
 4. allow an exact continuation to retain its prior evidence grade only after a fidelity review shows that capture, timing, role, exposure, and task validity remain materially intact; otherwise narrow the claim, mark the evidence familiar/assisted, withhold affected criteria, or start a new attempt;
 5. preserve the source artifact and append any transcript, speaker correction, or summary as a new labelled layer; never rewrite the earlier layer or quote reconstructed wording as exact;
 6. use audio for sound-dependent observations and the verified typed/transcribed portion only for text-visible observations; document modality switches by segment;
-7. treat a clear stop as an immediate transition to S5 and any later resumption as a new or explicitly repeated attempt; and
+7. during S1-S4, treat a clear stop as an immediate transition to S5; let an S0 end request cancel setup, and treat any later resumption after S5 as a new or explicitly repeated attempt; and
 8. write a grounded summary that separates verified observation, paraphrase, inference, missing evidence, contamination, and the resulting scoring limit.
 
 The speaking protocol's pause, checkpoint, and recovery rules are conservative local safeguards. They do not claim that ÖSD, Goethe, or telc permits a real examination to resume after the same event. Where public rules specify abandonment, exclusion, cancellation, or another administrative outcome, keep that outcome isolated in the selected provider card.
