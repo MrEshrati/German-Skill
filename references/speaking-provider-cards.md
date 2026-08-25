@@ -33,7 +33,7 @@ Every point estimate is provisional. The provider's authorised examiners and res
 | Task 2: picture discussion | Choose one of three pictures, justify the choice, describe clearly, interpret/speculate with reasons, and answer follow-ups | About 5 min per candidate | Candidates perform sequentially; interlocutor asks short, non-leading open questions after the description |
 | Task 3: discussion | Defend the assigned position, develop and weigh arguments, react to counterarguments, and sustain the exchange | About 5 min total | Pair candidates debate; in solo format the interlocutor takes the opposing role without coaching |
 
-Detailed rules give approximately 15 minutes solo and 20 minutes paired; the current landing page gives the wider operational ranges 15-20 and 20-25 minutes. Treat both as approximate, not automatic timing gates. Paper and digital versions retain the three task formats. Digital speaking is virtual with two ÖSD examiners, recorded, and uses digital preparation notes. `[OSD-LAND; OSD-EXEC-2023]`
+Detailed rules give approximately 15 minutes solo and 20 minutes paired; the current landing page gives the wider operational ranges 15-20 and 20-25 minutes. Treat both as approximate, not automatic timing gates. Paper and digital versions retain the three task formats. Digital speaking is virtual with two ÖSD examiners, recorded, and uses digital preparation notes. `[OSD-B2-ALIGN; OSD-EXEC-2023]`
 
 Two authorised examiners conduct and rate the module. One moderates and the interlocutor supplies the solo partner or Task 2 follow-ups. Follow-ups should be short, clear, non-leading questions that elicit language rather than factual knowledge. Examiners take notes unobtrusively, rate independently, then seek consensus; the recording can be reviewed. Current general rules control unresolved rating disagreement. Candidates in a pair are rated individually, not comparatively. `[OSD-EXEC-2023; OSD-REG-2026; OSD-SPEAK-CHECKLIST-2023]`
 
@@ -108,7 +108,7 @@ They demonstrate flow, roles, and delivery. No public completed Version 3.0 scor
 
 ### Controlling ÖSD sources
 
-- **OSD-LAND:** [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current landing page.
+- **OSD-B2-ALIGN:** [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current landing page.
 - **OSD-EXEC-2023:** [*Durchführungsbestimmungen ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01, especially pp. 8-12.
 - **OSD-SPEAK-2024:** [*Auswertungsbogen Sprechen*, Version 3.0](https://www.osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24.
 - **OSD-SPEAK-INDIVIDUAL-2024:** [*Einzelbewertung Sprechen*, Version 3.0](https://www.osd.at/wp-content/uploads/2024/08/ZB2_Einzelbewertung_m_Ver.3.0_13_08_24.pdf), 2024-08-13.
@@ -232,7 +232,7 @@ The September/August 2025 sources control current format and rubric wording. The
 | Part 2: discussion | Briefly represent or comment on notable points from the shared controversial input, then exchange arguments, opinions, experiences, reactions, and possible solutions | About 5 min | 25 |
 | Part 3: plan together | Propose, react, negotiate practical details, and work toward a joint plan or concept | About 5 min | 25 |
 
-The normal pair performance is about 15 minutes; a three-candidate examination is about 25 minutes. A solo examination is allowed when only one candidate attends, and one examiner assumes the partner role. No separate solo duration is published. In a trio, rotate the Part 1 speaker/questioner and include all three in Parts 2 and 3. `[TELC-LAND; TELC-MODEL-2021 pp. 21-24, 33-38; TELC-REG-2025]`
+The normal pair performance is about 15 minutes; a three-candidate examination is about 25 minutes. A solo examination is allowed when only one candidate attends, and one examiner assumes the partner role. No separate solo duration is published. In a trio, rotate the Part 1 speaker/questioner and include all three in Parts 2 and 3. `[TELC-MODEL-2021 pp. 21-24, 33-38; TELC-REG-2025]`
 
 Two licensed examiners are required. The interlocutor introduces, starts the unscored warm-up, manages time/transitions, and keeps their own speaking share minimal; the assessor observes. Both rate independently, then agree a joint final rating after candidates leave. The interlocutor may neutrally invite a quiet candidate, restart a collapsed exchange with an open prompt or a candidate's prior point, and interrupt memorised delivery with targeted questions to elicit spontaneous speech. Memorisation is not an automatic zero. `[TELC-MODEL-2021 pp. 35-39]`
 
@@ -285,7 +285,6 @@ Use these materials for limited criterion/process comparison, not as a multi-ban
 
 ### Controlling telc sources
 
-- **TELC-LAND:** [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current page.
 - **TELC-MODEL-2021:** [*Übungstest 1 telc Deutsch B2*](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), tenth edition 2021.
 - **TELC-HANDBOOK-2019:** [*telc Deutsch B2 Handbuch*](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf), eighth revised edition 2019.
 - **TELC-TIPS-2020:** [*Tipps zur Prüfungsvorbereitung Deutsch B2*](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf), sixth revised edition 2020.
