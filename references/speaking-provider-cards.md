@@ -11,6 +11,7 @@ Do not transfer:
 - global versus per-task criteria;
 - band labels or point values;
 - task-zero or oral-zero gates;
+- real-exam interruption, abandonment, exclusion, recording, or resumption rules;
 - sample-video interpretations; or
 - component pass logic.
 
@@ -18,7 +19,8 @@ Every point estimate is provisional. The provider's authorised examiners and res
 
 ## ÖSD Zertifikat B2
 
-**Snapshot:** 2026-08-23  
+**Snapshot:** 2026-08-25
+
 **Scope:** general adult ZB2; youth topics must remain age-adapted and separate; excludes `/ Österreich` and `/ Pflege und medizinische Berufe`.
 
 ### Task and role card
@@ -82,6 +84,12 @@ oral_pass =
 
 A zero in one task criterion is not an automatic oral failure. A zero in any global criterion fails even when the arithmetic total is 18 or more. `[OSD-SPEAK-2024; OSD-RESULT-2026]`
 
+### Administrative interruption boundary
+
+The current general rules state that candidate abandonment after the examination has started is failed, while the centre or ÖSD may cancel or abort an examination for force majeure or extraordinary unforeseeable technical, infrastructure, or organisational failure. Digital ZB2 speaking is virtual with two ÖSD examiners and is recorded. The reviewed public documents do **not** publish a complete oral pause/reconnect rule, time restoration, restart point, attempt limit, or partial-evidence policy. The execution rule's restart-from-the-last-sequence instruction applies to disrupted listening playback and must not be transferred to speaking. `[OSD-REG-2026 pp. 9-10; OSD-EXEC-2023 pp. 8, 13-15]`
+
+For a practice simulation, use the interruption controls in `speaking-exam-protocol.md` and label them coach procedure. For an actual incident, defer to the administering centre and ÖSD rather than promising a restart or preserved result.
+
 ### Sound and evidence boundary
 
 ÖSD bundles pronunciation with intelligibility, intonation, and fluency and publishes no subweights. Judge conversational clarity, prosody, natural-enough pace, pausing, and listener effort together. A retained accent and occasional search pauses do not by themselves require a deduction when communication remains easy and clear. Do not resurrect superseded native-speaker-oriented wording from the old Version 2.0 sheet.
@@ -115,7 +123,8 @@ The Version 3.0 rubric controls over Version 2.0; the October 2023 execution rul
 
 ## Goethe-Zertifikat B2
 
-**Snapshot:** 2026-08-23  
+**Snapshot:** 2026-08-25
+
 **Scope:** current adult or youth modular B2; keep audience prompts and forms of address separate.
 
 ### Task and role card
@@ -182,6 +191,12 @@ module_pass = final_result >= 60
 
 Goethe rounds an average below `.50` down and `.50` or above up. The speaking rules publish no writing-style third-rating procedure. Do not invent one when the two speaking ratings straddle 60. Part 2 fulfilment E can still leave a mathematical 60 when Part 1 and pronunciation are perfect; do not invent a separate part knockout. `[GOETHE-DFB-2025 §5; GOETHE-MODEL-A-2025 pp. 49-50]`
 
+### Administrative interruption boundary
+
+The current general rules state that abandonment after the examination starts is failed. For the official online format, disconnection or failure of the webcam, speakers, or microphone leads to exclusion. The reviewed public rules publish no reconnect allowance, restored time, oral restart point, or partial-evidence path after that failure. Ordinary in-person B2 speaking was not found to have the same universal recording rule as the online format. `[GOETHE-PO-2025 pp. 12, 20-21; GOETHE-DFB-2025 pp. 14-17]`
+
+Do not present a coach simulation's `SX PAUSED` recovery as Goethe's official online procedure. Direct an actual technical incident to the examination centre.
+
 ### Sound and evidence boundary
 
 Pronunciation is global across both parts. Noticeable differences with no comprehension effect fit B/12 rather than an automatic C or D. A transcript can provisionally support task coverage, discourse links, question/answer content, visible reactions, vocabulary, and structures. It cannot establish the 16 pronunciation points, audible intelligibility, natural versus slowed/halting delivery, pause/overlap timing, or complete turn quality. Without audio, withhold a 0-100 total and pass claim.
@@ -203,7 +218,8 @@ The September/August 2025 sources control current format and rubric wording. The
 
 ## telc Deutsch B2
 
-**Snapshot:** 2026-08-23  
+**Snapshot:** 2026-08-25
+
 **Scope:** general single-level Fach-Nr. 1023/8023; excludes B2+ Beruf, dual-level, medical, nursing, school, and other specialist products.
 
 ### Task and role card
@@ -248,6 +264,12 @@ oral_pass = speaking_total >= 45
 There is no published minimum or knockout for one part, one criterion, pronunciation, off-topic content, or memorisation. A zero part can be offset: `25 + 20 + 0 = 45` passes Oral. `25 + 19 + 0 = 44` fails. The Written component must separately reach 135/225 for a full certificate result.
 
 Derived from the discrete grids, valid per-part totals are 0-23 and 25; 24 is impossible. Aggregate oral totals are 0-73 and 75; 74 is impossible. Reject unattainable inputs. `[Derived from TELC-MODEL-2021 pp. 40-45]`
+
+### Administrative interruption boundary
+
+The current regulations publish a stop-work, later-continuation, and exact-duration log for an interruption in the **written** examination. No equivalent public oral pause/reconnect, time-restoration, restart-point, or partial-evidence rule was located. Hybrid and digital speaking use conference software, while detailed technical prerequisites are centre-facing. Do not transfer the written interruption clause into a telc oral simulation. `[TELC-REG-2025 pp. 7, 18, 22, 35-36; TELC-MODES-LIVE]`
+
+Use `speaking-exam-protocol.md` only as labelled practice recovery, and direct real oral incidents to the centre's current telc instructions.
 
 ### Sound and evidence boundary
 
