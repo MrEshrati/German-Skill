@@ -136,7 +136,7 @@ Use `assessment-calibration-evidence.md` for active bounded evidence cards, the 
 Before continuing, summarising, or scoring an interrupted speaking session:
 
 1. distinguish official provider administration from coach-session control; apply an official abort, exclusion, or restart rule only to its exact provider, variant, mode, and circumstance;
-2. identify the active attempt, S0-S8 state, assistant role, and last verified turn boundary; use `SX PAUSED` while continuity is unresolved and never infer a checkpoint from conversational plausibility;
+2. identify the active attempt, S0-S8 state, assistant role, and last verified turn boundary; keep an S0 technical check inside setup, use `SX PAUSED` for unresolved continuity only during S1-S4, and after S5 record the uncertainty at S6 without reopening the attempt; never infer a checkpoint from conversational plausibility;
 3. record whether capture remained intact, what time elapsed, what task or model content became visible, what assistance occurred, and whether the learner chose exact continuation, a fresh task, or an end;
 4. allow an exact continuation to retain its prior evidence grade only after a fidelity review shows that capture, timing, role, exposure, and task validity remain materially intact; otherwise narrow the claim, mark the evidence familiar/assisted, withhold affected criteria, or start a new attempt;
 5. preserve the source artifact and append any transcript, speaker correction, or summary as a new labelled layer; never rewrite the earlier layer or quote reconstructed wording as exact;
