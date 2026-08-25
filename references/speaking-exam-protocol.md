@@ -70,7 +70,7 @@ Use the following states in order. Announce only what the learner needs; the lab
 | `S3 PERFORMANCE` | Elicit each scored task in the official order | Short German-only prompts permitted by the selected card; realistic partner behaviour when assigned | The current task is complete |
 | `S4 TRANSITION` | Close the task and introduce the next one without evaluation | Neutral thanks and the official next instruction | Next task begins or all tasks are complete |
 | `SX PAUSED` | Freeze the current state and create a recovery checkpoint after a pause, ambiguous control turn, technical uncertainty, capture loss, or protocol breach | Technical checks and one procedural clarification only; no scored language or coaching | Resume the saved state, start a labelled fresh/repeated attempt, or end at `S5` |
-| `S5 EXAMINATION END` | State explicitly in German that the examination is over | Confirm that feedback will now begin | Examiner mode is off |
+| `S5 EXAMINATION END` | State explicitly in German that the examination is over | Confirm that examiner mode is off; offer later feedback if wanted, but do not begin it before `S6` and `S7` | Examiner mode is off |
 | `S6 EVIDENCE LOCK` | Freeze the task, performance, turn attribution, conditions, and any contamination | Clarify evidence provenance; do not rewrite the learner's performance | Scoring pack is complete or the valid fallback is chosen |
 | `S7 RATING` | Apply CEFR or exactly one provider card criterion by criterion | Cite supporting and limiting evidence; withhold unsupported criteria | Outcome and confidence are locked |
 | `S8 FEEDBACK` | Correct, explain, model, drill, and arrange a new attempt | Use the requested feedback language | Feedback contract is complete |
