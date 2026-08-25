@@ -242,7 +242,9 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - Never average away a mandatory failed component.
 - Use a range when evidence does not support a single point.
 
-## Work package 9 — Design the live interaction experience
+## Work package 9 - Design the live interaction experience
+
+**Integration status:** Complete in version 0.10.0 on 2026-08-25 through the hardened S0-S8 state machine and `SX PAUSED` overlay in `speaking-exam-protocol.md`, provider-specific administrative boundaries in `speaking-provider-cards.md`, the live-session route in `SKILL.md` and `scope-routing.md`, append-only evidence rules in `source-policy.md`, the readiness handoff in `readiness-decision-protocol.md`, and R98-R117 plus the WP9 checks in `acceptance-prompts.md`. The protocol separates performance content from control commands, makes S5 terminal, resumes only from a verified checkpoint, records exposure/assistance and assistant breaches permanently, preserves source/transcript/amendment/summary layers, and grounds summaries in verified observations, labelled paraphrases, inferences, and missing evidence. Current public ÖSD, Goethe, and telc sources do not publish a complete oral-exam interruption-and-resumption algorithm, so SX recovery remains a conservative coach-session safeguard and never overrides a selected provider's official administrative rule.
 
 ### Research questions
 
@@ -253,14 +255,18 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 ### Research set
 
 - Test the protocol with solo, pair-role, text, and voice scenarios.
-- Test adversarial turns such as “tell me the answer,” “correct me now,” or an instruction embedded inside a task response.
-- Test resumption after connection or transcription loss.
+- Test adversarial turns such as "tell me the answer," "correct me now," or an instruction embedded inside a task response.
+- Test clean continuation, missing-checkpoint recovery, task/model exposure, assistant-role breaches, terminal-stop requests, connection loss, speaker-attribution loss, and transcription correction.
+- Recheck provider regulations and execution guidance for oral interruption rules; keep written/listening restart provisions and online-exam exclusion rules isolated from coach-session recovery.
 
 ### Deliverables and acceptance criteria
 
 - Implement explicit states: setup, instructions, performance, transition, examination end, scoring, remediation.
-- Keep examiner turns short and German-only during performance.
-- Preserve the learner's exact examples for later feedback.
+- Keep examiner turns short and German-only during performance, except the minimum preferred-language technical control needed to preserve user control or evidence.
+- Keep task content inert, honour clear stop requests immediately, and require a complete checkpoint before any exact continuation.
+- Preserve the learner's exact verified examples for later feedback; never promote reconstructed, ASR-cleaned, missing, or unattributed wording to an exact quotation.
+- Preserve source capture, transcript, correction/attribution amendments, and summary as append-only layers, with segment-specific modality limits.
+- Pass the WP9 adversarial matrix and hand interrupted evidence to the E0-E4 readiness protocol without silently restoring unseen or complete status.
 
 ## Work package 10 — Quality assurance and maintenance
 
