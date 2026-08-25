@@ -29,10 +29,10 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.9.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, an adaptive learning-plan protocol with bounded research evidence, and an auditable readiness protocol with bounded assessment-calibration evidence for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 0.10.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, an interruption-safe live-interaction protocol, an adaptive learning-plan protocol with bounded research evidence, and an auditable readiness protocol with bounded assessment-calibration evidence for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
-- identify bundled claims by their recorded retrieval dates and the current 2026-08-24 release snapshot rather than presenting them as timeless;
+- identify bundled claims by their recorded retrieval dates and the current 2026-08-25 release snapshot rather than presenting them as timeless;
 - do not combine ÖSD, Goethe, and telc tasks, rubrics, aids, conversions, or knockout rules;
 - label A1-B2 placement of German forms as a curriculum choice and never as a universal CEFR checklist;
 - use IDS grammis for grammar/valency, DWDS for current lexical and corpus evidence, and the 2024 official rules for orthography; date usage-evolving lookups and preserve source limitations;
@@ -44,6 +44,13 @@ Version 0.9.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 - distinguish a minimal correction, disclosed B2 upgrade, and fresh model, and treat same-text improvement as supported revision rather than independent transfer or readiness;
 - use official writing samples only to the calibration extent their published scores/commentary support: telc's nine commented texts come from one prompt pair, while current Goethe and public ÖSD sets are not complete scored criterion-anchor banks;
 - route speaking work through `speaking-exam-protocol.md` and only the selected card in `speaking-provider-cards.md`; keep setup, unscored warm-up, scored performance, rating lock, and feedback as distinct states;
+- use that protocol's S0-S8 state machine as the sole live-session authority and `SX PAUSED` only as its exceptional overlay; announce state entry and terminal exit, keep task content separate from control commands, and treat S5 as terminal for the attempt;
+- honour a clear learner stop immediately; for a pause, channel loss, or ambiguous interruption, save the last verified boundary, capture state, timing, exposure, assistance, and recovery choice before resuming or ending;
+- present checkpoint/recovery behaviour as a coach validity and user-control policy, not as an official exam rule: the current public provider sources do not publish a complete oral-exam interruption-and-resumption algorithm;
+- preserve live-session evidence append-only as source artifact, derived transcript, amendment, and grounded summary; never silently replace audio, typed turns, speaker attribution, or an earlier transcript with a cleaned reconstruction;
+- let usable audio govern sound, timing, overlap, pause, and fluency claims; apply text-only limits to typed or transcript-only spans, and label criteria unassessable when a missing or misattributed span is material;
+- record assistant hints, repeated task exposure, role leakage, and other protocol breaches permanently; do not count a technical outage or unverified missing span as learner hesitation or language failure;
+- ground live-session summaries by separating verified observations, labelled paraphrases, inferences, and missing evidence;
 - require the complete provider/variant task set, speaker labels, conditions/assistance record, and usable audio before a complete speaking total or pass estimate; missing evidence is not assessable rather than zero;
 - use transcripts only for text-visible content, interaction moves, lexis, and grammar; pronunciation, prosody, actual timing, pause/hesitation load, overlap, sound-based intelligibility, and complete fluency claims require usable audio;
 - keep ÖSD global-zero gates, Goethe task-fulfilment zeros and two-rater averaging, and telc per-part bundled criteria isolated; never import examiner, partner, timing, variant, or scoring rules across providers;
@@ -123,6 +130,21 @@ Before making or revising a consequential rater, agreement, or readiness claim:
 9. reject a universal agreement threshold, model self-reported confidence, or numeric pass probability unless an adequate exact-use validation study supports it.
 
 Use `assessment-calibration-evidence.md` for active bounded evidence cards, the public-asset inventory, and the re-auditable WP8 case matrix. Public samples may be linked and paraphrased but not bundled.
+
+## Live-interaction evidence workflow
+
+Before continuing, summarising, or scoring an interrupted speaking session:
+
+1. distinguish official provider administration from coach-session control; apply an official abort, exclusion, or restart rule only to its exact provider, variant, mode, and circumstance;
+2. identify the active attempt, S0-S8 state, assistant role, and last verified turn boundary; use `SX PAUSED` while continuity is unresolved and never infer a checkpoint from conversational plausibility;
+3. record whether capture remained intact, what time elapsed, what task or model content became visible, what assistance occurred, and whether the learner chose exact continuation, a fresh task, or an end;
+4. allow an exact continuation to retain its prior evidence grade only after a fidelity review shows that capture, timing, role, exposure, and task validity remain materially intact; otherwise narrow the claim, mark the evidence familiar/assisted, withhold affected criteria, or start a new attempt;
+5. preserve the source artifact and append any transcript, speaker correction, or summary as a new labelled layer; never rewrite the earlier layer or quote reconstructed wording as exact;
+6. use audio for sound-dependent observations and the verified typed/transcribed portion only for text-visible observations; document modality switches by segment;
+7. treat a clear stop as an immediate transition to S5 and any later resumption as a new or explicitly repeated attempt; and
+8. write a grounded summary that separates verified observation, paraphrase, inference, missing evidence, contamination, and the resulting scoring limit.
+
+The speaking protocol's pause, checkpoint, and recovery rules are conservative local safeguards. They do not claim that ÖSD, Goethe, or telc permits a real examination to resume after the same event. Where public rules specify abandonment, exclusion, cancellation, or another administrative outcome, keep that outcome isolated in the selected provider card.
 
 ## Freshness classes
 
