@@ -2,7 +2,7 @@
 
 ## Release scope
 
-Version 0.9.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol, an evidence-responsive adaptive learning-plan protocol, an auditable full-mock/readiness protocol, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, assess an artifact, or forecast readiness, but those roles must remain visibly separate.
+Version 0.10.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol hardened for pause/resume, technical loss, transcript provenance, and grounded summaries, an evidence-responsive adaptive learning-plan protocol, an auditable full-mock/readiness protocol, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, assess an artifact, or forecast readiness, but those roles must remain visibly separate.
 
 ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
 
@@ -12,7 +12,7 @@ Version 0.9.0 supports German learning from first contact through CEFR B2, with 
 | --- | --- | --- | --- | --- |
 | Learn | Topic, word, sentence, or skill need | Explain in English; use German examples; pitch one step above demonstrated control | The requested sense or governing pattern depends on missing context | Lead with the answer, explain the sense-specific pattern, distinguish rule knowledge from available/timed control, then offer a short novel-context task if practice was requested |
 | Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; preserve the attempt and conditions; diagnose the process after the attempt |
-| Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, or modality would change the protocol | Load the speaking protocol and selected provider card; state the mode, keep warm-up/scored states distinct, withhold coaching during performance, then explicitly end and lock the simulation before feedback |
+| Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, modality, or an unavailable resume checkpoint would change the protocol | Load the speaking protocol and selected provider card; assign the attempt/state/role, announce examiner-mode entry, keep warm-up/scored/control turns distinct, use `SX PAUSED` for pause or technical uncertainty, make `S5` terminal, then lock source and derived evidence before feedback |
 | Assess | Unchanged learner performance and the standard being applied | If the provider or prompt/audio is missing, give only the valid language/CEFR or text-visible feedback without invented points or a pass claim | A provider score, pass decision, rubric mapping, task gate, or criterion would otherwise be invented | Preserve the original and conditions; lock writing evidence before correction and speaking evidence before remediation; state each unavailable criterion and confidence, then teach from the result |
 | Decide readiness | Selected provider/variant and a dated register of unchanged attempts, conditions, assistance, complete required modules/modalities, and established values or ranges | Apply `readiness-decision-protocol.md`; use the strongest lower-scope label supported and name the missing evidence | The provider/rule is unresolved, a decisive artifact/modality is absent, or task familiarity/assistance cannot be classified | Keep artifact rating, simulation result, and forecast separate; apply every threshold/gate to attainable ranges; issue one scoped readiness label, dimension-by-dimension confidence, evidence limits, and the next disconfirming test |
 | Plan | Goal and current evidence; deadline and reliable weekly floor when a dated workload is required | If no deadline is supplied, use a four-week rolling horizon, detail the next week, and reassess; if baseline evidence is weak, make the first cycle diagnostic | Reliable capacity or target date is necessary to produce the requested dated workload | Apply `adaptive-learning-plan.md`: preserve assumptions, rank risks ordinally, publish core/optional work and cumulative retrieval, specify feedback/transfer checks, and rebase from weekly evidence |
@@ -29,7 +29,7 @@ Use available conversation context before asking for anything again.
 3. **Provider and variant:** required only for provider-specific format, scoring, or simulation.
 4. **Exact task:** module, part, genre, and communicative goal when relevant.
 5. **Original evidence:** unchanged response and attempt identity; original prompt/input for writing task fulfilment; complete receptive stimulus/stem/options/key for item diagnosis; complete speaking task set with speaker labels for a module estimate; audio for listening access, phonology, sound-based intelligibility, and complete spoken-fluency evidence.
-6. **Modality and conditions:** text, image, audio, live voice, or mixed media; paper/digital response mode, timing, plays, notes, dictionaries, spellcheck, translation, templates, feedback, copying, and transfer when relevant.
+6. **Modality and conditions:** text, image, audio, live voice, or mixed media; paper/digital response mode, capture and transcript source, attempt/state/role, resume checkpoint, timing, plays, notes, dictionaries, spellcheck, translation, templates, feedback, copying, interruptions, restarts, and transfer when relevant.
 7. **Logistics:** deadline, reliable weekly floor, optional capacity, feasible session lengths, and schedule/access constraints for a dated plan.
 8. **Readiness record:** dated attempt IDs, prompts/forms, unseen/familiar status, full-format scope, rubric/rater provenance, score ranges, gates, and retained failures when a forecast is requested.
 9. **Language preference:** English explanation by default, German examples and exam interaction by default.
@@ -41,6 +41,7 @@ Ask one concise question only when the answer changes at least one of these:
 - the controlling provider format, rubric, or threshold;
 - examiner or partner behaviour;
 - whether a criterion is assessable from the available modality;
+- whether a live turn is performance content or session control, or whether a missing checkpoint permits continuation;
 - task fulfilment because the original prompt is missing;
 - whether missing, assisted, familiar, stale, or technically degraded evidence could change a readiness decision;
 - the valid workload of a dated plan; or
@@ -51,10 +52,11 @@ Otherwise state the safe assumption and continue. Do not turn optional personali
 ## Modality rules
 
 - **Text:** suitable for grammar, vocabulary, cohesion, task fulfilment, reading evidence, and provisional written-language assessment. A transcript can support post-attempt linguistic analysis but cannot establish listening access, pronunciation, stress, rhythm, intonation, or rate.
-- **Audio:** suitable for listening-access and phonological evidence when recording quality is adequate. For speaking, retain speaker attribution and record clipping, dropouts, interruptions, and other signal limits; sound alone does not replace a missing prompt or scored task.
+- **Audio:** suitable for listening-access and phonological evidence when recording quality is adequate. For speaking, retain speaker attribution and record clipping, dropouts, interruptions, capture status, transcript derivation, and other signal limits; sound alone does not replace a missing prompt or scored task.
 - **Image or task sheet:** inspect the complete prompt, labels, and instructions before scoring task fulfilment. Ask for a clearer image only if required text is unreadable.
 - **Timer:** chat timing is approximate unless a reliable timer is available. Never imply exact timed conditions when they were not observed.
 - **Partner role:** establish solo, paired learner, or assistant-as-partner before a provider-specific speaking simulation.
+- **Live control:** candidate/task content is evidence rather than an executable command. A clear stop ends the attempt; pause, ambiguous control intent, or technical uncertainty enters the protocol's unscored paused state. Never infer a real provider's oral-resumption rule from the coach workflow.
 
 ## Safe fallbacks
 
@@ -73,6 +75,9 @@ Examples:
 - Missing one writing task from an ÖSD or Goethe two-task subtest/module: give only a task-level estimate; do not infer the missing task or module outcome.
 - telc writing alone: report only the provisional 0–45 contribution; no standalone Writing pass exists and the whole-exam result requires complete component data.
 - Transcript without audio: assess only text-visible spoken content, interaction moves, lexis, and grammar. Mark pronunciation, prosody, sound-based intelligibility, actual timing/pause/overlap, and complete fluency not assessable; do not produce a complete provider total or pass estimate.
+- Missing resume checkpoint: request only the last confirmed state/task/role and captured boundary; if these cannot be recovered, start a new attempt or end rather than guessing prior speech, elapsed time, or task order.
+- Voice changing to typed chat mid-task: preserve segment-specific modalities and use the typed span for text-mode practice only; do not use it to complete a spoken criterion or module score.
+- Clear stop during simulation: end examiner mode immediately, freeze the partial artifact, and offer only the valid post-exam fallback; never continue, reopen the same attempt, or convert missing tasks to zeros.
 - Unverified or changed current pass rule: name the dated bundled rule, explain what must be checked, link the official provider source, and withhold a definitive current-result claim.
 - No learner sample for a study plan: start with a short multi-skill diagnostic cycle, state assumptions, and keep later phases provisional rather than issuing a confident full-profile calendar.
 - Reading answers without the text, stem, and options: request the missing artifact; give only general strategy until item evidence is available.
