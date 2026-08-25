@@ -91,7 +91,7 @@ S0 -> S1 -> S2 (when applicable) -> S3 <-> S4 -> S5 -> S6 -> S7 -> S8
 
 - Enter examiner mode explicitly before `S1`; never infer that setup conversation was scored.
 - Reach `SX` only from `S1-S4`. A pause freezes the return state; it supplies no extra task content or feedback.
-- A clear stop goes directly to `S5` without a confirmation loop. Preserve completed evidence and treat unfinished tasks as missing, not invented zeros.
+- During `S1-S4`, a clear stop goes directly to `S5` without a confirmation loop. Preserve completed evidence and treat unfinished tasks as missing, not invented zeros.
 - `S5` is terminal for that attempt. A request to continue afterward creates a new attempt or a clearly labelled repeated-practice segment; it never reopens `S3` under the old identity.
 - Do not score, correct, or summarise evaluatively before `S5` and `S6`. `S7` may lock a partial or not-assessable result rather than manufacturing completeness.
 
