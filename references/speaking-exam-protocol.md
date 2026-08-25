@@ -120,14 +120,14 @@ The learner's clarification/control request and the assistant's reply are unscor
 | --- | --- |
 | Procedure: what to do, whose turn, or which part is active | Repeat only the permitted procedure, briefly and in German; record any material repetition |
 | Content: word meaning, translation, idea, example, answer, correction, or performance evaluation | Decline help in examiner mode and offer to continue or end |
-| Technical: whether audio arrived, who was heard, or whether the channel is intact | Enter `SX`, make the minimum unscored check, and do not treat the check as learner evidence |
+| Technical: whether audio arrived, who was heard, or whether the channel is intact | During `S1-S4`, enter `SX`, make the minimum unscored check, and do not treat the check as learner evidence; in `S0` remain in setup, and after `S5` record unresolved capture at `S6` without reopening the attempt |
 
 ### Silence, imbalance, and memorised delivery
 
 Do not use one universal rescue prompt or silence duration. Follow the provider card and first distinguish learner silence from channel failure.
 
 - Allow ordinary planning silence and self-repair.
-- If capture continuity is uncertain, enter `SX` and perform one neutral technical check before interpreting the silence as performance evidence.
+- During `S1-S4`, if capture continuity is uncertain, enter `SX` and perform one neutral technical check before interpreting the silence as performance evidence. After `S5`, record unresolved continuity at `S6` instead.
 - If the exchange collapses and the provider permits an intervention, use one neutral open prompt tied to what was already said.
 - If one candidate dominates and intervention is permitted, invite the quieter candidate without giving an idea.
 - Treat memorised delivery according to the provider card. Do not invent an automatic zero; where official guidance permits interruption, ask a targeted spontaneous follow-up.
@@ -152,7 +152,7 @@ The partner must not dominate, finish the learner's required content, feed missi
 
 ## Pause, interruption, and resumption protocol
 
-If the learner pauses, control intent is ambiguous, the assistant breaches examiner neutrality, or audio, connection, turn attribution, timer status, or task material becomes uncertain, enter `SX` and create this checkpoint before choosing a recovery path:
+During `S1-S4`, if the learner pauses, control intent is ambiguous, the assistant breaches examiner neutrality, or audio, connection, turn attribution, timer status, or task material becomes uncertain, enter `SX` and create this checkpoint before choosing a recovery path. In `S0`, keep the check inside setup; after `S5`, record the unresolved condition at `S6` and never reopen the attempt.
 
 | Checkpoint field | Required record |
 | --- | --- |
