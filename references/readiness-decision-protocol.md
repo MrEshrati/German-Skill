@@ -39,9 +39,9 @@ Create one record per attempt before feedback or correction:
 | Identity | Anonymous attempt ID; learner identity is unnecessary for scoring |
 | Task | Provider, variant, part, prompt/form ID, and whether the task was previously seen |
 | Occasion | Actual date; note whether another simulation occurred in the same sitting |
-| Conditions | Timing, plays, preparation, response surface, permitted aids, interruptions, and technical quality |
-| Assistance | Hints, translations, templates, model exposure, correction, generated text, partner help, or examiner intervention |
-| Artifact | Complete prompt and unchanged response; speaker attribution and usable audio where sound matters |
+| Conditions | Timing, plays, preparation, response surface, permitted aids, interruptions, technical quality, and—during live speaking—the active state/role, capture continuity, and last verified checkpoint |
+| Assistance | Hints, translations, templates, model exposure, correction, generated text, partner help, examiner intervention, repeated task content, or recovery-time coaching |
+| Artifact | Complete prompt and unchanged response; for live speaking, preserve the source capture or typed turns plus append-only transcript, attribution amendment, and summary layers; usable audio remains required where sound matters |
 | Rating basis | Rubric/version, rater identity/type, rating context, and any model/interface/version/settings used |
 | Result | Criterion values or ranges, unsupported criteria, gates, component arithmetic, and decision |
 
@@ -75,7 +75,9 @@ Do not ignore recent E2 counterevidence merely because an E3 attempt passed. If 
 | Transcript revealed after a listening attempt | Later success is supported same-item evidence, not first-pass listening evidence |
 | Familiar public task, memorised answer, template coaching, or model exposure | Mark E1 for readiness; use only for practice or clearly bounded diagnosis |
 | Corrected, translated, generated, or materially assisted response | No claim about unaided or timed control |
-| Truncated response or technical interruption | Rate only observable criteria; do not silently assign zero unless the provider rule explicitly requires it |
+| Bounded interruption with intact capture, a verified checkpoint, no task/model exposure, no assistance, and no material timing or role change | May remain E3 only after the fidelity review records why every mandatory condition and criterion remains intact; continuity is not assumed merely because the conversation resumed |
+| Missing checkpoint/capture, assistant hint or role leakage, replayed/repeated task content, or model exposure during recovery | Narrow or withhold the affected claim; exposed or assisted performance is E1, while missing decisive evidence is E0 and other incomplete unseen evidence is at most E2 |
+| Truncated response or technical interruption | Rate only observable criteria; do not count the outage as learner hesitation, invent the missing span, or silently assign zero unless the provider rule explicitly requires it |
 | Partner dominance or examiner intervention | Attribute only the learner's evidence and record constrained opportunity; do not invent missing interaction |
 | Invalid timing, extra plays, prohibited aids, or different delivery mode | May support language diagnosis but not an exam-condition claim unless the difference is immaterial and justified |
 | Rubric, provider format, or automated rater changed | Recheck comparability; do not transfer prior calibration automatically |
@@ -221,6 +223,6 @@ Against a declared published reference, report above-reference and below-referen
 
 ### Public-evidence boundary
 
-At the 2026-08-24 snapshot, the available public German-B2 evidence does not validate a general-purpose automated rater as a replacement for two authorised provider raters. The only identified public provider-labelled keyed set audited here is telc's narrow nine-text 2020 writing set from one prompt pair. It was rated under a procedurally blind but non-sealed process, compared with its published ratings, and bridged to the later current-linked public rubric. That case audit is not proof of current telc rating accuracy, and no copyrighted performance set is bundled. Current public speaking assets do not provide a complete official keyed audiovisual rating bank. See `assessment-calibration-evidence.md` and the provider cards for exact limits.
+At the 2026-08-25 snapshot, the available public German-B2 evidence does not validate a general-purpose automated rater as a replacement for two authorised provider raters. The only identified public provider-labelled keyed set audited here is telc's narrow nine-text 2020 writing set from one prompt pair. It was rated under a procedurally blind but non-sealed process, compared with its published ratings, and bridged to the later current-linked public rubric. That case audit is not proof of current telc rating accuracy, and no copyrighted performance set is bundled. Current public speaking assets do not provide a complete official keyed audiovisual rating bank. See `assessment-calibration-evidence.md` and the provider cards for exact limits.
 
 Therefore, describe WP8 as a readiness and calibration **protocol** with bounded public audit opportunities. Do not claim formal CEFR standardisation, current-provider speaking accuracy, representative inter-rater reliability, or empirical pass probabilities.
