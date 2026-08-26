@@ -2,7 +2,7 @@
 
 ## Scope and use
 
-This reference implements the listening half of Work Package 4. Pair it with the selected provider profile for current mechanics and with `receptive-diagnostics.md` for error diagnosis. The source snapshot is **2026-08-22**.
+This reference implements the listening half of Work Package 4. Pair it with the selected provider profile for current mechanics and with `receptive-diagnostics.md` for error diagnosis. The source snapshot is **2026-08-26**. The 2026-08-26 full official-source recheck found no change to the documented listening tasks, plays, conversions, response procedures, or timing.
 
 The cards distinguish aural access, proposition building, discourse integration, option mapping, timed control, and final recording. A transcript can support a linguistic analysis after an attempt; it cannot substitute for audio evidence or establish that a learner heard the input.
 
