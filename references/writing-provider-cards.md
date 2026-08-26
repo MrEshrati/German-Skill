@@ -1,7 +1,9 @@
 # Provider writing cards
 
-**Snapshot:** 2026-08-22  
+**Snapshot:** 2026-08-26
 **Scope:** current public writing tasks and scoring evidence for general ÖSD Zertifikat B2, Goethe-Zertifikat B2, and telc Deutsch B2
+
+The complete active official provider set was rechecked on 2026-08-26. No writing task, point grid, gate, rater-process, or public-sample calibration claim changed.
 
 ## Use boundary
 
