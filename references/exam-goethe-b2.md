@@ -1,6 +1,6 @@
 # Goethe-Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-08-26
 
 **Profile:** Goethe-Zertifikat B2 for adults or young learners
 
@@ -88,7 +88,7 @@ Passed modules may be repeated without a numerical limit, subject to centre capa
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the public receptive models, writing evidence, and B2 Terms and Conditions were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23.
+Sources were originally retrieved 2026-08-19; the public receptive models, writing evidence, and B2 Terms and Conditions were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23; the complete active official set was rechecked 2026-08-26. No numeric or procedural rule changed in the 2026-08-26 review, and no newer controlling B2 rule, model, conversion, or rubric was located.
 
 - **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/prf/gzb2.html), current page.
 - **G-PO:** Goethe-Institut, [Prüfungsordnung / Exam Guidelines](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf), version 2025-09-01; printed pp. 3–4, 9–10, 13–15, 20–21.
