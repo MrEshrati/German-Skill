@@ -1,6 +1,6 @@
 # ÖSD Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-08-26
 
 **Profile:** general ÖSD Zertifikat B2 (ZB2), adult or youth variant
 
@@ -100,7 +100,7 @@ Each module may be repeated without a numerical limit; for this two-module exami
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; provider landing pages, receptive models, and writing evidence were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23.
+Sources were originally retrieved 2026-08-19; provider landing pages, receptive models, and writing evidence were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23; the complete active official set was rechecked 2026-08-26. No numeric or procedural rule changed in the 2026-08-26 review.
 
 - **OSD-LAND:** ÖSD, [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current page; sections `Prüfungsziel`, `Prüfungsmodule`, and `Prüfungsdurchführung`. The former `/die-pruefungen/osd-prufungen/` landing URL returned 404 on 2026-08-22 and was replaced.
 - **OSD-REG:** ÖSD, [Prüfungsordnung](https://osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gueltig-ab-01.08.2026.pdf), effective 2026-08-01; printed pp. 3–5, 8–16, 19.
@@ -115,6 +115,6 @@ Sources were originally retrieved 2026-08-19; provider landing pages, receptive 
 - **OSD-SPEAK-TRIAL:** ÖSD, [Probebewertungen ZB2 - mündliche Prüfung](https://www.osd.at/wp-content/uploads/2025/02/EQ_ZB2_Name_Vorname_m_27_02_25.pdf), 2025-02-27; blank trainee form, not a scoring key.
 - **OSD-GB:** ÖSD, [Gesamtbogen, version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05, p. 1.
 - **OSD-YOUTH:** ÖSD, [ÖSD Zertifikat B2 / Jugendliche](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), current page.
-- **OSD-PATH:** ÖSD, [Ihr Weg zum ÖSD-Zertifikat](https://osd.at/pruefungen-machen/ihr-weg-zum-oesd-zertifikat/), current page, section 9.
+- **OSD-PATH:** ÖSD, [Ihr Weg zum ÖSD-Zertifikat](https://osd.at/ihr-weg-zum-osd-zertifikat/), current page, section 9.
 
-Conflict decisions: the 2026 result sheet controls current minima and bands; Speaking Version 3.0 replaces the obsolete Version 2.0 sheet and its native-speaker-oriented wording; the 2024 productive rubrics replace older model-booklet criteria; the 2026 model replaces older public model files; the August 2026 general regulations replace earlier general regulations. The final September 2024 speaking sheet controls any wording difference with the August individual sheet. No newer ZB2-specific execution rules were linked or indexed at the snapshot date.
+Conflict decisions: the 2026 result sheet controls current minima and bands; Speaking Version 3.0 replaces the obsolete Version 2.0 sheet and its native-speaker-oriented wording; the 2024 productive rubrics replace older model-booklet criteria; the 2026 model replaces older public model files; the August 2026 general regulations replace earlier general regulations. The final September 2024 speaking sheet controls any wording difference with the August individual sheet. On 2026-08-26 the former retake-guidance URL returned 404 and was replaced by the current official page; its unlimited-attempt, whole-Written-module, and recommended four-week-wait guidance was unchanged. No newer ZB2-specific execution rules were linked or indexed at the snapshot date.
