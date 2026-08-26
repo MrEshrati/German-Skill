@@ -29,10 +29,10 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current release boundary
 
-Version 0.10.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, an interruption-safe live-interaction protocol, an adaptive learning-plan protocol with bounded research evidence, and an auditable readiness protocol with bounded assessment-calibration evidence for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+Version 1.0.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, an interruption-safe live-interaction protocol, an adaptive learning-plan protocol with bounded research evidence, an auditable readiness protocol with bounded assessment-calibration evidence, and a repeatable release-maintenance gate for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
-- identify bundled claims by their recorded retrieval dates and the current 2026-08-25 release snapshot rather than presenting them as timeless;
+- identify bundled claims by their recorded retrieval dates and the current 2026-08-26 release snapshot rather than presenting them as timeless;
 - do not combine ÖSD, Goethe, and telc tasks, rubrics, aids, conversions, or knockout rules;
 - label A1-B2 placement of German forms as a curriculum choice and never as a universal CEFR checklist;
 - use IDS grammis for grammar/valency, DWDS for current lexical and corpus evidence, and the 2024 official rules for orthography; date usage-evolving lookups and preserve source limitations;
@@ -68,7 +68,8 @@ Version 0.10.0 contains a provider-neutral CEFR B2 construct, a curriculum-synth
 - preserve published-provider anchors, published CEFR anchors, unkeyed rater consistency, deterministic gate tests, and learner-readiness evidence as separate streams; never pool agreement counts or providers;
 - report exact, adjacent, greater-than-adjacent, signed-severity, gate, and cutoff decisions with counts/denominators; correlation or exact-plus-adjacent agreement alone never establishes equivalence;
 - treat the WP8 nine-text telc writing audit as a dated one-prompt-pair case study whose material is now familiar, not as reliability, speaking calibration, a provider-rater replacement study, or a pass-probability model;
-- use `scripts/score_b2.py` only with complete, already-established input points; and
+- use `scripts/score_b2.py` only with complete, already-established input points;
+- use `scripts/validate_release.py` to check release metadata, routed resources, source-ledger shape and age, change-log traceability, provider citation isolation, and acceptance-matrix structure; do not treat a structural pass as proof that an external source is live or a behavioral answer is sound; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
 ## Verification workflow
@@ -84,6 +85,23 @@ Before publishing or using a mutable high-stakes claim:
 7. label any remaining ambiguity and reduce confidence rather than resolving it by guesswork.
 
 For CEFR claims, cite the scale title and printed page number in the 2020 Companion Volume. PDF viewer indices may differ from printed pagination.
+
+## Release maintenance workflow
+
+Run this gate before every release, before a major exam cycle, and at least every 92 days for active provider-mutable claims. A release is blocked until every applicable step passes or an unresolved item is removed from active use.
+
+1. Freeze the candidate commit, version, snapshot date, intended scope, and current source-ledger rows before checking external material.
+2. Open each selected provider's current official landing page and every controlling regulation, model, conversion, productive rubric, result sheet, or procedural page supporting an active numeric or high-stakes claim. Record the actual retrieval date; never refresh a date for a source that was not opened.
+3. Classify every checked claim as `unchanged`, `changed`, `URL moved / rule unchanged`, `superseded`, or `unresolved`. Record changed and explicitly unchanged claim IDs in `version-ledger.md`, including the exact document version and page or section.
+4. When a URL moves but the controlling content does not, replace the dead active URL and record the link-only change. When content conflicts, keep the older row for traceability with `Superseded by <ID>` status and leave only the controlling replacement active.
+5. Reconcile each provider profile, receptive/writing/speaking card, `scripts/score_b2.py`, `VERSION`, `README.md`, and `version-ledger.md`. Do not leave two active numeric rules, a stale calculator snapshot, or mixed-provider aliases.
+6. Run `python -B scripts/validate_release.py --as-of YYYY-MM-DD`, then `python -B -m unittest discover -s tests -v`, and then the official skill validator. The repository validator is deliberately offline: live HTTP status, source meaning, rubric drift, guarantees, and behavior still require direct review.
+7. Independently forward-test at least sentence teaching, adaptive planning, unchanged-evidence writing assessment, interrupted live speaking, and a current-rule lookup. Also test one intended implicit trigger, adjacent nonlearning requests that must not trigger, forced provider mixing, an unsupported guarantee, transcript-only pronunciation pressure, and a conflicting old/new rule.
+8. Preserve the evaluator configuration, date, candidate commit, raw request, raw result, pass/fail decision, limitation, and any defect/retest outcome. A repeated run from the authoring context is a sensitivity check, not an independent pass.
+9. Stop the release on a dead controlling citation without a verified replacement, an unresolved rule conflict, failed scoring boundary, broken routed resource, metadata mismatch, provider leakage, missing evidence safeguard, failed realistic case, or attribution/provenance gap in the release record.
+10. After every gate passes, publish the new snapshot and change record. Schedule the next provider-source review no later than 92 days after this check and bring it forward when a provider announces a new exam cycle, regulation, model, rubric, or result sheet.
+
+The deterministic validator reports reproducible repository invariants; the recorded live review proves only that named official sources were reachable and supported the stated claims on the retrieval date; forward tests sample behavior but do not prove universal reliability. Keep those three evidence streams separate.
 
 ## Language-reference workflow
 
@@ -151,7 +169,7 @@ The speaking protocol's pause, checkpoint, and recovery rules are conservative l
 | Class | Examples | Treatment |
 | --- | --- | --- |
 | Construct-stable | CEFR 2020 descriptor scales and conceptual distinctions | Recheck when the Council of Europe publishes a replacement or correction; review links during releases |
-| Provider-mutable | Format, timing, scoring, thresholds, aids, variants, regulations | Verify at the point of high-stakes use and during each provider-profile release |
+| Provider-mutable | Format, timing, scoring, thresholds, aids, variants, regulations | Verify at the point of high-stakes use, before major exam cycles, during each provider-profile release, and at least every 92 days |
 | Usage-evolving | Register, frequency, collocation, regional usage | Prefer current authoritative dictionaries/corpora and date the lookup when material |
 | Research-developing | Learning and feedback recommendations | Record study design and limits; do not turn a single study into a universal rule |
 | Calibration-developing | Rater behaviour, automated scoring, agreement, fairness, task/occasion stability | Record complete configuration and decision use; recheck after material change and never transfer an aggregate metric into individual certainty |
