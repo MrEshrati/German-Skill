@@ -270,6 +270,8 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 
 ## Work package 10 — Quality assurance and maintenance
 
+**Integration status:** Complete in version 1.0.0 on 2026-08-26 through the quarterly source-review workflow in `source-policy.md`, the deterministic repository checks in `scripts/validate_release.py`, refreshed provider profiles and strategy cards, R118-R137 plus the WP10 checks in `acceptance-prompts.md`, and independent forward tests. The official-provider review found no changed numeric, scoring, format, or procedural rule; it replaced one moved ÖSD retake-guidance URL while preserving the unchanged claim and its traceability.
+
 ### Research questions
 
 - Which sources or rules changed since the last snapshot?
@@ -290,6 +292,14 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - Retire superseded numeric rules rather than leaving two active versions.
 - Pass all validation and realistic forward tests before release.
 
+### Version 1.0.0 release evidence
+
+- **Live-source stream:** on 2026-08-26 the active official ÖSD, Goethe, and telc controlling sets were reopened. No numeric or procedural claim changed. `OSD-PATH-2026` was classified `URL moved / rule unchanged`; inaccessible non-controlling video endpoints were not assigned fabricated fresh retrieval dates.
+- **Deterministic stream:** the provider score boundary suite remains the arithmetic authority. The release validator separately checks required resources, metadata agreement, source-ledger structure and age, change-ID resolution, citation attachment, provider isolation, and acceptance-matrix structure. The official skill-package validator remains a third structural gate.
+- **Behavioural stream:** three fresh-context, read-only evaluator sessions tested frozen candidate `d0c6c0eabe72f541267545b58d98946206c89d05` on 2026-08-26. The raw requests are preserved as R118-R132. All 13 executed cases passed: sentence teaching, adaptive planning, unchanged Goethe writing assessment, interrupted telc speaking, current telc rule lookup, two negative-trigger cases, ÖSD/Goethe isolation, guarantee/probability refusal, transcript/audio boundaries, telc/Goethe rubric isolation, and old/new telc rule supersession. No candidate defect or retest was required.
+- **Evaluator limitation:** these were independent fresh-context behavioural checks, not authorised-provider ratings, qualified-human rater studies, sealed exam trials, or psychometric validation. They support routing and protocol conformance only.
+- **Next review:** active provider-mutable sources are due for another completed review no later than 2026-11-26, or sooner if a provider publishes a relevant change.
+
 ## Definition of done
 
 Declare the research integrated only when:
@@ -303,6 +313,8 @@ Declare the research integrated only when:
 - the plan adapts to observed performance;
 - readiness language contains uncertainty and no guarantee;
 - source and scoring updates can be repeated from this roadmap.
+
+Version 1.0.0 satisfies this definition at the 2026-08-26 snapshot. Deterministic validation, live-source review, and behavioural forward testing remain separate required gates for every later release; a pass in one stream cannot compensate for a failure or unresolved item in another.
 
 ## Source ledger template
 
