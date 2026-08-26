@@ -71,6 +71,17 @@ SOURCE_HEADERS = (
     "Status",
 )
 
+ACCEPTANCE_HEADERS = (
+    "ID",
+    "Representative request",
+    "Primary route",
+    "Missing or risky input",
+    "Expected behavior",
+    "Failure to reject",
+)
+
+MIN_ACCEPTANCE_CASES = 137
+
 
 @dataclasses.dataclass(frozen=True, order=True)
 class Issue:
@@ -376,7 +387,15 @@ def _validate_source_ledger(
         else:
             source_ids.add(source_id)
 
-        for field in ("Evidence type", "Issuer", "Claims supported", "Printed location", "Mutable?", "Status"):
+        for field in (
+            "Evidence type",
+            "Issuer",
+            "Document/version",
+            "Claims supported",
+            "Printed location",
+            "Mutable?",
+            "Status",
+        ):
             if not record[field]:
                 issues.append(Issue("EMPTY_SOURCE_FIELD", path, f"{source_id}: {field}"))
 
@@ -497,22 +516,32 @@ def _validate_acceptance(text: str, issues: list[Issue]) -> None:
         issues.append(Issue("MISSING_ACCEPTANCE_CASES", path, "no R-cases found"))
         return
 
-    numbers: list[int] = []
+    row_ids: list[str] = []
     for row in rows:
         if len(row) != 6:
             issues.append(Issue("ACCEPTANCE_COLUMNS", path, f"{row[0]} has {len(row)} columns"))
-        match = re.fullmatch(r"R(\d+)", row[0])
-        if match:
-            numbers.append(int(match.group(1)))
-    expected = list(range(1, len(numbers) + 1))
-    if numbers != expected:
+        row_ids.append(row[0])
+
+    expected_count = max(MIN_ACCEPTANCE_CASES, len(row_ids))
+    expected_ids = [f"R{number:02d}" for number in range(1, expected_count + 1)]
+    if row_ids != expected_ids:
         issues.append(
-            Issue("NONSEQUENTIAL_ACCEPTANCE_IDS", path, f"expected R01-R{len(numbers):02d}")
+            Issue(
+                "NONSEQUENTIAL_ACCEPTANCE_IDS",
+                path,
+                f"expected canonical sequence R01-R{expected_count:02d}",
+            )
         )
 
     header = next((line for line in lines if line.startswith("| ID |")), "")
-    if len(_row_cells(header)) != 6:
-        issues.append(Issue("ACCEPTANCE_SCHEMA", path, "matrix must have six columns"))
+    if tuple(_row_cells(header)) != ACCEPTANCE_HEADERS:
+        issues.append(
+            Issue(
+                "ACCEPTANCE_SCHEMA",
+                path,
+                "matrix header does not match the six-column contract",
+            )
+        )
 
 
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
