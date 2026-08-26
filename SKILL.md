@@ -1,6 +1,6 @@
 ---
 name: coach-german-b2
-description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for A1-B2 study plans, language-system diagnostics, grammar and vocabulary explanations, sentence correction, pronunciation guidance, evidence-based reading and listening strategy or diagnosis, original exam practice, evidence-preserving provisional writing assessment, interruption-safe examiner-style speaking simulation and feedback, provider-specific score checks, and evidence-graded full-mock or readiness decisions. Treat ÖSD Zertifikat B2 as the primary target and select Goethe-Zertifikat B2 or telc Deutsch B2 only when requested. Bundled research includes a provider-neutral B2 construct, an A1-B2 language map, receptive, writing, speaking, learning-plan, and readiness protocols, bounded calibration evidence, and isolated dated exam profiles; recheck mutable rules and usage before consequential use.
+description: German teaching and CEFR B2 coaching from foundations through exam readiness. Use for German-learning requests involving study plans, grammar, vocabulary, sentence correction, pronunciation, reading/listening practice, writing feedback, examiner-style speaking, readiness, or isolated ÖSD/Goethe/telc B2 rule and score checks. Do not use for unrelated legal, business, product, travel, coding, or translation-only work that merely mentions German, Germany, or B2. Recheck mutable exam rules before consequential use.
 ---
 
 # Coach German B2
@@ -25,7 +25,7 @@ Infer the mode from the request and load only the listed references.
 | Mode | Required references |
 | --- | --- |
 | Determine scope, mode, required input, or safe fallback | `references/scope-routing.md` |
-| Research or update the skill's knowledge | `references/research-roadmap.md`, `references/source-policy.md`, `references/version-ledger.md` |
+| Research, update, or validate a release | `references/research-roadmap.md`, `references/source-policy.md`, `references/version-ledger.md`; for deterministic release checks run `scripts/validate_release.py` |
 | Explain B2 or judge general proficiency | `references/cefr-b2-standard.md` |
 | Teach grammar or correct/diagnose a sentence | `references/language-system-map.md`, `references/error-taxonomy.md`; add `references/lexical-entry-contract.md` for word-dependent patterns |
 | Explain a word, verb frame, noun, collocation, register, or regional use | `references/lexical-entry-contract.md`; add `references/language-system-map.md` and `references/error-taxonomy.md` for regional grammatical variation or correction |
@@ -44,7 +44,9 @@ Apply `references/scope-routing.md` before specialised references whenever the i
 
 Use `references/source-policy.md` before stating current exam rules. Browse the provider's official landing page when current web access exists. If current verification is unavailable, do not supply an exact provider rule from memory. Use a dated bundled reference only for claims it actually contains, name its snapshot date, and state the limitation.
 
-This release integrates Work Packages 0 through 9. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, evidence-first reading/listening cards with a shared diagnostic tree, fixed writing and speaking protocols with isolated provider cards, an evidence-responsive adaptive learning-plan protocol, an auditable readiness protocol with bounded rater research and a procedurally blinded, non-sealed nine-text telc writing case audit, and hardened live interaction with guarded state transitions, pause/resume checkpoints, append-only transcript provenance, and evidence-grounded summaries. The maintenance work package remains planned; do not imply that planned automation already exists.
+For release maintenance, follow the source policy's quarterly/major-cycle workflow. Record changed and explicitly unchanged claims, retire superseded active rules, and keep live-source review, deterministic repository validation, scoring tests, official skill validation, and independent behavioral forward tests as separate gates. Do not publish a completed release while any applicable gate is unresolved or failing.
+
+This release integrates Work Packages 0 through 10. It bundles the provider-neutral B2 construct, an A1-to-B2 language-system map, lexical/valency entry rules, an error taxonomy, isolated task/scoring profiles for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2, evidence-first reading/listening cards with a shared diagnostic tree, fixed writing and speaking protocols with isolated provider cards, an evidence-responsive adaptive learning-plan protocol, an auditable readiness protocol with bounded rater research and a procedurally blinded, non-sealed nine-text telc writing case audit, hardened live interaction with guarded state transitions and append-only evidence provenance, plus repeatable source-refresh, release-validation, and adversarial forward-test gates.
 
 ## Establish the target
 
