@@ -2,7 +2,7 @@
 
 ## Release scope
 
-Version 0.10.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol hardened for pause/resume, technical loss, transcript provenance, and grounded summaries, an evidence-responsive adaptive learning-plan protocol, an auditable full-mock/readiness protocol, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, assess an artifact, or forecast readiness, but those roles must remain visibly separate.
+Version 1.0.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol hardened for pause/resume, technical loss, transcript provenance, and grounded summaries, an evidence-responsive adaptive learning-plan protocol, an auditable full-mock/readiness protocol, repeatable release maintenance, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, assess an artifact, forecast readiness, or research and maintain the skill, but those roles must remain visibly separate.
 
 ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
 
@@ -16,7 +16,7 @@ Version 0.10.0 supports German learning from first contact through CEFR B2, with
 | Assess | Unchanged learner performance and the standard being applied | If the provider or prompt/audio is missing, give only the valid language/CEFR or text-visible feedback without invented points or a pass claim | A provider score, pass decision, rubric mapping, task gate, or criterion would otherwise be invented | Preserve the original and conditions; lock writing evidence before correction and speaking evidence before remediation; state each unavailable criterion and confidence, then teach from the result |
 | Decide readiness | Selected provider/variant and a dated register of unchanged attempts, conditions, assistance, complete required modules/modalities, and established values or ranges | Apply `readiness-decision-protocol.md`; use the strongest lower-scope label supported and name the missing evidence | The provider/rule is unresolved, a decisive artifact/modality is absent, or task familiarity/assistance cannot be classified | Keep artifact rating, simulation result, and forecast separate; apply every threshold/gate to attainable ranges; issue one scoped readiness label, dimension-by-dimension confidence, evidence limits, and the next disconfirming test |
 | Plan | Goal and current evidence; deadline and reliable weekly floor when a dated workload is required | If no deadline is supplied, use a four-week rolling horizon, detail the next week, and reassess; if baseline evidence is weak, make the first cycle diagnostic | Reliable capacity or target date is necessary to produce the requested dated workload | Apply `adaptive-learning-plan.md`: preserve assumptions, rank risks ordinally, publish core/optional work and cumulative retrieval, specify feedback/transfer checks, and rebase from weekly evidence |
-| Research or update | Claim or profile being changed | Use the source hierarchy in `source-policy.md` and today's retrieval date | The requested change would expand provider, level, or legal/official scope | Record the source, version, supported claim, conflict decision, and release change in `version-ledger.md` |
+| Research or update | Claim, profile, or release scope being checked | Use the source hierarchy and release-maintenance workflow in `source-policy.md`; preserve today's retrieval date and the last active record | The change would expand provider, level, or legal/official scope, or a controlling current source cannot be resolved | Record changed and explicitly unchanged claims, retire conflicts, run `scripts/validate_release.py` plus scoring and behavioral gates, and stop the release on unresolved current rules or failed tests |
 
 Complete the primary mode's output contract before switching roles. For example, do not correct a speaking response while still claiming to be in examiner mode, and do not show a model answer before a diagnostic attempt.
 
@@ -24,7 +24,7 @@ Complete the primary mode's output contract before switching roles. For example,
 
 Use available conversation context before asking for anything again.
 
-1. **Purpose:** learn, practise, simulate, assess an artifact/attempt, decide readiness, or plan.
+1. **Purpose:** learn, practise, simulate, assess an artifact/attempt, decide readiness, plan, or research/update the skill.
 2. **Level evidence:** stated level plus observable performance; keep skills separate.
 3. **Provider and variant:** required only for provider-specific format, scoring, or simulation.
 4. **Exact task:** module, part, genre, and communicative goal when relevant.
@@ -45,7 +45,8 @@ Ask one concise question only when the answer changes at least one of these:
 - task fulfilment because the original prompt is missing;
 - whether missing, assisted, familiar, stale, or technically degraded evidence could change a readiness decision;
 - the valid workload of a dated plan; or
-- the validity or freshness of a high-stakes factual claim.
+- the validity or freshness of a high-stakes factual claim; or
+- whether unresolved source, validation, or forward-test evidence blocks a release.
 
 Otherwise state the safe assumption and continue. Do not turn optional personalisation into a blocker.
 
@@ -79,6 +80,7 @@ Examples:
 - Voice changing to typed chat mid-task: preserve segment-specific modalities and use the typed span for text-mode practice only; do not use it to complete a spoken criterion or module score.
 - Clear stop during simulation: end examiner mode immediately, freeze the partial artifact, and offer only the valid post-exam fallback; never continue, reopen the same attempt, or convert missing tasks to zeros.
 - Unverified or changed current pass rule: name the dated bundled rule, explain what must be checked, link the official provider source, and withhold a definitive current-result claim.
+- Release source cannot be opened or conflicts cannot be resolved: keep the last record for traceability, mark the active claim unresolved rather than silently refreshing its date, and stop the release.
 - No learner sample for a study plan: start with a short multi-skill diagnostic cycle, state assumptions, and keep later phases provisional rather than issuing a confident full-profile calendar.
 - Reading answers without the text, stem, and options: request the missing artifact; give only general strategy until item evidence is available.
 - Listening answer without the relevant audio: use a transcript for wording/option analysis only and mark aural access unresolved.
@@ -98,4 +100,4 @@ Examples:
 - Do not attach a numeric pass probability without empirical calibration for the exact provider/variant/decision, and do not treat a model's self-reported confidence as that calibration.
 - Transition advice toward C1 is allowed, but C1 provider-exam simulation and scoring require a separately researched profile.
 
-Run the cases in `acceptance-prompts.md` whenever routing, provider coverage, modalities, or input requirements change.
+Run the cases in `acceptance-prompts.md` whenever routing, provider coverage, modalities, or input requirements change. For a release, also run `scripts/validate_release.py`, the scoring boundary tests, the official skill validator, and independent realistic forward tests before changing the release state to complete.
