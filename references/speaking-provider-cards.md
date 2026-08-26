@@ -1,5 +1,9 @@
 # B2 speaking provider cards
 
+**Snapshot:** 2026-08-26
+
+The complete active official provider set was rechecked on 2026-08-26. No speaking task, point grid, gate, examiner-process, interruption boundary, or public-sample calibration claim changed.
+
 ## Use and isolation rule
 
 Use one card only after the provider, audience variant, and solo/pair/trio format are known. Pair it with `speaking-exam-protocol.md` and the matching provider profile. Recheck the linked official material before consequential scoring.
