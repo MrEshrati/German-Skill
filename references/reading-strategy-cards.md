@@ -4,7 +4,7 @@
 
 This reference implements the reading half of Work Package 4. It is a coaching and diagnostic layer, not a replacement for the selected provider profile. Load `receptive-diagnostics.md` with this file whenever the learner asks why an answer failed or when a strategy must be selected from observed evidence.
 
-The source snapshot is **2026-08-22**. Public model tasks were analysed for mechanics and defensible distractor mechanisms; their passages and options are not reproduced here. The analysis supports mechanism descriptions, not frequency claims about secure live exams.
+The source snapshot is **2026-08-26**. Public model tasks were analysed for mechanics and defensible distractor mechanisms; their passages and options are not reproduced here. The analysis supports mechanism descriptions, not frequency claims about secure live exams. The 2026-08-26 full official-source recheck found no change to the documented reading tasks, conversions, response procedures, or timing.
 
 Before using a provider card, establish:
 
