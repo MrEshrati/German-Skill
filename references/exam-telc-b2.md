@@ -1,6 +1,6 @@
 # telc Deutsch B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-08-26
 
 **Profile:** general-language, single-level telc Deutsch B2
 
@@ -102,7 +102,7 @@ The 2021 model's older “same or following calendar year” wording is supersed
 
 ## Official source ledger
 
-Sources were originally retrieved 2026-08-19; the public receptive and writing model, handbook, guide, and current rules were rechecked 2026-08-22; speaking task, rubric, examiner, and public-sample evidence was rechecked 2026-08-23.
+Sources were originally retrieved 2026-08-19; the public receptive and writing model, handbook, guide, and current rules were rechecked 2026-08-22; speaking task, rubric, examiner, and public-sample evidence was rechecked 2026-08-23; the complete active official set was rechecked 2026-08-26. No numeric or procedural rule changed in the 2026-08-26 review, and no newer controlling B2 regulation or current-linked model was located.
 
 - **T-LAND:** telc gGmbH, [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current sections `Prüfungsaufbau` and `Prüfungsablauf`.
 - **T-MODES:** telc gGmbH, [paper, hybrid, and digital examinations](https://www.telc.net/sprachpruefungen/infos-fuer-pruefungszentren/pruefungen-papierbasiert-hybrid-digital/), current page.
