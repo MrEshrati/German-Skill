@@ -156,7 +156,7 @@ Build control in this order: accurate untimed novel items, timed short sets, com
 
 ## Source map
 
-All links were checked 2026-08-22.
+These links were first checked 2026-08-22 and rechecked 2026-08-26 as part of the full official-source review.
 
 - **ÖSD:** [current adult page](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), [adult 2026 reading model](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-LV.pdf), [current youth page](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), [youth public model](https://www.osd.at/wp-content/uploads/2023/07/ZB2-Modellsatz-J-HP.pdf), and [execution rules, October 2023](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf). Adult candidate tasks are printed pp. 1–6 and solutions/evaluation pp. 7–8; youth reading tasks are pp. 1–6 and reading solutions pp. 20–21 of the full model.
 - **Goethe:** [current practice page](https://www.goethe.de/de/spr/prf/ueb/pb2.html), [adult model, second edition August 2025](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), and [youth model, second edition August 2025](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf). See the overview and candidate reading pages, printed pp. 6–16.
