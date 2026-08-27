@@ -101,6 +101,8 @@ Run this gate before every release, before a major exam cycle, and at least ever
 9. Stop the release on a dead controlling citation without a verified replacement, an unresolved rule conflict, failed scoring boundary, broken routed resource, metadata mismatch, provider leakage, missing evidence safeguard, failed realistic case, or attribution/provenance gap in the release record.
 10. After every gate passes, publish the new snapshot and change record. Schedule the next provider-source review no later than 92 days after this check and bring it forward when a provider announces a new exam cycle, regulation, model, rubric, or result sheet.
 
+Because test results cannot already exist inside the commit they attest, one final evidence-only attestation commit may follow the frozen candidate. It may change only the named release-evidence record, must identify the tested candidate and the attestation commit's one-file diff, and must not change runtime instructions, routes, source claims, scoring, validators, tests, version metadata, or acceptance expectations. Re-run the deterministic repository and official package validators on the attested HEAD. Any other post-freeze change invalidates the affected gate and requires a new candidate plus proportionate retesting.
+
 The deterministic validator reports reproducible repository invariants; the recorded live review proves only that named official sources were reachable and supported the stated claims on the retrieval date; forward tests sample behavior but do not prove universal reliability. Keep those three evidence streams separate.
 
 ## Language-reference workflow
