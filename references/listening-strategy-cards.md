@@ -143,7 +143,7 @@ Transcript success after audio failure supports an **aural-access hypothesis** b
 
 ## Source map
 
-All links were checked 2026-08-22.
+These links were first checked 2026-08-22 and rechecked 2026-08-26 as part of the full official-source review.
 
 - **ÖSD:** [current adult page](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), [adult 2026 listening model/audio bundle](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-HV.zip), [current youth page](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), [youth 2025 listening model/audio bundle](https://www.osd.at/wp-content/uploads/2025/09/ZB2-Modellsatz-J-HV.zip), [execution rules, October 2023](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), and [official ZB2 overview](https://www.osd.at/wp-content/uploads/2024/02/ZB2_Folder.pdf).
 - **Goethe:** [current practice page and official audio](https://www.goethe.de/de/spr/prf/ueb/pb2.html), [adult model, second edition August 2025](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), [youth model, second edition August 2025](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), and [execution rules, September 2025](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf). See the overview, candidate listening pages, answer sheet, and transcripts in each model.
