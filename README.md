@@ -91,7 +91,8 @@ German-Skill/
 │   ├── adaptive-learning-plan.md Work Package 7 adaptive planning, retrieval, feedback, reassessment, and recovery
 │   ├── learning-design-evidence.md Bounded research cards for allocation, spacing, feedback, repetition, and adherence
 │   ├── readiness-decision-protocol.md Work Package 8 evidence classes, ranges, labels, confidence, and audit trail
-│   └── assessment-calibration-evidence.md Work Package 8 research cards, public benchmark limits, and bounded telc audit
+│   ├── assessment-calibration-evidence.md Work Package 8 research cards, public benchmark limits, and bounded telc audit
+│   └── release-evidence-1.0.0.md Frozen-candidate prompts, raw results, gate outputs, limits, and Git provenance
 ├── scripts/
 │   ├── score_b2.py           Deterministic provider pass checks
 │   └── validate_release.py   Offline metadata, routed-resource, ledger/freshness, provider-isolation, and acceptance checks
@@ -119,6 +120,8 @@ Additional focused references and deterministic scripts are added only when thei
 | WP10 — Quality assurance and maintenance | 1.0.0 | Complete | Repeatable live-source refresh, offline release validation with mutation tests, separate scoring/package gates, independent behavioural forward tests, release-stop rules, and a 92-day maximum review interval |
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
+
+The frozen-candidate configuration, raw forward-test requests and results, gate outcomes, limitations, and publication provenance for this release are retained in [`references/release-evidence-1.0.0.md`](references/release-evidence-1.0.0.md).
 
 ## Source freshness
 
