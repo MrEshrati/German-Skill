@@ -38,8 +38,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 
 | Step | Milestone | Status |
 | --- | --- | --- |
-| 0 | Record this roadmap and establish the baseline | Roadmap prepared; commit/push confirmation recorded in the completion message |
-| 1 | Research TestDaF and admission requirements; map research preservation | Pending |
+| 0 | Record this roadmap and establish the baseline | Complete; pushed as `5aa141c` |
+| 1 | Research TestDaF and admission requirements; map research preservation | Complete, 2026-10-05; research evidence and limits in the staged ledger |
 | 2 | Define the C1–C2 competence model | Pending |
 | 3 | Refactor routing, identity, and release validation | Pending |
 | 4 | Extend grammar, vocabulary, and academic language coaching | Pending |
@@ -70,6 +70,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 **Acceptance:** Every consequential format or score claim has a source ID, issuer, document/version, retrieval date, supported claim, and location. Conflicts and unavailable sources are explicit. Digital transformed scores cannot be inferred from raw correct answers; paper receptive thresholds remain form-dependent. Public rubric descriptions do not justify an invented official point grid. Old source dates and release attestations remain traceable.
 
 **Commit:** `docs: research TestDaF formats and admission requirements`
+
+**Completion record (2026-10-05):** The [preservation inventory](research-preservation-map.md) accounts for all 32 checkpoint resources and 91 original source IDs. Separate [digital](exam-testdaf-digital.md) and [paper](exam-testdaf-paper.md) profiles, the [university-language workflow](university-language-requirements.md), and [53 staged source/access records](testdaf-source-ledger.md) were integrated with source-policy and discovery updates. Repository validation, all 37 legacy tests, provenance/coverage checks, and independent read-only reviews passed. Current combined-digital certificate rules, qualified institutional requirements, and public-source inconsistencies are recorded; unplayed audio, uninspected portal models, and unavailable content remain explicit limits. The current release stays 1.0.0; this step implements research only. The milestone hash and push confirmation are recorded in the completion message.
 
 ### Step 2 — CEFR C1–C2 construct and academic competence
 
@@ -173,7 +175,7 @@ Refactor the release validator before advancing the major version: add TestDaF p
 
 **Depends on:** Steps 1–9.
 
-**Work:** Add a separate deterministic result checker, proposed `check_testdaf_results.py`, and meaningful boundary tests. Accept established official TDN results or official reported transformed scores with their format/source; validate all four sections and the stated per-section target. Keep unavailable paper-form thresholds unavailable. Preserve the legacy scorer CLI/API. Integrate all four workflows into format-specific mocks with an assistance/exposure ledger, honest timing/capture status, and recovery rules.
+**Work:** Add a separate deterministic result checker, proposed `check_testdaf_results.py`, and meaningful boundary tests. Accept established official TDN results or official reported transformed scores with their format/source; validate all four sections and the stated per-section target. Record regular single-sitting and official combined digital certificate provenance separately, including the applicable combination and institutional-acceptance rules; never manufacture a certificate from practice scores. Keep unavailable paper-form thresholds unavailable. Preserve the legacy scorer CLI/API. Integrate all four workflows into format-specific mocks with an assistance/exposure ledger, honest timing/capture status, and recovery rules. A mock remains one attempt even when an official certificate can validly use multiple sittings.
 
 Extend R0–R7 readiness, E0–E4 eligibility, and calibration research for TestDaF. Separate official-result interpretation, provisional artifact assessment, one mock's outcome, and future readiness. Identify public anchor limitations, independent-rater provenance, task sampling, and automated-rater uncertainty. The existing telc writing audit and historical TestDaF studies stay bounded evidence, not current TestDaF calibration.
 

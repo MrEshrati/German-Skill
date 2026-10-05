@@ -1,5 +1,13 @@
 # Version and source ledger
 
+## Staged upgrade research
+
+The released version and source records below remain unchanged. The [TestDaF staged ledger](testdaf-source-ledger.md) owns new research dates and source-change decisions; the [preservation inventory](research-preservation-map.md) maps the complete checkpoint and its 91 historical sources to future work.
+
+| Date | Upgrade milestone | Release effect | Evidence route |
+| --- | --- | --- | --- |
+| 2026-10-05 | Step 1: official TestDaF format/admission research and preservation inventory | Research-only; 1.0.0 runtime, scorer, source snapshot, and release attestation retained | [Step-1 evidence](testdaf-source-ledger.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
+
 ## Current release
 
 | Field | Value |

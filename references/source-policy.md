@@ -72,6 +72,20 @@ Version 1.0.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 - use `scripts/validate_release.py` to check release metadata, routed resources, source-ledger shape and age, change-log traceability, provider citation isolation, and acceptance-matrix structure; do not treat a structural pass as proof that an external source is live or a behavioral answer is sound; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
+## TestDaF staged-research boundary
+
+Step 1 of the [C1–C2/TestDaF upgrade](testdaf-c1-c2-upgrade-roadmap.md) adds dated, research-only [digital](exam-testdaf-digital.md) and [paper](exam-testdaf-paper.md) profiles, a [TestDaF source ledger](testdaf-source-ledger.md), a [preservation map](research-preservation-map.md), and a [university-language verification workflow](university-language-requirements.md). These are inputs to later implementation; they do not activate TestDaF simulation, scoring, readiness, or C1/C2 level assessment in the released B2 skill. The existing 1.0.0 snapshot and source-review deadline remain intact.
+
+For maintaining this staged research:
+
+- Keep digital and paper task instructions, timings, playback, navigation, response surfaces, productive criteria, and score interpretation distinct. Verify a model's exact phase labels before assigning its timings; distinguish sample-specific stimulus duration from a universal exam rule.
+- Preserve the difference between practice raw answers, published form-dependent paper score ranges, official digital transformed scores, and official TDN certificates. Do not manufacture a raw-to-transformed-score conversion or an official productive point grid.
+- Record an official certificate's sitting/format and any provider-issued combination provenance. A permitted combined digital certificate is a format-specific administrative exception, not permission to average a deficient section away, mix paper/digital results, or book isolated modules.
+- Compare current explicit updates with older generic guidance and document the scope of an exception rather than treating both statements as simultaneously universal. Prefer current issuer documents for their exact supported claim; record conflicting cross-references and unresolved interpretation.
+- Verify the current university/programme requirement, applicant category, application/enrolment stage, deadline, certificate form, and exact section target. A general TestDaF statement or one university example does not settle another applicant's requirement.
+- Retain existing source IDs, retrieval dates, research limitations, and frozen release evidence. Review advanced applicability against the original study and add more direct evidence; never refresh a source date or relabel a B2 result solely because it is reused in an upgrade.
+- Use the staged ledger's own retrieval dates and 92-day maximum review interval. Recheck mutable sources before consequential use, profile integration, or a relevant announced change. Do not silently advance the legacy release's source snapshot.
+
 ## Verification workflow
 
 Before publishing or using a mutable high-stakes claim:

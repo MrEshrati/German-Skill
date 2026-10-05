@@ -1,0 +1,177 @@
+# Research preservation and advanced applicability map
+
+**Inventory date:** 2026-10-05. **Checkpoint:** `5aa141ca8cba81e269391de54f93a1ff578efe94`. **Released baseline:** 1.0.0, source snapshot 2026-08-26.
+
+This step-1 inventory preserves the existing research and assigns its advanced review to the [upgrade roadmap](testdaf-c1-c2-upgrade-roadmap.md). It is a research migration record, not an implemented C1/C2 curriculum. The baseline has **32 tracked files** and **91 distinct source records** in the [version ledger](version-ledger.md). The new [TestDaF ledger](testdaf-source-ledger.md) records separately dated research; it does not refresh the old sources by implication.
+
+## Disposition rules
+
+- **Retain:** Keep the original artifact, source ID, retrieval date, evidence class, qualification, and historical result traceable.
+- **Extend:** Add advanced workflows or examples where the existing structure remains valid. Preserve its B2 use and distinguish a new C1/C2 curriculum choice from an official level requirement.
+- **Supplement:** Add more relevant primary evidence or official profiles where the old population, level, task, format, or modality does not support the new decision.
+- **Supersede:** Retain the old record with a reason and replacement ID while removing its authority for the changed active claim. Age alone is not a reason to discard a study.
+
+The dispositions below are based on the existing source records and evidence cards. Step 1 does not re-open all 91 publications, confirm every historical summary, or establish current advanced transfer. Each owning implementation step must inspect the relevant original sources, preserve contradictions, and record what its new evidence supports. No historical numerical effect, B2 rubric, telc audit outcome, or study sample becomes a current TestDaF cut score or AI calibration result.
+
+## Complete checkpoint resource inventory
+
+All paths below existed at the checkpoint. The action column describes planned migration; existing skill workflows stay active only within their current release scope.
+
+| Resource | Preserve | Advanced review or extension | Owning step |
+| --- | --- | --- | --- |
+| [SKILL.md](../SKILL.md) | Mode separation, evidence limits, teaching contracts | TestDaF-first identity, progressive C1/C2 routes, legacy B2 continuity | 3 |
+| [README.md](../README.md) | Stable release history and installation record | Development capability status and invocation migration | 3, 11 |
+| [VERSION](../VERSION) | Canonical version and history through Git | Introduce prerelease metadata only after validator support | 3, 11 |
+| [Scope routing](scope-routing.md) | Required-input and fallback logic | Format-sensitive TestDaF, advanced CEFR, lower-level remediation | 3 |
+| [Acceptance prompts](acceptance-prompts.md) | All 137 existing cases and their original purpose | Add advanced and TestDaF cases without deleting regression coverage | 3, 5–11 |
+| [Source policy](source-policy.md) | Evidence labels, freshness, provenance, copyright | Staged research boundaries, current TestDaF and institutional claim handling | 1, 3 |
+| [Version ledger](version-ledger.md) | All historical release/source rows and supersession notes | Separate staged milestone record from stable current release metadata | 1, 3, 11 |
+| [Completed B2 research roadmap](research-roadmap.md) | Completed WP0–10 research questions and attestations | Historical route to the new implementation cycle | 1, 11 |
+| [Upgrade roadmap](testdaf-c1-c2-upgrade-roadmap.md) | Scope, dependency order, acceptance, commit/push procedure | Record implemented milestones and observed changes | 1–11 |
+| [CEFR B2 construct](cefr-b2-standard.md) | Provider-neutral B2 criteria and permitted imperfection | Separate C1/C2 construct with located 2020 descriptors | 2 |
+| [Language-system map](language-system-map.md) | A1–B2 prerequisites, control levels, regional variation | Academic discourse and advanced syntax; placement remains curricular | 4 |
+| [Lexical contract](lexical-entry-contract.md) | Sense-specific morphology, valency, collocation, register | Precision, academic chunks, reformulation, corpus applicability | 4 |
+| [Error taxonomy](error-taxonomy.md) | Observable errors before causal hypotheses | Academic source, discourse, register, and timed-control diagnostics | 4 |
+| [ÖSD B2 profile](exam-osd-zb2.md) | Provider-specific rules and source history | Retain secondary B2 support; no transfer into TestDaF | 3, 10–11 |
+| [Goethe B2 profile](exam-goethe-b2.md) | Provider-specific rules and source history | Retain secondary B2 support; no transfer into TestDaF | 3, 10–11 |
+| [telc B2 profile](exam-telc-b2.md) | Provider-specific rules and source history | Retain secondary B2 support; no transfer into TestDaF | 3, 10–11 |
+| [Reading cards](reading-strategy-cards.md) | Proposition evidence, distractor analysis, conditions | Each TestDaF reading task and advanced text processing | 5 |
+| [Listening cards](listening-strategy-cards.md) | Audio/plays/preview boundaries and original attempt | Each TestDaF listening task, lectures, integrated inputs | 6 |
+| [Receptive diagnostics](receptive-diagnostics.md) | Rule/access/parsing/discourse/mapping/control/transfer ladder | New task-specific probes without inferring isolated traits | 5–6 |
+| [Writing protocol](writing-evaluation-protocol.md) | Unchanged-response lock and correction/model separation | Source fidelity, advanced feedback, unambiguous artifact labels | 7 |
+| [Writing provider cards](writing-provider-cards.md) | Separate B2 point grids and gates | Separate digital/paper TestDaF criterion cards, no invented grid | 7 |
+| [Speaking protocol](speaking-exam-protocol.md) | S0–S8/SX controls, capture and assistance provenance | Recorded TestDaF sequence; separate C2 interaction practice | 8 |
+| [Speaking provider cards](speaking-provider-cards.md) | Provider-specific interaction and sound criteria | Recorded-response task phases; no imported paired B2 examiner | 8 |
+| [Adaptive plan](adaptive-learning-plan.md) | P0–P8, sustainable workload, diagnostic first cycle | Uneven four-section profiles and distinct TDN4/TDN5/C2 tracks | 9 |
+| [Learning-design evidence](learning-design-evidence.md) | Population/design/delay/transfer limits and research cards | Advanced adult academic applicability and missing evidence | 9 |
+| [Readiness protocol](readiness-decision-protocol.md) | R0–R7, E0–E4, artifact/mock/forecast separation | Four-section targets, certificate provenance, weakest-section focus | 10 |
+| [Calibration evidence](assessment-calibration-evidence.md) | Bounded human/automated/rater/task research and telc audit | Current TestDaF anchor inventory; no retrospective equivalence claim | 10 |
+| [1.0.0 release evidence](release-evidence-1.0.0.md) | Frozen candidate, raw cases, decisions, limitations | Immutable historical attestation; separate new release evidence | 11 |
+| [B2 scorer](../scripts/score_b2.py) | Public CLI/API, arithmetic, original profile snapshot | Keep legacy compatibility beside a separate TestDaF checker | 10 |
+| [Release validator](../scripts/validate_release.py) | Deterministic invariants and explicit offline limits | Profile registry, independent snapshots, prereleases, 2.x gates | 3 |
+| [B2 scorer tests](../tests/test_score_b2.py) | All boundary/input and provider-isolation regressions | Retain checks; add separate TestDaF established-result tests | 10 |
+| [Release validator tests](../tests/test_validate_release.py) | Meaningful mutation coverage | Deliberate fixture migration and tested 2.x failure cases | 3 |
+
+## Evidence families and advanced transfer limits
+
+| Family | Disposition | Advanced decision boundary |
+| --- | --- | --- |
+| CEFR, linking manuals, language-specific descriptions | Retain + extend/supplement | CEFR descriptors define competence, not a universal German grammar syllabus or exact TestDaF point conversion |
+| Grammar, valency, spelling, dictionaries/corpora | Retain + extend | Recheck exact sense/register/region; frequency does not establish a level or prescribe a form |
+| A1–B2 curricula and pedagogical frameworks | Retain + supplement | Keep prerequisites; do not relabel an adult-integration or vocational B2 curriculum as university C1/C2 |
+| Receptive diagnostic/strategy/note-taking research | Retain + supplement | Inspect population, stimulus, playback, response task, timing, and novel transfer before selecting a TestDaF tactic |
+| Writing/rater/feedback research | Retain + supplement | Accuracy, organisation, source fidelity, and rater criteria need separate evidence; historical TestDaF studies do not validate current formats |
+| Speaking/phonology/ASR research | Retain + supplement | Paired interaction studies inform broader interaction practice; they do not establish recorded TestDaF mechanics. ASR is not source audio |
+| Spacing/retrieval/allocation/repetition/self-regulation | Retain + supplement | Preserve feature/modality/delay limits; advanced proficiency and exam readiness require target-matched evidence |
+| Public B2 models, demonstrations, and annotated samples | Retain as secondary profile evidence | Retain format/rubric use at their original dates. No TestDaF/C2 calibration from telc's one-prompt-pair audit or incomplete videos |
+| Automated scoring and test preparation effects | Retain + supplement | Aggregate agreement or preparation effects cannot establish an individual TDN, admission guarantee, or success probability |
+
+## Newly reviewed TestDaF evidence bridge
+
+The [current requirements page](https://www.testdaf.de/de/teilnehmende/warum-testdaf/das-muessen-sie-koennen/) places TestDaF in B2–C1 and describes university communication without requiring specialist subject knowledge. This supports the exam scope while leaving broader C2 development separate. `[TD-C-01]`
+
+Kecker and Eckes's 2021 issuer research describes digital integrated tasks and a CEFR-linking procedure using trained expert panels, receptive item judgements, and productive benchmarks. It supports investigating mediation and source processing in steps 2, 7, and 8; it does not authorise a general-purpose AI rater or supply current raw-answer conversions. Its initial-validation design and request for further validation remain explicit limits. See [the official article](https://www.testdaf.de/de/forschung/forschung-bei-gast/standard-setting-zum-digitalen-testdaf/). `[TD-C-02]`
+
+These new source IDs are registered in the [TestDaF source ledger](testdaf-source-ledger.md). Current format/score/administrative facts are controlled by the separate profiles rather than by the 2021 research article.
+
+## Acceptance and maintenance
+
+Before each implementation milestone, consult the relevant inventory rows and source records below. Record whether a finding remains bounded, gains more direct advanced evidence, or is superseded. Preserve the original source row and link the replacement. Review sources rather than upgrading them by changing their date or level label.
+
+The checkpoint's 91 source IDs are listed below so future migration cannot silently omit a study or provider artifact. Titles, URLs, retrieval dates, exact historical claims, and status remain in the original [source ledger](version-ledger.md); this index does not duplicate or refresh those fields.
+
+## Complete historical source-ID index
+
+| Original source ID | Disposition and owning review |
+| --- | --- |
+| CEFR-2020 | Retain; construct/linking review in steps 2 and 10; no point conversion |
+| COE-FRAMEWORK | Retain; construct/linking review in steps 2 and 10; no point conversion |
+| COE-RLD-LIVE | Retain; construct/linking review in steps 2 and 10; no point conversion |
+| IDS-GRAMMIS-SYSTEM | Retain; exact usage and advanced examples reviewed in step 4 |
+| IDS-EVALBU | Retain; exact usage and advanced examples reviewed in step 4 |
+| DWDS-LIVE | Retain; exact usage and advanced examples reviewed in step 4 |
+| ORTHO-2024 | Retain; exact usage and advanced examples reviewed in step 4 |
+| ORTHO-AT-TRANSITION | Retain; exact usage and advanced examples reviewed in step 4 |
+| OEIF-CURRICULA-2026 | Retain as original curriculum/framework; supplement academic C1/C2 in steps 4 and 9 |
+| DVV-MAPS-2019 | Retain as original curriculum/framework; supplement academic C1/C2 in steps 4 and 9 |
+| BAMF-B2-2021 | Retain as original curriculum/framework; supplement academic C1/C2 in steps 4 and 9 |
+| IDS-STANDARD-VARIATION | Retain; exact usage and advanced examples reviewed in step 4 |
+| GOETHE-DAZ-2020 | Retain as original curriculum/framework; supplement academic C1/C2 in steps 4 and 9 |
+| KLEY-2015 | Retain bounded findings; recorded-response vs interaction/audio review in step 8 |
+| MUNRO-DERWING-1995 | Retain bounded findings; recorded-response vs interaction/audio review in step 8 |
+| LIVE-GOLDWATER-2010 | Retain bounded findings; recorded-response vs interaction/audio review in step 8 |
+| HARDING-DIAG-2015 | Retain bounded findings; advanced task/modality review in steps 5 and 6 |
+| RUPP-MC-2006 | Retain bounded findings; advanced task/modality review in steps 5 and 6 |
+| HOLZKNECHT-HARDING-2024 | Retain bounded findings; advanced task/modality review in steps 5 and 6 |
+| DALMAN-PLONSKY-2025 | Retain bounded findings; advanced task/modality review in steps 5 and 6 |
+| JIN-WEBB-2024 | Retain bounded findings; advanced task/modality review in steps 5 and 6 |
+| LUMLEY-2002 | Retain bounded findings; current writing/rater applicability in steps 7 and 10 |
+| ECKES-2008 | Retain bounded findings; current writing/rater applicability in steps 7 and 10 |
+| KNOCH-2009 | Retain bounded findings; current writing/rater applicability in steps 7 and 10 |
+| BROWN-LIU-NOROUZIAN-2026 | Retain bounded findings; current writing/rater applicability in steps 7 and 10 |
+| CAL-COE-2009 | Retain; construct/linking review in steps 2 and 10; no point conversion |
+| CAL-ECKES-2005 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-INNAMI-KOIZUMI-2016 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-WIND-PETERSON-2018 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-FIROOZI-2024 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-CHEN-2026 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-YAMASHITA-2024 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-PACK-2024 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-DEJONG-2025 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CAL-HAO-2025 | Retain bounded calibration evidence; current TestDaF applicability review in step 10 |
+| CEFR-SPEAK-TEEN-DE-2008 | Retain historical familiarisation/benchmark asset; limits reviewed in steps 2, 8, and 10 |
+| CEFR-SEMINAR-REPORT-2008 | Retain historical familiarisation/benchmark asset; limits reviewed in steps 2, 8, and 10 |
+| CEFR-WRITE-PILOT-2005 | Retain historical familiarisation/benchmark asset; limits reviewed in steps 2, 8, and 10 |
+| GOETHE-B2-LEGACY-HANDBOOK-2007 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| LD-NATION-STRANDS-2007 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-SHINTANI-LI-ELLIS-2013 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-NORRIS-ORTEGA-2000 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-KIM-WEBB-2022 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-NAKATA-RETRIEVAL-2017 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-NAKATA-CUMULATIVE-2021 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-YAMAGATA-COLLOCATIONS-2023 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-KAKITANI-KORMOS-2024 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-LYSTER-SAITO-2010 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-XU-ZENG-2023 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-MAO-LEE-SCOPE-2020 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-SCHERER-GRAHAM-BUSSE-2024 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-DEJONG-PERFETTI-2011 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-ABDI-TABARI-ORAL-2025 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-ABDI-TABARI-WRITING-2025 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-CHEN-SRL-2022 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| LD-CHENG-LEE-2018 | Retain bounded findings; advanced planning and transfer review in step 9 |
+| OSD-B2-ALIGN | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-B2-ALIGN | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-B2-ALIGN | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-REG-2026 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-EXEC-2023 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-WRITE-2024 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-WRITE-SAMPLES-2022 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-ZB2J-CLEANED-MODEL-2024 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-DIGITAL-TRAINING | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-SPEAK-2024 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-SPEAK-INDIVIDUAL-2024 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-SPEAK-CHECKLIST-2023 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-SPEAK-VIDEOS | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-SPEAK-TRIAL-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-RESULT-2026 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-MODEL-2026 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-YOUTH-2026 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-MODEL-J-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-OVERVIEW-2024 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| OSD-PATH-2026 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-PO-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-DFB-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-MODEL-A-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-MODEL-Y-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-PRACTICE | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-SPEAK-VIDEO | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-BFU-2018 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| GOETHE-RESULTS-LIVE | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-REG-2025 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-MODEL-2021 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-HANDBOOK-2019 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-TIPS-2020 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-SPEAK-VIDEO-2014 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-MODEL2-PREVIEW | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+| TELC-MODES-LIVE | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |

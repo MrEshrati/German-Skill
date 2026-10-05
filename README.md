@@ -12,6 +12,8 @@ Coach German B2 is a research-grounded Codex skill for German learning from foun
 
 The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven implementation milestones for a German coach through C1–C2, primarily preparing learners for TestDaF TDN 4 in all four sections and higher. It preserves and extends the existing research, keeps digital and paper TestDaF separate, and specifies acceptance checks and a commit/push checkpoint after each step in this repository. Version 1.0.0 remains the current B2 release; the planned stable upgrade is 2.0.0.
 
+Step 1 research is available in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These are research inputs for later implementation; TestDaF coaching and C1/C2 assessment are not yet active capabilities of version 1.0.0.
+
 ## Capabilities
 
 The skill is designed to:
