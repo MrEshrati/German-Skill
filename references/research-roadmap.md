@@ -1,5 +1,7 @@
 # German B2 skill research roadmap
 
+The completed WP0–10 history below is retained for version 1.0.0. Future C1–C2 and TestDaF work follows the separate [upgrade roadmap](testdaf-c1-c2-upgrade-roadmap.md), with preservation, acceptance, versioning, and commit/push checkpoints for each milestone.
+
 ## Purpose
 
 Use this roadmap to build, audit, or update a research-grounded German teacher and examiner-style B2 coach. Complete each work package independently, record sources and versions, then integrate the results only after provider-specific conflicts are resolved.
