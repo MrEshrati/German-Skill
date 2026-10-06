@@ -175,3 +175,9 @@ The checkpoint's 91 source IDs are listed below so future migration cannot silen
 | TELC-SPEAK-VIDEO-2014 | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
 | TELC-MODEL2-PREVIEW | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
 | TELC-MODES-LIVE | Retain original B2/legacy provider scope; recheck when consequential; no transfer into TestDaF |
+
+## Step-2 applicability review — 2026-10-06
+
+The checkpoint inventory and 91 historical source records above remain intact. The original `cefr-b2-standard.md` is retained unchanged; [cefr-c1-c2-standard.md](cefr-c1-c2-standard.md) supplements it with advanced construct research and original academic probes. Historical `CEFR-2020` and `COE-RLD-LIVE` retrievals are preserved; new `ADV-*` records distinguish the fresh review from earlier access to the same source.
+
+The advanced review extends profile-based evidence, task/audience/modality scope, and curriculum-versus-descriptor boundaries. It records shared upper-level bands, retains audio/interaction requirements, and separates TestDaF sufficiency from optional C2 enrichment. Existing learning-design studies, provider rubrics, and calibration results have not been reclassified as C1/C2 evidence. Their advanced applicability reviews remain assigned to the corresponding later milestones.

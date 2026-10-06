@@ -14,6 +14,8 @@ The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleve
 
 Step 1 research is available in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These are research inputs for later implementation; TestDaF coaching and C1/C2 assessment are not yet active capabilities of version 1.0.0.
 
+Step 2 adds the [C1–C2 academic German construct](references/cefr-c1-c2-standard.md), reviewed on 2026-10-06. It supplements the preserved B2 research with official scale locations, compact level contrasts, original academic diagnostic tasks, evidence limits, and separate admission-target, TDN 5, and broader C2 priorities. It remains staged research for the later coaching workflows.
+
 ## Capabilities
 
 The skill is designed to:

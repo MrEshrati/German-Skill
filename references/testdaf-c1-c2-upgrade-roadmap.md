@@ -39,8 +39,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | Step | Milestone | Status |
 | --- | --- | --- |
 | 0 | Record this roadmap and establish the baseline | Complete; pushed as `5aa141c` |
-| 1 | Research TestDaF and admission requirements; map research preservation | Complete, 2026-10-05; research evidence and limits in the staged ledger |
-| 2 | Define the C1–C2 competence model | Pending |
+| 1 | Research TestDaF and admission requirements; map research preservation | Complete, 2026-10-05; pushed as `2106f21`; research evidence and limits in the staged ledger |
+| 2 | Define the C1–C2 competence model | Complete, 2026-10-06; construct, source records, and verification in the advanced reference |
 | 3 | Refactor routing, identity, and release validation | Pending |
 | 4 | Extend grammar, vocabulary, and academic language coaching | Pending |
 | 5 | Implement TestDaF reading and advanced reading coaching | Pending |
@@ -79,11 +79,13 @@ Complete steps in this order. Research may run in parallel within a step, but in
 
 **Work:** Extend the existing CEFR research using the Council of Europe's 2020 Companion Volume. Compare B2, C1, and C2 in reception, production, interaction, mediation, precision, coherence, register, fluency, grammatical/lexical control, and phonology. Include academic note-taking, data explanation, source synthesis, implicit meaning, stance, and nuanced argumentation. Identify which skills contribute to TestDaF and which serve broader C2 development.
 
-**Deliverables:** Proposed `cefr-c1-c2-standard.md`, with source-located paraphrases, observable diagnostic evidence, level contrasts, and separate TestDaF relevance. Retain `cefr-b2-standard.md`.
+**Deliverables:** [cefr-c1-c2-standard.md](cefr-c1-c2-standard.md), with source-located paraphrases, observable diagnostic evidence, level contrasts, and separate TestDaF relevance. The original `cefr-b2-standard.md` is retained unchanged.
 
 **Acceptance:** No TDN-to-C2 equivalence, grammar checklist masquerading as a CEFR requirement, native-accent requirement, or inference of a complete level from one text. Cases distinguish an adequate TDN 4 performance from higher proficiency without imposing C2 expectations on the admission target.
 
 **Commit:** `docs: define C1-C2 academic German competence`
+
+**Completion — 2026-10-06:** Added six separately dated official-source records, a printed-page index, compact B2/C1/C2 contrasts, nine original academic diagnostic strands, provisional-profile procedures, TestDaF TDN 4/5 sufficiency boundaries, and eight future integration fixtures. README, source policy, staged ledger, and preservation progress link the research without activating new 1.0.0 behaviour. Two read-only source/boundary reviews passed; repository validation, all 37 existing tests, local-link/source-record audits, historical preservation comparison, and whitespace checks passed. These are research and regression checks, not calibrated advanced grading or executed forward tests. The [verification record](cefr-c1-c2-standard.md) retains the remaining package/behavioural gates. Next: step 3, routing and development-release validation.
 
 ### Step 3 — Skill architecture and development release gates
 
@@ -236,4 +238,4 @@ Official sources checked for the roadmap on **2026-10-05** provide a starting se
 | [Higher-education language evidence](https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/nachweis-der-deutschkenntnisse-fuer-das-studium/) | General admission-language baseline and institution-specific verification |
 | [Council of Europe descriptors](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors) and [2020 Companion Volume](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4) | Authoritative C1/C2 construct and advanced mediation, reception, production, interaction, and competence scales |
 
-Execution begins with step 1 in the next implementation cycle. Creating this roadmap completes only the planning request; it does not mark the eleven implementation milestones complete.
+The roadmap-only checkpoint completed the planning request. Subsequent implementation status is recorded in the progress table and milestone completion records above; uncompleted milestones remain pending.

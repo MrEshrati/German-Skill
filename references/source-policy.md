@@ -76,6 +76,8 @@ Version 1.0.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 
 Step 1 of the [C1–C2/TestDaF upgrade](testdaf-c1-c2-upgrade-roadmap.md) adds dated, research-only [digital](exam-testdaf-digital.md) and [paper](exam-testdaf-paper.md) profiles, a [TestDaF source ledger](testdaf-source-ledger.md), a [preservation map](research-preservation-map.md), and a [university-language verification workflow](university-language-requirements.md). These are inputs to later implementation; they do not activate TestDaF simulation, scoring, readiness, or C1/C2 level assessment in the released B2 skill. The existing 1.0.0 snapshot and source-review deadline remain intact.
 
+Step 2 supplements the unchanged B2 construct with [C1–C2 academic German research](cefr-c1-c2-standard.md). Its source record owns the 2026-10-06 review and 2027-01-06 live-page deadline. Distinguish compact CEFR interpretations, provider guidance, original curriculum probes, and uncalibrated coach procedures. Source locations are not a local scoring algorithm; shared descriptor bands must not become invented higher-level requirements. Broader C2 development remains separate from TestDaF adequacy, and actual audio/interaction evidence remains necessary for the corresponding observations.
+
 For maintaining this staged research:
 
 - Keep digital and paper task instructions, timings, playback, navigation, response surfaces, productive criteria, and score interpretation distinct. Verify a model's exact phase labels before assigning its timings; distinguish sample-specific stimulus duration from a universal exam rule.
