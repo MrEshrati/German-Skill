@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run deterministic, read-only release checks for Coach German B2.
+"""Run deterministic, read-only release checks for the German coach.
 
 The validator checks repository evidence and maintenance records. It deliberately
 does not make network requests or decide whether a provider claim is true; live
@@ -19,12 +19,17 @@ import urllib.parse
 from collections.abc import Iterable
 
 
-SEMVER_RE = re.compile(r"(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)")
+_SEMVER_IDENTIFIER = r"(?:0|[1-9][0-9]*|[0-9]*[A-Za-z-][0-9A-Za-z-]*)"
+SEMVER_RE = re.compile(
+    r"(?P<major>0|[1-9][0-9]*)\.(?P<minor>0|[1-9][0-9]*)\.(?P<patch>0|[1-9][0-9]*)"
+    rf"(?:-(?P<prerelease>{_SEMVER_IDENTIFIER}(?:\.{_SEMVER_IDENTIFIER})*))?"
+    r"(?:\+(?P<build>[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?"
+)
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 SOURCE_ID_RE = re.compile(r"\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b")
 LOCAL_LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
 ROUTED_PATH_RE = re.compile(r"`((?:references|scripts|tests)/[A-Za-z0-9._/#-]+)`")
-PROFILE_CITATION_RE = re.compile(r"`\[([^\]\n]+)\]`")
+PROFILE_CITATION_RE = re.compile(r"\[([^\]\n]+)\]")
 
 CORE_FILES = (
     "SKILL.md",
@@ -48,6 +53,48 @@ PROFILE_SPECS = {
     "references/exam-goethe-b2.md": ("goethe", "G-"),
     "references/exam-telc-b2.md": ("telc", "T-"),
 }
+
+TESTDAF_PROFILES = {
+    "references/exam-testdaf-digital.md": (
+        "testdaf-digital",
+        ("Format and delivery", "Complete task inventory", "Evaluation and the 4×4 target", "Source records"),
+    ),
+    "references/exam-testdaf-paper.md": (
+        "testdaf-paper",
+        ("Delivery, instructions, and aids", "Reading", "Listening", "Writing", "Speaking",
+         "Scoring and the four-section target", "Results, review, and retakes", "Source records"),
+    ),
+}
+
+PROFILE_REGISTRY = {
+    "osd-zb2": ("references/exam-osd-zb2.md", "references/version-ledger.md", "osd"),
+    "goethe-b2": ("references/exam-goethe-b2.md", "references/version-ledger.md", "goethe"),
+    "telc-b2": ("references/exam-telc-b2.md", "references/version-ledger.md", "telc"),
+    "testdaf-digital": ("references/exam-testdaf-digital.md", "references/testdaf-source-ledger.md", "testdaf-digital"),
+    "testdaf-paper": ("references/exam-testdaf-paper.md", "references/testdaf-source-ledger.md", "testdaf-paper"),
+}
+
+PROFILE_REGISTRY_HEADERS = ("Profile", "Resource", "Source ledger", "Snapshot", "Status")
+UPGRADE_FILES = (
+    "references/testdaf-c1-c2-upgrade-roadmap.md",
+    "references/research-preservation-map.md",
+    "references/cefr-c1-c2-standard.md",
+    "references/university-language-requirements.md",
+    "references/testdaf-source-ledger.md",
+    *TESTDAF_PROFILES,
+)
+LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
+RELEASE_STREAMS = (
+    "Live-source review",
+    "Deterministic checks",
+    "Skill-package validation",
+    "Independent behavioural tests",
+)
+
+ADVANCED_SOURCE_HEADERS = (
+    "ID", "Evidence type / issuer", "Document/version and direct source", "Reviewed",
+    "Supported claim / location", "Status and limits",
+)
 
 PROFILE_HEADINGS = (
     "## Task map",
@@ -93,6 +140,25 @@ class Issue:
 
     def as_dict(self) -> dict[str, str]:
         return dataclasses.asdict(self)
+
+
+@dataclasses.dataclass(frozen=True)
+class Version:
+    major: int
+    minor: int
+    patch: int
+    prerelease: str | None
+
+    @classmethod
+    def parse(cls, value: str | None) -> Version | None:
+        match = SEMVER_RE.fullmatch(value or "")
+        if not match:
+            return None
+        return cls(*(int(match[key]) for key in ("major", "minor", "patch")), match["prerelease"])
+
+    @property
+    def stable(self) -> bool:
+        return self.prerelease is None
 
 
 def _read(root: pathlib.Path, relative: str, issues: list[Issue]) -> str:
@@ -186,7 +252,6 @@ def _validate_metadata(
 
     readme = texts["README.md"]
     ledger = texts["references/version-ledger.md"]
-    scorer = texts["scripts/score_b2.py"]
 
     readme_version = _first_match(
         r"^Current version:\s*\*\*([^*]+)\*\*",
@@ -216,13 +281,6 @@ def _validate_metadata(
         "references/version-ledger.md",
         issues,
     )
-    scorer_snapshot = _first_match(
-        r'^SNAPSHOT_DATE\s*=\s*"(\d{4}-\d{2}-\d{2})"$',
-        scorer,
-        "MISSING_SCORER_SNAPSHOT",
-        "scripts/score_b2.py",
-        issues,
-    )
 
     for label, actual, path in (
         ("README", readme_version, "README.md"),
@@ -247,14 +305,6 @@ def _validate_metadata(
                 "SNAPSHOT_MISMATCH",
                 "README.md",
                 f"README has {readme_snapshot}; ledger has {ledger_snapshot}",
-            )
-        )
-    if scorer_snapshot and ledger_snapshot and scorer_snapshot != ledger_snapshot:
-        issues.append(
-            Issue(
-                "SCORER_SNAPSHOT_MISMATCH",
-                "scripts/score_b2.py",
-                f"scorer has {scorer_snapshot}; ledger has {ledger_snapshot}",
             )
         )
 
@@ -298,13 +348,14 @@ def _validate_metadata(
                 )
             )
 
-    if version and version.startswith("1."):
+    parsed = Version.parse(version)
+    if parsed and parsed.major >= 1:
         if not (root / "tests/test_validate_release.py").is_file():
             issues.append(
                 Issue(
                     "MISSING_RELEASE_TESTS",
                     "tests/test_validate_release.py",
-                    "stable release requires validator mutation tests",
+                    "versions based on the stable contract require validator mutation tests",
                 )
             )
         roadmap = texts["references/research-roadmap.md"]
@@ -318,11 +369,21 @@ def _validate_metadata(
                 Issue("MISSING_WP10_CHECKS", "references/acceptance-prompts.md", "WP10 checks are absent")
             )
 
+    if parsed and parsed.major >= 2:
+        state = _first_match(
+            r"^\| Release state \| ([^|]+) \|$", ledger,
+            "MISSING_RELEASE_STATE", "references/version-ledger.md", issues,
+        )
+        allowed = {"Complete", "Candidate"} if parsed.stable else {"Development"}
+        if state and state not in allowed:
+            issues.append(Issue("RELEASE_STATE_MISMATCH", "references/version-ledger.md",
+                                f"{version} requires one of {sorted(allowed)}; found {state!r}"))
+
     return version, snapshot
 
 
-def _validate_paths(root: pathlib.Path, issues: list[Issue]) -> None:
-    for required in CORE_FILES:
+def _validate_paths(root: pathlib.Path, issues: list[Issue], required_files: Iterable[str] = CORE_FILES) -> None:
+    for required in required_files:
         if not (root / required).is_file():
             issues.append(Issue("MISSING_FILE", required, "required file is absent"))
 
@@ -354,21 +415,101 @@ def _validate_paths(root: pathlib.Path, issues: list[Issue]) -> None:
                 issues.append(Issue("BROKEN_ROUTED_RESOURCE", relative, routed))
 
 
-def _validate_source_ledger(
-    ledger: str,
+def _profile_snapshot(text: str, path: str, issues: list[Issue]) -> dt.date | None:
+    if path in PROFILE_SPECS:
+        pattern = r"full official-source recheck:\s*(\d{4}-\d{2}-\d{2})"
+    elif path.endswith("exam-testdaf-digital.md"):
+        pattern = r"Research snapshot:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*"
+    else:
+        pattern = r"Verified on\s*\*\*(\d{4}-\d{2}-\d{2})\*\*"
+    value = _first_match(pattern, text, "MISSING_PROFILE_SNAPSHOT", path, issues)
+    return _parse_date(value, "INVALID_PROFILE_SNAPSHOT", path, issues) if value else None
+
+
+def _validate_profile_registry(
+    texts: dict[str, str],
+    version: Version | None,
     snapshot: dt.date | None,
     as_of: dt.date,
     issues: list[Issue],
-) -> set[str]:
+) -> dict[str, dt.date]:
+    """Bound each provider to its actual profile review, never the integration date."""
     path = "references/version-ledger.md"
-    table = _section_table(ledger, "## Active source ledger", path, issues)
-    if not table:
-        return set()
-    if tuple(table[0]) != SOURCE_HEADERS:
-        issues.append(Issue("SOURCE_LEDGER_SCHEMA", path, "expected exactly 11 source columns"))
+    ledger = texts[path]
+    native = {
+        provider: _profile_snapshot(texts[resource], resource, issues)
+        for resource, (provider, _) in PROFILE_SPECS.items()
+    }
+    for resource, (provider, _) in TESTDAF_PROFILES.items():
+        if resource in texts:
+            native[provider] = _profile_snapshot(texts[resource], resource, issues)
 
+    if "## Profile registry" not in ledger:
+        if version and version.major >= 2:
+            issues.append(Issue("MISSING_PROFILE_REGISTRY", path, "2.x requires all five isolated profiles"))
+        return {key: value for key, value in native.items() if value is not None}
+
+    table = _section_table(ledger, "## Profile registry", path, issues)
+    if not table or tuple(table[0]) != PROFILE_REGISTRY_HEADERS:
+        issues.append(Issue("PROFILE_REGISTRY_SCHEMA", path, "expected five profile registry columns"))
+        return {key: value for key, value in native.items() if value is not None}
+    seen: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(PROFILE_REGISTRY_HEADERS):
+            issues.append(Issue("PROFILE_REGISTRY_COLUMNS", path, "expected five fields for each profile"))
+            continue
+        name, resource, source_ledger, date, status = (cell.strip("`") for cell in row)
+        if name in seen:
+            issues.append(Issue("DUPLICATE_PROFILE", path, name))
+        seen.add(name)
+        if name not in PROFILE_REGISTRY:
+            issues.append(Issue("UNKNOWN_PROFILE", path, name))
+            continue
+        expected_resource, expected_ledger, provider = PROFILE_REGISTRY[name]
+        if resource != expected_resource or source_ledger != expected_ledger:
+            issues.append(Issue("PROFILE_RESOURCE_MISMATCH", path, f"{name}: unexpected resource or source ledger"))
+        if status not in {"Active", "Research-only"}:
+            issues.append(Issue("INVALID_PROFILE_STATUS", path, f"{name}: {status!r}"))
+        date_value = _parse_date(date, "INVALID_PROFILE_SNAPSHOT", path, issues)
+        if not date_value:
+            continue
+        if date_value > as_of:
+            issues.append(Issue("PROFILE_FROM_FUTURE", path, f"{name}: {date_value} > {as_of}"))
+        if version and version.major >= 2 and snapshot and date_value > snapshot:
+            issues.append(Issue("PROFILE_AFTER_INTEGRATION", path, f"{name}: {date_value} > {snapshot}"))
+        if native.get(provider) != date_value:
+            issues.append(Issue("PROFILE_SNAPSHOT_MISMATCH", expected_resource,
+                                f"profile has {native.get(provider)}; registry has {date_value}"))
+    for name in PROFILE_REGISTRY.keys() - seen:
+        issues.append(Issue("MISSING_PROFILE", path, name))
+    # Use the dated profile itself when a registry has been relabelled. Otherwise
+    # an integration-only edit could silently freshen the provider's evidence.
+    return {key: value for key, value in native.items() if value is not None}
+
+
+def _validate_scorer_snapshot(text: str, profiles: dict[str, dt.date], issues: list[Issue]) -> None:
+    path = "scripts/score_b2.py"
+    value = _first_match(r'^SNAPSHOT_DATE\s*=\s*"(\d{4}-\d{2}-\d{2})"$', text,
+                         "MISSING_SCORER_SNAPSHOT", path, issues)
+    date = _parse_date(value, "INVALID_SCORER_SNAPSHOT", path, issues) if value else None
+    if date:
+        for provider in ("osd", "goethe", "telc"):
+            if profiles.get(provider) and date != profiles[provider]:
+                issues.append(Issue("SCORER_SNAPSHOT_MISMATCH", path,
+                                    f"{provider} profile has {profiles[provider]}; scorer has {date}"))
+
+
+def _validate_source_ledger(
+    rows: list[list[str]],
+    path: str,
+    snapshot: dt.date | None,
+    as_of: dt.date,
+    issues: list[Issue],
+    profiles: dict[str, dt.date],
+    staged: bool = False,
+) -> set[str]:
     source_ids: set[str] = set()
-    for row_number, row in enumerate(table[1:], start=1):
+    for row_number, row in enumerate(rows, start=1):
         if len(row) != len(SOURCE_HEADERS):
             issues.append(
                 Issue(
@@ -406,17 +547,27 @@ def _validate_source_ledger(
 
         retrieved = _parse_date(record["Retrieved"], "INVALID_RETRIEVAL_DATE", path, issues)
         if retrieved:
-            if snapshot and retrieved > snapshot:
+            provider_id = _provider_for_id(source_id)
+            bound = profiles.get(provider_id, snapshot)
+            if provider_id == "testdaf":
+                available = [profiles[key] for key in ("testdaf-digital", "testdaf-paper") if key in profiles]
+                bound = min(available) if available else snapshot
+            if bound and retrieved > bound:
                 issues.append(
-                    Issue("SOURCE_AFTER_SNAPSHOT", path, f"{source_id}: {retrieved} > {snapshot}")
+                    Issue("SOURCE_AFTER_SNAPSHOT", path, f"{source_id}: {retrieved} > {bound}")
                 )
             if retrieved > as_of:
                 issues.append(Issue("SOURCE_FROM_FUTURE", path, f"{source_id}: {retrieved} > {as_of}"))
 
             provider = record["Issuer"].casefold()
-            is_provider = any(name in provider for name in ("ösd", "goethe", "telc"))
+            is_provider = provider_id is not None or any(
+                name in provider for name in ("ösd", "goethe", "telc", "testdaf", "g.a.s.t.")
+            )
             is_official = "official" in record["Evidence type"].casefold()
-            is_active = record["Status"].casefold().startswith("active")
+            status = record["Status"].casefold()
+            is_active = status.startswith("active") or (
+                staged and not status.startswith(("superseded", "unresolved"))
+            )
             is_mutable = not record["Mutable?"].casefold().startswith("no")
             if is_provider and is_official and is_active and is_mutable:
                 age = (as_of - retrieved).days
@@ -449,6 +600,12 @@ def _provider_for_id(source_id: str) -> str | None:
         return "goethe"
     if source_id.startswith(("TELC-", "T-")):
         return "telc"
+    if source_id.startswith("TD-D-"):
+        return "testdaf-digital"
+    if source_id.startswith("TD-P-"):
+        return "testdaf-paper"
+    if source_id.startswith(("TD-C-", "TD-A-")):
+        return "testdaf"
     return None
 
 
@@ -477,6 +634,167 @@ def _validate_provider_profiles(texts: dict[str, str], issues: list[Issue]) -> N
                 issues.append(Issue("FOREIGN_PROVIDER_CITATION", path, source_id))
             elif source_id not in aliases:
                 issues.append(Issue("UNRESOLVED_PROVIDER_CITATION", path, source_id))
+
+
+def _source_tables(text: str, path: str, issues: list[Issue]) -> list[list[str]]:
+    """Read all TestDaF source tables, including shared/admission evidence."""
+    rows: list[list[str]] = []
+    in_source_table = False
+    separator = False
+    tables = 0
+    for line in text.splitlines():
+        if not line.strip().startswith("|"):
+            in_source_table = False
+            continue
+        cells = _row_cells(line)
+        if cells and cells[0] == "ID":
+            in_source_table = True
+            separator = True
+            tables += 1
+            if tuple(cells) != SOURCE_HEADERS:
+                issues.append(Issue("SOURCE_LEDGER_SCHEMA", path, "expected exactly 11 source columns"))
+            continue
+        if in_source_table:
+            if separator:
+                if not _is_separator(cells):
+                    issues.append(Issue("MALFORMED_TABLE", path, "source table separator is missing"))
+                separator = False
+            else:
+                rows.append(cells)
+    if not tables or not rows:
+        issues.append(Issue("MISSING_SOURCE_TABLE", path, "no complete TestDaF source records"))
+    return rows
+
+
+def _validate_testdaf_profiles(
+    texts: dict[str, str], source_ids: set[str], issues: list[Issue],
+) -> None:
+    for path, (provider, headings) in TESTDAF_PROFILES.items():
+        if path not in texts:
+            continue
+        text = texts[path]
+        for heading in headings:
+            if not _heading_block(text, heading):
+                issues.append(Issue("MISSING_PROVIDER_SECTION", path, heading))
+        citations = _citation_ids(text)
+        if not citations:
+            issues.append(Issue("MISSING_PROVIDER_CITATIONS", path, "profile has no source-linked claims"))
+        for source_id in citations:
+            cited_provider = _provider_for_id(source_id)
+            if cited_provider not in {provider, "testdaf"}:
+                issues.append(Issue("FOREIGN_PROVIDER_CITATION", path, source_id))
+            elif source_id not in source_ids:
+                issues.append(Issue("UNRESOLVED_LEDGER_CITATION", path, source_id))
+
+
+def _validate_advanced_sources(
+    text: str, as_of: dt.date, issues: list[Issue],
+) -> set[str]:
+    path = "references/cefr-c1-c2-standard.md"
+    table = _section_table(text, "## Source and preservation record", path, issues)
+    if not table:
+        return set()
+    if tuple(table[0]) != ADVANCED_SOURCE_HEADERS:
+        issues.append(Issue("ADVANCED_SOURCE_SCHEMA", path, "expected six advanced source columns"))
+    review = _first_match(r"Research review:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text,
+                          "MISSING_ADVANCED_REVIEW", path, issues)
+    review_date = _parse_date(review, "INVALID_ADVANCED_REVIEW", path, issues) if review else None
+    ids: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(ADVANCED_SOURCE_HEADERS):
+            issues.append(Issue("ADVANCED_SOURCE_COLUMNS", path, "expected six advanced source fields"))
+            continue
+        source_id = row[0]
+        if not SOURCE_ID_RE.fullmatch(source_id) or not source_id.startswith("ADV-"):
+            issues.append(Issue("INVALID_SOURCE_ID", path, source_id))
+        elif source_id in ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", path, source_id))
+        ids.add(source_id)
+        if not all(row):
+            issues.append(Issue("EMPTY_SOURCE_FIELD", path, source_id))
+        date = _parse_date(row[3], "INVALID_RETRIEVAL_DATE", path, issues)
+        if date:
+            if review_date and date > review_date:
+                issues.append(Issue("SOURCE_AFTER_SNAPSHOT", path, f"{source_id}: {date} > {review_date}"))
+            if date > as_of:
+                issues.append(Issue("SOURCE_FROM_FUTURE", path, f"{source_id}: {date} > {as_of}"))
+            # The advanced reference documents a quarterly review for these live
+            # pages. Its stable Companion Volume edition is reviewed separately
+            # at integration and does not acquire an invented 92-day expiry.
+            if source_id.startswith(("ADV-COE-", "ADV-TD-")) and (as_of - date).days > 92:
+                issues.append(Issue("STALE_ADVANCED_SOURCE", path, f"{source_id}: {(as_of - date).days} days old"))
+        if not re.search(r"https://[^\s)>]+", row[2]) or "http://" in row[2]:
+            issues.append(Issue("INVALID_SOURCE_URL", path, source_id))
+    if not ids:
+        issues.append(Issue("MISSING_SOURCE_TABLE", path, "no advanced source records"))
+    return ids
+
+
+def _validate_release_evidence(
+    root: pathlib.Path, version: str | None, parsed: Version | None,
+    snapshot: dt.date | None, issues: list[Issue],
+) -> None:
+    if not parsed or parsed.major < 1:
+        return
+    legacy_text = _read(root, LEGACY_EVIDENCE, issues)
+    if legacy_text.strip():
+        legacy_table = _section_table(legacy_text, "## Release identity", LEGACY_EVIDENCE, issues)
+        legacy_identity = {row[0]: row[1].strip("`") for row in legacy_table[1:] if len(row) == 2}
+        if (not legacy_table or tuple(legacy_table[0]) != ("Field", "Value")
+                or legacy_identity.get("Version") != "1.0.0"
+                or not legacy_identity.get("Evidence status", "").startswith("Complete")
+                or not re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", legacy_identity.get("Frozen candidate commit", ""))):
+            issues.append(Issue("INVALID_LEGACY_EVIDENCE", LEGACY_EVIDENCE,
+                                "preserved 1.0.0 identity and complete frozen-candidate record are required"))
+    elif (root / LEGACY_EVIDENCE).is_file():
+        issues.append(Issue("INVALID_LEGACY_EVIDENCE", LEGACY_EVIDENCE, "the preserved attestation is empty"))
+    if not parsed.stable:
+        return
+    # The original release's attestation predates the structured stream schema.
+    # Preserve it without rewriting its frozen historical evidence.
+    if version == "1.0.0":
+        return
+    path = f"references/release-evidence-{version}.md"
+    text = _read(root, path, issues)
+    if not text.strip():
+        if (root / path).is_file():
+            issues.append(Issue("INVALID_RELEASE_EVIDENCE", path, "the current release attestation is empty"))
+        return
+    table = _section_table(text, "## Release identity", path, issues)
+    identity: dict[str, str] = {}
+    if table:
+        if tuple(table[0]) != ("Field", "Value"):
+            issues.append(Issue("RELEASE_EVIDENCE_SCHEMA", path, "identity must use Field | Value"))
+        for row in table[1:]:
+            if len(row) != 2:
+                issues.append(Issue("RELEASE_EVIDENCE_COLUMNS", path, "identity requires two fields"))
+                continue
+            if row[0] in identity:
+                issues.append(Issue("DUPLICATE_EVIDENCE_FIELD", path, row[0]))
+            identity[row[0]] = row[1].strip("`")
+    for field, expected in (("Version", version), ("Source snapshot", str(snapshot)), ("Evidence status", "Complete")):
+        if identity.get(field) != expected:
+            issues.append(Issue("RELEASE_EVIDENCE_MISMATCH", path, f"{field} must be {expected!r}"))
+    if not re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", identity.get("Frozen candidate commit", "")):
+        issues.append(Issue("INVALID_CANDIDATE_COMMIT", path, "a full lowercase Git object ID is required"))
+    gates = _section_table(text, "## Gate results", path, issues)
+    streams: dict[str, tuple[str, str]] = {}
+    if gates:
+        if tuple(gates[0]) != ("Stream", "Result", "Evidence"):
+            issues.append(Issue("RELEASE_GATES_SCHEMA", path, "gates must use Stream | Result | Evidence"))
+        for row in gates[1:]:
+            if len(row) != 3:
+                issues.append(Issue("RELEASE_GATES_COLUMNS", path, "each stream requires three fields"))
+                continue
+            stream, result, evidence = row
+            if stream in streams:
+                issues.append(Issue("DUPLICATE_RELEASE_STREAM", path, stream))
+            streams[stream] = (result, evidence)
+    if set(streams) != set(RELEASE_STREAMS):
+        issues.append(Issue("RELEASE_STREAMS_MISMATCH", path, "all four distinct release streams are required"))
+    for stream, (result, evidence) in streams.items():
+        if result != "PASS" or not evidence or evidence.casefold() in {"pending", "todo", "not run", "n/a", "unavailable", "-"}:
+            issues.append(Issue("INCOMPLETE_RELEASE_GATE", path, f"{stream}: requires PASS and an evidence record"))
 
 
 def _heading_block(text: str, heading_start: str) -> str:
@@ -550,21 +868,59 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     root = root.resolve()
     as_of = as_of or dt.date.today()
     issues: list[Issue] = []
-    _validate_paths(root, issues)
-
     text_paths = set(CORE_FILES) | {
         "references/writing-provider-cards.md",
         "references/speaking-provider-cards.md",
     }
     texts = {path: _read(root, path, issues) for path in text_paths}
-    _, snapshot = _validate_metadata(root, texts, issues)
+    version, snapshot = _validate_metadata(root, texts, issues)
+    parsed = Version.parse(version)
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("SNAPSHOT_FROM_FUTURE", "references/version-ledger.md",
+                            f"{snapshot} > {as_of}"))
+    required = set(CORE_FILES)
+    if parsed and parsed.major >= 1:
+        required.add(LEGACY_EVIDENCE)
+    if parsed and parsed.major >= 2:
+        required.update(UPGRADE_FILES)
+    staged_files = {"references/testdaf-source-ledger.md", *TESTDAF_PROFILES}
+    if any((root / path).is_file() for path in staged_files):
+        required.update(staged_files)
+    if (root / "references/cefr-c1-c2-standard.md").is_file():
+        required.add("references/cefr-c1-c2-standard.md")
+    for path in required - text_paths:
+        texts[path] = _read(root, path, issues)
+    _validate_paths(root, issues, required)
+    profiles = _validate_profile_registry(texts, parsed, snapshot, as_of, issues)
+    _validate_scorer_snapshot(texts["scripts/score_b2.py"], profiles, issues)
+
+    ledger_path = "references/version-ledger.md"
+    table = _section_table(texts[ledger_path], "## Active source ledger", ledger_path, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", ledger_path, "expected exactly 11 source columns"))
     source_ids = _validate_source_ledger(
-        texts["references/version-ledger.md"], snapshot, as_of, issues
+        table[1:] if table else [], ledger_path, snapshot, as_of, issues, profiles,
     )
+    td_path = "references/testdaf-source-ledger.md"
+    if td_path in texts:
+        td_ids = _validate_source_ledger(
+            _source_tables(texts[td_path], td_path, issues), td_path, None, as_of, issues, profiles, staged=True,
+        )
+        for duplicate in source_ids & td_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", td_path, duplicate))
+        source_ids.update(td_ids)
+        _validate_testdaf_profiles(texts, td_ids, issues)
+    advanced_path = "references/cefr-c1-c2-standard.md"
+    if advanced_path in texts:
+        advanced_ids = _validate_advanced_sources(texts[advanced_path], as_of, issues)
+        for duplicate in source_ids & advanced_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", advanced_path, duplicate))
+        source_ids.update(advanced_ids)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)
     _validate_acceptance(texts["references/acceptance-prompts.md"], issues)
+    _validate_release_evidence(root, version, parsed, snapshot, issues)
     return sorted(set(issues))
 
 

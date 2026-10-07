@@ -1,22 +1,24 @@
-# Coach German B2
+# Coach German
 
-Current version: **1.0.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.0.0-dev.1** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-08-26**
+Source snapshot: **2026-10-07**
 
-Coach German B2 is a research-grounded Codex skill for German learning from foundations through CEFR B2 and for provider-aware B2 exam preparation. It separates teaching, deliberate-practice coaching, test strategy, examiner-style simulation, and provisional assessment so that each mode follows the right evidence and constraints.
+Release state: **Development**. This is an integration date, not a blanket source refresh. Last stable release: **1.0.0**.
 
-ÖSD Zertifikat B2 is the primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 are supported through separate, dated profiles after the provider and variant are identified. Mutable rules are still verified against current official material for high-stakes use.
+Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; the full TestDaF coaching workflows are being implemented in stages.
 
-## Planned C1–C2 and TestDaF upgrade
+The [capability table](references/scope-routing.md) is the authority for current scope. Digital and paper TestDaF factual profiles and a university-language verification workflow are available. Faithful TestDaF simulations, productive TDN grading, full mocks, dedicated advanced plans, and readiness forecasts remain pending. Existing ÖSD Zertifikat B2, Goethe-Zertifikat B2, and telc Deutsch B2 workflows remain supported when selected. Mutable facts require current official verification before consequential use.
 
-The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven implementation milestones for a German coach through C1–C2, primarily preparing learners for TestDaF TDN 4 in all four sections and higher. It preserves and extends the existing research, keeps digital and paper TestDaF separate, and specifies acceptance checks and a commit/push checkpoint after each step in this repository. Version 1.0.0 remains the current B2 release; the planned stable upgrade is 2.0.0.
+## C1–C2 and TestDaF upgrade progress
 
-Step 1 research is available in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These are research inputs for later implementation; TestDaF coaching and C1/C2 assessment are not yet active capabilities of version 1.0.0.
+The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduces the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Stable 2.0.0 remains a later milestone.
 
-Step 2 adds the [C1–C2 academic German construct](references/cefr-c1-c2-standard.md), reviewed on 2026-10-06. It supplements the preserved B2 research with official scale locations, compact level contrasts, original academic diagnostic tasks, evidence limits, and separate admission-target, TDN 5, and broader C2 priorities. It remains staged research for the later coaching workflows.
+Step 1 research remains in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These support factual guidance; a researched profile alone does not activate an exam workflow.
 
-## Capabilities
+Step 2's [C1–C2 academic German construct](references/cefr-c1-c2-standard.md), reviewed on 2026-10-06, supplies general objectives, original academic probes, and provisional activity feedback. It keeps the admission target, TDN 5 stretch goals, and broader C2 development separate. It does not certify a whole level or provide calibrated advanced grading.
+
+## Preserved B2 workflows
 
 The skill is designed to:
 
@@ -38,12 +40,13 @@ The skill is designed to:
 - report readiness with E0-E4 evidence eligibility, criterion ranges, provider-specific gates, scoped decision labels, and separate confidence dimensions; and
 - maintain releases through a repeatable gate that records changed and explicitly unchanged claims, retires superseded rules, validates repository invariants offline, reruns scoring and package checks, and requires independent behavioural forward tests.
 
-Version 1.0.0 completes the planned capability envelope by integrating Work Packages 0-10: routing and version control; the CEFR B2 construct; isolated ÖSD, Goethe, and telc profiles with deterministic scoring; the A1-to-B2 language, lexical, and diagnostic system; receptive, writing, speaking, adaptive-planning, readiness, calibration, and interruption-safe live-interaction protocols; and repeatable quality assurance and maintenance. WP10 keeps dated live-source review, deterministic offline validation with mutation tests, provider-scoring tests, official skill-package validation, and independent behavioural forward tests as separate required gates; a pass in one stream cannot compensate for a failure or unresolved item in another.
+The stable 1.0.0 baseline integrated Work Packages 0–10. Its B2 protocols, provider profiles, scorer behaviour, calibration limits, and frozen release attestation are preserved. Development routing makes their scope explicit so that those workflows cannot silently become TestDaF or C2 workflows. Source, deterministic, package, and independent behavioural evidence remain separate required streams.
 
 ## Limits and safeguards
 
 - This is an educational coaching tool, not an official examination service. It cannot issue a certificate, official score, or guaranteed pass prediction.
-- ÖSD, Goethe, and telc formats, timing, scoring, aids, and pass rules are not interchangeable.
+- TestDaF digital/paper and the secondary B2 providers have separate formats, timing, scoring, aids, and result rules.
+- TestDaF TDN 5 is not a C2 certificate; broader C2 development is optional for the admission target.
 - Mutable exam facts must be checked against current official provider material before high-stakes use.
 - A transcript cannot support pronunciation, prosody, sound-based intelligibility, actual timing/pauses/overlap, a complete fluency rating, or a full provider speaking result; usable audio and all scored tasks are required.
 - Live-session transcripts and summaries are derived layers: they never silently replace source audio, typed turns, earlier transcripts, speaker attribution, or a recorded gap.
@@ -51,23 +54,25 @@ Version 1.0.0 completes the planned capability envelope by integrating Work Pack
 - Generated assessment is provisional. Consequential productive ratings preserve unsupported ranges and call for genuinely independent qualified human review; one general-purpose automated rating is not an authorised provider result.
 - Study hours, teaching-unit estimates, app streaks, flashcard scores, and calendar completion do not establish a personal B2 date or guaranteed result.
 - The skill uses public sample material or original practice material. It does not reproduce confidential, leaked, or substantial copyrighted exam content.
-- The active scope is general-language German through B2, including only the adult or youth variants named in the provider profiles. Specialist B2 products and C1 exam simulation/scoring are outside the current scope.
+- General academic C1/C2 objectives, original practice, and provisional activity feedback are available. Implemented provider simulation/scoring remains limited to the documented B2 variants; specialist products and other C1/C2 certificate exams need separate implemented profiles. Operational TestDaF workflows remain pending as listed in the capability table.
 
 ## Install
 
 Clone or copy the repository into a discoverable Codex skills directory:
 
 ```text
-$CODEX_HOME/skills/coach-german-b2
+$CODEX_HOME/skills/coach-german
 ```
 
 If `CODEX_HOME` is not set, use:
 
 ```text
-~/.codex/skills/coach-german-b2
+~/.codex/skills/coach-german
 ```
 
-The installed directory must contain `SKILL.md` at its root. Start a new Codex session after installation so skill discovery can refresh. Invoke it explicitly with `$coach-german-b2`, or ask a matching German-learning or B2-preparation question and allow normal skill selection.
+The installed directory must contain `SKILL.md` at its root. Start a new Codex session after installation so discovery can refresh. Invoke it with `$coach-german`, or ask a matching German-learning question and allow normal skill selection.
+
+When replacing an installed 1.0.0 copy, install under the new name and remove or rename the old discoverable `coach-german-b2` copy to avoid two competing skills. Keep any archived copy outside the discoverable skills directory. `$coach-german-b2` is not an alias for the renamed skill. This repository change does not automatically update a separate local installation.
 
 ## Repository layout
 
@@ -83,6 +88,13 @@ German-Skill/
 │   ├── version-ledger.md     Internal release and source-change record
 │   ├── research-roadmap.md   Work packages, research rules, and definition of done
 │   ├── cefr-b2-standard.md   Work Package 1 CEFR B2 construct
+│   ├── cefr-c1-c2-standard.md Advanced academic objectives and activity evidence
+│   ├── testdaf-c1-c2-upgrade-roadmap.md Current upgrade milestones
+│   ├── testdaf-source-ledger.md Separately dated official TestDaF evidence
+│   ├── exam-testdaf-digital.md Digital factual profile; operational workflows pending
+│   ├── exam-testdaf-paper.md Paper factual profile; operational workflows pending
+│   ├── university-language-requirements.md Current institutional verification workflow
+│   ├── research-preservation-map.md Historical inventory and applicability decisions
 │   ├── exam-osd-zb2.md       Work Package 2 ÖSD ZB2 profile
 │   ├── exam-goethe-b2.md     Work Package 2 Goethe-Zertifikat B2 profile
 │   ├── exam-telc-b2.md       Work Package 2 telc Deutsch B2 profile
@@ -129,11 +141,11 @@ Additional focused references and deterministic scripts are added only when thei
 
 See [`references/research-roadmap.md`](references/research-roadmap.md) for research questions, acceptance criteria, and the full definition of done.
 
-The frozen-candidate configuration, raw forward-test requests and results, gate outcomes, limitations, and publication provenance for this release are retained in [`references/release-evidence-1.0.0.md`](references/release-evidence-1.0.0.md).
+The frozen-candidate configuration, raw forward-test requests/results, gates, limitations, and publication provenance for the preserved stable release remain in [`references/release-evidence-1.0.0.md`](references/release-evidence-1.0.0.md). That record does not attest the development version's advanced routes.
 
 ## Source freshness
 
-The bundled research is a dated snapshot, not a promise that external rules or usage remain unchanged. The repository snapshot date is **2026-08-26**. The CEFR construct is anchored in Council of Europe material; German grammar and valency route through IDS grammis, lexical/corpus evidence through DWDS, spelling through the 2024 official rules, receptive diagnostics through public provider models plus peer-reviewed diagnostic/strategy research, writing feedback through current public rubrics plus rater/corrective-feedback research, speaking through current task/rubric/examiner sources plus limited interaction and pronunciation research, live-interaction evidence through rechecked provider administration rules and bounded speech-recognition research, learning design through bounded L2 syntheses and primary studies on allocation, spacing, retrieval, feedback, repetition, self-regulation, and adherence, and readiness calibration through official CEFR linking guidance, rater/task research, automated writing/speaking research, and narrowly scoped provider benchmark assets. Population, task, delay, transfer, configuration, independence, and calibration limits remain explicit. Exact provider rules remain isolated in dated profiles and must still be checked against current official documents for consequential use.
+The integration snapshot is **2026-10-07**. Sources retain their independent dates: B2 providers/scorer **2026-08-26**, TestDaF **2026-10-05**, and the advanced construct **2026-10-06**. The [profile registry and ledgers](references/version-ledger.md) preserve those boundaries; renaming the skill does not refresh research or prove transfer to advanced learners. Existing grammar, lexical, orthographic, diagnostic, learning-design, and calibration sources keep their original populations, tasks, conditions, dates, and limitations. The new construct is grounded in Council of Europe sources. Mutable facts require direct verification for consequential use.
 
 The active official controlling sets for ÖSD, Goethe, and telc were reopened on 2026-08-26. No numeric, scoring, format, or procedural claim changed. One moved ÖSD retake-guidance URL was replaced with its current official URL while preserving the unchanged rule and its traceability. Unavailable non-controlling video endpoints did not receive fabricated fresh retrieval dates. The next completed review of active provider-mutable sources is due no later than 2026-11-26, or sooner after a relevant provider change.
 
@@ -148,6 +160,8 @@ Source or scoring changes must replace superseded active claims rather than leav
 ## Versioning and release policy
 
 This project follows Semantic Versioning. The 0.x releases were the integration series, with each completed work package advancing the minor version. Version 1.0.0 declares the documented supported scope, mode routes, provider isolation, evidence and safety boundaries, required resource paths, and release gate to be the stable public contract. It does not make mutable exam rules timeless or convert provisional coaching and assessment into an official service.
+
+The 2.x development series uses prereleases beginning with `2.0.0-dev.1`. Its integration date is separate from each profile's source snapshot. Development versions still enforce resource, source, freshness, and legacy-regression checks; stable candidates and completed releases additionally require frozen evidence for all four gate streams. Neither a higher major version nor `Candidate` status bypasses those gates.
 
 - **MAJOR** (`X.0.0`) for incompatible changes to the stable public behaviour, routing contract, supported scope, evidence boundaries, or required resource structure;
 - **MINOR** (`X.Y.0`) for backward-compatible material capabilities, new provider coverage, or substantial new workflows; and
@@ -165,6 +179,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.0.0-dev.1 | 2026-10-07 | Development | TestDaF-first identity and capability-aware routing; general advanced construct/practice/feedback; retained B2 workflows; independent source snapshots; prerelease and version-independent release validation |
 | 1.0.0 | 2026-08-26 | Complete | First stable contract; Work Packages 0-10 complete; repeatable source-review and release-stop workflow; active provider sets rechecked with no rule change and one moved ÖSD URL; offline release validator and mutation tests; separate scoring/package gates; independent behavioural forward tests; 92-day review gate |
 | 0.10.0 | 2026-08-25 | Complete | Work Package 9: interruption-safe live speaking; guarded state transitions and roles; clear stop and checkpoint recovery; provider-specific interruption boundaries; append-only source/transcript/amendment/summary provenance; grounded summaries; mixed-modality and readiness limits; adversarial behavioural checks |
 | 0.9.0 | 2026-08-24 | Complete | Work Package 8: evidence-bounded readiness decisions; E0-E4 eligibility and contamination controls; criterion-range and provider-gate propagation; scoped labels and confidence caps; independent-rating provenance; five calibration streams; procedurally blinded, non-sealed nine-response telc writing case audit; adversarial behavioural checks |
@@ -179,4 +194,4 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 ## Disclaimer
 
-This independent project is not affiliated with, endorsed by, or authorised by the Council of Europe, ÖSD, Goethe-Institut, or telc. Provider names are used only to identify public exam profiles. Always rely on the relevant provider's current official regulations for registration, permitted aids, scoring, results, and certification decisions.
+This independent project is not affiliated with, endorsed by, or authorised by the Council of Europe, g.a.s.t./TestDaF, ÖSD, Goethe-Institut, or telc. Provider names identify public exam profiles. Rely on the relevant provider's current official regulations for registration, permitted aids, scoring, results, and certification decisions.

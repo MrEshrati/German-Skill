@@ -1,6 +1,6 @@
 # C1–C2 academic German: construct and coaching evidence
 
-Research review: **2026-10-06**. Roadmap milestone: **step 2**. Status: **staged research**, supplementing the unchanged [B2 construct](cefr-b2-standard.md). Version 1.0.0 remains the active B2 release; this reference does not activate advanced assessment, TestDaF grading, or a new certificate-exam route.
+Research review: **2026-10-06**. Roadmap milestone: **step 2 research; step 3 construct route**. Status: **available for general academic objectives, original practice, and provisional activity feedback**, supplementing the unchanged [B2 construct](cefr-b2-standard.md). The [capability table](scope-routing.md) controls eligibility. This route does not establish calibrated advanced grading, a comprehensive C2 curriculum, TestDaF scoring, or another certificate-exam workflow. Source dates and the historical step-2 verification record remain unchanged.
 
 Use this reference to choose academic learning objectives and interpret observable evidence. Keep three decisions separate: a provisional CEFR activity profile, an official TestDaF section result, and a programme's language-admission requirement. The [digital profile](exam-testdaf-digital.md), [paper profile](exam-testdaf-paper.md), and [admission workflow](university-language-requirements.md) supply the separate exam and institutional context.
 

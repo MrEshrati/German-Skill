@@ -1,6 +1,6 @@
 # Digital TestDaF — staged research profile
 
-Research snapshot: **2026-10-05**. Status: **research-only; not an operational route in the released B2 skill 1.0.0**. This file supports the upgrade roadmap; it does not enable simulations, official scoring, or C1–C2 certification. Source IDs resolve to the central [TestDaF source ledger](testdaf-source-ledger.md).
+Research snapshot: **2026-10-05**. Status: **research-only exam profile**. The development coach may use this dated evidence for factual context under [scope-routing.md](scope-routing.md). Task-specific strategies, faithful simulations, productive grading, full mocks, and readiness remain pending; the profile does not enable them or C2 certification. Source IDs resolve to the central [TestDaF source ledger](testdaf-source-ledger.md). The step-3 routing clarification does not refresh source retrievals.
 
 ## Format and delivery
 

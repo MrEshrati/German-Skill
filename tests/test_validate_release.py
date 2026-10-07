@@ -1,6 +1,7 @@
 import datetime as dt
 import importlib.util
 import pathlib
+import re
 import shutil
 import sys
 import tempfile
@@ -17,10 +18,13 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 8, 26)
+AS_OF = dt.date(2026, 10, 7)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
+TD_LEDGER = "references/testdaf-source-ledger.md"
+DIGITAL_PROFILE = "references/exam-testdaf-digital.md"
+PAPER_PROFILE = "references/exam-testdaf-paper.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -81,8 +85,8 @@ class ReleaseValidationTests(unittest.TestCase):
         )
         return lines, header_index + 2
 
-    def _set_source_field(self, source_id, field, value):
-        lines = self._read(LEDGER).splitlines()
+    def _set_source_field(self, source_id, field, value, ledger=LEDGER):
+        lines = self._read(ledger).splitlines()
         matches = [
             index
             for index, line in enumerate(lines)
@@ -95,7 +99,76 @@ class ReleaseValidationTests(unittest.TestCase):
         self.assertEqual(len(cells), len(validate_release.SOURCE_HEADERS))
         cells[validate_release.SOURCE_HEADERS.index(field)] = value
         lines[matches[0]] = self._render_row(cells)
+        self._write_lines(ledger, lines)
+
+    def _set_current_version(self, version, state=None, snapshot="2026-10-07"):
+        """Create coherent release metadata independently of the workspace version."""
+        self._write("VERSION", version + "\n")
+        readme = re.sub(r"^Current version:.*$", f"Current version: **{version}**", self._read("README.md"),
+                        count=1, flags=re.MULTILINE)
+        readme = re.sub(r"^Source snapshot:.*$", f"Source snapshot: **{snapshot}**", readme,
+                        count=1, flags=re.MULTILINE)
+        self._write("README.md", readme)
+        ledger = re.sub(r"^\| Version \| [^|]+ \|$", f"| Version | {version} |", self._read(LEDGER),
+                        count=1, flags=re.MULTILINE)
+        ledger = re.sub(r"^\| Snapshot date \| [^|]+ \|$", f"| Snapshot date | {snapshot} |", ledger,
+                        count=1, flags=re.MULTILINE)
+        state = state or ("Development" if "-" in version.split("+", 1)[0] else "Complete")
+        if re.search(r"^\| Release state \|", ledger, flags=re.MULTILINE):
+            ledger = re.sub(r"^\| Release state \| [^|]+ \|$", f"| Release state | {state} |", ledger,
+                            count=1, flags=re.MULTILINE)
+        else:
+            ledger = ledger.replace(f"| Version | {version} |", f"| Version | {version} |\n| Release state | {state} |", 1)
+        self._write(LEDGER, ledger)
+        for path, heading, version_index, date_index in (
+            ("README.md", "## Version history", 0, 1),
+            (LEDGER, "## Release history", 0, 1),
+            (LEDGER, "## Claim change log", 1, 0),
+        ):
+            lines, row_index = self._first_table_data_row(path, heading)
+            cells = validate_release._row_cells(lines[row_index])
+            cells[version_index], cells[date_index] = version, snapshot
+            self._write_lines(path, [*lines[:row_index], self._render_row(cells), *lines[row_index + 1:]])
+        if "## Profile registry" not in self._read(LEDGER):
+            rows = ["", "## Profile registry", "", "| Profile | Resource | Source ledger | Snapshot | Status |",
+                    "| --- | --- | --- | --- | --- |"]
+            profiles = {
+                "osd-zb2": (OSD_PROFILE, LEDGER),
+                "goethe-b2": ("references/exam-goethe-b2.md", LEDGER),
+                "telc-b2": ("references/exam-telc-b2.md", LEDGER),
+                "testdaf-digital": (DIGITAL_PROFILE, TD_LEDGER),
+                "testdaf-paper": (PAPER_PROFILE, TD_LEDGER),
+            }
+            for name, (resource, source_ledger) in profiles.items():
+                date = "2026-10-05" if name.startswith("testdaf") else "2026-08-26"
+                status = "Research-only" if name.startswith("testdaf") else "Active"
+                rows.append(self._render_row([name, resource, source_ledger, date, status]))
+            self._append(LEDGER, "\n".join(rows) + "\n")
+
+    def _set_profile_field(self, name, field, value):
+        lines = self._read(LEDGER).splitlines()
+        index = next(index for index, line in enumerate(lines) if line.startswith(f"| {name} |"))
+        cells = validate_release._row_cells(lines[index])
+        cells[validate_release.PROFILE_REGISTRY_HEADERS.index(field)] = value
+        lines[index] = self._render_row(cells)
         self._write_lines(LEDGER, lines)
+
+    def _complete_evidence(self, version="2.0.0"):
+        path = f"references/release-evidence-{version}.md"
+        lines = ["# Synthetic release fixture", "", "## Release identity", "",
+                 "| Field | Value |", "| --- | --- |", f"| Version | {version} |",
+                 "| Source snapshot | 2026-10-07 |", "| Evidence status | Complete |",
+                 "| Frozen candidate commit | `" + "a" * 40 + "` |", "", "## Gate results", "",
+                 "| Stream | Result | Evidence |", "| --- | --- | --- |"]
+        for stream in ("Live-source review", "Deterministic checks", "Skill-package validation", "Independent behavioural tests"):
+            lines.append(self._render_row([stream, "PASS", "Dated raw records retained in this synthetic test fixture"]))
+        self._write(path, "\n".join(lines) + "\n")
+        return path
+
+    def _assert_has_issue(self, code, path):
+        issues = self._issues()
+        self.assertIn((code, path), [(issue.code, issue.path) for issue in issues],
+                      [issue.as_dict() for issue in issues])
 
     def _issues(self):
         return validate_release.validate(self.repo, AS_OF)
@@ -110,10 +183,11 @@ class ReleaseValidationTests(unittest.TestCase):
         self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
 
     def test_readme_version_mismatch_is_rejected(self):
+        version = self._read("VERSION").strip()
         self._replace_once(
             "README.md",
-            "Current version: **1.0.0**",
-            "Current version: **1.0.1**",
+            f"Current version: **{version}**",
+            "Current version: **9.9.9**",
         )
         self._assert_only_issue("VERSION_MISMATCH", "README.md")
 
@@ -183,7 +257,7 @@ class ReleaseValidationTests(unittest.TestCase):
         self._replace_once(ACCEPTANCE, "| R01 |", "| R1 |")
         self._assert_only_issue("NONSEQUENTIAL_ACCEPTANCE_IDS", ACCEPTANCE)
 
-    def test_missing_final_acceptance_case_is_rejected(self):
+    def test_missing_legacy_acceptance_case_is_rejected(self):
         lines = self._read(ACCEPTANCE).splitlines()
         matches = [
             index for index, line in enumerate(lines) if line.startswith("| R137 |")
@@ -231,6 +305,223 @@ class ReleaseValidationTests(unittest.TestCase):
         lines[matches[0]] = self._render_row(cells)
         self._write_lines(ACCEPTANCE, lines)
         self._assert_only_issue("ACCEPTANCE_COLUMNS", ACCEPTANCE)
+
+    def test_preserved_1_0_release_accepts_independent_staged_research_dates(self):
+        self._set_current_version("1.0.0", snapshot="2026-08-26")
+        issues = self._issues()
+        self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def test_prerelease_and_build_metadata_have_semver_lifecycle(self):
+        for version in ("2.0.0-dev.1", "2.0.0-rc.0+review.001", "2.0.0-dev.01a", "2.0.0+build.001"):
+            with self.subTest(version=version):
+                self._set_current_version(version)
+                if validate_release.Version.parse(version).stable:
+                    self._complete_evidence(version)
+                issues = self._issues()
+                self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def test_invalid_semver_identifiers_are_rejected(self):
+        for version in ("02.0.0", "2.00.0", "2.0.00", "2.0.0-dev.01", "2.0.0-00",
+                        "2.0.0-dev..1", "2.0.0-", "2.0.0+", "2.0.0+build..1", "2.0.0-dev_1"):
+            with self.subTest(version=version):
+                self._set_current_version(version, state="Development")
+                self._assert_has_issue("INVALID_VERSION_FILE", "VERSION")
+
+    def test_development_version_cannot_claim_stable_release_state(self):
+        self._set_current_version("2.0.0-dev.1", state="Complete")
+        self._assert_has_issue("RELEASE_STATE_MISMATCH", LEDGER)
+
+    def test_development_still_requires_legacy_quality_gates(self):
+        self._set_current_version("2.0.0-dev.1")
+        (self.repo / "tests/test_validate_release.py").unlink()
+        self._assert_has_issue("MISSING_RELEASE_TESTS", "tests/test_validate_release.py")
+
+    def test_2_x_cannot_bypass_required_profile_resources(self):
+        self._set_current_version("2.0.0-dev.1")
+        (self.repo / PAPER_PROFILE).unlink()
+        self._assert_has_issue("MISSING_FILE", PAPER_PROFILE)
+
+    def test_2_x_cannot_bypass_testdaf_source_records(self):
+        self._set_current_version("2.0.0-dev.1")
+        (self.repo / TD_LEDGER).unlink()
+        self._assert_has_issue("MISSING_FILE", TD_LEDGER)
+
+    def test_2_x_stable_needs_its_own_complete_release_evidence(self):
+        self._set_current_version("2.0.0")
+        self._assert_has_issue("MISSING_FILE", "references/release-evidence-2.0.0.md")
+
+    def test_stable_candidate_has_no_evidence_escape(self):
+        self._set_current_version("2.0.0", state="Candidate")
+        self._assert_has_issue("MISSING_FILE", "references/release-evidence-2.0.0.md")
+
+    def test_complete_stable_evidence_passes_for_later_majors(self):
+        for version in ("2.0.0", "3.1.0"):
+            with self.subTest(version=version):
+                self._set_current_version(version)
+                self._complete_evidence(version)
+                issues = self._issues()
+                self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def test_2_x_preserves_original_1_0_attestation(self):
+        self._set_current_version("2.0.0-dev.1")
+        (self.repo / validate_release.LEGACY_EVIDENCE).unlink()
+        self._assert_has_issue("MISSING_FILE", validate_release.LEGACY_EVIDENCE)
+
+    def test_missing_release_stream_cannot_be_replaced_by_another_stream(self):
+        self._set_current_version("2.0.0")
+        path = self._complete_evidence()
+        self._replace_once(path, "| Independent behavioural tests |", "| Deterministic checks |")
+        self._assert_has_issue("RELEASE_STREAMS_MISMATCH", path)
+        self._assert_has_issue("DUPLICATE_RELEASE_STREAM", path)
+
+    def test_failed_release_stream_blocks_stable_candidate(self):
+        self._set_current_version("2.0.0", state="Candidate")
+        path = self._complete_evidence()
+        self._replace_once(path, "| Skill-package validation | PASS |", "| Skill-package validation | FAIL |")
+        self._assert_only_issue("INCOMPLETE_RELEASE_GATE", path)
+
+    def test_empty_release_stream_evidence_blocks_release(self):
+        self._set_current_version("2.0.0")
+        path = self._complete_evidence()
+        lines = self._read(path).splitlines()
+        index = next(index for index, line in enumerate(lines) if line.startswith("| Live-source review |"))
+        cells = validate_release._row_cells(lines[index])
+        cells[2] = ""
+        lines[index] = self._render_row(cells)
+        self._write_lines(path, lines)
+        self._assert_only_issue("INCOMPLETE_RELEASE_GATE", path)
+
+    def test_release_evidence_cannot_attest_a_different_version(self):
+        self._set_current_version("2.0.0")
+        path = self._complete_evidence()
+        self._replace_once(path, "| Version | 2.0.0 |", "| Version | 1.0.0 |")
+        self._assert_only_issue("RELEASE_EVIDENCE_MISMATCH", path)
+
+    def test_short_candidate_commit_is_insufficient_provenance(self):
+        self._set_current_version("2.0.0")
+        path = self._complete_evidence()
+        self._replace_once(path, "`" + "a" * 40 + "`", "`aaaaaaa`")
+        self._assert_only_issue("INVALID_CANDIDATE_COMMIT", path)
+
+    def test_unknown_testdaf_citation_is_rejected(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._append(DIGITAL_PROFILE, "\nUnknown citation [TD-D-999].\n")
+        self._assert_only_issue("UNRESOLVED_LEDGER_CITATION", DIGITAL_PROFILE)
+
+    def test_testdaf_formats_remain_isolated(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._append(DIGITAL_PROFILE, "\nImported paper rule [TD-P-01].\n")
+        self._assert_only_issue("FOREIGN_PROVIDER_CITATION", DIGITAL_PROFILE)
+
+    def test_legacy_provider_cannot_import_testdaf_rules(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._append(OSD_PROFILE, "\nImported TestDaF rule `[TD-D-01]`.\n")
+        self._assert_only_issue("FOREIGN_PROVIDER_CITATION", OSD_PROFILE)
+
+    def test_testdaf_source_ids_must_be_unique(self):
+        self._set_current_version("2.0.0-dev.1")
+        lines = self._read(TD_LEDGER).splitlines()
+        source = next(line for line in lines if line.startswith("| TD-D-01 |"))
+        index = lines.index(source)
+        lines.insert(index, source)
+        self._write_lines(TD_LEDGER, lines)
+        self._assert_only_issue("DUPLICATE_SOURCE_ID", TD_LEDGER)
+
+    def test_testdaf_research_sources_cannot_escape_freshness(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._set_source_field("TD-D-01", "Retrieved", "2026-07-06", TD_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", TD_LEDGER)
+
+    def test_provider_freshness_includes_exact_92_day_boundary(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._set_source_field("TD-D-01", "Retrieved", "2026-07-07", TD_LEDGER)
+        issues = self._issues()
+        self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def test_global_date_cannot_freshen_stale_legacy_sources(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._set_source_field("OSD-REG-2026", "Retrieved", "2026-07-06")
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", LEDGER)
+
+    def test_provider_source_cannot_postdate_its_profile(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._set_source_field("TD-D-01", "Retrieved", "2026-10-06", TD_LEDGER)
+        self._assert_only_issue("SOURCE_AFTER_SNAPSHOT", TD_LEDGER)
+
+    def test_registry_date_cannot_relabel_unreviewed_profile(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._set_profile_field("testdaf-digital", "Snapshot", "2026-10-07")
+        self._assert_only_issue("PROFILE_SNAPSHOT_MISMATCH", DIGITAL_PROFILE)
+
+    def test_testdaf_profiles_can_have_independent_review_dates(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._replace_once(PAPER_PROFILE, "Verified on **2026-10-05**", "Verified on **2026-10-06**")
+        self._set_profile_field("testdaf-paper", "Snapshot", "2026-10-06")
+        issues = self._issues()
+        self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def test_legacy_scorer_still_must_match_its_own_profiles(self):
+        self._set_current_version("2.0.0-dev.1")
+        self._replace_once("scripts/score_b2.py", 'SNAPSHOT_DATE = "2026-08-26"',
+                           'SNAPSHOT_DATE = "2026-10-07"')
+        self._assert_has_issue("SCORER_SNAPSHOT_MISMATCH", "scripts/score_b2.py")
+
+    def test_profile_registry_cannot_drop_a_format(self):
+        self._set_current_version("2.0.0-dev.1")
+        lines = [line for line in self._read(LEDGER).splitlines() if not line.startswith("| testdaf-paper |")]
+        self._write_lines(LEDGER, lines)
+        self._assert_only_issue("MISSING_PROFILE", LEDGER)
+
+    def test_future_integration_date_cannot_claim_completed_work(self):
+        self._set_current_version("2.0.0-dev.1", snapshot="2026-10-08")
+        self._assert_only_issue("SNAPSHOT_FROM_FUTURE", LEDGER)
+
+    def test_empty_historical_attestation_does_not_preserve_evidence(self):
+        self._set_current_version("2.0.0-dev.1")
+        for text in ("", " \n\t"):
+            with self.subTest(content=repr(text)):
+                self._write(validate_release.LEGACY_EVIDENCE, text)
+                self._assert_only_issue("INVALID_LEGACY_EVIDENCE", validate_release.LEGACY_EVIDENCE)
+
+    def test_placeholder_evidence_cannot_complete_a_stable_stream(self):
+        self._set_current_version("2.0.0")
+        path = self._complete_evidence()
+        lines = self._read(path).splitlines()
+        index = next(index for index, line in enumerate(lines) if line.startswith("| Independent behavioural tests |"))
+        cells = validate_release._row_cells(lines[index])
+        cells[2] = "Pending"
+        lines[index] = self._render_row(cells)
+        self._write_lines(path, lines)
+        self._assert_only_issue("INCOMPLETE_RELEASE_GATE", path)
+
+    def test_empty_current_attestation_blocks_stable_release(self):
+        self._set_current_version("2.0.0")
+        path = self._complete_evidence()
+        self._write(path, " \n")
+        self._assert_only_issue("INVALID_RELEASE_EVIDENCE", path)
+
+    def test_advanced_live_pages_require_the_documented_review_cycle(self):
+        self._set_current_version("2.0.0-dev.1")
+        path = "references/cefr-c1-c2-standard.md"
+        lines = self._read(path).splitlines()
+        index = next(index for index, line in enumerate(lines) if line.startswith("| ADV-COE-GLOBAL |"))
+        cells = validate_release._row_cells(lines[index])
+        cells[3] = "2026-07-06"
+        lines[index] = self._render_row(cells)
+        self._write_lines(path, lines)
+        self._assert_only_issue("STALE_ADVANCED_SOURCE", path)
+
+    def test_stable_companion_volume_has_no_invented_quarterly_expiry(self):
+        self._set_current_version("2.0.0-dev.1")
+        path = "references/cefr-c1-c2-standard.md"
+        lines = self._read(path).splitlines()
+        index = next(index for index, line in enumerate(lines) if line.startswith("| ADV-CV-2020 |"))
+        cells = validate_release._row_cells(lines[index])
+        cells[3] = "2020-04-01"
+        lines[index] = self._render_row(cells)
+        self._write_lines(path, lines)
+        issues = self._issues()
+        self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
 
 
 if __name__ == "__main__":

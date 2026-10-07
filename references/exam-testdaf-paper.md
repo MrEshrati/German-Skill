@@ -1,6 +1,6 @@
 # Paper TestDaF research profile
 
-**Status: research-only, roadmap step 1.** Verified on **2026-10-05**. This file does not activate TestDaF simulation, official-equivalent grading, or C1/C2 capability in the released B2 skill 1.0.0. Source IDs resolve in [the TestDaF source ledger](testdaf-source-ledger.md). Keep this format separate from [digital TestDaF](exam-testdaf-digital.md); implement task cards and operational safeguards in later roadmap steps.
+**Status: research-only exam profile.** Verified on **2026-10-05**. The development coach may use this dated evidence for factual context under [scope-routing.md](scope-routing.md). Task-specific strategies, faithful simulation, productive grading, full mocks, and readiness remain pending. Source IDs resolve in [the TestDaF source ledger](testdaf-source-ledger.md). Keep this format separate from [digital TestDaF](exam-testdaf-digital.md); implement task cards and operational safeguards in later roadmap steps. The step-3 routing clarification does not refresh source retrievals.
 
 Contents: delivery and aids; reading; listening; writing; recorded speaking; scoring; results; public-material limits.
 

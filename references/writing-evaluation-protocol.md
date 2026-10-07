@@ -3,7 +3,9 @@
 **Snapshot:** 2026-08-22  
 **Purpose:** evidence-preserving CEFR B2 and provider-aligned writing assessment, correction, modelling, and transfer practice
 
-Use this protocol for every writing evaluation. Add `writing-provider-cards.md` and exactly one provider profile only when an exam-specific estimate is requested. Use `cefr-b2-standard.md` for a provider-neutral B2 interpretation and `error-taxonomy.md` for language-system diagnosis.
+Use this protocol for the implemented CEFR B2 and ÖSD/Goethe/telc B2 writing routes. Add `writing-provider-cards.md` and exactly one matching B2 profile when an exam-specific estimate is requested. Use `cefr-b2-standard.md` for a provider-neutral B2 interpretation and `error-taxonomy.md` for language-system diagnosis. General C1/C2 feedback instead uses the activity-profile procedure in [cefr-c1-c2-standard.md](cefr-c1-c2-standard.md); preservation principles may be reused without importing this B2 scoring workflow. TestDaF grading remains pending under [scope-routing.md](scope-routing.md).
+
+The legacy artifact identifier `C1` below means the first minimal correction, **not CEFR level C1**. Keep that identifier for the existing B2 workflow; use descriptive labels in ordinary advanced feedback. This applicability clarification does not refresh the 2026-08-22 source snapshot.
 
 ## Outcome boundary
 

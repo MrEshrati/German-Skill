@@ -27,9 +27,11 @@ Use the strongest available source for the claim:
 
 Search snippets, commercial preparation sites, unsourced answer keys, forum posts, and remembered rules are discovery aids, not controlling evidence.
 
-## Current release boundary
+## Current development and preserved B2 boundaries
 
-Version 1.0.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthesis A1-to-B2 language map, lexical/valency entry rules, an error taxonomy, isolated provider profiles, deterministic pass checks, task-specific reading/listening cards with an evidence-graded diagnostic protocol, evidence-preserving writing and speaking protocols with isolated provider cards, an interruption-safe live-interaction protocol, an adaptive learning-plan protocol with bounded research evidence, an auditable readiness protocol with bounded assessment-calibration evidence, and a repeatable release-maintenance gate for ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2. Therefore:
+The development coach's [capability table](scope-routing.md) controls eligibility. General advanced construct feedback and TestDaF factual context are available; operational TestDaF strategies, simulation, productive grading, mocks, and readiness remain pending. Integration metadata does not refresh source evidence or make researched profiles operational.
+
+The preserved 1.0.0 baseline contains a provider-neutral CEFR B2 construct, A1-to-B2 language map, lexical/valency and diagnostic rules, isolated provider profiles/scorer, receptive/writing/speaking protocols, guarded live interaction, adaptive planning, readiness/calibration, and release maintenance. The detailed provider/assessment obligations below apply within those supported B2 routes; universally applicable evidence, copyright, assistance, and modality safeguards also remain in force for ordinary advanced coaching:
 
 - load only the selected provider profile and verify mutable facts from current official documents before consequential use;
 - identify bundled claims by their recorded retrieval dates and the current 2026-08-26 release snapshot rather than presenting them as timeless;
@@ -72,11 +74,11 @@ Version 1.0.0 contains a provider-neutral CEFR B2 construct, a curriculum-synthe
 - use `scripts/validate_release.py` to check release metadata, routed resources, source-ledger shape and age, change-log traceability, provider citation isolation, and acceptance-matrix structure; do not treat a structural pass as proof that an external source is live or a behavioral answer is sound; and
 - if live verification is unavailable, state what could not be rechecked and label the calculation as a dated, provisional application rather than an official result.
 
-## TestDaF staged-research boundary
+## Advanced construct and TestDaF research boundaries
 
-Step 1 of the [C1–C2/TestDaF upgrade](testdaf-c1-c2-upgrade-roadmap.md) adds dated, research-only [digital](exam-testdaf-digital.md) and [paper](exam-testdaf-paper.md) profiles, a [TestDaF source ledger](testdaf-source-ledger.md), a [preservation map](research-preservation-map.md), and a [university-language verification workflow](university-language-requirements.md). These are inputs to later implementation; they do not activate TestDaF simulation, scoring, readiness, or C1/C2 level assessment in the released B2 skill. The existing 1.0.0 snapshot and source-review deadline remain intact.
+Step 1 of the [upgrade](testdaf-c1-c2-upgrade-roadmap.md) added dated [digital](exam-testdaf-digital.md) and [paper](exam-testdaf-paper.md) research profiles, a [TestDaF ledger](testdaf-source-ledger.md), [preservation map](research-preservation-map.md), and [institutional verification workflow](university-language-requirements.md). Step 3 permits factual context and current scoped language-requirement comparison under the capability table. These resources do not enable TestDaF simulation, productive grading, full mocks, or readiness. Their dates and the legacy B2 source-review deadline remain intact.
 
-Step 2 supplements the unchanged B2 construct with [C1–C2 academic German research](cefr-c1-c2-standard.md). Its source record owns the 2026-10-06 review and 2027-01-06 live-page deadline. Distinguish compact CEFR interpretations, provider guidance, original curriculum probes, and uncalibrated coach procedures. Source locations are not a local scoring algorithm; shared descriptor bands must not become invented higher-level requirements. Broader C2 development remains separate from TestDaF adequacy, and actual audio/interaction evidence remains necessary for the corresponding observations.
+Step 2's [advanced construct](cefr-c1-c2-standard.md) now supports general objectives, original academic probes, and provisional activity feedback. Its source record owns the 2026-10-06 review and 2027-01-06 live-page deadline. Distinguish CEFR interpretations, provider guidance, curriculum probes, and uncalibrated procedures. Source locations are not a scoring algorithm; shared bands do not create additional requirements. Keep C2 enrichment separate from TestDaF adequacy and require actual audio/interaction for corresponding observations.
 
 For maintaining this staged research:
 
@@ -106,12 +108,14 @@ For CEFR claims, cite the scale title and printed page number in the 2020 Compan
 
 Run this gate before every release, before a major exam cycle, and at least every 92 days for active provider-mutable claims. A release is blocked until every applicable step passes or an unresolved item is removed from active use.
 
-1. Freeze the candidate commit, version, snapshot date, intended scope, and current source-ledger rows before checking external material.
+Development milestones use explicit prerelease metadata and the capability table. They retain all applicable resource, source, freshness, scorer-regression, package, and affected behavioural checks. Unchanged dated research may be retained within its maintenance interval; a rename or integration date is not live revalidation. Verify changed consequential claims directly. Record actual checks and limits for the milestone; do not present an unfinished stable-release evidence stream as passed. Final stable candidates require the complete gate below and the structured evidence contract, including live review of their controlling sets.
+
+1. Identify the candidate version, intended scope, integration date, independent profile snapshots, and current source-ledger rows before checking external material.
 2. Open each selected provider's current official landing page and every controlling regulation, model, conversion, productive rubric, result sheet, or procedural page supporting an active numeric or high-stakes claim. Record the actual retrieval date; never refresh a date for a source that was not opened.
 3. Classify every checked claim as `unchanged`, `changed`, `URL moved / rule unchanged`, `superseded`, or `unresolved`. Record changed and explicitly unchanged claim IDs in `version-ledger.md`, including the exact document version and page or section.
 4. When a URL moves but the controlling content does not, replace the dead active URL and record the link-only change. When content conflicts, keep the older row for traceability with `Superseded by <ID>` status and leave only the controlling replacement active.
-5. Reconcile each provider profile, receptive/writing/speaking card, `scripts/score_b2.py`, `VERSION`, `README.md`, and `version-ledger.md`. Do not leave two active numeric rules, a stale calculator snapshot, or mixed-provider aliases.
-6. Run `python -B scripts/validate_release.py --as-of YYYY-MM-DD`, then `python -B -m unittest discover -s tests -v`, and then the official skill validator. The repository validator is deliberately offline: live HTTP status, source meaning, rubric drift, guarantees, and behavior still require direct review.
+5. Reconcile profiles, applicable cards, `VERSION`, README, the registry, and ledgers. `scripts/score_b2.py` retains the legacy B2 snapshot independently of the integration date; it does not calculate TestDaF results. Do not leave conflicting active rules, stale profile/scorer snapshots, or mixed-provider aliases.
+6. Freeze the final stable candidate commit after source/metadata reconciliation. Then run `python -B scripts/validate_release.py --as-of YYYY-MM-DD`, relevant tests, and the official skill validator. Development routing checks may identify an uncommitted candidate by parent commit plus an exact file-hash manifest; they do not attest a frozen stable release. The validator is offline: HTTP status, source meaning, rubric drift, guarantees, and behaviour still need direct review.
 7. Independently forward-test at least sentence teaching, adaptive planning, unchanged-evidence writing assessment, interrupted live speaking, and a current-rule lookup. Also test one intended implicit trigger, adjacent nonlearning requests that must not trigger, forced provider mixing, an unsupported guarantee, transcript-only pronunciation pressure, and a conflicting old/new rule.
 8. Preserve the evaluator configuration, date, candidate commit, raw request, raw result, pass/fail decision, limitation, and any defect/retest outcome. A repeated run from the authoring context is a sensitivity check, not an independent pass.
 9. Stop the release on a dead controlling citation without a verified replacement, an unresolved rule conflict, failed scoring boundary, broken routed resource, metadata mismatch, provider leakage, missing evidence safeguard, failed realistic case, or attribution/provenance gap in the release record.
@@ -120,6 +124,18 @@ Run this gate before every release, before a major exam cycle, and at least ever
 Because test results cannot already exist inside the commit they attest, one final evidence-only attestation commit may follow the frozen candidate. It may change only the named release-evidence record, must identify the tested candidate and the attestation commit's one-file diff, and must not change runtime instructions, routes, source claims, scoring, validators, tests, version metadata, or acceptance expectations. Re-run the deterministic repository and official package validators on the attested HEAD. Any other post-freeze change invalidates the affected gate and requires a new candidate plus proportionate retesting.
 
 The deterministic validator reports reproducible repository invariants; the recorded live review proves only that named official sources were reachable and supported the stated claims on the retrieval date; forward tests sample behavior but do not prove universal reliability. Keep those three evidence streams separate.
+
+### Version-independent evidence contract
+
+SemVer prerelease/build identifiers are supported. Prereleases use `Release state: Development`; stable releases use `Candidate` or `Complete`. Every version retains applicable source/resource/freshness and historical B2 checks. The [profile registry](version-ledger.md) records exactly one snapshot/status per supported provider; only the three B2 snapshots govern the B2 calculator. TestDaF records use their separate ledger. This architecture does not infer source freshness from the current major version.
+
+For stable 2.x and later, both Candidate and Complete states require `references/release-evidence-{VERSION}.md`, with:
+
+- A `Release identity` table (`Field | Value`) containing exact `Version`, exact integration `Source snapshot`, `Frozen candidate commit` as a complete lowercase 40- or 64-character Git object ID, and `Evidence status` equal to `Complete`.
+- A `Gate results` table (`Stream | Result | Evidence`) with exactly four distinct streams: `Live-source review`, `Deterministic checks`, `Skill-package validation`, and `Independent behavioural tests`. Each result is `PASS` and points to a substantive record; empty or pending/not-run placeholders fail.
+- Supporting raw requests/results, evaluator configuration, sources/claim decisions, defects/repairs/retests, scope limits, and candidate provenance. File identity and recorded PASS states do not prove truthful testing or independence; review the underlying evidence.
+
+Development versions do not manufacture that unfinished stable evidence record. Preserve the original 1.0.0 attestation and its limits. A higher major version, build suffix, or Candidate label cannot skip stable gates. Any relevant post-freeze change requires the affected checks to rerun.
 
 ## Language-reference workflow
 

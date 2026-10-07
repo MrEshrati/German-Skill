@@ -2,7 +2,7 @@
 
 **Research retrieval date:** 2026-10-05. **Status:** Step-1 research for the planned 2.0.0 upgrade; not an active provider release. **Next mutable-source review due:** no later than 2027-01-05, and before consequential use or a relevant provider change.
 
-This ledger supports the separate [digital profile](exam-testdaf-digital.md), [paper profile](exam-testdaf-paper.md), [university-language workflow](university-language-requirements.md), and [research preservation map](research-preservation-map.md). The released skill remains 1.0.0 with its own 2026-08-26 snapshot and 2026-11-26 review deadline. None of the staged research changes the original [version/source ledger](version-ledger.md) dates or attests that an unfinished TestDaF coaching workflow exists.
+This ledger supports the separate [digital profile](exam-testdaf-digital.md), [paper profile](exam-testdaf-paper.md), [university-language workflow](university-language-requirements.md), and [research preservation map](research-preservation-map.md). The development coach uses it as dated factual context under [scope-routing.md](scope-routing.md). Legacy B2 profiles retain their 2026-08-26 snapshot and 2026-11-26 deadline; this ledger retains its own dates. Neither a route clarification nor the renamed skill attests that unfinished TestDaF simulations, productive grading, or readiness exist.
 
 ## Reading the evidence
 

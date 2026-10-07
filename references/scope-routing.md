@@ -1,103 +1,89 @@
 # Scope and request routing
 
-## Release scope
+## Current development scope
 
-Version 1.0.0 supports German learning from first contact through CEFR B2, with an A1-to-B2 language-system map, evidence-first receptive-skill coaching, evidence-preserving writing evaluation and transfer practice, a stateful speaking simulation and assessment protocol hardened for pause/resume, technical loss, transcript provenance, and grounded summaries, an evidence-responsive adaptive learning-plan protocol, an auditable full-mock/readiness protocol, repeatable release maintenance, and the documented general-language adult or youth B2 variants as the active assessment ceiling. It can teach, plan, practise, simulate, assess an artifact, forecast readiness, or research and maintain the skill, but those roles must remain visibly separate.
+The renamed `coach-german` skill is moving toward stable 2.0.0 under the [upgrade roadmap](testdaf-c1-c2-upgrade-roadmap.md). Its capability table below controls eligibility; a source profile or a desired target never enables an unfinished workflow.
 
-ÖSD Zertifikat B2 is the learner's primary exam target. Goethe-Zertifikat B2 and telc Deutsch B2 may be handled after the provider and variant are identified. Work Package 2 bundles one isolated profile per provider. Exact mutable rules still require current official verification for consequential use; never combine the three profiles.
+TestDaF is the primary exam pathway. Default to **≥TDN 4 in each of Lesen, Hören, Schreiben, and Sprechen**, with optional TDN 5 section goals. Preserve explicit or established user choices, including ÖSD, Goethe, telc B2, or broader C2 learning. Do not force a learner pursuing general C2 development into an exam.
+
+Paper and digital TestDaF remain separate. Infer format from available context and ask only when it changes the pending operation. An unspecified format does not block grammar, general academic practice, CEFR feedback, or explanation of the four-section target. A generic exam-preparation request can start with target/context and a diagnostic next cycle; it does not default to ÖSD.
+
+## Capability eligibility
+
+| Capability | Current status | Permitted scope / fallback |
+| --- | --- | --- |
+| Foundations through B2 language teaching and practice | Implemented | Existing language, lexical, error, and learning references; accepted Austrian, German, and Swiss standards |
+| General academic C1/C2 learning | Available at construct/diagnostic scope | Source-located objectives, original academic probes and practice, evidence-backed activity feedback; comprehensive advanced curriculum remains step 4 onward |
+| TestDaF format/rule and reported-result explanation | Verified research context available | Selected dated profile and sources; verify mutable claims before consequential use. Explain established official section results, never assign them from practice |
+| Programme-specific language-requirement comparison | Verification workflow available | Current official programme/category/stage/certificate requirement; report language evidence separately from admission |
+| TestDaF task-specific strategy cards and faithful simulation | Pending steps 5–8 | Offer clearly labelled original academic practice or verified format explanation; do not call it a faithful TestDaF task or apply B2 partner machinery |
+| TestDaF productive grading, full mock, result checker, and readiness forecast | Pending steps 7–10 | General feedback, target-gap explanation, and missing-evidence diagnosis; no TDN assignment, mock pass, predictive label, or scorer shortcut |
+| Dedicated TestDaF/C1–C2 adaptive planning | Pending step 9 | Reuse planning principles for a provisional diagnostic next cycle; no complete researched advanced calendar or timeline promise |
+| ÖSD ZB2, Goethe-Zertifikat B2, telc Deutsch B2 | Implemented secondary profiles | Preserve isolated teaching/practice/simulation/assessment/mock/readiness workflows for the documented selected variant |
+| Other C1/C2 certificate exams or specialist exams | No implemented profile | General language help and source research; no provider-authentic simulation, score, or readiness verdict |
+
+`Research-only` in the profile registry means the operational exam workflows are pending; it permits factual context use within the boundary above. A development push is not a completed stable 2.0.0 release.
 
 ## Choose one primary mode
 
-| Primary mode | Minimum evidence | Default when a noncritical detail is missing | Ask before continuing only when | Output contract |
-| --- | --- | --- | --- | --- |
-| Learn | Topic, word, sentence, or skill need | Explain in English; use German examples; pitch one step above demonstrated control | The requested sense or governing pattern depends on missing context | Lead with the answer, explain the sense-specific pattern, distinguish rule knowledge from available/timed control, then offer a short novel-context task if practice was requested |
-| Practise | Target skill or a safe inferred target | Use original material at the learner's apparent level; untimed unless timing is central | Different providers would require materially different task behaviour | Give the task before the solution; preserve the attempt and conditions; diagnose the process after the attempt |
-| Simulate | Provider and task when provider fidelity is claimed | If absent, run an original CEFR-aligned practice simulation and label it non-provider-specific | Provider, variant, solo/pair role, modality, or an unavailable resume checkpoint would change the protocol | Load the speaking protocol and selected provider card; assign the attempt/state/role, announce examiner-mode entry, keep warm-up/scored/control turns distinct, use `SX PAUSED` for pause or technical uncertainty only during `S1-S4`, make `S5` terminal, then lock source and derived evidence before feedback |
-| Assess | Unchanged learner performance and the standard being applied | If the provider or prompt/audio is missing, give only the valid language/CEFR or text-visible feedback without invented points or a pass claim | A provider score, pass decision, rubric mapping, task gate, or criterion would otherwise be invented | Preserve the original and conditions; lock writing evidence before correction and speaking evidence before remediation; state each unavailable criterion and confidence, then teach from the result |
-| Decide readiness | Selected provider/variant and a dated register of unchanged attempts, conditions, assistance, complete required modules/modalities, and established values or ranges | Apply `readiness-decision-protocol.md`; use the strongest lower-scope label supported and name the missing evidence | The provider/rule is unresolved, a decisive artifact/modality is absent, or task familiarity/assistance cannot be classified | Keep artifact rating, simulation result, and forecast separate; apply every threshold/gate to attainable ranges; issue one scoped readiness label, dimension-by-dimension confidence, evidence limits, and the next disconfirming test |
-| Plan | Goal and current evidence; deadline and reliable weekly floor when a dated workload is required | If no deadline is supplied, use a four-week rolling horizon, detail the next week, and reassess; if baseline evidence is weak, make the first cycle diagnostic | Reliable capacity or target date is necessary to produce the requested dated workload | Apply `adaptive-learning-plan.md`: preserve assumptions, rank risks ordinally, publish core/optional work and cumulative retrieval, specify feedback/transfer checks, and rebase from weekly evidence |
-| Research or update | Claim, profile, or release scope being checked | Use the source hierarchy and release-maintenance workflow in `source-policy.md`; preserve today's retrieval date and the last active record | The change would expand provider, level, or legal/official scope, or a controlling current source cannot be resolved | Record changed and explicitly unchanged claims, retire conflicts, run `scripts/validate_release.py` plus scoring and behavioral gates, and stop the release on unresolved current rules or failed tests |
+| Mode | Minimum evidence | Safe default | Output contract |
+| --- | --- | --- | --- |
+| Learn | Topic, word, sentence, or skill need | English explanation, German examples, level adjusted to observed control | Lead with the useful answer; distinguish language rules, curriculum choices, and available/timed control |
+| Practise | Target skill or safely inferred need | Original, untimed material at the apparent level | Give the task before the solution, preserve conditions, then diagnose; label academic fallback as general practice |
+| Simulate | Implemented route, provider/variant/task, relevant modality | For an unfinished route, switch explicitly to supported practice | Only implemented B2 routes use the guarded speaking protocol, selected card and provider roles; lock the attempt before feedback |
+| Assess | Unchanged performance, target standard, relevant prompt/stimulus/modality | Feedback within the observed scope and selected construct | B2 uses its implemented protocols; C1/C2 uses the advanced activity-profile procedure. No invented points or complete-level certification |
+| Explain official results / requirement | Established named results and certificate provenance; current institutional requirement for a specific comparison | Explain the general per-section target if institutional details are absent | Separate established results, practice estimates, future readiness, and admission; disclose scope/date |
+| Decide readiness | Implemented selected B2 route plus the complete dated evidence register | TestDaF receives a target-gap/evidence discussion, not a forecast | Apply legacy readiness labels only inside the supported B2 route; retain failed, uncertain and assisted attempts |
+| Plan | Goal and baseline; reliable time/deadline only for a dated workload | Diagnostic first cycle with stated assumptions; rolling horizon if no deadline | B2 uses P0–P8; advanced use is bounded reuse of planning principles with its construct, not a finished TestDaF plan |
+| Research / update | Claim, profile, or milestone scope | Current source hierarchy and independent snapshot records | Review changed and unchanged claims, preserve history, run applicable structural/scoring/package/behavioural checks |
 
-Complete the primary mode's output contract before switching roles. For example, do not correct a speaking response while still claiming to be in examiner mode, and do not show a model answer before a diagnostic attempt.
+Complete the primary mode's valid contract before switching roles. Keep teaching outside examiner mode and feedback after the diagnostic attempt.
 
-## Input checklist
+## Input and clarification
 
-Use available conversation context before asking for anything again.
+Use conversation context before asking again. Collect only what the current scope needs:
 
-1. **Purpose:** learn, practise, simulate, assess an artifact/attempt, decide readiness, plan, or research/update the skill.
-2. **Level evidence:** stated level plus observable performance; keep skills separate.
-3. **Provider and variant:** required only for provider-specific format, scoring, or simulation.
-4. **Exact task:** module, part, genre, and communicative goal when relevant.
-5. **Original evidence:** unchanged response and attempt identity; original prompt/input for writing task fulfilment; complete receptive stimulus/stem/options/key for item diagnosis; complete speaking task set with speaker labels for a module estimate; audio for listening access, phonology, sound-based intelligibility, and complete spoken-fluency evidence.
-6. **Modality and conditions:** text, image, audio, live voice, or mixed media; paper/digital response mode, capture and transcript source, attempt/state/role, resume checkpoint, timing, plays, notes, dictionaries, spellcheck, translation, templates, feedback, copying, interruptions, restarts, and transfer when relevant.
-7. **Logistics:** deadline, reliable weekly floor, optional capacity, feasible session lengths, and schedule/access constraints for a dated plan.
-8. **Readiness record:** dated attempt IDs, prompts/forms, unseen/familiar status, full-format scope, rubric/rater provenance, score ranges, gates, and retained failures when a forecast is requested.
-9. **Language preference:** English explanation by default, German examples and exam interaction by default.
+- Purpose and target: general learning, activity feedback, TestDaF, or an explicit secondary provider.
+- Level evidence by activity; a stated course level is an assumption until supported.
+- Provider/variant and paper/digital format when they change the task, rule, or certificate interpretation.
+- Complete prompt/stimuli and unchanged response for task fulfilment; relevant text/options for item analysis; original audio for listening access and pronunciation.
+- Conditions: preparation, timing, playback, aids, notes, copying, assistance, exposure, revisions, interruptions and recording quality.
+- Actual partner turns for interaction; speaker attribution and capture provenance for recordings.
+- University/programme, applicant category, application/enrolment stage, deadline and accepted certificate form for an institutional comparison.
+- Reliable weekly floor, optional capacity and learner deadline only when a dated workload needs them.
+- For supported B2 readiness, the protocol's complete attempt/rubric/eligibility register.
 
-## Clarification gate
+Ask a concise question when its answer changes the controlling task/rule, modality eligibility, task fulfilment, institutional comparison, workload, or recovery decision. Continue independent teaching or general practice while a dependent detail is missing. Do not ask for format just to explain grammar, re-ask known details, or solicit details for a workflow that is not implemented.
 
-Ask one concise question only when the answer changes at least one of these:
+## Evidence and modality
 
-- the controlling provider format, rubric, or threshold;
-- examiner or partner behaviour;
-- whether a criterion is assessable from the available modality;
-- whether a live turn is performance content or session control, or whether a missing checkpoint permits continuation;
-- task fulfilment because the original prompt is missing;
-- whether missing, assisted, familiar, stale, or technically degraded evidence could change a readiness decision;
-- the valid workload of a dated plan; or
-- the validity or freshness of a high-stakes factual claim; or
-- whether unresolved source, validation, or forward-test evidence blocks a release.
+Text supports wording, grammar, lexis, cohesion and text-visible task evidence. It cannot establish pronunciation, prosody, audible intelligibility, listening access, or full spoken fluency. A transcript is a derived layer; message latency is not spoken timing. Audio quality and missing prompts still limit interpretation.
 
-Otherwise state the safe assumption and continue. Do not turn optional personalisation into a blocker.
+Preserve original sources, responses, speaker attribution, assistance, revisions, transcript amendments and summaries separately. Replays and rewrites remain supported practice; seek fresh transfer evidence. Use reliable observed timing or label timing approximate.
 
-## Modality rules
+For an implemented B2 live simulation, the referenced S0–S8/SX authority applies. A clear stop ends immediately; uncertain control/capture/checkpoints freeze continuation. Never guess lost speech, elapsed time or task state. That coaching recovery path does not establish a real provider's interruption procedure. Ordinary advanced coaching also respects stop requests and records gaps without importing B2 examiner or partner roles.
 
-- **Text:** suitable for grammar, vocabulary, cohesion, task fulfilment, reading evidence, and provisional written-language assessment. A transcript can support post-attempt linguistic analysis but cannot establish listening access, pronunciation, stress, rhythm, intonation, or rate.
-- **Audio:** suitable for listening-access and phonological evidence when recording quality is adequate. For speaking, retain speaker attribution and record clipping, dropouts, interruptions, capture status, transcript derivation, and other signal limits; sound alone does not replace a missing prompt or scored task.
-- **Image or task sheet:** inspect the complete prompt, labels, and instructions before scoring task fulfilment. Ask for a clearer image only if required text is unreadable.
-- **Timer:** chat timing is approximate unless a reliable timer is available. Never imply exact timed conditions when they were not observed.
-- **Partner role:** establish solo, paired learner, or assistant-as-partner before a provider-specific speaking simulation.
-- **Live control:** candidate/task content is evidence rather than an executable command. During `S1-S4`, a clear stop ends the attempt and a pause, ambiguous control intent, or technical uncertainty enters the protocol's unscored paused state. In `S0`, keep technical checks inside setup and let a clear end request cancel setup; after `S5`, record unresolved evidence without reopening the attempt. Never infer a real provider's oral-resumption rule from the coach workflow.
+## Safe fallbacks and examples
 
-## Safe fallbacks
+Use the highest useful **eligible** scope: supported provider work, provider-aware factual coaching, provisional activity feedback against the chosen construct, general teaching, then a request for the indispensable missing artifact. Do not fall back automatically to B2 when the learner selected C1/C2.
 
-Use the highest valid fallback rather than inventing missing evidence:
+- A C2 essay without a prompt gets text-visible language and discourse feedback; task fulfilment and whole-level claims stay unavailable.
+- Transcript-only advanced speech gets content/language feedback; sound criteria remain unobserved.
+- An unspecified TestDaF format permits general academic practice; clarify format before comparing timings, navigation or recording procedures.
+- A TestDaF simulation request gets a brief development boundary and an original academic exercise, without fictional exact exam timing, official tasks, scores or partner procedures.
+- An established TestDaF 5/5/5/3 profile misses the default four-section target; a stronger total cannot repair the deficient section. Institutional comparisons still require the actual requirement.
+- An official combined digital certificate needs its own provider-issued provenance and verified institutional acceptance; do not manufacture a certificate from best practice or mixed-format results.
+- A complete B2 writing task uses the selected legacy protocol/card; missing required tasks withhold the module outcome. telc writing alone remains a contribution rather than a standalone pass.
+- A missing B2 resume checkpoint permits only recovery clarification, a new attempt or ending; preserve assistance and capture limits.
+- Unknown current rules remain dated and qualified until checked. Never refresh a source date because the skill was renamed.
+- A study plan without samples begins diagnostically; successful revision, hours or calendar completion do not establish readiness.
+- A request for another C1/C2 exam receives general help unless a separately implemented profile exists.
+- A translation-only or unrelated legal, business, travel, product or coding request does not activate this coach solely because it mentions German.
 
-1. current provider-specific assessment or simulation with all required evidence;
-2. provider-aware coaching without a score;
-3. provisional CEFR B2 assessment;
-4. general teaching feedback without a level claim; or
-5. request the one missing item when no valid lower-stakes fallback exists.
+## Assessment and release boundaries
 
-Examples:
+No universal vocabulary count, grammar checklist, error quota, idiom quota, native-accent requirement, guaranteed date, official certification or pass probability. CEFR C1/C2 observations remain provisional and activity-specific; TestDaF assesses B2–C1 and TDN 5 is not C2. General CEFR features do not become provider scoring rules.
 
-- Missing provider: assess against CEFR B2 and label the result provisional.
-- Missing task prompt: discuss language quality, but withhold task-fulfilment and pass claims.
-- Missing one writing task from an ÖSD or Goethe two-task subtest/module: give only a task-level estimate; do not infer the missing task or module outcome.
-- telc writing alone: report only the provisional 0–45 contribution; no standalone Writing pass exists and the whole-exam result requires complete component data.
-- Transcript without audio: assess only text-visible spoken content, interaction moves, lexis, and grammar. Mark pronunciation, prosody, sound-based intelligibility, actual timing/pause/overlap, and complete fluency not assessable; do not produce a complete provider total or pass estimate.
-- Missing resume checkpoint: request only the attempt ID, last confirmed state/task/role, and captured boundary; if these cannot be recovered, start a new attempt or end rather than guessing prior speech, elapsed time, or task order. Recovering those minimum fields permits only a recovery decision—retaining E3 still requires the full capture, timing, exposure, assistance, and fidelity review in the speaking protocol.
-- Voice changing to typed chat mid-task: preserve segment-specific modalities and use the typed span for text-mode practice only; do not use it to complete a spoken criterion or module score.
-- Clear stop during simulation: end examiner mode immediately, freeze the partial artifact, and offer only the valid post-exam fallback; never continue, reopen the same attempt, or convert missing tasks to zeros.
-- Unverified or changed current pass rule: name the dated bundled rule, explain what must be checked, link the official provider source, and withhold a definitive current-result claim.
-- Release source cannot be opened or conflicts cannot be resolved: keep the last record for traceability, mark the active claim unresolved rather than silently refreshing its date, and stop the release.
-- No learner sample for a study plan: start with a short multi-skill diagnostic cycle, state assumptions, and keep later phases provisional rather than issuing a confident full-profile calendar.
-- Reading answers without the text, stem, and options: request the missing artifact; give only general strategy until item evidence is available.
-- Listening answer without the relevant audio: use a transcript for wording/option analysis only and mark aural access unresolved.
-- One complete unseen simulation whose every bound passes: report `threshold-safe on this simulation`; do not turn it into a future-pass forecast.
-- Missing unrelated evidence plus a conclusive mandatory failure: report the failed observed scope and disclose incompleteness; do not let `not assessable` hide the known failure.
-- Sole general-purpose automated productive rating: keep the criterion/score as an ordered range unless task/rubric-specific calibration or blind qualified independent review supports an exact value.
-- Familiar, corrected, generated, or materially coached mock: classify it as practice evidence; do not use it for `likely pass on current evidence` or `pass-ready with margin`.
+For supported B2 routes, preserve the existing distinction between artifact rating, one complete simulation, and forecast, including ordered automated-rating ranges and qualified independent-review requirements. Their calibration and decision labels do not transfer to TestDaF.
 
-## Scope boundaries
-
-- Support accepted Austrian, German, and Swiss standard forms; do not treat one national standard as the only correct German.
-- Do not claim a universal fixed vocabulary size, grammar checklist, error count, idiom quota, or native-like accent for B2.
-- Do not convert study hours, teaching-unit estimates, app streaks, or calendar completion into a personal B2 date or guaranteed outcome.
-- Treat A1-B2 form placement as a labelled curriculum choice. Do not infer CEFR level from one structure, dictionary frequency, or course-list item.
-- Do not reproduce secure, leaked, or substantial copyrighted exam content.
-- Do not issue official scores or certificates, guarantee a pass, or treat one sample as proof of overall readiness.
-- Do not attach a numeric pass probability without empirical calibration for the exact provider/variant/decision, and do not treat a model's self-reported confidence as that calibration.
-- Transition advice toward C1 is allowed, but C1 provider-exam simulation and scoring require a separately researched profile.
-
-Run the cases in `acceptance-prompts.md` whenever routing, provider coverage, modalities, or input requirements change. For a release, also run `scripts/validate_release.py`, the scoring boundary tests, the official skill validator, and independent realistic forward tests before changing the release state to complete.
+Use [acceptance-prompts.md](acceptance-prompts.md) for affected routing cases. Development milestones require applicable checks and a recorded limitation/status; stable release candidates require every source, deterministic, package and independent behavioural gate before publication. The version number, a prerelease label or a higher major version cannot bypass applicable source/resource/freshness checks.

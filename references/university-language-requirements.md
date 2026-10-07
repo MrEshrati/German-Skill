@@ -1,6 +1,6 @@
 # University language requirements: TestDaF verification research
 
-**Status: research-only; roadmap step 1.** Retrieved **2026-10-05**. This reference prepares a later admission-target workflow; it does not activate TestDaF assessment, establish an applicant's eligibility, or change the released 1.0.0 coach. Source IDs belong to the separate [TestDaF research ledger](testdaf-source-ledger.md). University examples are bounded snapshots, not a permanent admissions directory.
+**Status: dated verification workflow, initially researched in roadmap step 1.** Retrieved **2026-10-05**. The development coach may use it for a current, scoped language-requirement comparison under [scope-routing.md](scope-routing.md); it does not activate TestDaF assessment or establish admission. Source IDs belong to the separate [TestDaF research ledger](testdaf-source-ledger.md). University examples remain bounded snapshots requiring live verification, not a permanent admissions directory. The step-3 route change does not refresh source retrievals.
 
 ## General baseline and the actual programme
 

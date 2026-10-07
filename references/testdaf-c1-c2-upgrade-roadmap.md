@@ -2,7 +2,7 @@
 
 Planning date: **2026-10-05**. Baseline: **1.0.0**, commit `b9a6ab897f1acb59923232d3ad69ff3b3770eac4`. Target stable release: **2.0.0**.
 
-This is the implementation roadmap requested for the existing [German-Skill repository](https://github.com/MrEshrati/German-Skill). It defines future work; the installed skill remains the released B2 coach until an implementation milestone changes its supported behaviour. The completed [B2 research roadmap](research-roadmap.md) and [1.0.0 release evidence](release-evidence-1.0.0.md) remain historical records.
+This is the implementation roadmap requested for the existing [German-Skill repository](https://github.com/MrEshrati/German-Skill). Current development capabilities are defined by [scope-routing.md](scope-routing.md); an existing separate installation changes only when updated. The completed [B2 research roadmap](research-roadmap.md) and [1.0.0 release evidence](release-evidence-1.0.0.md) remain historical records.
 
 ## Outcome and boundaries
 
@@ -40,8 +40,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | --- | --- | --- |
 | 0 | Record this roadmap and establish the baseline | Complete; pushed as `5aa141c` |
 | 1 | Research TestDaF and admission requirements; map research preservation | Complete, 2026-10-05; pushed as `2106f21`; research evidence and limits in the staged ledger |
-| 2 | Define the C1–C2 competence model | Complete, 2026-10-06; construct, source records, and verification in the advanced reference |
-| 3 | Refactor routing, identity, and release validation | Pending |
+| 2 | Define the C1–C2 competence model | Complete, 2026-10-06; pushed as `820be2c`; construct, sources, and verification in the advanced reference |
+| 3 | Refactor routing, identity, and release validation | Complete, 2026-10-07; development version 2.0.0-dev.1; evidence in the step-3 verification record |
 | 4 | Extend grammar, vocabulary, and academic language coaching | Pending |
 | 5 | Implement TestDaF reading and advanced reading coaching | Pending |
 | 6 | Implement TestDaF listening and advanced listening coaching | Pending |
@@ -100,6 +100,8 @@ Refactor the release validator before advancing the major version: add TestDaF p
 **Acceptance:** Realistic requests route to the correct level, mode, and format without unnecessary questions. Missing format blocks only format-dependent claims. Tests prove that a 2.x candidate still fails for missing sources, resources, freshness, or required release evidence. All legacy scoring tests pass. The package description claims only completed capabilities.
 
 **Commit:** `refactor: introduce TestDaF-first German coach architecture`
+
+**Completion — 2026-10-07:** Renamed the entry point to `coach-german`; made TestDaF ≥4 in each section the default while retaining explicit goals; added one capability authority and advanced/general fallbacks; scoped B2 writing, speaking, planning and readiness protocols; clarified old-name migration and correction artifact `C1`. Added independent provider registry dates, development metadata, SemVer prereleases, TestDaF/advanced source validation, and stable gates that remain mandatory in 2.x and Candidate states. All 71 deterministic tests and the repository/package validators passed. Historical source rows, protected B2 research/provider/scorer files and the frozen 1.0.0 attestation remain intact. Five fresh-context routing cases and a separate editorial review passed within their stated limits; the README ceiling defect was repaired. [Development evidence](development-evidence-2.0.0-dev.1.md) retains the candidate manifest, raw outputs, repairs and uncompleted stable gates. Next: step 4, advanced language/lexical/functions work.
 
 ### Step 4 — Advanced language, vocabulary, and academic functions
 

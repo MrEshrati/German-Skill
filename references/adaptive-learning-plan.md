@@ -2,7 +2,9 @@
 
 Use this protocol for a new study plan, a weekly revision, or recovery after disrupted study. It designs the next evidence-producing cycle; it does not convert time spent into a CEFR level or promised exam result.
 
-Load `learning-design-evidence.md` for the research boundary, `cefr-b2-standard.md` for the target construct, and only the selected provider profile when exact exam demands matter. Use `language-system-map.md` and `error-taxonomy.md` to diagnose a language prerequisite; do not treat map coverage as an overall level.
+Load `learning-design-evidence.md` for the research boundary and the selected construct: `cefr-b2-standard.md` for B2 or [cefr-c1-c2-standard.md](cefr-c1-c2-standard.md) for advanced academic goals. Load only the selected provider profile when exact exam demands matter. Use `language-system-map.md` and `error-taxonomy.md` to diagnose a prerequisite; do not treat map coverage as an overall level.
+
+The complete P0–P8 integration below is implemented for foundations/B2. Under [scope-routing.md](scope-routing.md), advanced requests may reuse its goal, evidence, sustainable-capacity, retrieval, feedback, and reassessment principles for a **provisional diagnostic next cycle**. Select advanced original probes from the new construct; do not relabel B2 tasks, studies, calibration, or readiness forecasts as advanced evidence. Dedicated TestDaF/C1–C2 adaptive plans remain roadmap step 9. Existing research dates are unchanged.
 
 ## Non-negotiable boundaries
 

@@ -2,7 +2,7 @@
 
 ## Purpose and authority
 
-Use this protocol for a consequential readiness question, a full-mock result, or a claim such as `likely pass on current evidence` or `pass-ready with margin`. It controls how evidence is combined; the selected provider profile still controls task format, permitted points, thresholds, and knockout rules.
+Use this protocol for a consequential readiness question, a full-mock result, or a claim such as `likely pass on current evidence` or `pass-ready with margin` **inside the implemented ÖSD/Goethe/telc B2 routes**. It controls how evidence is combined; the selected B2 profile still controls task format, permitted points, thresholds, and knockout rules. [scope-routing.md](scope-routing.md) controls eligibility. Its evidence principles may inform ordinary coaching, but its forecast labels, arithmetic, and calibration do not enable TestDaF or advanced certificate readiness; those routes remain pending.
 
 This is a **coach decision protocol**, not a provider rule or an official certification process. It cannot turn an assistant, teacher, or mock-exam estimate into an official result. Apply `source-policy.md` before using a mutable provider rule and `assessment-calibration-evidence.md` before making a calibration or automated-rating claim.
 

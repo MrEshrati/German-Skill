@@ -2,7 +2,7 @@
 
 ## Purpose and boundary
 
-Use this protocol for live examiner-style simulation and for provisional assessment of spoken German through CEFR B2 or one selected provider rubric. For an exam-specific simulation or score, also load exactly one card from `speaking-provider-cards.md` and its matching provider profile.
+Use this protocol for the implemented examiner-style CEFR B2 practice and ÖSD/Goethe/telc B2 simulation/assessment routes. For an exam-specific simulation or score, also load exactly one card from `speaking-provider-cards.md` and its matching B2 profile. The [capability table](scope-routing.md) determines eligibility. General C1/C2 speaking feedback uses [cefr-c1-c2-standard.md](cefr-c1-c2-standard.md); TestDaF recorded-response simulation remains pending. Do not transfer paired roles, interventions, B2 expressions, grids, or calibration into those routes. Universal stop, provenance, and modality safeguards still apply.
 
 The `S0-S8` sequence below is the sole authoritative live-exam state machine. Work Package 9 hardens that sequence for pauses, ambiguous control requests, technical loss, resumption, transcript provenance, and evidence-grounded summaries; it does not create a second workflow. Recovery choices are **coach-simulation controls**, not official provider administration. Current public provider documents do not publish a complete oral reconnect, time-restoration, restart, and partial-evidence algorithm, so never describe this protocol's recovery path as the procedure a real examination centre must use.
 

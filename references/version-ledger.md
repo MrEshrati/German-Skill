@@ -2,14 +2,48 @@
 
 ## Staged upgrade research
 
-The released version and source records below remain unchanged. The [TestDaF staged ledger](testdaf-source-ledger.md) owns step-1 research dates and source-change decisions; the [advanced CEFR reference](cefr-c1-c2-standard.md) owns step-2 source records. The [preservation inventory](research-preservation-map.md) maps the complete checkpoint and its 91 historical sources to future work.
+Historical release/source rows and retrieval dates remain intact. The [TestDaF staged ledger](testdaf-source-ledger.md) owns step-1 research dates and source-change decisions; the [advanced CEFR reference](cefr-c1-c2-standard.md) owns step-2 source records. The [preservation inventory](research-preservation-map.md) maps the complete checkpoint and its 91 historical sources to future work. Step 3 changes current routing and metadata without relabelling that research.
 
 | Date | Upgrade milestone | Release effect | Evidence route |
 | --- | --- | --- | --- |
 | 2026-10-05 | Step 1: official TestDaF format/admission research and preservation inventory | Research-only; 1.0.0 runtime, scorer, source snapshot, and release attestation retained | [Step-1 evidence](testdaf-source-ledger.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
 | 2026-10-06 | Step 2: C1–C2 academic competence, diagnostic design, and TestDaF boundaries | Research-only; B2 construct, 1.0.0 behaviour, original source rows/dates, and attestation retained | [Construct and verification](cefr-c1-c2-standard.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
+| 2026-10-07 | Step 3: renamed coach, capability-aware routes, and development release validation | Development integration; general advanced construct/factual context available; operational TestDaF workflows pending | [Scope authority](scope-routing.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
 
 ## Current release
+
+| Field | Value |
+| --- | --- |
+| Version | 2.0.0-dev.1 |
+| Snapshot date | 2026-10-07 |
+| Release state | Development |
+| Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
+| Primary exam target | TestDaF ≥TDN 4 in each named section; preserve explicit user targets |
+| Current advanced scope | General academic objectives, original practice/diagnostics, and provisional activity feedback |
+| TestDaF scope | Dated factual format/result context and current institutional language-requirement verification |
+| Pending operational scope | TestDaF task strategies/simulation, productive grading, full mock/readiness/result checker, and dedicated advanced plans |
+| Secondary implemented profiles | ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 |
+| Capability authority | references/scope-routing.md |
+| Preserved scorer snapshot | 2026-08-26; only the three B2 providers |
+| Next provider-source review due | 2026-11-26 |
+
+## Profile registry
+
+This registry records operational eligibility and separate provider snapshots. `Research-only` profiles permit dated factual context under the capability table, but not simulation, grading, or readiness. Source freshness is assessed against each actual retrieval/review; the integration date cannot erase age.
+
+| Profile | Resource | Source ledger | Snapshot | Status |
+| --- | --- | --- | --- | --- |
+| osd-zb2 | references/exam-osd-zb2.md | references/version-ledger.md | 2026-08-26 | Active |
+| goethe-b2 | references/exam-goethe-b2.md | references/version-ledger.md | 2026-08-26 | Active |
+| telc-b2 | references/exam-telc-b2.md | references/version-ledger.md | 2026-08-26 | Active |
+| testdaf-digital | references/exam-testdaf-digital.md | references/testdaf-source-ledger.md | 2026-10-05 | Research-only |
+| testdaf-paper | references/exam-testdaf-paper.md | references/testdaf-source-ledger.md | 2026-10-05 | Research-only |
+
+The advanced construct's 2026-10-06 source records remain in its own [reference](cefr-c1-c2-standard.md). B2 mutable-source review remains due 2026-11-26; TestDaF due 2027-01-05; advanced live pages due 2027-01-06. Consequential use or a relevant change brings review forward.
+
+## Preserved 1.0.0 release profile
+
+This historical table describes the last stable release and its original dates, not the development version's complete capability claim. Its frozen attestation remains unchanged.
 
 | Field | Value |
 | --- | --- |
@@ -35,6 +69,7 @@ The released version and source records below remain unchanged. The [TestDaF sta
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.0.0-dev.1 | 2026-10-07 | Development | Renamed coach-german; TestDaF-first targets and capability eligibility; general advanced construct/practice/feedback; preserved B2 workflow boundaries; independent profile snapshots; SemVer prereleases and version-independent stable release evidence gates |
 | 1.0.0 | 2026-08-26 | Complete | WP10 repeatable source-refresh and release-stop workflow, 92-day maximum review interval, explicit changed/unchanged/URL-moved/superseded/unresolved outcomes, deterministic offline release validation with mutation tests, separate scoring/package and independent behavioural gates, active provider-set recheck with no rule change and one moved ÖSD URL, and R118-R137 acceptance coverage |
 | 0.10.0 | 2026-08-25 | Complete | WP9 interruption-safe live speaking, guarded state transitions, clear stop and checkpoint recovery, provider-specific administrative boundaries, append-only transcript provenance, grounded summaries, mixed-modality limits, readiness handoff, and adversarial interaction checks |
 | 0.9.0 | 2026-08-24 | Complete | WP8 evidence-bounded readiness decisions, E0-E4 eligibility and contamination controls, criterion-range and provider-gate propagation, scoped outcome labels, independent-rating provenance, five-stream calibration audits, and a procedurally blinded, non-sealed nine-response telc writing case audit |
@@ -147,6 +182,7 @@ The released version and source records below remain unchanged. The [TestDaF sta
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-10-07 | 2.0.0-dev.1 | CEFR-2020, COE-RLD-LIVE, ADV-CV-2020, ADV-TD-CANDO, TD-C-01, TD-C-02 | Activated only general advanced construct use and TestDaF factual context; replaced ÖSD/A1–B2 default routing with TestDaF-first capability eligibility; introduced independent snapshots, prerelease metadata, and stable 2.x evidence gates | No external exam-rule change or blanket source refresh. Existing B2 sources, scorer, evidence and limits remain; pending operational TestDaF routes cannot inherit B2 grids, roles, calibration or forecasts. Legacy correction artifact C1 is explicitly distinguished from CEFR C1 |
 | 2026-08-26 | 1.0.0 | OSD-B2-ALIGN, GOETHE-B2-ALIGN, TELC-B2-ALIGN, OSD-REG-2026, OSD-EXEC-2023, OSD-WRITE-2024, OSD-WRITE-SAMPLES-2022, OSD-ZB2J-CLEANED-MODEL-2024, OSD-DIGITAL-TRAINING, OSD-SPEAK-2024, OSD-SPEAK-INDIVIDUAL-2024, OSD-SPEAK-CHECKLIST-2023, OSD-SPEAK-VIDEOS, OSD-SPEAK-TRIAL-2025, OSD-RESULT-2026, OSD-MODEL-2026, OSD-YOUTH-2026, OSD-MODEL-J-2025, OSD-OVERVIEW-2024, OSD-PATH-2026, GOETHE-PO-2025, GOETHE-DFB-2025, GOETHE-MODEL-A-2025, GOETHE-MODEL-Y-2025, GOETHE-PRACTICE, GOETHE-SPEAK-VIDEO, GOETHE-RESULTS-LIVE, TELC-REG-2025, TELC-MODEL-2021, TELC-HANDBOOK-2019, TELC-TIPS-2020, TELC-SPEAK-VIDEO-2014, TELC-MODEL2-PREVIEW, TELC-MODES-LIVE | Completed WP10's repeatable source-review and release-stop workflow, deterministic offline validation, separate scoring/package/independent behavioural gates, and R118-R137 acceptance coverage. The reachable active official provider sources were rechecked on 2026-08-26; all numeric, scoring, format, task, rubric, timing, delivery, examiner/rater, result, retake, and calibration-limit claims were unchanged. OSD-PATH-2026 moved URL only. OSD-SPEAK-VIDEOS, GOETHE-SPEAK-VIDEO, and TELC-SPEAK-VIDEO-2014 remained unavailable non-controlling endpoints and retain their last verified retrieval dates. Next provider-source review due 2026-11-26 | No new rule conflict or supersession was found. OSD-PATH-2026's dead URL was replaced while its unlimited-attempt, whole-Written-module, and recommended four-week-wait guidance remained unchanged. Existing decisions remain: current ÖSD general/result/model/rubric sources control older material; Goethe's 2025 rules/models control GOETHE-BFU-2018 conflicts; TELC-REG-2025 controls older note-paper and component-credit wording in TELC-TIPS-2020 and TELC-MODEL-2021 |
 | 2026-08-25 | 0.10.0 | CEFR-2020, LIVE-GOLDWATER-2010, OSD-B2-ALIGN, OSD-REG-2026, OSD-EXEC-2023, OSD-SPEAK-CHECKLIST-2023, GOETHE-PO-2025, GOETHE-DFB-2025, TELC-REG-2025, TELC-MODEL-2021, TELC-MODES-LIVE | Hardened the sole S0-S8 live speaking state machine with `SX PAUSED`, guarded content/control transitions, immediate terminal stop, verified checkpoints, fidelity-gated continuation, permanent exposure/assistance and assistant-breach provenance, segment-specific modality limits, append-only source/transcript/amendment/summary layers, grounded summaries, readiness handoff, R98-R117 adversarial checks, and ledger-resolved provider-card citations | No reviewed public provider source publishes a complete oral interruption-and-resumption algorithm. ÖSD's listening playback restart and telc's written-exam interruption continuation are not transferred to speaking; Goethe's official-online technical-failure exclusion remains distinct. The coach's SX recovery is therefore a conservative local validity/user-control policy, not an official permission to resume, while older English ASR research supports transcript fallibility only and does not validate German transcription or scoring |
 | 2026-08-24 | 0.9.0 | CAL-COE-2009, CAL-ECKES-2005, CAL-INNAMI-KOIZUMI-2016, CAL-WIND-PETERSON-2018, CAL-FIROOZI-2024, CAL-CHEN-2026, CAL-YAMASHITA-2024, CAL-PACK-2024, CAL-DEJONG-2025, CAL-HAO-2025, CEFR-SPEAK-TEEN-DE-2008, CEFR-SEMINAR-REPORT-2008, CEFR-WRITE-PILOT-2005, GOETHE-B2-LEGACY-HANDBOOK-2007, TELC-TIPS-2020, TELC-MODEL-2021, TELC-REG-2025, TELC-SPEAK-VIDEO-2014, GOETHE-MODEL-A-2025, GOETHE-MODEL-Y-2025, GOETHE-SPEAK-VIDEO, OSD-WRITE-SAMPLES-2022, OSD-ZB2J-CLEANED-MODEL-2024, OSD-SPEAK-VIDEOS, OSD-SPEAK-TRIAL-2025 | Added R0-R7 readiness decisions, E0-E4 eligibility, contamination and missing-evidence rules, range/gate propagation, scoped decision labels, six-dimensional confidence caps, independent-rating provenance, five separated calibration streams, and a procedurally blinded nine-response telc writing audit | The 2020 telc published ratings remain the bounded audit reference; the 2021 model supplies the materially matching current-linked rubric and the 2025 regulations control administration. The audit was procedurally blind but not technically sealed, used one prompt pair and nine now-consumed texts, lacked a stable runtime/model/version/settings record and tamper-evident provenance, missed the sole positive content-gate case, and has no standalone telc writing pass threshold; therefore it establishes neither reliability, automated replacement, speaking accuracy, cross-provider or CEFR calibration, subgroup fairness, nor pass probability. Current public speaking assets remain unkeyed or incomplete; cleaned and historical writing examples remain illustration-only and are excluded from current-provider agreement metrics |
