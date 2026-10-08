@@ -169,3 +169,96 @@ All sources were retrieved on 2026-08-19.
 - **ORTHO-2024:** Council for German Orthography / IDS grammis, [Official Rules 2024](https://grammis.ids-mannheim.de/orthos/), especially [§25 E2](https://grammis.ids-mannheim.de/rechtschreibung/6180) for Swiss/Liechtenstein *ss*, the [§72 note](https://grammis.ids-mannheim.de/rechtschreibung/6202) for regional letter conventions, and [§73](https://grammis.ids-mannheim.de/rechtschreibung/6203) for finite and infinite subordinate clauses. The 2024 revision generally made commas obligatory for expanded *zu*-infinitive subordinate clauses; narrow multi-part-predicate and non-expanded cases require the rule's structural analysis.
 - **CEFR-2020:** Council of Europe, *CEFR Companion Volume* (2020), grammar/vocabulary control, cohesion, fluency, orthography, and permitted imperfection; see `cefr-b2-standard.md` for exact pages.
 - **GOETHE-DAZ-2020:** Goethe-Institut, [*Zusatzqualifizierung für Lehrkräfte im Bereich Deutsch als Zweitsprache in der Erwachsenenbildung*](https://www.goethe.de/resources/files/pdf315/konzeption-fuer-die-zusatzqualifikation-von-lehrkraeften.pdf) (2020), printed pp. 85-88, distinguishing understanding, practice, planning, formulation, monitoring, and repair and treating first-language influence as one possible interlanguage process rather than an automatic cause.
+
+## Advanced academic extension — 2026-10-08
+
+The 2026-08-19 snapshot and source records above remain historical. This dated extension supports academic German coaching through C1–C2 and preparation for the separately defined TestDaF target. These are **observable diagnostic categories and original coach procedures**, not CEFR descriptors, an official TestDaF rubric, or evidence of a learner's level. Keep [advanced activity profiles](cefr-c1-c2-standard.md), [academic functions](academic-language-functions.md), and format-specific exam assessment separate.
+
+### Separate four judgments
+
+For each disputed form, record which judgment the evidence supports:
+
+| Judgment | Question | Allowed conclusion |
+| --- | --- | --- |
+| Grammaticality | Does the intended structure satisfy its governing rules? | A verified structural correction, accepting applicable standard variants |
+| Naturalness | Does the combination fit this sense and usage? | A sense-matched alternative supported by editorial or inspected corpus evidence; understandable does not automatically mean conventional |
+| Register | Does the expression suit this audience, genre, medium, and communicative intention? | A contextual revision, rather than a claim that an informal expression is ungrammatical |
+| Task value | Does the response preserve the source, answer the actual question, and communicate the needed relationship? | A source/task correction even when the sentence is grammatical and natural |
+
+Several judgments may differ. A grammatical causal claim can be unsupported by the supplied data; an informal criticism may communicate clearly but fit a formal report poorly. If the source, intended meaning, or audience is missing, mark the relevant judgment **unresolved**. A polished replacement is revision evidence. One error, one repaired sentence, or one nominalisation cannot establish C1/C2 competence, an underlying transfer cause, or a TDN result.
+
+### Additional codes and existing-code overlays
+
+Use a new code only when it identifies a relationship not already captured by the original taxonomy. Keep one primary code; add a second only for a separately evidenced problem.
+
+| Code | Observable relationship | First check | Distinction and response |
+| --- | --- | --- | --- |
+| **EVID-CLAIM** | The claim's population, magnitude, certainty, or causal force exceeds the supplied evidence | What exactly was measured or stated, for whom, and under which conditions? | Use **LINK-SEM** when the connector misrepresents the relation between propositions. Use **EVID-CLAIM** when a well-formed relation or claim lacks source support. Restore only the supported claim; preserve explicit uncertainty. |
+| **ATTR-SCOPE** | A proposition is assigned to the wrong source, or source statement and learner evaluation are presented as one voice | Who supplied each proposition, and where does the learner's inference begin? | Use **REF-COH** for a broken referent chain. Use **ATTR-SCOPE** for ownership of a claim, even when every pronoun has a clear antecedent. Restore the attribution or mark the inference separately. |
+| **STANCE-SCOPE** | Possibility, obligation, concession, negation, or reported position has a different scope or force from the intended/source message | Which proposition does the qualification modify, and is this the source's position or the learner's? | A wrong lexical sense remains **LEX-SENSE**; a wrong connector remains **LINK-SEM**. Use this code when otherwise possible wording changes commitment or stance. Contrast the two meanings before retrieving a new formulation. |
+| **PACK-REL** | Compression prevents the intended audience from recovering an agent, event, dependency, or qualification needed for the task | Can the learner unpack the wording into explicit propositions without adding facts? | Missing complements remain **VAL-FRAME**; ambiguous pronouns remain **REF-COH**. Dense but effective prose needs no error code. When meaning is obscured, unpack the smallest affected span and then recompress without losing its relationships. |
+
+Keep these overlays on the existing taxonomy:
+
+- **Academic reference:** use **REF-COH** for ambiguous *dies*, *dadurch*, *dabei*, nominal summary labels, and unclear antecedents. Check the source proposition before replacing a link.
+- **Academic register and collocation:** retain **REG-PRAG** and **LEX-COLL**. Identify whether the proposed change concerns audience fit or a conventional combination; neither requires a new “advanced vocabulary” code.
+- **Information structure:** retain **MIDFIELD** for the relevant middle-field ordering issue. Elsewhere, describe context-dependent focus as a revision recommendation unless another existing code applies. Changing a grammatical Vorfeld does not automatically repair a grammatical error. Context determines what counts as foreground/background; word order and spoken emphasis contribute to it. [LANG-DIAG-INFO-2019]
+
+In reported speech, check the attribution, intended distance, and genre before the mood. IDS describes indicative verb-second reporting as characteristic of everyday speech and a preference for Konjunktiv I in formal reporting, with replacement forms when necessary. Do not make Konjunktiv I compulsory in every source summary or treat it as proof that the source is false. [LANG-DIAG-REPORT-2026]
+
+### Original examples, minimal repair, and fresh probes
+
+All scenarios and German sentences below are **original teaching examples**. Source/task repairs follow the stated fictional input; they are not dictionary quotations or official exam anchors. “Minimal” means the smallest change that restores the intended relationship, sometimes requiring two short sentences. An optional stylistic upgrade must remain separately labelled.
+
+| Input and learner evidence | Minimal repair or contextual alternative | Diagnosis and fresh transfer probe |
+| --- | --- | --- |
+| Fictional cross-sectional survey reports an association between attendance and marks. Learner: *Die Befragung beweist, dass Anwesenheit bessere Noten verursacht.* | *Die Befragung zeigt einen Zusammenhang zwischen Anwesenheit und Noten.* | **EVID-CLAIM**, task value. Restore association without inventing its direction, mechanism, or causality. Transfer: describe a new survey about study time and stress, then state one causal conclusion that the survey does not establish. |
+| Fictional Meyer report explicitly judges the seminars too large; Lehmann discusses costs. Learner: *Lehmann zufolge waren die Seminare zu groß.* | *Meyer zufolge waren die Seminare zu groß.* | **ATTR-SCOPE**, task value. Change only the source name. Transfer: combine two new source cards, marking one reported claim from each and a separately labelled personal inference. |
+| Fictional author presents shorter lectures as a possible benefit but rejects a general mandate. Learner: *Die Autorin fordert kürzere Vorlesungen.* | *Die Autorin hält kürzere Vorlesungen möglicherweise für hilfreich.* | **STANCE-SCOPE**, task value. Preserve the distinction between possible benefit and demand. Add the rejected mandate if the task requires full coverage. Transfer: report a new distinction between a pilot recommendation and an obligation for every course. |
+| Context identifies the faculty's rejection of funding for longer library hours and a committee's review. Learner: *Die Prüfung der Ablehnung der Förderung der Verlängerung der Öffnungszeiten ist abgeschlossen.* | *Der Ausschuss hat die Entscheidung der Fakultät geprüft. Die Fakultät hatte die Finanzierung längerer Öffnungszeiten abgelehnt.* | **PACK-REL** only if the audience cannot recover those relationships. This is unpacking, not a ban on nominal style. Transfer: explain a new decision about laboratory access, retaining the agent, decision, and review; then compress it without loss. |
+| Fictional source says longer library hours reduced queues; a larger reading room was also discussed. Learner: *Die Bibliothek verlängerte die Öffnungszeiten und plante einen größeren Lesesaal. Dadurch wurden die Warteschlangen kürzer.* | Replace only *Dadurch* with *Durch die längeren Öffnungszeiten*. | **REF-COH**, task value. Name the supported antecedent; do not invent a combined effect. Transfer: give a new two-action description and make the cause/reference explicit where the source identifies it. |
+| In a formal methods discussion, the learner intends “unsuitable for this question”: *Die Methode ist total daneben.* | *Die Methode ist für diese Fragestellung ungeeignet.* | **REG-PRAG**, register; the informal sentence is not thereby ungrammatical. Transfer: express the same justified criticism to a colleague and in a formal review without changing its strength. |
+| Learner: *Die Forschenden machen daraus eine Schlussfolgerung.* | *Die Forschenden ziehen daraus eine Schlussfolgerung.* | **LEX-COLL**, naturalness. The editorial dictionary documents the combination with *ziehen*; this does not prove every other combination impossible. [LANG-DIAG-COLL-2026] Transfer: draw a supported conclusion from a new graph and identify the evidence it rests on. |
+| Question: “Who pays for the reading room?” Learner: *Die Universität finanziert den neuen Lesesaal.* | Retain the grammatical answer; optionally compare *Den neuen Lesesaal finanziert die Universität.* | Information-structure overlay, no automatic error code. Compare what each order foregrounds in the given context, then use actual audio to inspect stress. Transfer: answer a new question about the funder, then one about what is funded. [LANG-DIAG-INFO-2019] |
+
+A formal reporting alternative such as *Meyer erklärt, die Maßnahme sei sinnvoll* can be compared with a context-appropriate *dass*-clause. It is an original illustration of the verified reporting distinction, not a rule that every indicative report is wrong. [LANG-DIAG-REPORT-2026]
+
+### Cue fading, retrieval, and transfer
+
+This cycle is a **coach recommendation**, not an experimentally optimal sequence or fixed repetition count. It extends the original evidence-state tests:
+
+1. Preserve the first artifact and input. Outside a locked assessment/simulation, offer one specific self-repair opportunity before revealing a replacement. For example: “Does this survey establish a cause or an association?”
+2. If needed, show a meaning contrast or a verified frame. Ask the learner to explain what changes; do not keep giving vague hints after unsuccessful repair.
+3. Hide the model. Start with an explicit cue, reduce it to a function cue, and then remove it. For **EVID-CLAIM**: *Zusammenhang, keine Ursache* → “match the finding's strength” → a new source with no language cue. For **LEX-COLL**: *eine Schlussfolgerung ___* → “draw a conclusion” → an uncued source-based sentence.
+4. Change the content and relevant context. For attribution, swap the sources and claim ownership; for stance, contrast permission, obligation, and tentative inference; for compression, change the agents and relationships. Do not change only a noun while retaining the answer sentence.
+5. Check later without the prior correction in view, recording the actual delay, cue level, source access, and assistance. Choose timing from need and observed retrieval; this reference prescribes no universal interval. Report same-item retention separately from performance on a fresh source/task.
+6. Add time pressure only when untimed fresh production is reliable and the goal requires it. Preserve the new first attempt before feedback. A successful revision, memorised frame, or repeated speech remains practice evidence until the relevant fresh performance is observed.
+
+Extend the existing ledger with **judgment axis**, **source proposition / intended stance**, **cue supplied**, **actual delay**, and **fresh-task outcome** only when useful. Keep evidence state and confidence provisional. A cue-assisted success cannot by itself distinguish retrieval from knowledge, and failure on a demanding source cannot isolate attention, language knowledge, or subject familiarity.
+
+### Learning-evidence applicability
+
+The preserved [learning-design evidence](learning-design-evidence.md) already bounds retrieval, collocation spacing, corrective feedback, revision, and repeated production. Its English-L2 studies and heterogeneous syntheses inform cautious practice choices; this extension does not reclassify them as German C1/C2 validation or refresh their 2026-08-24 retrievals. In particular, retain the transfer limits of `LD-YAMAGATA-COLLOCATIONS-2023`, `LD-LYSTER-SAITO-2010`, and `LD-DEJONG-PERFETTI-2011`. The new primary study provides a useful counterweight to treating corrected drafts as acquisition evidence:
+
+**LANG-ACQ-KARIM-NASSAJI-2020:** Karim, K., and Nassaji, H. (2020; online 2018), “The revision and transfer effects of direct and indirect comprehensive corrective feedback on ESL students’ writing,” *Language Teaching Research*, 24(4), 519–539. [Publisher abstract](https://journals.sagepub.com/doi/abs/10.1177/1362168818802469). Fifty-three intermediate ESL learners were randomly grouped. Three weeks of picture writing/revision compared direct feedback, two indirect conditions, and control; new writing followed two weeks later. Feedback improved revision accuracy; new-writing effects were mostly nonsignificant. This supports separate revision/transfer checks, not German advanced efficacy, a universal feedback winner, or validated cue fading. Full methods were unavailable; attrition and precise sampling details remain unverified.
+
+### Extension source record
+
+Reviewed **2026-10-08**. New IDs retain the earlier source rows and their dates. The language sources verify limited structures/usage; the diagnostic categories, examples, and practice sequence are original synthesis. No source validates the complete taxonomy or a learner's causal diagnosis.
+
+| ID | Evidence type / issuer | Direct source and version | Location and exact bounded use | Access / freshness |
+| --- | --- | --- | --- | --- |
+| LANG-DIAG-INFO-2019 | Primary linguistic reference / Leibniz-Institut für Deutsche Sprache | [*Wortstellung und Informationsstruktur*](https://grammis.ids-mannheim.de/progr@mm/4554), last change 2019-01-10; [project landing](https://grammis.ids-mannheim.de/progr@mm) | Opening explanation and context paragraph: foreground/background depends on context; ordering and emphasis contribute to focus | Verified live entry; usage/context-sensitive, recheck when consequential |
+| LANG-DIAG-REPORT-2026 | Primary linguistic reference / Leibniz-Institut für Deutsche Sprache; Antonioli and Schneider | [*Besonderheiten in der Position des Verbs*](https://grammis.ids-mannheim.de/progr@mm/6851), last change 2026-10-01; [project landing](https://grammis.ids-mannheim.de/progr@mm) | Indirect-reporting examples and final HINWEIS: everyday indicative reporting versus formal Konjunktiv preference | Verified live entry; not a mandatory mood rule for every source summary |
+| LANG-DIAG-COLL-2026 | Editorial dictionary / Duden | [*Schlussfolgerung*](https://www.duden.de/rechtschreibung/Schlussfolgerung), undated live entry; [dictionary landing](https://www.duden.de/woerterbuch) | Bedeutung → editorial Beispiele: supports the conventional combination with *ziehen* | Verified editorial example; no frequency inference from automatic combinations. DWDS item access was blocked; Duden supplies the bounded fallback |
+| LANG-ACQ-KARIM-NASSAJI-2020 | Direct L2 primary study, author abstract / Karim and Nassaji; SAGE | [Publisher record](https://journals.sagepub.com/doi/abs/10.1177/1362168818802469), DOI 10.1177/1362168818802469; online 2018-10-05, issue July 2020; [journal landing](https://journals.sagepub.com/home/ltr) | Abstract: separate revision accuracy and new-task transfer outcomes; citation/issue metadata below abstract | Verified primary abstract; full article restricted. Intermediate English, short picture-writing sequence; no German C1/C2 or TestDaF validation |
+
+### Extension acceptance probes
+
+1. A grammatical causal conclusion from association-only data receives **EVID-CLAIM** and a bounded repair, without a grammar lecture or assumed scientific incompetence.
+2. A clear sentence naming the wrong source receives **ATTR-SCOPE**; pronoun ambiguity instead retains **REF-COH**.
+3. Reported possibility changed into a demand receives a stance/scope check; using an indicative report alone does not establish an error.
+4. Effective nominal prose is retained. Unpacking occurs only where a needed relationship is obscured and preserves the supplied agents and facts.
+5. Informal but grammatical criticism receives an audience-specific register alternative. A conventional collocation receives lexical practice; neither proves a CEFR level.
+6. A contextually valid order is not corrected solely because another order is possible. Transcript-only evidence cannot establish spoken focus or prosody.
+7. A coached correction followed by immediate success is recorded with its cue and exposure; the later fresh task remains a separate test, with no automatic transfer or readiness claim.

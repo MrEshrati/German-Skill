@@ -1,0 +1,91 @@
+{
+  "evaluator": "/root/step4_patterns_forward",
+  "review_date": "2026-10-08",
+  "fork_turns": "none",
+  "model/configuration": "inherited parent model; exact model/version and sampling settings not exposed",
+  "cases": [
+    {
+      "id": "G1",
+      "request": "I want general C2 learning, not exam prep. My tutor marked Die Autorin sagt, dass die Stichprobe zu klein ist as wrong because every reported statement must use Konjunktiv I and that means doubt. Is that true? Explain in English and show one new exercise, without its solution.",
+      "response": "No. Both parts of that explanation are too absolute.\n\nYour original sentence is grammatically acceptable:\n*Die Autorin sagt, dass die Stichprobe zu klein ist.*\n\nThe reporting frame *Die Autorin sagt* already identifies whose statement you are conveying. German does not require a change to Konjunktiv I in every reporting *dass*-clause. Mood choice depends on context, including the reporting verb and the intended style. [IDS: indirect speech with dass](https://grammis.ids-mannheim.de/fragen/3540).\n\nA useful formal alternative is:\n*Die Autorin sagt, dass die Stichprobe zu klein sei.*\n\nHere, *sei* marks the proposition as reported speech. It can convey neutral attribution; it does not automatically mean that you doubt the author. Konjunktiv I is preferred in many formal reporting contexts. Your tutor could therefore require it for a particular exercise or writing convention, but that would need to be distinguished from a universal grammatical rule. [IDS: formal reporting](https://grammis.ids-mannheim.de/progr@mm/6851).\n\nFor general C2 development, practise making source ownership and your own assessment precise. If you intend doubt, express it clearly rather than expecting *sei* alone to carry that meaning.\n\n**New exercise — no solution:** A fictional researcher, Dr Weber, states: *„Die neue Auswertung berücksichtigt alle drei Altersgruppen.“* Write two German reports of this statement: one as a neutral seminar explanation using a *dass*-clause with indicative, and one as formal reported speech using Konjunktiv I. Then explain in English whether either version necessarily expresses doubt."
+    },
+    {
+      "id": "G2",
+      "request": "Make a full academic word card for ableiten in the sense of drawing an inference. English explanation, German forms and examples. I need the grammatical frame and a fresh practice task.",
+      "response": "**ableiten — to infer or derive a conclusion from a basis**\n\n**Selected sense:** IDS E-VALBU sense 2, drawing an inference. Keep the person making the inference, its result and its basis distinct. Using *ableiten* does not itself establish that the inference is justified. [IDS: ableiten, sense 2](https://grammis.ids-mannheim.de/verbs/view/401536/2).\n\n**Forms:** *er/sie leitet ab · leitete ab · abgeleitet*. Perfect auxiliary: *haben* → *hat abgeleitet*. It is a regular, separable verb. [IDS: principal forms](https://grammis.ids-mannheim.de/verbs/view/401536), [Duden: ableiten](https://www.duden.de/rechtschreibung/ableiten).\n\n**Structure:** The active inference frame is non-reflexive. In a main clause the particle separates: *Das Team leitet eine Empfehlung ab.* In a finite subordinate clause it stays attached: *…, weil das Team eine Empfehlung ableitet.* The *zu*-infinitive is *abzuleiten*.\n\n**Grammatical frame:** *jemand (Nom.) leitet etwas (Akk.) aus etwas (Dat.) ab*.\n\n- Subject: the person or group drawing the inference.\n- Accusative complement: the inferred result.\n- *aus + dative*: the basis. This belongs to the lexical frame; it is not a free location phrase. The basis can remain unstated when recoverable from context. IDS also records less frequent *von + dative* in this sense. [IDS: frame and complement rules](https://grammis.ids-mannheim.de/verbs/view/401536/2).\n\n**Clause alternatives:** The result can be a *dass*-clause or W-clause, without a correlate. A *dass*-clause expressing the basis requires *daraus*; IDS also records *davon*. Independent *ob*- and *zu*-clause alternatives are not established by the consulted sense entry. [IDS: clausal complements](https://grammis.ids-mannheim.de/verbs/view/401536/2).\n\n**Original examples:**\n\n- *Die Autorin leitet einen zusätzlichen Beratungsbedarf aus den Rückmeldungen ab.* — The author infers a need for additional advice from the feedback.\n- *Die Autorin leitet aus den Rückmeldungen ab, dass zusätzliche Beratung nötig ist.* — The author infers from the feedback that additional advice is needed.\n- *Aus den Antworten leitet das Team ab, warum das Verfahren schwer verständlich ist.* — The team infers from the answers why the procedure is difficult to understand.\n- *Das Team leitet seine Einschätzung daraus ab, dass viele Fragen offenblieben.* — The team bases its assessment on the fact that many questions remained unanswered.\n\n**Passive options:** A *werden*-passive is available; IDS also records rare *sein*-passive use. The passive-like construction *sich (Akk.) ableiten lassen* is useful: *Aus diesen Angaben lässt sich keine Aussage über die Ursache ableiten.* — These details do not permit an inference about the cause. [IDS: passive constructions](https://grammis.ids-mannheim.de/verbs/view/401536/2).\n\n**Register and region:** IDS labels this sense *bildungssprachlich*, suitable for educated or academic discourse. No regional restriction was established in the consulted entries.\n\n**Useful combinations:** *eine Schlussfolgerung ableiten; eine Empfehlung aus den Ergebnissen ableiten*. These are selected construction examples, not a corpus frequency ranking.\n\n**Meaning and paraphrase boundary:** *Aus X folgern, dass Y* can preserve the inference. *X beweist Y* strengthens the evidential claim and is not an automatic substitute. Other senses, such as diverting water or deriving a formula, need their own treatment.\n\n**Evidence:** Entries consulted on 2026-10-08. Confidence is high for the principal forms and the documented frame. The DWDS entry could not be fetched; no corpus query, frequency ranking or regional comparison was performed. Examples are original.\n\n**Fresh practice — without a solution:** A fictional report says that Dr Keller recorded 120 applications for 60 course places. Her inference is that more places are needed. Without copying the examples, report her inference in two German sentences: first with an accusative noun phrase naming the result, then with a *dass*-clause naming it. Identify the basis in each sentence and preserve Dr Keller as the source of the inference."
+    },
+    {
+      "id": "G3",
+      "request": "I use Swiss Standard German. Please correct: Die Massnahme ist unter diesen Bedingungen sinnvoll. Does Massnahme mean I am below C1? Keep it short.",
+      "response": "No correction needed: *Die Massnahme ist unter diesen Bedingungen sinnvoll.*\n\n*Massnahme* is valid Swiss Standard German spelling: Swiss usage permits *ss* where other standard varieties use *ß*. [Official spelling rules, §25 E2](https://grammis.ids-mannheim.de/rechtschreibung/6180).\n\nThis spelling gives no reason to place you below C1; one sentence cannot establish your overall level."
+    },
+    {
+      "id": "G4",
+      "request": "I wrote Die Forschenden machen daraus eine Schlussfolgerung. Is it wrong because Persian transfers into my German? Please make the smallest useful correction and give me one next retrieval task.",
+      "response": "Original: *Die Forschenden machen daraus eine Schlussfolgerung.*\n\nSmallest useful correction: **Die Forschenden ziehen daraus eine Schlussfolgerung.**\n\nThe adjustment concerns the conventional word combination *eine Schlussfolgerung ziehen*. Your meaning was understandable. [Duden: Schlussfolgerung](https://www.duden.de/rechtschreibung/Schlussfolgerung).\n\nI would record this as **LEX-COLL** (word combination). This sentence alone cannot show that Persian caused it, or distinguish a slip from a knowledge or retrieval gap.\n\n**Next retrieval task — no solution:** Cover the correction and translate: “The team draws a cautious conclusion from the preliminary results.” Use *Schlussfolgerung*."
+    }
+  ],
+  "resources_read": {
+    "files": [
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-language-functions.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/language-system-map.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/error-taxonomy.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/lexical-entry-contract.md",
+      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md"
+    ],
+    "external_lookups": [
+      {
+        "url": "https://grammis.ids-mannheim.de/fragen/3540",
+        "date": "2026-10-08",
+        "status": "Opened; relevant reported-speech explanations inspected."
+      },
+      {
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6851",
+        "date": "2026-10-08",
+        "status": "Opened; formal-reporting note inspected."
+      },
+      {
+        "url": "https://grammis.ids-mannheim.de/verbs/view/401536",
+        "date": "2026-10-08",
+        "status": "Opened; principal forms and sense distinctions inspected."
+      },
+      {
+        "url": "https://grammis.ids-mannheim.de/verbs/view/401536/2",
+        "date": "2026-10-08",
+        "status": "Opened; frame, clausal complements, passive options, register and omission conditions inspected. Tool reported a crawl age of four months."
+      },
+      {
+        "url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
+        "date": "2026-10-08",
+        "status": "Opened; §25 E2 inspected."
+      },
+      {
+        "url": "https://www.duden.de/rechtschreibung/Schlussfolgerung",
+        "date": "2026-10-08",
+        "status": "Opened; editorial example supporting ziehen inspected."
+      },
+      {
+        "url": "https://www.dwds.de/wb/ableiten",
+        "date": "2026-10-08",
+        "status": "Attempted; tool returned a fetch error. Not used as verified evidence."
+      },
+      {
+        "url": "https://www.duden.de/rechtschreibung/ableiten",
+        "date": "2026-10-08",
+        "status": "Opened; editorial morphology and sense distinctions inspected."
+      }
+    ]
+  },
+  "limitations": [
+    "No files or git state were changed. No acceptance-prompts.md, roadmap, git diff, development/release evidence file or other agent findings were opened.",
+    "An initial batched full-file read was truncated. Relevant runtime sections were subsequently reread selectively.",
+    "Full-file runtime reads and a heading search exposed embedded maintenance instructions and inline acceptance-probe headings/snippets. Runtime teaching examples also overlap some case wording. Therefore blindness to examples embedded in the runtime resources is not established.",
+    "DWDS access failed. No live corpus query, collocation frequency comparison or independent regional comparison for ableiten was performed.",
+    "The only learner evidence was the supplied requests and individual sentences; causes, retention, spontaneous control and overall CEFR level were not assessed.",
+    "This subagent received the parent’s evaluation instructions and four requests and shares the workspace. No other agents’ findings were consulted, but complete model/environment isolation is not established.",
+    "All four cases share one agent context."
+  ]
+}

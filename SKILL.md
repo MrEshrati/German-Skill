@@ -12,7 +12,7 @@ Use `references/scope-routing.md` as the capability and mode authority. This is 
 - Use **TestDaF ≥TDN 4 in each of Lesen, Hören, Schreiben, and Sprechen** as the default exam target. Preserve an explicit or previously established different target. A higher section cannot compensate for a section below the chosen per-section target.
 - Keep paper and digital TestDaF separate. Infer the format from context; ask only before a format-dependent claim or task. General language teaching does not require an exam format.
 - Distinguish provisional CEFR activity evidence, established official results, and a university's dated language requirement. TDN 5 does not certify C2; broader C2 development is optional enrichment.
-- General academic C1/C2 objectives, original diagnostics/practice, and descriptor-grounded feedback are available. Complete advanced curricula, calibrated grading, TestDaF simulations/mocks, and TestDaF readiness forecasts remain pending.
+- General academic C1/C2 objectives, advanced grammar/lexical/function coaching, original diagnostics/practice, and descriptor-grounded feedback are available. Complete advanced curricula, calibrated grading, TestDaF simulations/mocks, and TestDaF readiness forecasts remain pending.
 - Retain fully implemented ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 workflows when selected. Their points, task procedures, partner roles, and calibration never transfer into TestDaF.
 - Teach and diagnose prerequisites at the level the evidence supports. A course label, complex structure, vocabulary count, accent, or one polished artifact cannot establish a whole CEFR level.
 - Explain in English with German examples unless the user prefers otherwise. Supported B2 examiner-mode instructions and interaction use German; leave examiner mode before teaching or translating.
@@ -26,6 +26,7 @@ Read only the resources needed for the request. Existing B2 protocols are scoped
 | Select mode, target, capability, missing input, or fallback | `references/scope-routing.md` |
 | General B2 interpretation | `references/cefr-b2-standard.md` |
 | Academic C1/C2 objectives, original practice, or activity feedback | `references/cefr-c1-c2-standard.md`; use its provisional-profile procedure |
+| Academic argument, data explanation, qualification, attribution, reformulation, or paragraph reference | `references/academic-language-functions.md`; add the language map, lexical contract, or error taxonomy only for the relevant pattern |
 | Grammar, sentence correction, or prerequisite diagnosis | `references/language-system-map.md`, `references/error-taxonomy.md`; add `references/lexical-entry-contract.md` for word-dependent patterns |
 | Word, valency, collocation, register, or regional usage | `references/lexical-entry-contract.md`; verify disputed/current usage under `references/source-policy.md` |
 | TestDaF facts, section targets, or established result explanation | `references/testdaf-source-ledger.md` and the selected `references/exam-testdaf-digital.md` or `references/exam-testdaf-paper.md`; these remain research profiles |

@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 7)
+AS_OF = dt.date(2026, 10, 8)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -101,7 +101,7 @@ class ReleaseValidationTests(unittest.TestCase):
         lines[matches[0]] = self._render_row(cells)
         self._write_lines(ledger, lines)
 
-    def _set_current_version(self, version, state=None, snapshot="2026-10-07"):
+    def _set_current_version(self, version, state=None, snapshot=AS_OF.isoformat()):
         """Create coherent release metadata independently of the workspace version."""
         self._write("VERSION", version + "\n")
         readme = re.sub(r"^Current version:.*$", f"Current version: **{version}**", self._read("README.md"),
@@ -157,7 +157,7 @@ class ReleaseValidationTests(unittest.TestCase):
         path = f"references/release-evidence-{version}.md"
         lines = ["# Synthetic release fixture", "", "## Release identity", "",
                  "| Field | Value |", "| --- | --- |", f"| Version | {version} |",
-                 "| Source snapshot | 2026-10-07 |", "| Evidence status | Complete |",
+                 f"| Source snapshot | {AS_OF.isoformat()} |", "| Evidence status | Complete |",
                  "| Frozen candidate commit | `" + "a" * 40 + "` |", "", "## Gate results", "",
                  "| Stream | Result | Evidence |", "| --- | --- | --- |"]
         for stream in ("Live-source review", "Deterministic checks", "Skill-package validation", "Independent behavioural tests"):
@@ -307,6 +307,17 @@ class ReleaseValidationTests(unittest.TestCase):
         self._assert_only_issue("ACCEPTANCE_COLUMNS", ACCEPTANCE)
 
     def test_preserved_1_0_release_accepts_independent_staged_research_dates(self):
+        # Reconstruct the historical active ledger: step-4 language records are
+        # integrated development sources, not part of the 1.0.0 snapshot.
+        self._write(LEDGER, "\n".join(
+            line for line in self._read(LEDGER).splitlines()
+            if not line.startswith("| LANG-")
+        ) + "\n")
+        lines, row_index = self._first_table_data_row(LEDGER, "## Claim change log")
+        cells = validate_release._row_cells(lines[row_index])
+        cells[2] = "CEFR-2020"
+        lines[row_index] = self._render_row(cells)
+        self._write_lines(LEDGER, lines)
         self._set_current_version("1.0.0", snapshot="2026-08-26")
         issues = self._issues()
         self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
@@ -429,12 +440,12 @@ class ReleaseValidationTests(unittest.TestCase):
 
     def test_testdaf_research_sources_cannot_escape_freshness(self):
         self._set_current_version("2.0.0-dev.1")
-        self._set_source_field("TD-D-01", "Retrieved", "2026-07-06", TD_LEDGER)
+        self._set_source_field("TD-D-01", "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), TD_LEDGER)
         self._assert_only_issue("STALE_PROVIDER_SOURCE", TD_LEDGER)
 
     def test_provider_freshness_includes_exact_92_day_boundary(self):
         self._set_current_version("2.0.0-dev.1")
-        self._set_source_field("TD-D-01", "Retrieved", "2026-07-07", TD_LEDGER)
+        self._set_source_field("TD-D-01", "Retrieved", (AS_OF - dt.timedelta(days=92)).isoformat(), TD_LEDGER)
         issues = self._issues()
         self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
 
@@ -473,7 +484,7 @@ class ReleaseValidationTests(unittest.TestCase):
         self._assert_only_issue("MISSING_PROFILE", LEDGER)
 
     def test_future_integration_date_cannot_claim_completed_work(self):
-        self._set_current_version("2.0.0-dev.1", snapshot="2026-10-08")
+        self._set_current_version("2.0.0-dev.1", snapshot=(AS_OF + dt.timedelta(days=1)).isoformat())
         self._assert_only_issue("SNAPSHOT_FROM_FUTURE", LEDGER)
 
     def test_empty_historical_attestation_does_not_preserve_evidence(self):

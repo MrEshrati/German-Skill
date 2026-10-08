@@ -1,7 +1,9 @@
-# A1-to-B2 German language-system map
+# German language-system map: A1–B2 foundations and advanced choices
 
 **Snapshot:** 2026-08-19
-**Scope:** general-language German through CEFR B2; provider-neutral language development
+**Scope:** preserved A1–B2 general-language curriculum plus a separately dated advanced academic/TestDaF curriculum
+
+The snapshot above belongs to the original A1–B2 sections and their source map. The advanced section appended below has its own **2026-10-08** research date; it does not refresh the historical sources or assign their evidence to C1/C2 populations.
 
 ## Status of this map
 
@@ -190,3 +192,138 @@ All sources were retrieved on 2026-08-19.
 - **ORTHO-2024:** Council for German Orthography, [Official Rules of German Orthography 2024](https://www.rechtschreibrat.com/DOX/RfdR_Amtliches-Regelwerk_2024.pdf), approved with effect from 2024-07-01 and subject to country-specific implementation or transition dates; interactive IDS version at [grammis](https://grammis.ids-mannheim.de/orthos/). Section 73 changed the treatment of expanded *zu*-infinitive subordinate clauses, so older teaching material may conflict.
 - **ORTHO-AT-TRANSITION:** Austrian Federal Ministry of Education, [official spelling implementation page](https://www.bmb.gv.at/Themen/schule/schulpraxis/ba/rechtschreibung.html). Austria introduced the revision for schools in 2025/26 with a transition through 2027-08-31.
 - **LOCAL-PROVIDER-PROFILES:** Current public task and genre maps in `exam-osd-zb2.md`, `exam-goethe-b2.md`, and `exam-telc-b2.md`. Only recurring communicative demands are synthesised here; provider rules remain isolated.
+
+## Advanced academic language choices — 2026-10-08
+
+**Status:** original coach curriculum supported by separately retrieved grammar and orthography sources. This extends the earlier map without replacing its prerequisites. The C1/C2 orientation is a curriculum choice, not a CEFR grammar inventory, an official TestDaF checklist, or a score conversion. Use [the advanced competence reference](cefr-c1-c2-standard.md) for the construct and the separate exam profiles for verified task demands.
+
+Select a strand because it repairs a demonstrated meaning, control, audience, or task problem. A concise accurate response can be more useful than a longer nominal or subordinate construction. Distinguish four judgements in feedback:
+
+| Judgement | Coaching question | What to record |
+| --- | --- | --- |
+| Grammatical acceptability | Does this construction work for the intended standard variety and reading? | The exact construction, meaning and verified restriction; retain documented regional standards |
+| Naturalness | Is this an established, unremarkable expression in this context? | A contextual usage check, with unusual or uncertain usage labelled rather than assumed wrong |
+| Register | Does it suit this relationship, medium and genre? | Intended audience and the effect of the alternative |
+| Task value | Does it preserve the source and help complete the requested communicative move? | The information gained, lost, weakened or added |
+
+The contrasts and probes below are **original teaching examples**, not corpus quotations or exam tasks. Their content is illustrative. The brief grammar statements are source-backed; sequencing, diagnostic choices and judgements about these invented contexts are **coach interpretations**.
+
+### Clause frame and information structure
+
+Word order has syntactic and communicative dimensions. Background/new-information patterns are tendencies, not an instruction to front only old information; the Nachfeld can relieve a crowded Mittelfeld. [LANG-IDS-01](https://grammis.ids-mannheim.de/systematische-grammatik/748)
+
+**Contrast:** *Die Arbeitsgruppe hat die Ergebnisse gestern veröffentlicht.* / *Gestern hat die Arbeitsgruppe die Ergebnisse veröffentlicht.* / *Die Ergebnisse hat die Arbeitsgruppe gestern veröffentlicht.* Each keeps the clause frame; the context determines which opening is useful.
+
+**Probe:** Supply three preceding questions—*Was hat die Arbeitsgruppe getan? Wann wurden die Ergebnisse veröffentlicht? Was ist mit den Ergebnissen passiert?* Ask for a fitting continuation and an explanation of the chosen opening. Then use a fresh institution/topic without a form cue. Diagnose a broken verbal bracket separately from an acceptable but poorly motivated ordering. For spoken emphasis, inspect actual audio rather than assigning stress from a transcript.
+
+Mittelfeld order and intonation can change communicative weighting; moving negation can change its focus. [LANG-IDS-02](https://grammis.ids-mannheim.de/progr@mm/5313)
+
+**Contrast:** *Die Gruppe hat nicht am Montag gemessen, sondern am Dienstag.* / *Die Gruppe hat am Montag nicht gemessen, sondern gerechnet.* **Probe:** Ask what each sentence rejects, then request a correction of the measurement day or of the activity. Do not replace every valid order with a memorised sequence of adverbials.
+
+### Nominal/verbal reformulation and dense attributes
+
+Nominalisation can compress clause content and move verbal complements into attributes; nominal style is used particularly in specialist and administrative communication. [LANG-IDS-03](https://grammis.ids-mannheim.de/vggf/2249)
+
+**Contrast:** *Die Forschenden verkürzten die Befragung, wodurch die Abbruchquote sank.* / *Die Verkürzung der Befragung durch die Forschenden führte zu einer geringeren Abbruchquote.* The causal assertion is part of this invented example, not a licence to infer causation from observed data.
+
+**Probe:** Reformulate both ways while preserving who acted, what changed and the strength of the stated relation. If the shorter version conceals responsibility or becomes hard to unpack, choose the verbal version. Expand *die Prüfung der Angaben* into a sentence that retains the object and names the examiner only if the context identifies one; otherwise retain the unspecified agent, for example with a passive.
+
+Participial attributes can be expanded from the underlying verb's valency and are inflected like adjectives. [LANG-IDS-04](https://grammis.ids-mannheim.de/vggf/2267?termini=both)
+
+**Contrast:** *Wir nutzen die von der Arbeitsgruppe im Frühjahr erhobenen Daten.* / *Wir nutzen die Daten, die die Arbeitsgruppe im Frühjahr erhoben hat.* **Probe:** Identify the head noun and each actor/time relation before transforming. Preserve attachment and reference; keep a relative clause when compression makes the reader reconstruct too much. These are alternatives, not a rule that advanced writing must favour participles.
+
+### Agency, process, state and passive alternatives
+
+The werden-passive is a periphrastic construction, and not every verb admits it. [LANG-IDS-05](https://grammis.ids-mannheim.de/systematische-grammatik/929) The sein-passive describes states, with further lexical restrictions; it is not an automatic replacement of *werden* by *sein*. [LANG-IDS-06](https://grammis.ids-mannheim.de/systematische-grammatik/1108)
+
+**Contrasts:** *Die Arbeitsgruppe prüft die Daten.* / *Die Daten werden von der Arbeitsgruppe geprüft.* Also: *Die Daten werden gerade geprüft.* / *Die Daten sind bereits geprüft.* **Probe:** Explain separately who performs the work, whether the work is ongoing, and which state is being asserted. Give an active version when responsibility matters. Do not reward passive voice merely for sounding impersonal.
+
+The modal construction *sein + zu* can express possibility or obligation depending on context. [LANG-IDS-08](https://grammis.ids-mannheim.de/kontrastive-grammatik/3363)
+
+**Contrast:** *Man kann die Angaben leicht überprüfen.* / *Die Angaben sind leicht zu überprüfen.* In a work instruction: *Die Angaben sind bis Freitag zu überprüfen.* **Probe:** Paraphrase the first pair with *können*, the instruction with *müssen*, then construct a context in which the interpretation is clear. A passive alternative that adds necessity is not a meaning-preserving rewrite of a statement about possibility.
+
+### Reported speech and source perspective
+
+Konjunktiv forms can mark reported speech; distinguishable Konjunktiv II or *würde* forms can resolve morphological overlap. The labels Präsens/Präteritum name formation, not a simple present/past contrast between Konjunktiv I and II. [LANG-IDS-07](https://grammis.ids-mannheim.de/vggf/2233)
+
+**Contrast:** *Die Autorin schreibt: „Die Stichprobe ist zu klein.“* / *Die Autorin schreibt, die Stichprobe sei zu klein.* Also: *Die Autorinnen sagen, sie hätten weitere Daten.* Here *hätten* can mark attribution where plural *haben* would overlap with the indicative; it does not by itself put their possession in the past.
+
+**Probe:** Recover the source's original proposition, speaker, time and certainty before reporting it. Recast a new plural source with a clear attribution frame; do not change an original hypothetical claim into an asserted fact to simplify the grammar.
+
+With a reporting *dass*-clause, mood choice depends on context and usage; Konjunktiv I can be neutral attribution rather than an automatic expression of doubt. [LANG-IDS-09](https://grammis.ids-mannheim.de/fragen/3540)
+
+**Contrast:** *Die Autorin sagt, dass die Stichprobe zu klein ist.* / *Die Autorin sagt, dass die Stichprobe zu klein sei.* **Probe:** Explain the source boundary without inventing scepticism. Contrast *berichtet*, *behauptet* and *belegt* only after deciding which description of the source act is warranted. Use explicit source frames when they communicate attribution clearly; no quota of Konjunktiv forms applies to an admission-target answer.
+
+### Modality, inference and calibrated commitment
+
+Modal verbs can describe obligation/possibility or the speaker's assessment of a proposition. Reporting readings of *sollen/wollen* also differ from ordinary obligation/intention; these are contextual readings, not numerical probability bands. [LANG-IDS-08](https://grammis.ids-mannheim.de/kontrastive-grammatik/3363)
+
+**Contrasts:** In instructions, *Die Teilnehmenden müssen die Frage beantworten.* As an inference from their responses, *Die Teilnehmenden müssen die Frage falsch verstanden haben.* Also: *Die Autorin will die Daten prüfen.* / *Die Autorin will die Daten bereits geprüft haben.*
+
+**Probe:** Decide whose requirement, intention, inference or self-reported claim is expressed. Rewrite *Die Ergebnisse beweisen einen Trainingseffekt* as *Die Ergebnisse könnten auf einen Trainingseffekt hinweisen* only when weaker evidence requires weaker commitment; explain the change rather than calling it a purely stylistic upgrade. Preserve a source's justified strong claim instead of adding hedges indiscriminately.
+
+### Reference and cohesion across sentences
+
+Anaphoric personal pronouns maintain reference to introduced or available entities; they agree in number with their nominal antecedents and take their grammatical gender from them. [LANG-IDS-10](https://grammis.ids-mannheim.de/systematische-grammatik/394)
+
+**Contrast:** *Die Studie vergleicht die Befragung mit der Beobachtung. Sie ist erheblich günstiger.* / *Die Studie vergleicht die Befragung mit der Beobachtung. Die Befragung ist erheblich günstiger.* **Probe:** Identify every plausible antecedent before choosing the explicit repair. Grammar can be acceptable while the intended referent remains unclear. In a fresh paragraph, trace entities and propositions before adding connector variety.
+
+Prepositional adverbs can refer to things/propositions, serve as correlates, or connect sentences; personal reference needs the appropriate preposition/pronoun construction. [LANG-IDS-11](https://grammis.ids-mannheim.de/systematische-grammatik/523)
+
+**Contrast:** *Wir warten auf das Ergebnis. Wir warten darauf.* / *Wir warten auf die Tutorin. Wir warten auf sie.* **Probe:** Replace a thing, person and entire proposition while retaining the governing frame. Then connect a limitation to a conclusion and state the relation in ordinary words first. A smooth connector cannot repair an unsupported inference or a lost source distinction.
+
+### Word formation, lexical frames and established usage
+
+In a German determinative compound, the right-hand constituent determines the compound's morphosyntax and semantic category; compounding and affix derivation are different formation processes. [LANG-IDS-12](https://grammis.ids-mannheim.de/terminologie/374) A possible formation is not necessarily the customary word; established usage and specialist context matter. [LANG-IDS-13](https://grammis.ids-mannheim.de/progr@mm/90726)
+
+**Contrasts:** *die Forschungsfrage* is headed by *die Frage*; *der Forschungsbericht* by *der Bericht*. Build the family *fördern – die Förderung* and compare *empfehlen – die Empfehlung*: do not manufacture a noun by mechanically adding a suffix to an unchanged infinitive.
+
+**Probe:** Segment a new compound, identify its head, paraphrase the relation and check the intended sense. Generate a candidate family, then verify each selected word's actual form, collocation, valency, register and distribution through [the lexical-entry contract](lexical-entry-contract.md). A transparent new formation may suit a defined technical context; uncertainty about conventionality should be recorded, not converted into a universal grammar error.
+
+### Register as a contextual choice
+
+Konjunktiv II can serve politeness, and *würde* constructions have established spoken uses; nominal compression has specialist/administrative uses. [LANG-IDS-07](https://grammis.ids-mannheim.de/vggf/2233), [LANG-IDS-03](https://grammis.ids-mannheim.de/vggf/2249)
+
+**Contrasts:** To a classmate: *Kannst du mir kurz erklären, wie ihr die Daten bereinigt habt?* To an unfamiliar institutional contact: *Könnten Sie erläutern, wie Sie die Daten bereinigt haben?* Also: *Das bringt unter diesen Bedingungen nicht viel.* / *Der Nutzen der Maßnahme ist unter diesen Bedingungen gering.*
+
+**Probe:** State the relationship, medium and shared knowledge, then justify the selected version. The second examples make useful changes for the invented formal contexts; the first are not intrinsically ungrammatical. Avoid treating uncommon vocabulary, long sentences, every modal particle or pervasive nominal style as signs of C2. Retain warranted directness and clear agency.
+
+### Current punctuation when expanding and compressing
+
+The 2024 rules distinguish finite/infinitive subordinate clauses (comma boundaries), unexpanded infinitives with alternative analyses, and *zu*-infinitives forming a multipart predicate (no comma). Comma placement can also show attachment. [LANG-ORTHO-01](https://grammis.ids-mannheim.de/rechtschreibung/6203), § 73 E1–E4.
+
+**Contrasts:** *Die Arbeitsgruppe versucht, die Abweichungen zu erklären.* / *Die Abweichungen sind zu erklären.* Also: *Die Gruppe plante am Dienstag, den Bericht zu kürzen.* / *Die Gruppe plante, am Dienstag den Bericht zu kürzen.*
+
+**Probe:** Explain why the first pair differs structurally and whether Tuesday dates the planning or the intended shortening in the second pair. Check current rules before applying remembered punctuation advice. Do not insert a comma before every *zu* or reuse old § numbering from a grammar entry as current spelling authority.
+
+### Choosing the next practice target
+
+These are local curriculum priorities, not required level inventories:
+
+| Current purpose | Select and observe | Avoid |
+| --- | --- | --- |
+| Repair a foundation | Recover the clause frame, governing word, referent or relation causing the breakdown; reuse the earlier R/C/A/T labels | Replacing a retrieval problem with a lecture on more elaborate structures |
+| TestDaF admission target | Choose clear available forms that preserve the input and perform the actual requested move | Requiring every advanced strand, C2 performance or decorative complexity for 4×4 |
+| C1-oriented development | Practise flexible reformulation and sustained control across academic sources, audiences and unfamiliar contexts | Assigning C1 from success on a prompted transformation |
+| Broader C2 development | Test fine distinctions, ambiguity resolution and economical audience adaptation across several genres | Equating C2 with rare morphology, native-like accent, or a count of mastered rules |
+
+Retest an identified problem in a fresh topic without the form prompt. Record the unaided attempt separately from the corrected or modelled version; use comparable timed evidence only when the user's purpose warrants it. Link observed errors through [the taxonomy](error-taxonomy.md), and judge communicative functions through the relevant protocol. This map supplies hypotheses and probes, not an official exam assessment or a guaranteed acquisition sequence.
+
+### Advanced source map and limits
+
+New grammar sources were retrieved on **2026-10-08**. The date above is a retrieval snapshot, not a claim that all pages were newly published or all historical evidence was rechecked. IDS grammar descriptions establish language facts, not C1/C2 acquisition effects, a mandatory syllabus or TestDaF rating weights. The new source IDs are separately recorded in the [version ledger](version-ledger.md). The original A1–B2 source map and its dates remain independent.
+
+- **LANG-IDS-01:** IDS grammis, *Wortstellung*, Systematische Grammatik; changed 2017-08-03. Clause-field overview and communicative perspective.
+- **LANG-IDS-02:** IDS grammis, *Informationsstruktur des Mittelfeldes*, Propädeutische Grammatik; changed 2023-02-21. Background/foreground, intonation, negation focus.
+- **LANG-IDS-03:** IDS grammis, *Nominalisierung*, Verzeichnis grundlegender grammatischer Fachausdrücke; changed 2023-05-26. Definition, Erläuterungen and Variation/Stil.
+- **LANG-IDS-04:** IDS grammis, *Attribut*, same series; changed 2023-08-25. Erläuterungen, Grammatische Proben and Variation/Stil. Its old orthography references are not used for current punctuation.
+- **LANG-IDS-05:** IDS grammis, *Werden-Passiv*, Systematische Grammatik; changed 2018-09-10. Opening description and Kriterien.
+- **LANG-IDS-06:** IDS grammis, *Sein-Passiv*, same series; changed 2018-09-13. Opening state description and lexical restrictions.
+- **LANG-IDS-07:** IDS grammis, *Konjunktiv*, Verzeichnis grundlegender grammatischer Fachausdrücke; changed 2021-03-31. Erläuterungen, form overlap, replacement forms and politeness.
+- **LANG-IDS-08:** IDS grammis, *Modalverben im Verbalkomplex*, Kontrastive Sicht; changed 2010-11-08. German deontic/epistemic discussion and Andere Verbklassen / sein zu; French comparison is not generalised to learners.
+- **LANG-IDS-09:** IDS grammis, *Er behauptet, dass er die Lösung gefunden hat oder habe oder hätte? — mit dass eingeleitete indirekte Rede (Teil 2)*, Grammatik in Fragen und Antworten; changed 2017-03-08. Originaläußerung und Wiedergabe / Damit liegen Sie nicht falsch. Historical corpus counts are not used as current frequency estimates.
+- **LANG-IDS-10:** IDS grammis, *Anaphorisches Personalpronomen*, Systematische Grammatik; changed 2018-06-13. Syntaktische Eigenschaften and Semantische und funktionale Eigenschaften.
+- **LANG-IDS-11:** IDS grammis, *Präpositionaladverb und w-Präpositionaladverb*, same series; changed 2018-06-22. Ersatz, Themafortführung, Korrelation and functional interpretation.
+- **LANG-IDS-12:** IDS grammis, *Determinativkompositum*, Wissenschaftliche Terminologie; changed 2021-08-11. Definition, Erläuterungen and Hinweise; the head claim concerns determinative compounds, not every compound type.
+- **LANG-IDS-13:** IDS grammis, *Nachweis oder Nachweisung, Einschnitt oder Einschneidung? — System und Norm in der Wortbildung*, Propädeutische Grammatik; changed 2024-12-31. Die Möglichkeiten and Fazit; examples of specialist usage do not establish every invented word as natural.
+- **LANG-ORTHO-01:** Rat für deutsche Rechtschreibung, *Amtliches Regelwerk der deutschen Rechtschreibung*, 2024, hosted by IDS grammis; [edition landing page](https://grammis.ids-mannheim.de/rechtschreibung). Section 2.3, § 73 E1–E4; country-specific implementation remains separate from the rule's wording. No daily page-modification date is displayed.

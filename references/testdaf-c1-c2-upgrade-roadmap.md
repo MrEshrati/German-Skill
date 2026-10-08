@@ -41,8 +41,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | 0 | Record this roadmap and establish the baseline | Complete; pushed as `5aa141c` |
 | 1 | Research TestDaF and admission requirements; map research preservation | Complete, 2026-10-05; pushed as `2106f21`; research evidence and limits in the staged ledger |
 | 2 | Define the C1–C2 competence model | Complete, 2026-10-06; pushed as `820be2c`; construct, sources, and verification in the advanced reference |
-| 3 | Refactor routing, identity, and release validation | Complete, 2026-10-07; development version 2.0.0-dev.1; evidence in the step-3 verification record |
-| 4 | Extend grammar, vocabulary, and academic language coaching | Pending |
+| 3 | Refactor routing, identity, and release validation | Complete, 2026-10-07; pushed as `19a0d2a`; development version 2.0.0-dev.1; evidence in the step-3 verification record |
+| 4 | Extend grammar, vocabulary, and academic language coaching | Complete, 2026-10-08; development version 2.0.0-dev.2; evidence in the step-4 verification record |
 | 5 | Implement TestDaF reading and advanced reading coaching | Pending |
 | 6 | Implement TestDaF listening and advanced listening coaching | Pending |
 | 7 | Implement TestDaF writing and C1–C2 writing feedback | Pending |
@@ -114,6 +114,8 @@ Refactor the release validator before advancing the major version: add TestDaF p
 **Acceptance:** Advice distinguishes grammatical acceptability, naturalness, register, and task value. C1/C2 upgrades improve precision and control instead of merely lengthening sentences. Valid regional standards remain accepted. Errors lead to targeted retrieval and transfer checks, not a presumed learner level or transfer cause.
 
 **Commit:** `feat: extend German language coaching through C2`
+
+**Completion — 2026-10-08:** Preserved the historical language/lexical/error bodies and source dates, then added advanced clause/information structure, reformulation, passive alternatives, reported speech, modality, cohesion, word formation, register and current punctuation guidance. Added sense-specific academic frames, adjective-card rules, observable academic error overlays and [academic language functions](academic-language-functions.md) with original retrieval/transfer tasks. Advice separates grammatical acceptability, naturalness, register and task value. The main ledger adds 29 records: 28 inspected language/research references and one disclosed DWDS access-attempt record. No corpus query or German-C2 intervention validation is claimed. All 71 existing deterministic tests, repository validation and official skill-package validation passed; seven cases from two fresh-context evaluators passed within recorded exposure/independence limits. Editorial review repaired five meaning/frame defects. [Step-4 evidence](development-evidence-2.0.0-dev.2.md) retains raw outputs, candidate identity, repairs, preservation and remaining gates. Next: step 5, TestDaF reading.
 
 ### Step 5 — TestDaF reading and advanced reception
 

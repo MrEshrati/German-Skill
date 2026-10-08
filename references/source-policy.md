@@ -29,7 +29,7 @@ Search snippets, commercial preparation sites, unsourced answer keys, forum post
 
 ## Current development and preserved B2 boundaries
 
-The development coach's [capability table](scope-routing.md) controls eligibility. General advanced construct feedback and TestDaF factual context are available; operational TestDaF strategies, simulation, productive grading, mocks, and readiness remain pending. Integration metadata does not refresh source evidence or make researched profiles operational.
+The development coach's [capability table](scope-routing.md) controls eligibility. General advanced construct feedback, language/function coaching, and TestDaF factual context are available; operational TestDaF strategies, simulation, productive grading, mocks, and readiness remain pending. Integration metadata does not refresh source evidence or make researched profiles operational.
 
 The preserved 1.0.0 baseline contains a provider-neutral CEFR B2 construct, A1-to-B2 language map, lexical/valency and diagnostic rules, isolated provider profiles/scorer, receptive/writing/speaking protocols, guarded live interaction, adaptive planning, readiness/calibration, and release maintenance. The detailed provider/assessment obligations below apply within those supported B2 routes; universally applicable evidence, copyright, assistance, and modality safeguards also remain in force for ordinary advanced coaching:
 
@@ -79,6 +79,8 @@ The preserved 1.0.0 baseline contains a provider-neutral CEFR B2 construct, A1-t
 Step 1 of the [upgrade](testdaf-c1-c2-upgrade-roadmap.md) added dated [digital](exam-testdaf-digital.md) and [paper](exam-testdaf-paper.md) research profiles, a [TestDaF ledger](testdaf-source-ledger.md), [preservation map](research-preservation-map.md), and [institutional verification workflow](university-language-requirements.md). Step 3 permits factual context and current scoped language-requirement comparison under the capability table. These resources do not enable TestDaF simulation, productive grading, full mocks, or readiness. Their dates and the legacy B2 source-review deadline remain intact.
 
 Step 2's [advanced construct](cefr-c1-c2-standard.md) now supports general objectives, original academic probes, and provisional activity feedback. Its source record owns the 2026-10-06 review and 2027-01-06 live-page deadline. Distinguish CEFR interpretations, provider guidance, curriculum probes, and uncalibrated procedures. Source locations are not a scoring algorithm; shared bands do not create additional requirements. Keep C2 enrichment separate from TestDaF adequacy and require actual audio/interaction for corresponding observations.
+
+Step 4 adds dated advanced sections to the language map, lexical contract, and error taxonomy, plus [academic-language-functions.md](academic-language-functions.md). Keep grammatical acceptability, naturalness, register, and task value separate. Preserve intended meaning, agency, figures, source scope, and certainty during correction; mark stylistic upgrades as optional. Use exact sense/frame sources and contextual corpus checks, disclose failed access, and accept valid regional standards. The new `LANG-*` records supplement rather than refresh historical research. Acquisition findings support only their documented population/task/outcome; these original drills are coach procedures, not validated German-C2 interventions.
 
 For maintaining this staged research:
 

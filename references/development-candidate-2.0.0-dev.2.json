@@ -1,0 +1,70 @@
+{
+  "version": "2.0.0-dev.2",
+  "integration_date": "2026-10-08",
+  "release_state": "Development",
+  "candidate_parent_commit": "19a0d2a9ac9dd61fe1f5c0bc143029650f5b37ef",
+  "manifest_algorithm": "SHA-256 of decoded UTF-8, CRLF normalized to LF, re-encoded UTF-8",
+  "manifest_scope": "Final language/runtime/validation candidate after editorial repair; not a frozen stable-release commit or proof that initial forward reads consumed every final byte",
+  "files": {
+    "README.md": "3d01b69d0e9621f6397ae5566b92629142e627b07afc5bfe503fa220cc936301",
+    "SKILL.md": "ac0ec4ee955ce02d04dca0634f087fdfd3df33756922570d4da4802cc7532515",
+    "VERSION": "d0828b6aef0f969bb9f8a5b40f5e22e9fe7bd552d862799929a9330ffea975f4",
+    "references/academic-language-functions.md": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+    "references/adaptive-learning-plan.md": "6a24d74a00a9d82fdcc5733d3bc7b27c61433f718d6eccc10c4c30ca683ffac9",
+    "references/assessment-calibration-evidence.md": "144edb611be7120562683fa101df1737e462a4557165e2c839d5a55cc01d1fa1",
+    "references/cefr-b2-standard.md": "b9a97b94eba3e0b84f66c277bc7e9e9f4f971ea8b84a5f2f51b2b1597c0b255c",
+    "references/cefr-c1-c2-standard.md": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+    "references/error-taxonomy.md": "086c873a8bc822a95f946a95b11155bd2716c83c49fdbd20d69e69d3750af4e4",
+    "references/exam-goethe-b2.md": "d76656d0ea2d455147d80f32beb4bb92641d20f76c468b53f611661dbffb3367",
+    "references/exam-osd-zb2.md": "367ee5f6a126f76377d1b5605b32556d6eae634a9fb40a8fcfe1327fe1ce0294",
+    "references/exam-telc-b2.md": "9410882a73b460f1c514086a7463c3db388bc169456a171070091d62b6055acd",
+    "references/exam-testdaf-digital.md": "2c8ccb955f8bcf11a106112a2e1d1f9a3206ebb30a8902412e797cf8f0092a82",
+    "references/exam-testdaf-paper.md": "d8a1cb0d37a8f902c372c449869d025452609f434bf760b89035f78405179a5b",
+    "references/language-system-map.md": "ff121294a2b46eace97f9681d68a495a330ff872a353d1a264f35b74addc7f02",
+    "references/learning-design-evidence.md": "85c2ce23696602814e10a2cf347b3524f38116756b4fb2a327c4154c54e98742",
+    "references/lexical-entry-contract.md": "60b224b15907c69448f96a82dad4389d1922087457cb93367d62924303d8ebfd",
+    "references/readiness-decision-protocol.md": "12d2250832787179555da70af9863b44368837f033ac16a5e39511bce5193a6e",
+    "references/scope-routing.md": "ce3995b30532a8c4b6350eb5add620fa3ad3916ab1d3db4ac48266cdb3c4a231",
+    "references/source-policy.md": "fcc7d4a235af10e7bb5add477f6a4f5d039d49d0b3bc9124d1a155de914f6eba",
+    "references/speaking-exam-protocol.md": "c9b170e81cf1e37a44acaf41c8bef197d5a47f5d4b141b95d556a2844c84954e",
+    "references/testdaf-source-ledger.md": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
+    "references/version-ledger.md": "3fc705761c8323a8c87a1e14d81863dd66e04e67c0710e23e1434c59dc7ef0c2",
+    "references/writing-evaluation-protocol.md": "17fd1dc3f6ec109d0513ddb97f50688382f851f3e95ba4fb09da1ab347866a8b",
+    "scripts/score_b2.py": "d0bcb7bb2361501153b656d15fe836914a338b6a17b909218d589efb2ad8b733",
+    "scripts/validate_release.py": "6b7e4a6cda6482961f046e0a6ea9a790a255a90d6f1565a3a9b93acbc65d3617",
+    "tests/test_score_b2.py": "a4fc922391966d1b20bc451b05d8f70865c5b109365b6b33f975e0f44e7bcf77",
+    "tests/test_validate_release.py": "9ba235c31a17278fa8b340db03421f468e9d93ead646aa07452beb251476c44d"
+  },
+  "forward_records": [
+    "development-forward-tests-2.0.0-dev.2-functions.json",
+    "development-forward-tests-2.0.0-dev.2-patterns.json"
+  ],
+  "deterministic_tests": {
+    "total": 71,
+    "scorer": 21,
+    "release_validator": 50,
+    "final_result": "PASS",
+    "runtime_validator_changed": false,
+    "fixture_maintenance": "Oct-8 integration; relative 92/93-day/future dates; historical 1.0.0 ledger excludes later LANG additions"
+  },
+  "preservation": {
+    "historical_main_ledger_source_rows": 91,
+    "historical_source_rows_and_order": "unchanged",
+    "protected_files_compared_to_parent": 16,
+    "historical_language_bodies_and_dates": "unchanged; scoped title/header additions allowed"
+  },
+  "source_review": {
+    "new_records": 29,
+    "inspected_primary_records": 28,
+    "unavailable_access_records": 1,
+    "corpus_query_executed": false,
+    "full_acquisition_article_access": "restricted; primary abstract only"
+  },
+  "limitations": [
+    "Two evaluator contexts; cases share context within each agent.",
+    "Runtime teaching examples and inline acceptance guidance were visible.",
+    "Functions evaluator reread repaired resources after initial exposure.",
+    "Final key/example repairs were editorially reviewed; initial forward reads do not establish byte-for-byte final-candidate execution.",
+    "No human calibration, actual installation/UI discovery, learner retention experiment, TestDaF operational grading or stable release attestation."
+  ]
+}

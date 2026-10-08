@@ -1,8 +1,8 @@
 # Coach German
 
-Current version: **2.0.0-dev.1** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.0.0-dev.2** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-10-07**
+Source snapshot: **2026-10-08**
 
 Release state: **Development**. This is an integration date, not a blanket source refresh. Last stable release: **1.0.0**.
 
@@ -12,11 +12,13 @@ The [capability table](references/scope-routing.md) is the authority for current
 
 ## C1–C2 and TestDaF upgrade progress
 
-The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduces the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Stable 2.0.0 remains a later milestone.
+The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduced the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Step 4 extends advanced grammar, lexical precision, and academic language functions. Stable 2.0.0 remains a later milestone.
 
 Step 1 research remains in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These support factual guidance; a researched profile alone does not activate an exam workflow.
 
 Step 2's [C1–C2 academic German construct](references/cefr-c1-c2-standard.md), reviewed on 2026-10-06, supplies general objectives, original academic probes, and provisional activity feedback. It keeps the admission target, TDN 5 stretch goals, and broader C2 development separate. It does not certify a whole level or provide calibrated advanced grading.
+
+Step 4 adds [academic language functions](references/academic-language-functions.md) and dated extensions to the [language map](references/language-system-map.md), [lexical contract](references/lexical-entry-contract.md), and [error taxonomy](references/error-taxonomy.md). They teach flexible reformulation, precise frames/collocations, qualification, source attribution, evidence-based argument, data explanation, reference, and register. Original retrieval and fresh-transfer tasks distinguish grammatical acceptability, naturalness, register, and communicative value. Complexity is optional; accurate meaning and usable control guide the next exercise.
 
 ## Preserved B2 workflows
 
@@ -145,7 +147,7 @@ The frozen-candidate configuration, raw forward-test requests/results, gates, li
 
 ## Source freshness
 
-The integration snapshot is **2026-10-07**. Sources retain their independent dates: B2 providers/scorer **2026-08-26**, TestDaF **2026-10-05**, and the advanced construct **2026-10-06**. The [profile registry and ledgers](references/version-ledger.md) preserve those boundaries; renaming the skill does not refresh research or prove transfer to advanced learners. Existing grammar, lexical, orthographic, diagnostic, learning-design, and calibration sources keep their original populations, tasks, conditions, dates, and limitations. The new construct is grounded in Council of Europe sources. Mutable facts require direct verification for consequential use.
+The integration snapshot is **2026-10-08**. Sources retain their independent dates: B2 providers/scorer **2026-08-26**, TestDaF **2026-10-05**, and the advanced construct **2026-10-06**. Step-4 language sources have separate **2026-10-08** records, including disclosed access limits. The [profile registry and ledgers](references/version-ledger.md) preserve those boundaries; renaming the skill does not refresh research or prove transfer to advanced learners. Existing grammar, lexical, orthographic, diagnostic, learning-design, and calibration sources keep their original populations, tasks, conditions, dates, and limitations. The new construct is grounded in Council of Europe sources. Mutable facts require direct verification for consequential use.
 
 The active official controlling sets for ÖSD, Goethe, and telc were reopened on 2026-08-26. No numeric, scoring, format, or procedural claim changed. One moved ÖSD retake-guidance URL was replaced with its current official URL while preserving the unchanged rule and its traceability. Unavailable non-controlling video endpoints did not receive fabricated fresh retrieval dates. The next completed review of active provider-mutable sources is due no later than 2026-11-26, or sooner after a relevant provider change.
 
@@ -179,6 +181,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.0.0-dev.2 | 2026-10-08 | Development | Advanced grammar/lexical/error extensions and academic language functions; source-limited original practice, minimal repair, targeted retrieval and fresh transfer; preserved historical research and provider boundaries |
 | 2.0.0-dev.1 | 2026-10-07 | Development | TestDaF-first identity and capability-aware routing; general advanced construct/practice/feedback; retained B2 workflows; independent source snapshots; prerelease and version-independent release validation |
 | 1.0.0 | 2026-08-26 | Complete | First stable contract; Work Packages 0-10 complete; repeatable source-review and release-stop workflow; active provider sets rechecked with no rule change and one moved ÖSD URL; offline release validator and mutation tests; separate scoring/package gates; independent behavioural forward tests; 92-day review gate |
 | 0.10.0 | 2026-08-25 | Complete | Work Package 9: interruption-safe live speaking; guarded state transitions and roles; clear stop and checkpoint recovery; provider-specific interruption boundaries; append-only source/transcript/amendment/summary provenance; grounded summaries; mixed-modality and readiness limits; adversarial behavioural checks |

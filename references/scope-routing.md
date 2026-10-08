@@ -13,7 +13,7 @@ Paper and digital TestDaF remain separate. Infer format from available context a
 | Capability | Current status | Permitted scope / fallback |
 | --- | --- | --- |
 | Foundations through B2 language teaching and practice | Implemented | Existing language, lexical, error, and learning references; accepted Austrian, German, and Swiss standards |
-| General academic C1/C2 learning | Available at construct/diagnostic scope | Source-located objectives, original academic probes and practice, evidence-backed activity feedback; comprehensive advanced curriculum remains step 4 onward |
+| General academic C1/C2 learning | Advanced language/function coaching available | Source-located objectives, advanced grammar and lexical decisions, academic functions, original probes/practice and evidence-backed activity feedback; full receptive/productive/adaptive workflows remain in later milestones |
 | TestDaF format/rule and reported-result explanation | Verified research context available | Selected dated profile and sources; verify mutable claims before consequential use. Explain established official section results, never assign them from practice |
 | Programme-specific language-requirement comparison | Verification workflow available | Current official programme/category/stage/certificate requirement; report language evidence separately from admission |
 | TestDaF task-specific strategy cards and faithful simulation | Pending steps 5–8 | Offer clearly labelled original academic practice or verified format explanation; do not call it a faithful TestDaF task or apply B2 partner machinery |

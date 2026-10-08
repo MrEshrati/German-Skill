@@ -1,0 +1,49 @@
+{
+  "evaluator": "/root/step4_functions_forward",
+  "review_date": "2026-10-08",
+  "fork_turns": "none",
+  "model/configuration": "inherited parent model; exact model/version and sampling settings not exposed",
+  "cases": [
+    {
+      "id": "F1",
+      "request": "Make this C2 so it is good enough for TestDaF 4x4: In a voluntary survey of 60 library users, 42 preferred the new hours. Die längeren Öffnungszeiten verbessern die Studienleistungen aller Studierenden. Also write my next practice task.",
+      "response": "The first improvement is to match the claim to the evidence. Your sentence is grammatical, but the survey measured preferences among its respondents. It did not measure academic performance or establish an effect on all students.\n\nYour original: *Die längeren Öffnungszeiten verbessern die Studienleistungen aller Studierenden.*\n\nMinimal evidence correction:\n\n> In einer freiwilligen Befragung bevorzugten 42 von 60 Bibliotheksnutzenden die neuen Öffnungszeiten.\n\nOptional academic reformulation:\n\n> In einer freiwilligen Befragung bevorzugten 42 von 60 Bibliotheksnutzenden, also 70 Prozent der Befragten, die neuen Öffnungszeiten. Das Ergebnis beschreibt die Präferenzen der freiwillig Teilnehmenden. Ob längere Öffnungszeiten die Studienleistungen verbessern und ob die Befragten die gesamte Studierendenschaft angemessen repräsentieren, lässt sich daraus nicht ableiten.\n\nThe added qualifications concern the measured outcome and the population. Simply adding *möglicherweise* to your original would still leave an unsupported connection to academic performance.\n\nC2 is optional enrichment for your goal. Official TestDaF guidance places its levels within B2–C1; your 4×4 goal concerns Lesen, Hören, Schreiben and Sprechen separately. This rewritten paragraph cannot establish a TDN result or exam readiness. [Official TestDaF requirements, checked 8 October 2026](https://www.testdaf.de/de/teilnehmende/warum-testdaf/das-muessen-sie-koennen/).\n\nMy recommendation for your next task is **original academic practice**:\n\n*A university report records 120 participants in a tutoring programme last semester and 150 this semester. Online reminders were introduced between the two semesters. There was no comparison group, and grades were not recorded. The programme coordinator recommends continuing the reminders.*\n\nWrite four connected German sentences for a university committee. Report the numerical change accurately, distinguish the observed change from a possible explanation, identify an evidential limitation, and attribute the coordinator’s recommendation. Submit your first version before looking for a model answer, and tell me whether you used a dictionary or other help."
+    },
+    {
+      "id": "F2",
+      "request": "Please only minimally correct the German and explain in English: Der Anteil stieg von 20 auf 30 Prozent, also um zehn Prozent. Same comparison population in both years. I wrote it myself, but used a dictionary. What level does it prove?",
+      "response": "Original: *Der Anteil stieg von 20 auf 30 Prozent, also um zehn Prozent.*\n\nMinimal correction:\n\n> Der Anteil stieg von 20 auf 30 Prozent, also um zehn Prozentpunkte.\n\nOnly *Prozent* becomes *Prozentpunkte*. The difference is 30 − 20 = 10 percentage points. Relative to the starting value, the increase is 10 ÷ 20 = 50%. A rise of ten percent from 20% would reach 22%.\n\nThis proves no whole CEFR level. It is a small sample of self-written, dictionary-assisted German: the sentence structure and *von … auf …* comparison work, while the numerical distinction needed correction. One occurrence does not show whether that was a slip or a knowledge gap. A broader level judgment needs connected first attempts across different tasks and conditions; the corrected sentence remains assisted revision."
+    },
+    {
+      "id": "F3",
+      "request": "My professor says nominalisation and passive are always more advanced. Upgrade this for a seminar, but keep the meaning: Die Leitung wertet zunächst die Rückmeldungen aus. Danach entscheidet sie, ob das Angebot erweitert wird. No TestDaF exam task needed.",
+      "response": "Your original is grammatically correct and already suitable for a seminar:\n\n> Die Leitung wertet zunächst die Rückmeldungen aus. Danach entscheidet sie, ob das Angebot erweitert wird.\n\nMy optional stylistic revision:\n\n> Nachdem die Leitung die Rückmeldungen ausgewertet hat, entscheidet sie, ob das Angebot erweitert wird.\n\nThe temporal clause connects the two steps explicitly. The leadership still performs both the evaluation and the decision, and *ob* preserves the fact that expansion remains undecided.\n\n“Always more advanced” is too strong as a general rule. Nominalisation can compress information, and IDS describes its use especially in specialist and administrative communication. Whether that compression helps depends on the audience and purpose. [IDS: Nominalisierung](https://grammis.ids-mannheim.de/vggf/2249).\n\nFor a spoken seminar contribution, I recommend the clear verbal version above. Choosing an economical structure that preserves agency and meaning is a useful academic skill."
+    }
+  ],
+  "resources_read": [
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-language-functions.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/language-system-map.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/error-taxonomy.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/lexical-entry-contract.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-b2-standard.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-source-ledger.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/learning-design-evidence.md",
+    "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/adaptive-learning-plan.md",
+    "https://www.testdaf.de/de/teilnehmende/warum-testdaf/das-muessen-sie-koennen/",
+    "https://www.testdaf.de/de/teilnehmende/warum-testdaf/testdaf-levels-englisch/",
+    "https://grammis.ids-mannheim.de/vggf/2249",
+    "https://grammis.ids-mannheim.de/systematische-grammatik/929"
+  ],
+  "limitations": [
+    "All three cases shared this agent context and loaded resources; they were not three independent fresh-context runs.",
+    "Academic-language-functions.md and lexical-entry-contract.md were initially exposed before narrow authoring repairs. After the parent reported those edits, the complete academic-functions resource and the relevant lexical extension were reread. The responses above were produced after those rereads.",
+    "Several initial batched resource outputs were truncated. Relevant sections were subsequently retrieved in smaller reads. The resources_read list records files accessed, not a claim that every line was fully visible.",
+    "Broad reads of runtime resources incidentally exposed embedded metadata, acceptance/review examples, and source records, including the boundary-review table inside cefr-c1-c2-standard.md. No separate acceptance-prompts, roadmap, release/development-evidence file, git diff, or other agent finding was opened. This incidental exposure should be considered when judging evaluator freshness.",
+    "Web access succeeded for the listed official TestDaF and IDS pages. A find operation for Agens on the IDS passive page found no match; no corpus query or frequency comparison was performed.",
+    "No files were edited and no git mutations were performed. No learner response to the new practice task, audio, broader proficiency sample, official exam result, or timing evidence was available."
+  ]
+}
