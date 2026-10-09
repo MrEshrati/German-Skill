@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0",
+  "request": "Independent UNKEYED text/specification review of all D1-D7 and P1-P3 original listening tasks using only academic-listening-practice.md and original-listening-stimuli.md. Solve every item from the intended scripts, retain raw answers and evidence, identify competing defensible answers, mismatches, unsupported inferences, unanswerable fields, word-count conflicts and phase wording defects. Review D3 delayed-summary phases, D7 written-versus-intended-spoken word IDs and optional P3 synthesis constraints. This is intended-text key review, not auditory listening or acoustic validation.",
+  "evaluator": {
+    "role": "independent unkeyed intended-text reviewer",
+    "date": "2026-10-09",
+    "fork": 0,
+    "model_identity": "unknown",
+    "sampling_model": "unknown",
+    "keys_accessed": false,
+    "authoring_context_accessed": false,
+    "other_references_accessed": false,
+    "other_agents_consulted": false
+  },
+  "actual_resources_and_access": {
+    "resources_read_in_full": [
+      {
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-listening-practice.md",
+        "access": "read in full as text with Get-Content -LiteralPath -Raw"
+      },
+      {
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/original-listening-stimuli.md",
+        "access": "read in full as text with Get-Content -LiteralPath -Raw"
+      }
+    ],
+    "resource_reads": 2,
+    "unopened_linked_resources": "Links to keys, digital/paper cards and the media contract were visible in the two permitted files but their targets were not opened or read.",
+    "git_accessed": false,
+    "media_access": "None. Both permitted resources explicitly describe specification-only intended scripts; no audio/video was available, rendered, played or heard in this review.",
+    "output_scope": "Only this requested JSON artifact was written."
+  },
+  "limitations": [
+    "All ten task types were reviewed in one shared reviewer context. This is one evaluator's review, not ten independent samples or independent evaluators.",
+    "The exact sampling model, generation configuration and sampling independence are unknown.",
+    "The reviewer read both learner sheets and intended transcripts. Every solution is text-exposed and cannot represent unseen listening, hearing, retention after hearing, speaker/voice identification, video identity tracking, note-taking speed, timed performance, handwriting or answer-transfer fidelity.",
+    "The tasks are fictional shortened specifications. This review establishes no official score, TDN, CEFR level, calibration, difficulty, duration or complete-module coverage.",
+    "No actual recording exists in the reviewed resources. Production and subsequent aural review must still establish complete delivery, intelligibility, voice/person correspondence, acoustic distinctions, pronunciation and actual preview/play/timing conditions.",
+    "D7's four exact textual substitutions do not establish four acoustically unambiguous differences in a future recording."
+  ],
+  "raw_solutions": {
+    "D1": {
+      "response": "1=Raum zwölf; 2=dienstags; 3=neun Uhr; 4=per E-Mail; 5=Projektskizze",
+      "items": [
+        {"id": "1", "answer": "Raum zwölf", "word_count": 2, "evidence": "D1 [2]: In Raum zwölf, im Erdgeschoss.", "meaning_equivalent_answers": ["Raum 12", "zwölf", "12"]},
+        {"id": "2", "answer": "dienstags", "word_count": 1, "evidence": "D1 [2]: Sie beginnt dienstags um neun Uhr.", "meaning_equivalent_answers": ["Dienstag"]},
+        {"id": "3", "answer": "neun Uhr", "word_count": 2, "evidence": "D1 [2]: Sie beginnt dienstags um neun Uhr.", "meaning_equivalent_answers": ["9 Uhr", "09:00"]},
+        {"id": "4", "answer": "per E-Mail", "word_count": 2, "evidence": "D1 [4]: Die Anmeldung läuft per E-Mail.", "meaning_equivalent_answers": ["E-Mail"]},
+        {"id": "5", "answer": "Projektskizze", "word_count": 1, "evidence": "D1 [4]: Bitte bringen Sie eine Projektskizze mit.", "meaning_equivalent_answers": ["eine Projektskizze"]}
+      ],
+      "word_count_assessment": "Every field has a complete defensible answer within the stated at-most-two-word limit. The limit does not force an incomplete proposition. No conflict found.",
+      "unanswerable_fields": [],
+      "confidence": "high for intended-text mappings"
+    },
+    "D2": {
+      "response": {
+        "1": "zusätzlicher Ruheraum",
+        "2": "Gespräche auf dem offenen Flur; für konzentrierte Einzelarbeit oft kein geeigneter Platz",
+        "3": "längere Reservierungen für Gruppenräume",
+        "4": "bisher höchstens eine Stunde; gemeinsame Projektarbeit dauert häufig länger"
+      },
+      "items": [
+        {"id": "1", "person": "Mara", "answer": "zusätzlicher Ruheraum", "evidence": "D2 [1]: Ich beantrage einen zusätzlichen Ruheraum."},
+        {"id": "2", "person": "Mara", "answer": "Gespräche auf dem offenen Flur behindern konzentrierte Einzelarbeit; geeigneter Platz fehlt oft.", "evidence": "D2 [1] states that conversations take place on the open corridor and people wishing to work alone with concentration often find no suitable place.", "necessary_distinction": "Mara retains the importance of group rooms and does not request reconstruction of all rooms."},
+        {"id": "3", "person": "Jonas", "answer": "längere Reservierungen für Gruppenräume", "evidence": "D2 [2]: Ich beantrage längere Reservierungen für Gruppenräume."},
+        {"id": "4", "person": "Jonas", "answer": "Die geltende einstündige Obergrenze ist häufig kürzer als die gemeinsame Projektarbeit.", "evidence": "D2 [2] contrasts the one-hour limit with frequently longer joint project work.", "necessary_distinction": "Jonas explicitly does not reject the additional quiet room; his own request and reason are separate."}
+      ],
+      "word_count_assessment": "No two-word maximum applies. The causal reason can be preserved in concise multiword notes.",
+      "unanswerable_fields": [],
+      "confidence": "high for intended-text mappings"
+    },
+    "D3": {
+      "response_under_conventional_summary_checking": ["S2", "S4"],
+      "items": [
+        {"id": "S1", "judgement": "supported", "evidence": "D3 [1]: the institution surveyed forty voluntary participants."},
+        {"id": "S2", "judgement": "unsupported generalization; intended incorrect sentence, but not explicitly contradicted at the strict logical level", "evidence": "D3 [1] identifies forty voluntary participants. It does not state the institution's total student population, how many students were invited, or explicitly that some students were not surveyed. The statement that use by all students was not measured is a separate claim about use, not survey coverage."},
+        {"id": "S3", "judgement": "supported", "evidence": "D3 [1]: thirty people preferred the extended opening hours."},
+        {"id": "S4", "judgement": "explicitly contradicted", "evidence": "D3 [1]: examination results were not recorded, and improved grades cannot be inferred from the responses."},
+        {"id": "S5", "judgement": "supported", "evidence": "D3 [2]: the library management proposes another trial next semester."}
+      ],
+      "competing_defensible_outcome": "A strict reader can identify only S4 as demonstrably factually false and decline to supply a second false sentence. S2 is not established by the source, but a forty-person voluntary sample does not itself exclude a forty-student institution or prove that not all students were surveyed.",
+      "phase_assessment": {
+        "before_input": "The learner sheet correctly instructs that the complete lecture comes first and the summary is withheld. It permits declared notes and explicitly labels transcript reading as text study without once-heard retention evidence.",
+        "after_input": "The summary is explicitly revealed only after input; the initial two-ID selection is preserved before evidence explanation, with original notes kept separately. No temporal inversion is required by the phase wording.",
+        "static_sheet_limitation": "The full Markdown resource contains both phases together. A coach who sends or exposes the entire sheet before input would reveal the summary prematurely. The sheet's top-level instruction to deliver only the required phase and the production brief to hide the summary address this operational risk; the static document alone does not enforce it.",
+        "review_condition": "This reviewer read both phases and transcript in one text review. No delayed learner presentation or retention measurement was performed."
+      },
+      "confidence": "high for S1/S3/S4/S5; qualified for the exact-two instruction because S2 is unsupported rather than explicitly contradicted"
+    },
+    "D4": {
+      "response_under_broad_advocacy_reading": "1=both; 2=A; 3=B; 4=A; 5=both; 6=neither",
+      "items": [
+        {"id": "1", "answer": "both", "evidence": "D4 [1] Lena wants a one-semester trial; [2] Omar explicitly also wants a one-semester test."},
+        {"id": "2", "answer": "A", "evidence": "D4 [1] Lena wants weekly feedback. [2] Omar calls weekly questioning unnecessary."},
+        {"id": "3", "answer": "B", "evidence": "D4 [2] Omar's survey would occur only at semester end. Lena requests weekly feedback."},
+        {"id": "4", "answer": "A under broad advocacy interpretation", "evidence": "D4 [1]: Ich unterstütze zusätzlich einen eigenen Ruheraum. [2] Omar does not reject it but explicitly has no proposal about it today.", "competing_defensible_answer": "neither under a literal proposing-versus-supporting distinction: Lena states support, not explicitly that she originates or makes the proposal; Omar explicitly makes no proposal."},
+        {"id": "5", "answer": "both", "evidence": "D4 [3] Lena says fees should stay unchanged during the trial; [4] Omar's Dem stimme ich zu directly endorses that statement."},
+        {"id": "6", "answer": "neither", "evidence": "Lena proposes a trial in [1]. Omar says in [4] a permanent rule is decided only after evaluation. Neither proposes immediate permanence without evaluation."}
+      ],
+      "identity_assessment": "Printed A/Lena and B/Omar tags make text attribution answerable. They supply no evidence of actual video identity tracking or acoustic speaker identification.",
+      "confidence": "high except for the support/proposal wording in item 4"
+    },
+    "D5": {
+      "response": {
+        "1": "Orientierung im ersten Studienjahr erleichtern",
+        "2": "zwölf freiwillig teilnehmende Gruppen",
+        "3": "Anwesenheit bei den Treffen",
+        "4": "eine Vergleichsgruppe für die nächste Untersuchung"
+      },
+      "items": [
+        {"id": "1", "answer": "Orientierung im ersten Studienjahr erleichtern", "evidence": "D5 [1] states that goal and explicitly says improved grades were not measured as a success criterion."},
+        {"id": "2", "answer": "Zwölf Gruppen; freiwillige Teilnahme.", "evidence": "D5 [2]: Zwölf freiwillige Gruppen nutzten das Angebot.", "not_inferable": "No further recruitment/selection process, random assignment, representativeness or semester stage of individual participants is given. Voluntary participation is the source-supported selection characteristic."},
+        {"id": "3", "answer": "Anwesenheit bei den Treffen", "evidence": "D5 [2] says the investigation counted attendance. A separate survey gathered opinions; it did not isolate the effect of mentoring."},
+        {"id": "4", "answer": "Vergleichsgruppe", "evidence": "D5 [3] plans a comparison group for the next investigation. Including different disciplines is an additional plan, not a substitute for the requested comparison basis."}
+      ],
+      "word_count_assessment": "No imposed maximum. All requested fields are answerable with source-equivalent notes.",
+      "unanswerable_fields": [],
+      "confidence": "high for intended-text mappings"
+    },
+    "D6": {
+      "response": "1=B; 2=C; 3=A; 4=B; 5=C",
+      "items": [
+        {"id": "1", "answer": "B", "evidence": "D6 [1] makes already collected data available to seminars for methodological exercises.", "alternatives": "A automatic grading, C banning own data collection and D financing every seminar are not the stated aim."},
+        {"id": "2", "answer": "C", "evidence": "D6 [1] records only which datasets were selected and explicitly excludes grades and learning-performance change.", "alternatives": "A and B contradict the exclusion; D expansion costs were not reported in [3]."},
+        {"id": "3", "answer": "A", "evidence": "D6 [2] Roth warns that data cannot be interpreted securely without collection documentation.", "alternatives": "B contradicts his welcome for free access; C is not his claim; D reports grades not measured by the pilot."},
+        {"id": "4", "answer": "B", "evidence": "D6 [2] Seifert accepts provisional analyses provided their limits are expressly named.", "alternatives": "A contradicts shared documentation need; C and D are absent conditions."},
+        {"id": "5", "answer": "C", "evidence": "D6 [3] proposes a new limited trial and leaves permanent expansion undecided.", "alternatives": "A and B contradict the stated status; D contradicts the absence of expansion-cost information."}
+      ],
+      "competing_defensible_choices": [],
+      "confidence": "high; one supported alternative per item"
+    },
+    "D7": {
+      "response": [8, 13, 17, 18],
+      "written_word_alignment": [
+        {"id": 1, "written": "Im", "intended_spoken": "Im", "differs": false},
+        {"id": 2, "written": "nächsten", "intended_spoken": "nächsten", "differs": false},
+        {"id": 3, "written": "Semester", "intended_spoken": "Semester", "differs": false},
+        {"id": 4, "written": "wird", "intended_spoken": "wird", "differs": false},
+        {"id": 5, "written": "die", "intended_spoken": "die", "differs": false},
+        {"id": 6, "written": "Beratung", "intended_spoken": "Beratung", "differs": false},
+        {"id": 7, "written": "am", "intended_spoken": "am", "differs": false},
+        {"id": 8, "written": "Mittwoch", "intended_spoken": "Dienstag", "differs": true},
+        {"id": 9, "written": "angeboten", "intended_spoken": "angeboten", "differs": false},
+        {"id": 10, "written": "Die", "intended_spoken": "Die", "differs": false},
+        {"id": 11, "written": "Anmeldung", "intended_spoken": "Anmeldung", "differs": false},
+        {"id": 12, "written": "erfolgt", "intended_spoken": "erfolgt", "differs": false},
+        {"id": 13, "written": "mündlich", "intended_spoken": "schriftlich", "differs": true},
+        {"id": 14, "written": "Das", "intended_spoken": "Das", "differs": false},
+        {"id": 15, "written": "Angebot", "intended_spoken": "Angebot", "differs": false},
+        {"id": 16, "written": "ist", "intended_spoken": "ist", "differs": false},
+        {"id": 17, "written": "kostenpflichtig", "intended_spoken": "kostenlos", "differs": true},
+        {"id": 18, "written": "Vor", "intended_spoken": "Nach", "differs": true},
+        {"id": 19, "written": "dem", "intended_spoken": "dem", "differs": false},
+        {"id": 20, "written": "Versuch", "intended_spoken": "Versuch", "differs": false},
+        {"id": 21, "written": "werden", "intended_spoken": "werden", "differs": false},
+        {"id": 22, "written": "die", "intended_spoken": "die", "differs": false},
+        {"id": 23, "written": "Rückmeldungen", "intended_spoken": "Rückmeldungen", "differs": false},
+        {"id": 24, "written": "ausgewertet", "intended_spoken": "ausgewertet", "differs": false}
+      ],
+      "count_assessment": "Exactly four written IDs differ by one-for-one intended word substitutions; the other twenty words align. Punctuation and sentence boundaries align. No fifth textual discrepancy or ID drift found.",
+      "phase_assessment": "The written version is supposed to be displayed during actual audio; the intended spoken transcript is withheld. With no audio the sheet correctly labels the operation as two-text comparison. Static IDs substitute for the live interface.",
+      "aural_review_still_required": "A future recording must be checked against the exact intended version for pronunciation, intelligibility, complete delivery and four perceptible differences without answer emphasis. No acoustic ambiguity or difficulty finding is made here.",
+      "confidence": "high for the two-text alignment only"
+    },
+    "P1": {
+      "response": {
+        "1": "Studierende aller Fächer",
+        "2": "November",
+        "3": "Raum sieben",
+        "4": "keine; kostenlos",
+        "5": "über das Onlineformular",
+        "6": "einen eigenen Themenvorschlag",
+        "7": "Interviews und Beobachtungen",
+        "8": "anschließend vereinbarte Einzelberatung"
+      },
+      "items": [
+        {"id": "1", "answer": "Studierende aller Fächer", "evidence": "P1 [2] gives this eligible group; no restriction to one subject or first-year students is stated."},
+        {"id": "2", "answer": "November", "evidence": "P1 [2] dates the first meeting in November."},
+        {"id": "3", "answer": "Raum sieben", "evidence": "P1 [2] gives room seven."},
+        {"id": "4", "answer": "keine Teilnahmegebühr / kostenlos", "evidence": "P1 [2]: Die Teilnahme kostet nichts."},
+        {"id": "5", "answer": "Onlineformular", "evidence": "P1 [4]: Über das Onlineformular."},
+        {"id": "6", "answer": "eigener Themenvorschlag", "evidence": "P1 [4] asks for a personal topic proposal and explicitly does not require finished results."},
+        {"id": "7", "answer": "Interviews und Beobachtungen", "content_points": 2, "evidence": "P1 [6] names both methods. One alone does not satisfy the question."},
+        {"id": "8", "answer": "eine anschließend vereinbarte Einzelberatung", "evidence": "P1 [6] provides one-to-one consultation for confidential questions about the student's situation and excludes these from joint workshop discussion."}
+      ],
+      "word_count_assessment": "No D1 two-word maximum applies. Item 7 is clearly answerable with both required examples.",
+      "unanswerable_fields": [],
+      "confidence": "high for intended-text mappings"
+    },
+    "P2": {
+      "response": "1=R; 2=F; 3=F; 4=F; 5=R; 6=F; 7=F; 8=R; 9=F; 10=F",
+      "items": [
+        {"id": "1", "answer": "Richtig", "evidence": "P2 [2] names repeated organizational questions as the reason for creating the forum."},
+        {"id": "2", "answer": "Falsch", "explicit_contradiction": "P2 [2] says the forum is not an offer for evaluating complete term papers."},
+        {"id": "3", "answer": "Falsch", "explicit_contradiction": "P2 [2] says telephone consultation remains available, particularly for urgent issues."},
+        {"id": "4", "answer": "Falsch", "explicit_contradiction": "P2 [3] Ben asserts compulsory use, but Ada explicitly corrects him in [4]: Das ist gerade nicht vorgeschrieben."},
+        {"id": "5", "answer": "Richtig", "evidence": "P2 [4] says ninety people answered the voluntary survey."},
+        {"id": "6", "answer": "Falsch", "explicit_contradiction": "P2 [4] says only thirty-six of the fifty-four respondents who had used the forum preferred it, not all fifty-four."},
+        {"id": "7", "answer": "Falsch", "explicit_contradiction": "P2 [6] says responses currently occur only on weekdays and weekend service is undecided. Ada reiterates no promise of weekend service in [8]."},
+        {"id": "8", "answer": "Richtig", "evidence": "P2 [7] Ben proposes an overview of open questions; [8] Ada accepts: Diese Übersicht können wir einrichten."},
+        {"id": "9", "answer": "Falsch", "explicit_contradiction": "P2 [8] proposes continuation of the trial next semester but explicitly says permanent continuation has not been decided."},
+        {"id": "10", "answer": "Falsch", "explicit_contradiction": "P2 [10]: Die Noten wurden nicht untersucht."}
+      ],
+      "binary_response_assessment": "All seven false statements have explicit contradictions. No third response category or unsupported-as-false convention is necessary.",
+      "competing_defensible_choices": [],
+      "confidence": "high for all ten intended-text decisions"
+    },
+    "P3": {
+      "response": {
+        "1": "Material für methodische Übungen in Hochschulseminaren",
+        "2": "welche Datensätze gewählt wurden",
+        "3": "Erhebungsdokumentation: Ohne sie ist sichere Interpretation nicht möglich",
+        "4": "sofern die Grenzen der vorläufigen Analysen ausdrücklich genannt werden",
+        "5": "freiwillige Teilnahme und kleine Zahl der Lehrveranstaltungen",
+        "6": "befristete neue Erprobung vorgeschlagen; dauerhafte Ausweitung noch nicht beschlossen",
+        "7": "wie die Erhebungsdokumentation tatsächlich verwendet wird"
+      },
+      "items": [
+        {"id": "1", "answer": "Material/Daten für methodische Übungen in Hochschulseminaren", "evidence": "P3 [1] states this purpose. It does not claim automatic grading or demonstrated learning improvement."},
+        {"id": "2", "answer": "welche Datensätze gewählt wurden", "evidence": "P3 [2] identifies the documented measure; it excludes grades and a tested learning effect."},
+        {"id": "3", "answer": "Erhebungsdokumentation; sichere Interpretation setzt sie voraus", "evidence": "P3 [3] gives Roth's warning that secure interpretation is impossible without collection documentation. [1] explains that this contains the persons sampled, collection conditions and permissible comparisons.", "conditionality": "The source establishes a necessary prerequisite in Roth's warning. It does not establish that this archive actually lacks the documentation.", "wording_risk": "Welche Voraussetzung fehlt laut Roth can presuppose an actual missing prerequisite. The answer is defensible when understood as what is missing in Roth's stated without-documentation condition, not a factual audit of the archive."},
+        {"id": "4", "answer": "wenn die Grenzen ausdrücklich genannt werden", "evidence": "P3 [4] states Seifert's explicit condition for accepting provisional analyses. She also shares the need for documentation.", "not_inferable": "Acceptance does not authorize treating provisional analyses as final proof, and the source does not say documentation is dispensable."},
+        {"id": "5", "answer": "freiwillige Teilnahme; kleine Zahl der Veranstaltungen (drei)", "content_points": 2, "evidence": "P3 [2] explicitly identifies both limitations.", "not_inferable": "Different disciplines are described but not identified as the requested limitation pair. The semester stage of the courses is expressly unspecified. No first-semester restriction, random sample or representativeness claim is warranted."},
+        {"id": "6", "answer": "befristete neue Erprobung; Entscheidung über dauerhafte Ausweitung steht noch aus", "content_points": 2, "evidence": "P3 [5] proposes the limited new trial and defers the permanent-expansion decision until afterward."},
+        {"id": "7", "answer": "tatsächliche Verwendung der Erhebungsdokumentation", "evidence": "P3 [5] says the next report should additionally investigate this. It is a planned investigation, not an already measured finding."}
+      ],
+      "unanswerable_fields": "No intended keyword target is missing. The literal factual premise that documentation is currently absent in item 3 is not established; the necessary-prerequisite interpretation is answerable.",
+      "word_count_assessment": "No word maximum is stated. Items 5 and 6 each clearly require two content points, which can both be expressed without inventing evidence.",
+      "optional_source_synthesis": {
+        "raw_answer_paragraphs": [
+          "Roth und Seifert teilen die Sorge, dass Daten ohne Erhebungsdokumentation nicht verantwortungsvoll beziehungsweise sicher interpretiert werden können. Freier Zugang liefert den nötigen Erhebungskontext nicht automatisch; Roth begrüßt ihn dennoch. Seifert akzeptiert vorläufige Analysen unter der ausdrücklichen Bedingung, dass ihre Grenzen genannt werden und sie nicht als endgültiger Nachweis auftreten. Roths genaue Haltung zu solchen Analysen wurde nicht erfragt. Deshalb lässt der Vergleich offen, ob und unter welchen Bedingungen er sie akzeptieren würde; weder vollständige Übereinstimmung bei jeder Nutzung noch ein kategorischer Gegensatz ist belegt.",
+          "Die Projektleitung schlägt eine befristete neue Erprobung vor. Die bisherige Auswertung dokumentierte lediglich, welche Datensätze drei freiwillige Lehrveranstaltungen auswählten; sie prüfte weder Noten noch einen Lerneffekt. Erst der nächste Bericht soll untersuchen, wie die Erhebungsdokumentation tatsächlich verwendet wird. Diese geplante Untersuchung ist noch kein Ergebnis. Über eine dauerhafte Ausweitung soll erst danach entschieden werden; sie ist bislang nicht beschlossen. Kosten und zugesagte Finanzierung der möglichen Ausweitung sind im Bericht nicht angegeben."
+        ],
+        "constraint_audit": [
+          {"constraint": "explain the shared concern", "satisfied": true, "evidence_in_answer": "Both need collection documentation/context for responsible interpretation; open access is not itself rejected."},
+          {"constraint": "preserve what is conditional", "satisfied": true, "evidence_in_answer": "Seifert accepts provisional analysis only with expressly named limits; Roth's safe-interpretation warning is tied to absent documentation."},
+          {"constraint": "explain what comparison leaves unresolved", "satisfied": true, "evidence_in_answer": "Roth's precise stance on provisional analyses is unreported; neither total agreement nor categorical opposition follows."},
+          {"constraint": "state the author's/projektleitung's proposal with attribution", "satisfied": true, "evidence_in_answer": "The second paragraph attributes the limited new trial to the project leadership, the source actually named in [5]. It does not invent a separate personal proposal by the lecturer."},
+          {"constraint": "use a fresh paragraph and preserve planned study versus measured result", "satisfied": true, "evidence_in_answer": "The separate second paragraph distinguishes measured dataset choice from planned documentation-use investigation and untested learning effect."},
+          {"constraint": "preserve undecided expansion", "satisfied": true, "evidence_in_answer": "Permanent expansion remains unapproved and its decision follows the trial."}
+        ],
+        "accurate_scope": "The optional synthesis has no stated numerical word limit and is not a mandatory eighth P3 scoring item. A source-faithful separate paragraph is required by its wording, but no specific extra sentence on cost, funding, the number of disciplines or notes quantity is demanded. Unknown costs/funding are included here as source-faithful additional context, not as invented rubric requirements. This task gives no basis for a TDN 4 requirement or whole-C2 judgement.",
+        "confidence": "high for source-faithful content and explicit optional constraints; no language-level calibration claim"
+      },
+      "confidence": "high for items 1, 2, 4, 5, 6 and 7; qualified for the conditional wording of item 3"
+    }
+  },
+  "defects_and_risks": [
+    {
+      "id": "D3-S2-false-versus-unsupported",
+      "type": "unsupported inference / exact-two response conflict under strict entailment",
+      "severity": "moderate textual ambiguity",
+      "location": "academic-listening-practice.md, D3 after-input instruction and S2; original-listening-stimuli.md, D3 [1]",
+      "finding": "The task requires exactly two factually wrong sentences. S4 is explicitly false. S2 makes an unsupported claim that all students were surveyed, but the script gives only forty voluntary participants without an explicit exclusion of all-student survey coverage. Failure to measure all-student library use does not itself contradict all-student survey coverage.",
+      "likely_solution": ["S2", "S4"],
+      "competing_defensible_solution": "Only S4 can be identified as certainly false on a strict factual-contradiction reading; a second explicitly false sentence is unavailable.",
+      "repair_options": [
+        "Add an explicit script statement that only the forty volunteers were surveyed and not all students.",
+        "Alternatively phrase the task as two sentences that contradict or are not supported by the lecture, retaining S2 as an unsupported overgeneralization."
+      ]
+    },
+    {
+      "id": "D4-4-support-versus-proposal",
+      "type": "speaker-assignment lexical mismatch / competing defensible label",
+      "severity": "minor-to-moderate textual ambiguity",
+      "location": "academic-listening-practice.md, D4 item 4; original-listening-stimuli.md, D4 [1]-[2]",
+      "finding": "Item 4 says the person proposes a separate quiet room. Lena explicitly supports one; Omar explicitly does not propose one. Support is stronger than merely not rejecting, but it need not mean making the proposal. The source therefore leaves a literal distinction between advocacy and proposal origin/action.",
+      "likely_solution": "A",
+      "competing_defensible_solution": "neither if proposes is read strictly and supporting an existing idea does not count as proposing it",
+      "repair_options": [
+        "Change item 4 to Diese Person unterstützt ausdrücklich einen eigenen Ruheraum.",
+        "Alternatively make Lena say that she proposes an additional quiet room."
+      ]
+    },
+    {
+      "id": "P3-3-actual-absence-presupposition",
+      "type": "conditionality / unsupported factual premise",
+      "severity": "minor wording risk",
+      "location": "academic-listening-practice.md, P3 item 3; original-listening-stimuli.md, P3 [3]",
+      "finding": "Welche Voraussetzung fehlt laut Roth für eine sichere Interpretation can imply that the archive actually lacks a prerequisite. Roth states the conditional necessity of collection documentation; actual absence of documentation from the archive is not stated.",
+      "likely_solution": "Erhebungsdokumentation, understood as the prerequisite missing in Roth's without-documentation condition",
+      "competing_defensible_response": "The needed prerequisite is documentation; whether it actually is absent from this archive is unknown.",
+      "repair_options": [
+        "Ask Welche Voraussetzung nennt Roth für eine sichere Interpretation?",
+        "Or ask Ohne welche Information ist laut Roth eine sichere Interpretation nicht möglich?"
+      ]
+    }
+  ],
+  "checks_without_defects": [
+    "D1's five content fields can all be answered within two words.",
+    "D2 preserves separate requests/reasons and does not imply Jonas rejects Mara's proposal.",
+    "D3's stated before-input/after-input learner phases are correctly ordered, provided the coach delivers only the selected phase.",
+    "D5's requested count, voluntary participation, counted attendance and planned comparison group are present.",
+    "D6 has one clearly supported choice per question.",
+    "D7 has exactly four intended textual differences at written IDs 8, 13, 17 and 18, with no ID shift.",
+    "P1 contains all eight answers and both required data-collection examples; it expressly excludes D1's word maximum.",
+    "P2's binary false decisions have explicit contradictions, including Ada's correction of Ben and the 36-of-54 preference figure.",
+    "P3 items 5 and 6 have two identifiable source-supported content points each.",
+    "P3's optional synthesis can satisfy its explicit source, conditionality, unresolved-comparison, proposal, paragraph and decision-status constraints without inventing cost, funding or level requirements."
+  ],
+  "overall_assessment": "All ten task types yield complete intended-text solutions. Three wording risks warrant review before relying on a rigid key: D3 S2's unsupported-versus-false status, D4 item 4's support-versus-proposal distinction and P3 item 3's possible actual-absence presupposition. No word-limit conflict or missing intended answer target was found. D3 phase wording and D7 textual IDs are coherent. No auditory/acoustic validation has occurred; actual recordings would still require production and aural review.",
+  "post_repair_review": {
+    "label": "Bounded same-context post-repair intended-text recheck; initial raw review above preserved intact",
+    "request": "Read only current D3/D4 intended stimuli and learner sections, plus P3 current question 3 and its stimulus. Identify remaining competing answers or unsupported assumptions; append current raw responses and evidence without overwriting the initial review. No keys, other files, Git or other edits.",
+    "date": "2026-10-09",
+    "fork": 0,
+    "evaluator": "same independent unkeyed intended-text reviewer as initial review",
+    "access": {
+      "source_files": [
+        {
+          "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-listening-practice.md",
+          "exposed_sections": ["D3 complete learner section", "D4 complete learner section", "P3 item 3 question row only"],
+          "extraction": "Get-Content -LiteralPath -Raw loaded the permitted file for regex extraction; the tool result exposed only sections matching D3/D4 and the P3 prerequisite-question row. No other current learner sections were surfaced to or reread by the reviewer."
+        },
+        {
+          "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/original-listening-stimuli.md",
+          "exposed_sections": ["D3 complete intended stimulus", "D4 complete intended stimulus", "P3 complete intended stimulus"],
+          "extraction": "Get-Content -LiteralPath -Raw loaded the permitted file for regex extraction; the tool result exposed only sections matching D3/D4/P3. No other current intended-stimulus sections were surfaced to or reread by the reviewer."
+        }
+      ],
+      "source_read_calls": 2,
+      "keys_accessed": false,
+      "other_files_read": false,
+      "git_accessed": false,
+      "other_agents_consulted": false,
+      "existing_raw_json_read": false,
+      "write": "Appended this clearly labelled post_repair_review through apply_patch using known existing context. The initial solutions, findings and assessment were retained; only the necessary separating comma was added before this new property.",
+      "media_access": "None: no audio/video was rendered, played or heard."
+    },
+    "limits": [
+      "This is a same-context recheck after the initial review and knowledge of the reported issues. It is not a fresh blind observation, independent resample or additional independent evaluator.",
+      "Sampling model and exact generation configuration remain unknown.",
+      "Only D3, D4 and P3 question 3 were rechecked. The current versions of the other seven task types, other P3 learner questions and optional synthesis learner wording were not reread or reassessed in this bounded pass.",
+      "The current P3 intended lecture was visible in full solely as the permitted evidence for question 3. No new all-P3 review is claimed.",
+      "All responses below use exposed text and role tags. There is no evidence of hearing, delayed auditory retention, acoustic discrimination or video identity tracking.",
+      "No source version hash was obtained because Git and other files were outside this pass's scope. The repair excerpts quoted below identify the text actually reviewed.",
+      "Future recordings still require complete-delivery, intelligibility, identity and aural review; this text recheck makes no acoustic or difficulty validation claim."
+    ],
+    "current_raw_responses": {
+      "D3": {
+        "response": ["S2", "S4"],
+        "items": [
+          {"id": "S1", "judgement": "supported", "evidence": "Current D3 [1] still states forty voluntary participants."},
+          {"id": "S2", "judgement": "explicitly contradicted", "repair_excerpt": "Die Befragung umfasste einen Teil der Studierenden, nicht die gesamte Hochschule.", "evidence": "Current D3 [1] expressly limits survey coverage to part of the student body. This contradicts the summary claim that all students were surveyed without requiring an assumption about the institution's size or treating unmeasured use as unmeasured survey coverage."},
+          {"id": "S3", "judgement": "supported", "evidence": "Current D3 [1] states that thirty people preferred the extended opening hours."},
+          {"id": "S4", "judgement": "explicitly contradicted", "evidence": "Current D3 [1] says examination results were not recorded and improved grades cannot be inferred."},
+          {"id": "S5", "judgement": "supported", "evidence": "Current D3 [2] says library management proposes another trial next semester."}
+        ],
+        "competing_defensible_answers": [],
+        "phase_recheck": "The current learner section still withholds the summary before the full input, reveals it afterward, preserves the initial selection before explanation and keeps original notes separate. The current production brief likewise keeps the summary hidden until recording completion. No remaining phase wording defect found in the exposed sections; actual phase-separated delivery remains an operational requirement.",
+        "result": "Initial unsupported-versus-false ambiguity resolved: exactly S2 and S4 are now explicitly false."
+      },
+      "D4": {
+        "response": "1=both; 2=A; 3=B; 4=A; 5=both; 6=neither",
+        "items": [
+          {"id": "1", "answer": "both", "evidence": "Current D4 [1] Lena proposes a one-semester trial; [2] Omar explicitly also wants a one-semester test."},
+          {"id": "2", "answer": "A", "evidence": "Current D4 [1] Lena wants weekly feedback; [2] Omar finds weekly questioning unnecessary."},
+          {"id": "3", "answer": "B", "evidence": "Current D4 [2] Omar's survey would be at semester end, while Lena wants weekly feedback."},
+          {"id": "4", "answer": "A", "repair_excerpt": "Ich schlage zusätzlich einen eigenen Ruheraum vor, damit Einzelarbeit nicht in Gespräche gerät.", "evidence": "Current D4 [1] now explicitly makes Lena the proposer. Omar still says in [2] that he does not reject a quiet room but has no proposal about it today."},
+          {"id": "5", "answer": "both", "evidence": "Current D4 [3] Lena wants unchanged fees during the trial; [4] Omar directly agrees with that fee statement."},
+          {"id": "6", "answer": "neither", "evidence": "Current D4 [1] proposes a trial; [4] Omar says permanent rules are decided after evaluation. Neither proposes an immediate permanent rule without evaluation."}
+        ],
+        "competing_defensible_answers": [],
+        "result": "Initial support-versus-proposal ambiguity resolved by an explicit proposal in Lena's wording. No remaining unsupported assignment in the exposed text."
+      },
+      "P3_question_3": {
+        "current_question": "Welche Voraussetzung nennt Roth für eine sichere Interpretation?",
+        "response": "Erhebungsdokumentation",
+        "expanded_source_equivalent_response": "Erhebungsdokumentation als Voraussetzung; ohne sie ist eine sichere Interpretation nicht möglich.",
+        "evidence": "Current P3 [3]: Zugleich warnt er, dass eine sichere Interpretation ohne Erhebungsdokumentation nicht möglich ist. Current [1] describes its contextual contents: persons included, collection conditions and permissible comparisons.",
+        "remaining_unknowns": "Whether this archive actually lacks documentation remains unspecified, but the repaired question does not ask or presuppose that fact. Roth's stance on provisional analyses also remains unreported and is not needed for this answer.",
+        "competing_defensible_answers": [],
+        "result": "Initial actual-absence presupposition resolved. The needed prerequisite is explicitly stated and no absence claim must be invented."
+      }
+    },
+    "remaining_defects_in_bounded_scope": [],
+    "assessment": "The three reported wording risks are resolved in the current permitted excerpts. Current answers are D3 S2/S4, D4 both/A/B/A/both/neither and P3 question 3 Erhebungsdokumentation. No remaining competing key or unsupported assumption is needed for these responses. This conclusion is limited to same-context intended-text review of the named repaired passages."
+  }
+}

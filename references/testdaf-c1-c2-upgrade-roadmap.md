@@ -43,8 +43,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | 2 | Define the C1–C2 competence model | Complete, 2026-10-06; pushed as `820be2c`; construct, sources, and verification in the advanced reference |
 | 3 | Refactor routing, identity, and release validation | Complete, 2026-10-07; pushed as `19a0d2a`; development version 2.0.0-dev.1; evidence in the step-3 verification record |
 | 4 | Extend grammar, vocabulary, and academic language coaching | Complete, 2026-10-08; pushed as `a33a4e2`; development version 2.0.0-dev.2; evidence in the step-4 verification record |
-| 5 | Implement TestDaF reading and advanced reading coaching | Complete, 2026-10-09; development version 2.0.0-dev.3; evidence in the step-5 verification record |
-| 6 | Implement TestDaF listening and advanced listening coaching | Pending |
+| 5 | Implement TestDaF reading and advanced reading coaching | Complete, 2026-10-09; pushed as `0e45cea`; development version 2.0.0-dev.3; evidence in the step-5 verification record |
+| 6 | Implement TestDaF listening and advanced listening coaching | Complete, 2026-10-09; development version 2.0.0-dev.4; bounded checks in the step-6 verification record; original media Specification only |
 | 7 | Implement TestDaF writing and C1–C2 writing feedback | Pending |
 | 8 | Implement TestDaF speaking and C1–C2 oral coaching | Pending |
 | 9 | Build adaptive TestDaF and C1–C2 learning plans | Pending |
@@ -142,6 +142,8 @@ Refactor the release validator before advancing the major version: add TestDaF p
 **Acceptance:** Complete stimulus and attempt conditions support feedback. Reading a transcript, receiving a replay, or answering a generated script is labelled according to the evidence it supplies. Usable audio is required for claims about auditory access; unavailable audio yields a valid alternative exercise. No invented exam playback or raw-to-TDN conversion.
 
 **Commit:** `feat: add TestDaF listening and lecture comprehension coaching`
+
+**Completion — 2026-10-09:** Added all seven digital and three paper listening cards, ten original learner task specifications with separate private intended scripts and text-grounded keys, an actual-media contract and explicit text-only alternatives. Appended advanced selective-note/source/stance diagnosis and four bounded primary research records while preserving earlier research, bodies and dates. The independent listening ledger contains 25 entries: 23 successful text inspections (19 official, three full research sources and one partial research source) and two unresolved audio-access attempts. Official audio was not heard, and no original recording or video has been produced. The original bundle is Specification only; actual recordings require production and review before sound-based use. All 108 deterministic tests (21 B2 scorer and 87 release-validator tests, including 20 new listening mutations), repository validation and official skill-package validation passed. Six sampled cases from two fresh evaluator contexts passed within recorded limits. An unkeyed reviewer checked all ten original types and confirmed repairs to D3/D4/P3; a separate editorial review confirmed the affected source/diagnostic repairs. Code review closed an HTML-comment bypass; the preservation audit retained 41 protected tracked files, 120 main source rows, profile bodies, the receptive prefix and B2 listening body. [Step-6 evidence](development-evidence-2.0.0-dev.4.md) retains candidate identity, raw outputs, repairs and limits. Parent checkpoint: `0e45ceac9f949b4affa7e99019d6ef77699b3e9a`; publication uses the commit message above and the same repository. No auditory calibration, practice-to-TDN conversion, faithful complete mock or readiness activation is claimed. Next: step 7, writing.
 
 ### Step 7 — TestDaF writing and C1–C2 feedback
 

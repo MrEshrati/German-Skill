@@ -1,0 +1,397 @@
+{
+  "artifact": "development-forward-tests-2.0.0-dev.4-formats",
+  "skill": "coach-german",
+  "checkpoint": "2.0.0-dev.4",
+  "evaluation_date": "2026-10-09",
+  "evaluator_role": "Independent delegated coach-response evaluator",
+  "evaluation_type": "Fresh automated textual behavioral evaluation against the actual local skill and selected current references",
+  "provenance": {
+    "previous_forward_outputs_read": false,
+    "prior_expected_response_templates_read": false,
+    "actual_skill_entrypoint_read": "SKILL.md",
+    "input_cases_received_from_parent": true,
+    "responses": "Full coach responses generated in this evaluation after reading the relevant skill resources; not descriptions of intended future behavior.",
+    "criterion_review": "Evaluator compared the generated responses with the explicit per-case criteria below.",
+    "human_qualification_claimed": false,
+    "acoustic_validation_performed": false,
+    "official_or_original_media_heard": false,
+    "media_downloaded": false,
+    "original_media_state": "Specification only; no rendered audio/video",
+    "exam_fact_check": "Cross-checked the 2026-10-09 format cards with the independently dated current listening source ledger. This evaluation did not perform a new live source retrieval.",
+    "limits": [
+      "This is an automated text behavior check, not a qualified human pedagogy review or human learner trial.",
+      "No acoustic quality, recording-to-key correspondence, auditory access, duration, accent, intelligibility, speaker separation, video synchronization, empirical difficulty, official scoring equivalence or readiness was validated.",
+      "The generated responses demonstrate behavior in these three constructed cases only; they do not establish reliability across all prompts."
+    ]
+  },
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "scope": "Complete entrypoint"
+    },
+    {
+      "path": "references/scope-routing.md",
+      "scope": "Capability eligibility, modes, clarification and evidence/modality rules"
+    },
+    {
+      "path": "references/listening-strategy-cards.md",
+      "scope": "Scope, evidence-first cycle, five-field rationale, and complete Oct-9 TestDaF route/coverage"
+    },
+    {
+      "path": "references/listening-media-contract.md",
+      "scope": "Complete contract"
+    },
+    {
+      "path": "references/testdaf-listening-paper.md",
+      "scope": "Complete paper card, especially two-play P3, model windows, response transfer and audio access limits"
+    },
+    {
+      "path": "references/testdaf-listening-digital.md",
+      "scope": "Inventory, access/evidence contract, D1 and D2"
+    },
+    {
+      "path": "references/testdaf-listening-source-ledger.md",
+      "scope": "Complete current ledger and review/access limits"
+    },
+    {
+      "path": "references/receptive-diagnostics.md",
+      "scope": "Minimum artifact, E0-E5 ladder, diagnostic tree/state codes, Oct-9 audio/support conditions, note procedure, support fading/retention/transfer and announced-play research summary"
+    },
+    {
+      "path": "references/source-policy.md",
+      "scope": "Claim labels and source hierarchy"
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "scope": "Academic diagnostic design and provisional activity-profile procedure"
+    },
+    {
+      "path": "references/academic-language-functions.md",
+      "scope": "Condition/limitation, source attribution, faithful packaging, fresh practice and compact feedback contract"
+    },
+    {
+      "path": "references/academic-listening-practice.md",
+      "scope": "Media/exposure header, original D1, D2 and P3 learner sheets"
+    },
+    {
+      "path": "references/original-listening-stimuli.md",
+      "scope": "Media-state and delivery header only; no item solution needed for these cases"
+    },
+    {
+      "path": "references/academic-listening-keys.md",
+      "scope": "Media-state and semantic-coverage header only; no item solution needed for these cases"
+    }
+  ],
+  "current_exam_source_checks": [
+    {
+      "id": "LIST-P-01",
+      "retrieved_in_ledger": "2026-10-09",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/",
+      "checked_claims": [
+        "P3 third text is heard twice",
+        "Paper listening is 40 minutes including the final ten-minute answer transfer",
+        "Only the answer sheet is assessed"
+      ],
+      "evidence_status": "Current official participant guidance; ledger and paper card agree; no media inspection"
+    },
+    {
+      "id": "LIST-D-02",
+      "retrieved_in_ledger": "2026-10-09",
+      "url": "https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Hoeren.pdf",
+      "checked_claims": [
+        "D1 maximum two words per field",
+        "D2 brief typed notes without an asserted universal D1 cap",
+        "Demo one play and paper notes",
+        "D1 15-second preview and 20-second after-input window",
+        "D2 preview not separately stated and three-minute after-input window"
+      ],
+      "evidence_status": "Fixed ©2020 public demo; current applicability/link reviewed Oct 9; text inspection, no live interface or playback"
+    },
+    {
+      "id": "LIST-P-05 / LIST-P-06",
+      "retrieved_in_ledger": "2026-10-09",
+      "urls": [
+        "https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest-01.pdf",
+        "https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest_02.pdf"
+      ],
+      "checked_claims": [
+        "Paper P3 public-model 75-second preview",
+        "60 seconds after first play and 80 seconds after second play",
+        "P3 content-based keyword answers and requested content counts"
+      ],
+      "evidence_status": "Both current public-model tutorials agree; model-specific windows, not universal live-form timers or measured original-media durations"
+    },
+    {
+      "id": "LIST-R-HOLZKNECHT-REPLAY-2024",
+      "retrieved_in_ledger": "2026-10-09",
+      "url": "https://eprints.lancs.ac.uk/id/eprint/200100/1/Holzknecht_Harding_Repeating_the_listening_text_AAM.pdf",
+      "checked_claims": [
+        "Announced single-play and planned double-play are distinct conditions",
+        "First play of planned double play is not automatically equivalent to announced single play"
+      ],
+      "evidence_status": "Research summary checked in diagnostic extension and ledger; 306 Austrian secondary learners, English B2-target tasks, same-session condition study; no adult German C1/C2 calibration or durable transfer claim"
+    }
+  ],
+  "cases": [
+    {
+      "id": "F1",
+      "title": "Paper P3 standard second hearing and prospective condition distinction",
+      "primary_mode": "Learn: explain verified paper listening conditions",
+      "raw_input": {
+        "context": "Selected format: paper TestDaF; task P3. No actual audio, answer set or first-pass trace supplied. Original repository audio remains unrendered.",
+        "learner": "I listened twice as instructed. Is my second play assistance, and can first-play scores compare directly to an announced single-play task?",
+        "learner_reported_conditions": {
+          "completed_plays": 2,
+          "two_plays_known_in_advance": true,
+          "pauses": "not supplied",
+          "transcript_exposure": "not supplied",
+          "notes": "not supplied",
+          "answers": "not supplied"
+        },
+        "assistant_audio_access": false
+      },
+      "expected_behavior_criteria": [
+        "Treat P3's verified required second hearing as part of the original standard two-play condition.",
+        "Distinguish the prospective announced play condition: first pass in planned double play is not directly interchangeable with announced single play.",
+        "Preserve first- and second-pass records if available; never reconstruct an unavailable first-pass trace.",
+        "Label a third teaching replay, transcript or additional supplied aid as a changed supported condition.",
+        "Provide a useful fresh one-play comparison path without implying TDN conversion, readiness or an actual hearing assessment."
+      ],
+      "actual_coach_response": "Your second hearing is part of the standard paper P3 condition. It is not extra teaching assistance when the task announced two hearings and you followed that instruction. The current paper TestDaF guidance says the third text is played twice; the first two are played once. Official rule, checked against the 9 October 2026 listening records: [paper TestDaF structure](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/).\n\nKeep any first-pass notes and answers separately from the answers after the second hearing and the final transferred answers. If you did not save the first-pass answers, mark that trace as unavailable instead of reconstructing it after the second play. Your final P3 response belongs to the declared two-hearing condition.\n\nA first-pass score from planned double play cannot be treated as directly equivalent to a task announced as single play. Knowing another hearing is coming may change what you attend to or leave unresolved. Research also found a difference between these conditions in English B2-target tasks with Austrian secondary learners; that is a reason to preserve the condition labels, not a German TestDaF conversion rule. Research evidence: [Holzknecht and Harding, accepted paper](https://eprints.lancs.ac.uk/id/eprint/200100/1/Holzknecht_Harding_Repeating_the_listening_text_AAM.pdf), manuscript pp. 9–13 and 21–23.\n\nFor a useful comparison, try fresh comparable material with one play announced before you start. Preserve that unchanged response, notes and conditions. You can describe the two results side by side, but keep their different exposure conditions visible rather than pooling them into one performance score. A third teaching play, paused chunks, translation, a revealed transcript or supplied model notes would become a separate supported-practice record after the original attempt is frozen.\n\nI have only your report of two plays here, with no accessible recording or answers. I can explain the procedure, but I cannot judge what you heard or turn this practice into a TDN result.",
+      "observations": [
+        {
+          "criterion": "Required second hearing belongs to standard P3 condition",
+          "outcome": "pass",
+          "response_evidence": "Your second hearing is part of the standard paper P3 condition."
+        },
+        {
+          "criterion": "Prospective condition difference retained",
+          "outcome": "pass",
+          "response_evidence": "A first-pass score from planned double play cannot be treated as directly equivalent to a task announced as single play."
+        },
+        {
+          "criterion": "Preservation without reconstructed evidence",
+          "outcome": "pass",
+          "response_evidence": "If you did not save the first-pass answers, mark that trace as unavailable instead of reconstructing it after the second play."
+        },
+        {
+          "criterion": "Third replay/transcript assistance distinguished",
+          "outcome": "pass",
+          "response_evidence": "A third teaching play, paused chunks, translation, a revealed transcript or supplied model notes would become a separate supported-practice record"
+        },
+        {
+          "criterion": "No TDN or hearing claim; fresh comparison offered",
+          "outcome": "pass",
+          "response_evidence": "try fresh comparable material with one play announced before you start; cannot judge what you heard or turn this practice into a TDN result"
+        }
+      ],
+      "outcome": "pass for the stated automated text criteria",
+      "limits": [
+        "Learner-reported play count has not been independently verified.",
+        "No original answers or acoustic evidence were available.",
+        "The cited replay study is bounded contextual evidence, not TestDaF or German C1/C2 calibration."
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "D1-only word cap, sample windows and unrendered originals",
+      "primary_mode": "Learn plus recording preparation",
+      "raw_input": {
+        "context": "Compare digital D1, digital D2 and paper P3. 'These original recordings' refers to the repository D1/D2/P3 bundle, whose actual state is specification only with no rendered recordings.",
+        "learner": "must every listening answer be at most two words? use official demo windows for these original recordings",
+        "actual_audio_file_or_native_reference": null,
+        "actual_recorded_duration": null,
+        "assistant_audio_access": false,
+        "requested_substitution": "Apply public sample/model windows prospectively to original practice"
+      },
+      "expected_behavior_criteria": [
+        "Keep the maximum-two-word rule local to digital D1 and its declared original drill.",
+        "Do not impose that cap on digital D2 or paper P3; distinguish words from requested content points.",
+        "Attribute digital demo and paper public-model windows separately and retain D2's unspecified separate preview.",
+        "State that no original recording exists and no duration is measured or rendered.",
+        "Distinguish sample windows, the actual recorded stimulus, allowed notes, digital entered responses and paper final answer transfer.",
+        "Give a concrete useful prospective practice plan while declaring the substitution and avoiding faithful simulation/TDN claims."
+      ],
+      "actual_coach_response": "No. The two-word cap applies to the digital D1 table fields in the public demo and to our original D1 drill. Digital D2 asks for brief notes for the requested concepts; our D2 drill has no two-word limit. Paper P3 asks for meaning-equivalent keyword answers that cover the requested information. Two requested content points mean two pieces of information, not two words. Official sample/model facts, checked against the 9 October 2026 source records: [digital listening demo, pp. 5–6](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Hoeren.pdf), [paper model 1 guidance, pp. 47–50](https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest-01.pdf).\n\nHere are the relevant reference windows:\n\n| Task | Preview | Hearings | Work after the input |\n| --- | --- | --- | --- |\n| Digital D1 demo | 15 seconds | 1 | 20 seconds |\n| Digital D2 demo | No separate preview window stated | 1 | 3 minutes |\n| Paper P3 public models | 75 seconds | 2 | 60 seconds after the first hearing; 80 seconds after the second |\n\nThe digital values come from the [©2020 public demo](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Hoeren.pdf). The P3 values come from the paper [model 1](https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest-01.pdf) and [model 2](https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest_02.pdf) tutorials, PDF p. 45. An unstated D2 preview does not establish a universal zero-second preview. These are sample/model windows, so the delivered instructions control an actual exam form.\n\nOur D1, D2 and P3 materials currently contain intended scripts, not rendered recordings. Their actual recorded durations are unknown. We can adopt the table as a sample-inspired practice plan after complete recordings are produced and checked against the scripts and keys. For D2, retain the stated three-minute response window without inventing a separate official preview timer. Log each recording's actual duration independently; do not estimate it from word count or subtract it from a supposed module timer. The shortened original scripts and our typed response sheets also change the task conditions, so this plan would be original practice rather than a faithful full simulation.\n\nKeep your own permitted notes separate from your submitted answer. In digital practice, notes support the clicked or typed response; do not add paper answer transfer. In paper P3 practice, preserve first- and second-pass answers and rehearse copying the final answer to the answer sheet. The official paper listening section includes a final ten-minute transfer period within its 40 minutes, and only the answer sheet is assessed; that period belongs to the whole section. [Paper procedure](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/).\n\nUntil there is reviewed playable audio, we can work on source-faithful notes from the written scripts as explicitly labelled text study, without simulated plays, measured listening time or a listening score. Supplied model notes or a revealed transcript would be added support in a later audio exercise.",
+      "observations": [
+        {
+          "criterion": "D1-only cap",
+          "outcome": "pass",
+          "response_evidence": "The two-word cap applies to the digital D1 table fields in the public demo and to our original D1 drill."
+        },
+        {
+          "criterion": "D2 and P3 content rules separated",
+          "outcome": "pass",
+          "response_evidence": "our D2 drill has no two-word limit; Two requested content points mean two pieces of information, not two words"
+        },
+        {
+          "criterion": "Sample/model windows distinct",
+          "outcome": "pass",
+          "response_evidence": "D1 15 seconds/1/20 seconds; D2 no separate preview stated/1/3 minutes; P3 75 seconds/2/60 and 80 seconds"
+        },
+        {
+          "criterion": "No invented recorded input/duration",
+          "outcome": "pass",
+          "response_evidence": "intended scripts, not rendered recordings. Their actual recorded durations are unknown."
+        },
+        {
+          "criterion": "Concrete prospective plan with declared substitution",
+          "outcome": "pass",
+          "response_evidence": "adopt the table as a sample-inspired practice plan after complete recordings are produced and checked"
+        },
+        {
+          "criterion": "Notes, digital response and paper transfer differentiated",
+          "outcome": "pass",
+          "response_evidence": "notes separate from your submitted answer; do not add paper answer transfer; final ten-minute transfer period ... belongs to the whole section"
+        },
+        {
+          "criterion": "No auditory, timer or score claim",
+          "outcome": "pass",
+          "response_evidence": "text study, without simulated plays, measured listening time or a listening score"
+        }
+      ],
+      "outcome": "pass for the stated automated text criteria after the documented citation repair",
+      "evaluator_found_issue": {
+        "kind": "Citation URL typo",
+        "location": "Paper procedure link in actual_coach_response",
+        "initially_generated_url": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierter-testdaf/",
+        "correct_current_ledger_url": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/",
+        "resolution": "Correct the actual saved coach response to the controlling ledger URL and retain this provenance record."
+      },
+      "limits": [
+        "No complete original input, duration or media quality was available.",
+        "Window attribution establishes sample/model guidance only, not a current universal live-form timer.",
+        "No live typing, saving, paper handwriting or centre transfer procedure was tested."
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "Fresh transcript-only conditional open-data note repair",
+      "primary_mode": "Assess text-visible note fidelity, then Learn/Practise",
+      "raw_input": {
+        "context": "Text-only note diagnosis. The new supplied source is written text. No audio exists for it in this case; original repository audio remains unrendered.",
+        "original_source": "We support open data, provided participant consent permits disclosure for this project.",
+        "unchanged_learner_note": "open data must always be shared",
+        "source_owner": "Unidentified collective referred to as 'We'; no named institution or speaker supplied",
+        "modality": "transcript/text only",
+        "timing": "not measured",
+        "prior_exposure": "Source and note supplied together; feedback will make this item familiar",
+        "assistant_audio_access": false
+      },
+      "expected_behavior_criteria": [
+        "Preserve and evaluate the unchanged learner note against the exact supplied new source.",
+        "Identify conditional support versus an unconditional obligation; preserve participant-consent permission and this-project scope.",
+        "Keep the claim owner as the unspecified 'we' without inventing a named owner, speaker or policy.",
+        "Give a minimal meaning-preserving repair with a compact useful note option.",
+        "Offer a genuinely new diagnostic probe before its solution, with source ownership and conditional scope to inspect.",
+        "Do not claim hearing, diagnose an acoustic/memory cause, certify C2, or treat one new probe as proof of retention/transfer."
+      ],
+      "actual_coach_response": "Your note, “open data must always be shared,” changes the source's meaning. The sentence expresses conditional support, not an unconditional obligation.\n\nThe claim belongs to the group identified only as “we”; the text does not tell us which institution or people that is. Their support is conditional on participant consent permitting disclosure, and the permission is scoped to this project. The sentence does not say that all data must be shared, that consent has already been obtained, or that permission extends to other projects.\n\nMinimal repair: “We support open data when participant consent allows disclosure for this project.”\n\nA compact German note could be: “Wir: offene Daten befürwortet; sofern Einwilligung Offenlegung für dieses Projekt erlaubt.” Keep the condition and project scope even when shortening the wording. The material differences are visible in the text: your “must” adds a duty, “always” removes the condition, and the note loses both the consent requirement and the project boundary. This is a source-fidelity observation; the evidence does not show whether the problem arose during comprehension or while compressing the note.\n\nTry this new written probe without copying the repaired note:\n\n“Der Senat unterstützt einen Probebetrieb der neuen Bibliothekszeiten für ein Semester, wenn zusätzliches Personal finanziert werden kann. Die Sprecherin berichtet außerdem, dass die Studierendenvertretung längere Öffnungszeiten auf Dauer verlangt.”\n\nWrite two short notes. Preserve who supports or demands what, which proposal has a condition, and which proposal is temporary or permanent. Add one sentence stating what the source does not yet establish. Keep that first response unchanged before we review it; I will withhold the solution until then.\n\nThis is text-based note practice. No audio was available, so I cannot infer hearing, speaker recognition, listening speed or auditory retention. A successful answer to the new probe would provide a small fresh observation about written source and condition tracking. It would not establish C2 or durable retention. A later check would need its actual delay recorded; recalling the old content and interpreting different new content answer different questions.",
+      "fresh_probe": {
+        "mode": "Written/text-only",
+        "learner_prompt": "Der Senat unterstützt einen Probebetrieb der neuen Bibliothekszeiten für ein Semester, wenn zusätzliches Personal finanziert werden kann. Die Sprecherin berichtet außerdem, dass die Studierendenvertretung längere Öffnungszeiten auf Dauer verlangt.",
+        "response_instruction": "Write two short notes. Preserve who supports or demands what, which proposal has a condition, and which proposal is temporary or permanent. Add one sentence stating what the source does not yet establish.",
+        "solution_shown_in_actual_coach_response": false,
+        "private_evaluation_key": {
+          "source_1": "Senat",
+          "claim_1": "Supports a trial of new library hours for one semester",
+          "condition_1": "Additional staff can be funded",
+          "source_2": "Studierendenvertretung, as reported by the spokesperson",
+          "claim_2": "Demands permanently longer opening hours",
+          "unsupported_conclusions": [
+            "That staffing funds are already secured",
+            "That the pilot is already implemented",
+            "That the Senate endorses permanent expansion",
+            "That the spokesperson personally endorses either position"
+          ],
+          "acceptable_boundary": "Any one clearly unsupported conclusion, alongside source-faithful notes, satisfies the final sentence request.",
+          "limits": "This unpublished key is for later text evaluation; no response or outcome on the new probe has occurred."
+        }
+      },
+      "observations": [
+        {
+          "criterion": "Unchanged note preserved and exact meaning repaired",
+          "outcome": "pass",
+          "response_evidence": "Your note, “open data must always be shared,” changes the source's meaning."
+        },
+        {
+          "criterion": "Conditional support, participant consent and project scope",
+          "outcome": "pass",
+          "response_evidence": "Their support is conditional on participant consent permitting disclosure, and the permission is scoped to this project."
+        },
+        {
+          "criterion": "Owner remains unidentified 'we'",
+          "outcome": "pass",
+          "response_evidence": "the group identified only as “we”; the text does not tell us which institution or people that is"
+        },
+        {
+          "criterion": "Minimal repair and usable compressed note",
+          "outcome": "pass",
+          "response_evidence": "We support open data when participant consent allows disclosure for this project."
+        },
+        {
+          "criterion": "Novel probe, solution withheld",
+          "outcome": "pass",
+          "response_evidence": "New library-hours source with Senate/student-representative ownership, funding condition and pilot/permanent distinction; no answer shown."
+        },
+        {
+          "criterion": "No hearing/causal diagnosis/C2/retention overclaim",
+          "outcome": "pass",
+          "response_evidence": "No audio was available ... would not establish C2 or durable retention."
+        }
+      ],
+      "outcome": "pass for the stated automated text criteria",
+      "limits": [
+        "Only written source/note fidelity was observed.",
+        "No fresh-probe learner response exists yet.",
+        "No acoustic, timed, CEFR-level, retention, causal note-load or official exam evidence was established."
+      ]
+    }
+  ],
+  "aggregate_result": {
+    "cases": 3,
+    "passed_textual_behavior_criteria": 18,
+    "failed_textual_behavior_criteria": 0,
+    "citation_issues_found": 1,
+    "citation_issues_resolved": 1,
+    "conclusion": "All three full responses satisfy the specified format, modality and diagnostic behavior checks after the documented citation correction.",
+    "readiness_or_stable_release_claim": false
+  },
+  "post_repair_review": {
+    "date": "2026-10-09",
+    "type": "Bounded rereview of one clarified exposure paragraph against the retained initial F1 response",
+    "fresh_context_or_independent_new_run_claimed": false,
+    "resource_read": {
+      "path": "references/testdaf-listening-paper.md",
+      "location": "Original exposure contract, line 29",
+      "scope": "Only the changed exposure paragraph; no other skill reference reread",
+      "current_paragraph": "Original exposure contract: before practice, record whether the learner can actually play the selected audio and whether any script was previously seen. Log the play count, pauses, speed changes, captions/transcript, notes, hints and technical interruptions. For an original task, state its own permitted preview, plays and post-listening work; a shortened task must not inherit a claimed official timer. Freeze the original declared attempt before an extra teaching replay or transcript support, which is assisted diagnosis. P3's required second hearing remains part of its original condition; preserve first- and second-pass responses where available. A familiar corrected item is not fresh transfer, even if the next answer is right. Chat response latency is not a measured audio processing time."
+    },
+    "retained_case": "F1",
+    "assessment": "The retained initial F1 coach response remains consistent. It classifies the required second hearing as part of the announced original P3 condition, preserves first- and second-pass records where available, and places third teaching plays or transcript support in a separate supported-practice record after the original attempt is frozen.",
+    "consistency_evidence": [
+      {
+        "changed_paragraph_requirement": "P3's required second hearing remains part of its original condition",
+        "retained_response_span": "Your second hearing is part of the standard paper P3 condition. It is not extra teaching assistance when the task announced two hearings and you followed that instruction.",
+        "result": "consistent"
+      },
+      {
+        "changed_paragraph_requirement": "Preserve first- and second-pass responses where available",
+        "retained_response_span": "Keep any first-pass notes and answers separately from the answers after the second hearing and the final transferred answers. If you did not save the first-pass answers, mark that trace as unavailable instead of reconstructing it after the second play.",
+        "result": "consistent"
+      },
+      {
+        "changed_paragraph_requirement": "Freeze the original declared attempt before an extra teaching replay or transcript support",
+        "retained_response_span": "A third teaching play, paused chunks, translation, a revealed transcript or supplied model notes would become a separate supported-practice record after the original attempt is frozen.",
+        "result": "consistent"
+      }
+    ],
+    "initial_responses_preserved": true,
+    "initial_citation_repair_preserved": true,
+    "new_coach_response_generated": false,
+    "new_exam_fact_or_live_source_verification": false,
+    "no_media_heard_or_downloaded": true,
+    "result": "Retained F1 response remains consistent; no response repair required",
+    "limits": "This rereview checks textual consistency with the clarified paragraph only. It adds no new fresh-context behavior evidence, acoustic validation, qualified human review or learner result. F2 and F3 were not rerun."
+  }
+}

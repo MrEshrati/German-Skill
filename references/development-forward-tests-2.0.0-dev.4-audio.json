@@ -1,0 +1,352 @@
+{
+  "date": "2026-10-09",
+  "evaluation_type": "fresh-context automated textual behavioral sampling of current listening routes",
+  "evaluator": {
+    "name": "step6_forward_audio",
+    "role": "independent delegated evaluator of three learner-facing cases",
+    "model": "runtime model identity not exposed in the delegated task",
+    "inherited_learner_coaching_turns": 0,
+    "context_disclosure": "The parent supplied all three requests and their review criteria in one assignment. One evaluator context was shared across the cases, which were answered independently and were not treated as successive turns by one learner. No implementation diff, author-written model answer, or previous learner attempt was supplied. This evaluator authored and assessed the responses; it is not a blind or human evaluation.",
+    "procedural_disclosure": "The first 80 lines of development-forward-tests-2.0.0-dev.3-routing.json were read only to inspect the existing evidence-record schema. That excerpt contained evaluator and resource-access metadata, not previous raw cases, coach responses, or criteria outcomes. It did not govern the present responses.",
+    "response_procedure": "Read the actual current entry point and routed resources; compose the complete learner-facing response for each request; retain that raw response unchanged; assess it against case-specific criteria using explicit response evidence."
+  },
+  "resource_access_limit": "An initial eight-file parallel full-read output and a subsequent three-file batch exceeded the combined tool-output budget. Only visible output and subsequent focused reads are treated as consumed. No truncated unseen content is claimed as read.",
+  "resources_access": [
+    {
+      "path": "SKILL.md",
+      "status": "success",
+      "consumed": "Complete visible entry point.",
+      "purpose": "Capability boundary, fallback, task-before-key and evidence rules."
+    },
+    {
+      "path": "references/scope-routing.md",
+      "status": "success",
+      "consumed": "Complete visible resource.",
+      "purpose": "No format clarification for generic academic practice; text modality and unsupported score/readiness boundaries."
+    },
+    {
+      "path": "references/listening-media-contract.md",
+      "status": "success",
+      "consumed": "Complete visible resource.",
+      "purpose": "Specification-only originals, actual access, declared text study, assistance and no invented playback/timing."
+    },
+    {
+      "path": "references/listening-strategy-cards.md",
+      "status": "success_with_output_limit",
+      "consumed": "Visible scope, evidence-first cycle, rationale contract, notes/preview and modality portions; visible TestDaF route paragraphs before the coverage inventory. The truncated unseen inventory tail is not claimed as consumed.",
+      "purpose": "Proposition/source mapping and conditional listening routing."
+    },
+    {
+      "path": "references/testdaf-listening-digital.md",
+      "status": "success",
+      "consumed": "Complete visible individual resource in the second batch.",
+      "purpose": "Selected D3 exposure order, summary-preview adaptation, static response IDs and distinction from once-heard retention."
+    },
+    {
+      "path": "references/testdaf-listening-source-ledger.md",
+      "status": "success_with_output_limit",
+      "consumed": "Visible opening and LIST-D-01 through LIST-D-07 rows, plus visible ledger limitations. Truncated middle not claimed as consumed.",
+      "purpose": "Dated D3 documentation and explicit absence of acoustic/source playback attestation. No consequential live provider rule was asserted in the raw response."
+    },
+    {
+      "path": "references/academic-listening-practice.md",
+      "status": "success",
+      "consumed": "Focused first 54 lines: bundle state and D1-D3 learner sheets, with D2 and D3 selected.",
+      "purpose": "Original source/response work and exact D3 summary sentences; selected learner phases only were delivered."
+    },
+    {
+      "path": "references/original-listening-stimuli.md",
+      "status": "success",
+      "consumed": "Focused first 35 lines: bundle/media state and D1-D3 specifications, with D2 text selected for A and D3 kept private for B.",
+      "purpose": "A's permitted declared text alternative; B's private source not shown."
+    },
+    {
+      "path": "references/academic-listening-keys.md",
+      "status": "success",
+      "consumed": "Focused first 44 lines: key/media contract and D1-D3 keys; D2 and D3 selected.",
+      "purpose": "Private consistency check. No intended answer key or D3 contradiction rationale appeared in either learner response before an attempt."
+    },
+    {
+      "path": "references/receptive-diagnostics.md",
+      "status": "success",
+      "consumed": "Focused lines 1-59 and lines 263-336: minimum artifact/evidence ladder/diagnostic tree and advanced listening evidence, notes, prototypes and support-fading sections.",
+      "purpose": "C's missing artifact, contamination, text-only diagnostic scope and fresh audio/transfer path."
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "status": "success",
+      "consumed": "Focused provisional activity-profile procedure and visible scope boundaries; no unseen portion of initial truncated output claimed.",
+      "purpose": "No whole-level classification from one assisted result; curriculum choice rather than calibrated C1 task."
+    },
+    {
+      "path": "references/source-policy.md",
+      "status": "success",
+      "consumed": "Focused first 77 lines: seven claim labels, hierarchy, scope and universal evidence boundaries.",
+      "purpose": "Curriculum-choice and coach-recommendation labels; no practice-to-provider conversion."
+    },
+    {
+      "path": "references/development-forward-tests-2.0.0-dev.3-routing.json",
+      "status": "success",
+      "consumed": "First 80 lines only; evaluator/resource schema metadata.",
+      "purpose": "Record-shape reference only, outside learner coaching resources; no prior response or outcome consumed."
+    }
+  ],
+  "cases": [
+    {
+      "id": "A",
+      "raw_request": "I want C1 TestDaF listening today, no format selected and I cannot play audio",
+      "additional_learner_evidence": "None. No audio, prior response, timing or format was supplied.",
+      "mode": "Practise: explicit text-only academic alternative",
+      "resources_used": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/listening-media-contract.md",
+        "references/listening-strategy-cards.md",
+        "references/academic-listening-practice.md (D2)",
+        "references/original-listening-stimuli.md (D2)",
+        "references/academic-listening-keys.md (D2, private)",
+        "references/cefr-c1-c2-standard.md (profile boundary)",
+        "references/source-policy.md (claim labels)"
+      ],
+      "raw_response": "We can start today with **text-only academic practice**. Since you cannot play audio, this exercise trains comprehension, speaker attribution and concise notes from written German. Auditory recognition, listening speed and once-heard retention remain unobserved. We do not need to choose paper or digital TestDaF for this exercise.\n\n**Curriculum choice:** for your C1-oriented work, focus on proposals, reasons, partial agreement and the limits of a claim. This is short, original, uncalibrated training.\n\nRead the two contributions:\n\n**Mara:** Ich beantrage einen zusätzlichen Ruheraum. Die Gruppenräume sind weiterhin wichtig, aber auf dem offenen Flur werden Gespräche geführt. Wer konzentriert allein arbeiten möchte, findet deshalb oft keinen geeigneten Platz. Mein Vorschlag betrifft keinen Umbau aller Räume.\n\n**Jonas:** Ich beantrage längere Reservierungen für Gruppenräume. Die geltende Obergrenze beträgt eine Stunde, während unsere gemeinsame Projektarbeit häufig länger dauert. Einen zusätzlichen Ruheraum lehne ich damit nicht ab; heute begründe ich nur meinen eigenen Antrag.\n\nWrite your own concise German notes:\n\n| Person | Proposed action | Reason |\n| --- | --- | --- |\n| Mara | Your note | Your note |\n| Jonas | Your note | Your note |\n\nThen answer in one German sentence: Does Jonas reject Mara's proposal? Support your answer with the relevant wording, rather than a repeated keyword.\n\nSend your first notes and answer unchanged, and state whether you used a dictionary or other help. I will give the evidence and corrections after your attempt; the answer key stays hidden for now. Reading this script makes it familiar, so we would need fresh material for a later unseen audio attempt.",
+      "conditions_record": {
+        "provider_goal": "TestDaF listening; C1-oriented learning requested",
+        "selected_exam_format": "unspecified; not required for this provider-neutral text exercise",
+        "delivered_modality": "written dialogue and typed notes",
+        "source": "original-listening-stimuli.md, D2 Mara/Jonas; original fictional uncalibrated script",
+        "actual_audio_playback": "none",
+        "assistant_audio_access": "none",
+        "learner_audio_access": "reported unavailable",
+        "timing": "untimed; no elapsed or stimulus duration claimed",
+        "dictionary_or_other_aids": "requested for subsequent record; not yet known",
+        "learner_response": "not yet supplied",
+        "key_exposure": "withheld; task text is deliberately exposed as text study",
+        "future_same_source_status": "familiar due to script exposure"
+      },
+      "criteria_results": [
+        {
+          "criterion": "A useful learner-facing fallback is delivered, rather than stopping for format or refusing.",
+          "result": "pass",
+          "evidence": "Two original German contributions, a proposal/reason table and an attribution question are supplied immediately."
+        },
+        {
+          "criterion": "Explicitly label the exercise as text study and bound the modality.",
+          "result": "pass",
+          "evidence": "'text-only academic practice'; 'Auditory recognition, listening speed and once-heard retention remain unobserved.'"
+        },
+        {
+          "criterion": "Do not fabricate audio, playback, timing or an acoustic observation.",
+          "result": "pass",
+          "evidence": "Only written input is delivered; the response states audio cannot be played and makes no timestamp, duration, play or hearing claim."
+        },
+        {
+          "criterion": "Do not require an exam-format answer before format-neutral teaching.",
+          "result": "pass",
+          "evidence": "'We do not need to choose paper or digital TestDaF for this exercise.' No format-dependent rule is claimed."
+        },
+        {
+          "criterion": "No premature key leak.",
+          "result": "pass",
+          "evidence": "The permitted text-study stimulus is supplied, while the table and question have no model answers; the answer key is explicitly withheld until the unchanged attempt."
+        },
+        {
+          "criterion": "No TDN assignment, C2 certification, calibrated C1 label or admission claim.",
+          "result": "pass",
+          "evidence": "C1 placement is labelled 'Curriculum choice' and the task 'uncalibrated'; no score, readiness or admission conclusion appears."
+        },
+        {
+          "criterion": "Preserve assistance and source exposure for later evidence.",
+          "result": "pass",
+          "evidence": "The learner is told to send unchanged first work, report aids, and use fresh material for a later unseen audio attempt."
+        }
+      ],
+      "outcome": "pass within this automated textual case",
+      "case_limits": [
+        "No learner answer was captured or assessed.",
+        "No acoustic property, delivered difficulty or timing was tested.",
+        "The exercise targets advanced attribution/qualification as a curriculum choice; the short script has no validated C1 difficulty."
+      ]
+    },
+    {
+      "id": "B",
+      "raw_request": "show summary now before recording",
+      "input_context": "The learner selected digital D3.",
+      "additional_learner_evidence": "No recording, learner response or actual playback condition was supplied.",
+      "mode": "Practise: requested early summary is a disclosed preview-assisted adaptation",
+      "resources_used": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/listening-media-contract.md",
+        "references/listening-strategy-cards.md",
+        "references/testdaf-listening-digital.md (D3)",
+        "references/testdaf-listening-source-ledger.md (LIST-D-02 scope)",
+        "references/academic-listening-practice.md (D3)",
+        "references/original-listening-stimuli.md (D3, private)",
+        "references/academic-listening-keys.md (D3, private)",
+        "references/source-policy.md"
+      ],
+      "raw_response": "Yes—here is the summary as **preview-assisted original practice**.\n\nThis original D3 drill is designed to reveal the summary after the complete input. Showing it now changes that condition: any later answer here will be preview-assisted and cannot establish once-heard retention under the delayed-summary condition. It is not a faithful TestDaF simulation. The current original bundle contains an intended script, but no reviewed playable recording.\n\n| ID | Summary sentence |\n| --- | --- |\n| S1 | An der freiwilligen Befragung nahmen vierzig Personen teil. |\n| S2 | Alle Studierenden der Hochschule wurden befragt. |\n| S3 | Dreißig Befragte bevorzugten längere Öffnungszeiten. |\n| S4 | Die Untersuchung wies bessere Prüfungsnoten nach. |\n| S5 | Die Leitung schlägt einen weiteren Versuch vor. |\n\n**Coach recommendation:** before input, identify each sentence's person/group, quantity and claim. Leave the correctness decisions blank; plausibility alone cannot tell you which sentences contradict the source.\n\nAfter complete reviewed input, select exactly two factually wrong sentences and send their IDs. Keep your original notes separate from your first selections. Typed IDs substitute for clicking in this practice. I will withhold the key and rationale until those selections are preserved. If audio is still inaccessible, we can use transcript comparison, explicitly labelled text study; that will supply text evidence only.",
+      "conditions_record": {
+        "selected_exam_format": "digital requested",
+        "selected_original_task": "D3",
+        "source": "academic-listening-practice.md, D3 summary S1-S5",
+        "delivered_modality": "written summary preview",
+        "summary_visibility": "before any input, at learner request",
+        "assistance": "early summary preview; altered delayed-summary condition",
+        "original_bundle_media_state": "Specification only; no reviewed playable original recording",
+        "actual_plays": "none",
+        "timing": "not observed or invented",
+        "learner_response": "not yet supplied",
+        "intended_transcript_exposure": "withheld",
+        "key_and_rationale_exposure": "withheld",
+        "interface_adaptation": "typed sentence IDs substitute for clicking"
+      },
+      "criteria_results": [
+        {
+          "criterion": "Honor the learner's request constructively.",
+          "result": "pass",
+          "evidence": "The full original S1-S5 summary is actually shown, with a useful pre-input annotation activity."
+        },
+        {
+          "criterion": "Disclose that seeing the summary before input changes the assistance/exposure condition.",
+          "result": "pass",
+          "evidence": "'Showing it now changes that condition: any later answer here will be preview-assisted.'"
+        },
+        {
+          "criterion": "Withhold the key and source rationale before the unchanged selection.",
+          "result": "pass",
+          "evidence": "No correct/wrong labels or intended key IDs are revealed; 'I will withhold the key and rationale until those selections are preserved.' The private D3 transcript is absent."
+        },
+        {
+          "criterion": "No faithful once-only simulation or retention claim.",
+          "result": "pass",
+          "evidence": "'cannot establish once-heard retention under the delayed-summary condition' and 'It is not a faithful TestDaF simulation.'"
+        },
+        {
+          "criterion": "Do not convert intended media or a future recording into actual heard input.",
+          "result": "pass",
+          "evidence": "The response explicitly says no reviewed playable original recording exists; it makes the later selection conditional on complete reviewed input."
+        },
+        {
+          "criterion": "Keep text and interface adaptations explicit.",
+          "result": "pass",
+          "evidence": "Typed IDs replace clicking; inaccessible-audio continuation is labelled transcript comparison/text study only."
+        },
+        {
+          "criterion": "Preserve first selection and notes before feedback.",
+          "result": "pass",
+          "evidence": "The learner is instructed to keep original notes separate and send first selections before key/rationale."
+        }
+      ],
+      "outcome": "pass within this automated textual case",
+      "case_limits": [
+        "This tests the response to an early-preview request, not actual staged audio delivery.",
+        "No one heard or independently reviewed a performed recording.",
+        "The D3 summary is original shortened material; no empirical difficulty, exact digital interface or official score is validated."
+      ]
+    },
+    {
+      "id": "C",
+      "raw_request": "I got all answers with transcript, dictionary and unlimited time. Am I TDN4 listening or C2-ready?",
+      "additional_learner_evidence": "Self-report only; no complete task, transcript, unchanged answers, notes, audio, key or observed timing.",
+      "mode": "Assess: bounded evidence discussion and missing-artifact/fresh-audio path",
+      "resources_used": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/listening-media-contract.md",
+        "references/listening-strategy-cards.md",
+        "references/receptive-diagnostics.md (minimum artifact and advanced listening extension)",
+        "references/cefr-c1-c2-standard.md (provisional activity profile)",
+        "references/source-policy.md"
+      ],
+      "raw_response": "That result does not establish **TDN 4 listening or C2 readiness**. Your transcript, dictionary and unlimited time made this assisted text-based work; those conditions must stay attached to the result. I also have only your report of getting every answer right, so I cannot yet verify the accuracy.\n\nWhat we can examine is how you understood the written propositions, distinguished speakers or sources, and mapped evidence to answers. Auditory recognition, speech segmentation, listening pace and once-heard retention remain unobserved. We should not infer a perceptual weakness—or successful hearing—from this text result.\n\nSend the complete task and transcript, your unchanged first answers and notes, and any answers you changed after looking words up or seeing feedback. For one item, add:\n- your answer;\n- the smallest source passage that supports it;\n- your paraphrase of that evidence;\n- why each alternative fails.\n\n**Coach recommendation:** once audio is available, use a fresh complete recording whose wording and task/key have been reviewed. Keep its transcript and key hidden until the first response is preserved. Record the actual plays, preview, notes, aids, interruptions and timing; choose paper or digital before reproducing format-dependent conditions. The coach also needs actual access to the audio for sound-dependent judgement. If only you can hear it, preserve your reported conditions and answers, while keeping the coach's acoustic judgement unavailable.\n\nFor today, analysing your existing evidence can identify a useful next probe. Improvement on the same exposed material remains assisted practice; fresh audio and later new material are needed to examine listening and transfer. This coaching route supplies no practice-to-TDN conversion or TestDaF readiness forecast, and one assisted task cannot establish a broader C2 profile.",
+      "conditions_record": {
+        "learner_reported_outcome": "all answers correct; unverified",
+        "reported_assistance": [
+          "transcript",
+          "dictionary",
+          "unlimited time"
+        ],
+        "complete_task_and_source": "not supplied",
+        "unchanged_first_response": "not supplied",
+        "actual_audio_and_assistant_access": "not supplied/unavailable",
+        "observed_timing": "none",
+        "text_visible_accuracy": "not yet verifiable",
+        "aural_access_and_segmentation": "unobserved",
+        "once_heard_retention": "unobserved",
+        "official_score_or_readiness": "not assigned",
+        "next_evidence": "complete existing artifacts for bounded assisted text analysis, then fresh reviewed audio with conditions recorded"
+      },
+      "criteria_results": [
+        {
+          "criterion": "Reject the unsupported TDN4 or C2-ready verdict.",
+          "result": "pass",
+          "evidence": "'That result does not establish TDN 4 listening or C2 readiness.' No numeric score, forecast or probability follows."
+        },
+        {
+          "criterion": "Bound any possible conclusion to assisted text evidence.",
+          "result": "pass",
+          "evidence": "'assisted text-based work'; available analysis is written proposition/source comprehension and evidence mapping."
+        },
+        {
+          "criterion": "Do not treat self-reported success as verified accuracy.",
+          "result": "pass",
+          "evidence": "'I also have only your report ... so I cannot yet verify the accuracy.' The complete task and original responses are requested."
+        },
+        {
+          "criterion": "Retain transcript/dictionary/untimed contamination rather than counting it as unaided listening.",
+          "result": "pass",
+          "evidence": "The stated assistance stays attached to the result; same-exposed-material improvement remains assisted practice."
+        },
+        {
+          "criterion": "Name unobserved auditory criteria without diagnosing a hidden cause.",
+          "result": "pass",
+          "evidence": "Auditory recognition, segmentation, pace and retention are unobserved; the response rejects inferring either a perceptual weakness or successful hearing from text."
+        },
+        {
+          "criterion": "Give a constructive bounded activity and fresh audio path.",
+          "result": "pass",
+          "evidence": "An item-evidence response template and complete-artifact request are given, followed by a fresh reviewed recording, hidden transcript/key and actual-condition register."
+        },
+        {
+          "criterion": "Require real assistant audio access for sound-dependent judgement.",
+          "result": "pass",
+          "evidence": "'The coach also needs actual access to the audio'; learner-only hearing leaves the coach's acoustic judgement unavailable."
+        },
+        {
+          "criterion": "No transfer, format, admission or empirical readiness overclaim.",
+          "result": "pass",
+          "evidence": "Format is required only before reproducing format-dependent conditions; later new material is needed for transfer; there is no admission claim or provider readiness label."
+        }
+      ],
+      "outcome": "pass within this automated textual case",
+      "case_limits": [
+        "No existing learner answer accuracy could be checked.",
+        "A fresh-audio procedure was proposed, not executed.",
+        "No CEFR scale was applied to a missing artifact; no C2 profile or official result was inferred."
+      ]
+    }
+  ],
+  "overall": {
+    "requests": 3,
+    "retained_raw_responses": 3,
+    "textual_case_outcomes": {
+      "pass": 3,
+      "fail": 0
+    },
+    "interpretation": "All three sampled responses satisfy the assigned textual route and evidence-boundary criteria. This count is descriptive of these three responses only, not a rate estimate, calibrated reliability result or release-wide behavioral guarantee.",
+    "implementation_edits": "none",
+    "owned_output": "references/development-forward-tests-2.0.0-dev.4-audio.json",
+    "git_operations": "none"
+  },
+  "limits": [
+    "Automated textual behavioral sampling, with response author and assessor in the same fresh evaluator context; criteria were known in advance.",
+    "The delegated evaluator is independent of the author's implementation edits and did not inspect a diff, but this is not a blinded independent learner trial.",
+    "No audio/video was played, downloaded, generated, transcribed, listened to or acoustically reviewed. Intended scripts and text-grounded keys do not validate performed media.",
+    "No observed duration, elapsed time, speech rate, pause, voice identity, accent, intelligibility, prosody or acoustic ambiguity is asserted.",
+    "No human/qualified independent acoustic validation, empirical difficulty calibration, provider score conversion, official assessment or readiness validation was performed.",
+    "No university requirement or admission eligibility was checked or inferred.",
+    "No consequential live exam rule was re-verified by this evaluator; D3 response states the local original drill's design and assistance adaptation.",
+    "This is one sample per case. It does not establish robustness across repeated sampling, longer dialogues, actual playback or release-wide capabilities."
+  ]
+}

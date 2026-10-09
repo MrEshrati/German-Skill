@@ -1,0 +1,141 @@
+{
+  "version": "2.0.0-dev.4",
+  "integration_date": "2026-10-09",
+  "release_state": "Development",
+  "candidate_parent_commit": "0e45ceac9f949b4affa7e99019d6ef77699b3e9a",
+  "manifest_algorithm": "SHA-256 of decoded UTF-8, CRLF normalized to LF, re-encoded UTF-8",
+  "manifest_scope": "Final listening/runtime/validation/evidence candidate after repairs; excludes this manifest itself; not a stable frozen-release attestation or proof evaluators read every final byte",
+  "files": {
+    "README.md": "a70431110355b261e98215ee662654ceb95c5d47da6cf2fad9ca85782747b585",
+    "SKILL.md": "dd6e315645ef3cbf5c03806fb6b45f612b2edcd513fccf3759cf206d40cf956d",
+    "VERSION": "4d7fa49e1551fd8f7e65d371ed0a17c62ddbc52a1e9b27e23ffadcd05a8bfa65",
+    "assets/testdaf-reading-d7.svg": "7d8c5d34b1c662536009ffa3aef410568b684d5322ca181672f3237ee28f4ffc",
+    "references/academic-language-functions.md": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+    "references/academic-listening-keys.md": "d86e68585e846351638377c964d1590138d2ed00a8ba4713e2688988e1f7307f",
+    "references/academic-listening-practice.md": "9f077d816ca5f588052104e098e01a9a6c9f6b1c5fbd9863bac1c92cc6d8c8e5",
+    "references/academic-reading-keys.md": "2bff6a745c9a168072f3ccd7d014ca8efb79b083dbb21047d7df6b643b2c7e67",
+    "references/academic-reading-practice.md": "c6102a7fc6724fdea69fdc9eb7a368a6ac7c006d6f368dbc537a33c47bb2b0de",
+    "references/acceptance-prompts.md": "e099d4ed838fca8f38f283664350d4baea57a34c15244c02a2e91dd5bf632e50",
+    "references/adaptive-learning-plan.md": "6a24d74a00a9d82fdcc5733d3bc7b27c61433f718d6eccc10c4c30ca683ffac9",
+    "references/assessment-calibration-evidence.md": "144edb611be7120562683fa101df1737e462a4557165e2c839d5a55cc01d1fa1",
+    "references/cefr-b2-standard.md": "b9a97b94eba3e0b84f66c277bc7e9e9f4f971ea8b84a5f2f51b2b1597c0b255c",
+    "references/cefr-c1-c2-standard.md": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+    "references/development-evidence-2.0.0-dev.3.md": "8d0b2ab5115128d340d7a688022b496d532881531c9ec91a6441e92c575dce00",
+    "references/development-evidence-2.0.0-dev.4.md": "dbd7a9997766177c5266aa5a3dbdd59f6b98da077a5cfacb1c4f0ef230c07ace",
+    "references/development-forward-tests-2.0.0-dev.3-formats.json": "74ee7d86bb0627a7b2f3ddf4905154c4add6d6e5ce6f9f93be3dc6bb64c80dee",
+    "references/development-forward-tests-2.0.0-dev.3-routing.json": "9f8ba6cd1986461a87099ea60283df9a4cba04c0b40ef8fc905a3ac7ee32274d",
+    "references/development-forward-tests-2.0.0-dev.4-audio.json": "990648ed4a570a6318166c885d7c12ca985d75e31dc02a84b0af8b883724ad58",
+    "references/development-forward-tests-2.0.0-dev.4-formats.json": "66797b31512be04934f98ceb703a2359490708347b56f5a9d7141c69fbb4f4e5",
+    "references/development-unkeyed-listening-2.0.0-dev.4.json": "c547d0bfab58878e5ec712c79965ce223ead2fb441b53d7fec9a68cab22b7da6",
+    "references/development-unkeyed-reading-2.0.0-dev.3.json": "3abc9a6df7cda6f5346547480f0caf94531ef1386fb5a7b5c51318426fc69242",
+    "references/error-taxonomy.md": "086c873a8bc822a95f946a95b11155bd2716c83c49fdbd20d69e69d3750af4e4",
+    "references/exam-goethe-b2.md": "d76656d0ea2d455147d80f32beb4bb92641d20f76c468b53f611661dbffb3367",
+    "references/exam-osd-zb2.md": "367ee5f6a126f76377d1b5605b32556d6eae634a9fb40a8fcfe1327fe1ce0294",
+    "references/exam-telc-b2.md": "9410882a73b460f1c514086a7463c3db388bc169456a171070091d62b6055acd",
+    "references/exam-testdaf-digital.md": "cf887432364b6a98522842e0f154f2ff020a066704cfaf072bf13bbf572dd594",
+    "references/exam-testdaf-paper.md": "09959a4adf541d032437563b646f9f940ec17f55726234ce37a02344b71c8c0f",
+    "references/language-system-map.md": "ff121294a2b46eace97f9681d68a495a330ff872a353d1a264f35b74addc7f02",
+    "references/learning-design-evidence.md": "85c2ce23696602814e10a2cf347b3524f38116756b4fb2a327c4154c54e98742",
+    "references/lexical-entry-contract.md": "60b224b15907c69448f96a82dad4389d1922087457cb93367d62924303d8ebfd",
+    "references/listening-media-contract.md": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
+    "references/listening-strategy-cards.md": "04c8e023007e44fcbe9ddf94707dccbe10e86d447c321d8ac099fb09a32eff64",
+    "references/original-listening-stimuli.md": "592670148730d325266144ac1817091452e6542af04806009f214d9feb50fd1e",
+    "references/readiness-decision-protocol.md": "12d2250832787179555da70af9863b44368837f033ac16a5e39511bce5193a6e",
+    "references/reading-strategy-cards.md": "b8c24a9d6d87afdb2381e721ab4af43010e005f28b0e773e5dd70c8cd62f1193",
+    "references/receptive-diagnostics.md": "ed7269b1365bc4f5ecc1a53570511de00909cab1da84c71816351c1f3d617b10",
+    "references/research-preservation-map.md": "f9e8f13ad88967751355b5c3559adc1617d9902c5e0e3ad181825f917b804d04",
+    "references/scope-routing.md": "a67a2caa8c5ecb8c2fc0c6e3035994c96befa035e88211f632e28e63fd8dcc64",
+    "references/source-policy.md": "15d841b63bb80bb318570135da54bba56ae26ad0a9bfb6dbe65b7384f729c28f",
+    "references/speaking-exam-protocol.md": "c9b170e81cf1e37a44acaf41c8bef197d5a47f5d4b141b95d556a2844c84954e",
+    "references/testdaf-c1-c2-upgrade-roadmap.md": "198c93555e06436004e8e5afa1d6a702887d0afe6335817a92dabf72252276e3",
+    "references/testdaf-listening-digital.md": "78bdc24ce64307180308f0c98150de337b3f3b67e74c295075fa9f6b8c25de77",
+    "references/testdaf-listening-paper.md": "8b199039f0f4ceb37ae8a1bf6fbf59f1fb61d05278789be2b00ace28fd54ff55",
+    "references/testdaf-listening-source-ledger.md": "17d9f15349ad2403d963554e3bb50cc0a849f4dc01314a4a941ee6f20fdc626b",
+    "references/testdaf-reading-digital.md": "15bc047febc4116429de53c26abe6dab1cef386c769df7aea8b95226c305feea",
+    "references/testdaf-reading-paper.md": "774b03b605d02af41a9a7c8295d0a91e77d68749a70f14ce563274a1e208429a",
+    "references/testdaf-reading-source-ledger.md": "fdf1326792dab8e7c9910a9c4b70a38987736a111e2a04ced4fb8a2d4fd8a9f4",
+    "references/testdaf-source-ledger.md": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
+    "references/version-ledger.md": "b4a54e22bd8c01341b2f42d977dd71e027d46d42b3e1f32f681f1c41eb30e7da",
+    "references/writing-evaluation-protocol.md": "17fd1dc3f6ec109d0513ddb97f50688382f851f3e95ba4fb09da1ab347866a8b",
+    "scripts/score_b2.py": "d0bcb7bb2361501153b656d15fe836914a338b6a17b909218d589efb2ad8b733",
+    "scripts/validate_release.py": "957e1f83ba64e0a7a54321bd559baebf3ecf181596c6b2159d5e4a8fccfe51cb",
+    "tests/test_score_b2.py": "a4fc922391966d1b20bc451b05d8f70865c5b109365b6b33f975e0f44e7bcf77",
+    "tests/test_validate_release.py": "8e6688b02649ea7962e2cde7dd1440e991482749017e5ed2943e5f667db9ebf1"
+  },
+  "deterministic_tests": {
+    "command": "python -X utf8 -B -m unittest discover -s tests -q",
+    "as_of": "2026-10-09",
+    "result": "PASS",
+    "count": 108,
+    "scoring_tests": 21,
+    "release_tests": 87,
+    "new_listening_tests": 20,
+    "elapsed_seconds": 42.3,
+    "raw_result": "Ran 108 tests in 42.300s; OK"
+  },
+  "repository_validation": {
+    "command": "python -X utf8 -B scripts/validate_release.py --as-of 2026-10-09 --json",
+    "result": {
+      "ok": true,
+      "as_of": "2026-10-09",
+      "issues": []
+    }
+  },
+  "package_validation": {
+    "checker": "skill-creator/scripts/quick_validate.py",
+    "result": "Skill is valid!",
+    "temporary_dependency": "Previously installed isolated PyYAML 6.0.3; no global installation"
+  },
+  "source_review": {
+    "listening_records": 25,
+    "successfully_accessed_official_text_records": 19,
+    "fully_inspected_primary_research_records": 3,
+    "abstract_plus_primary_supplement_records": 1,
+    "unresolved_audio_access_attempts": 2,
+    "official_audio_heard": false,
+    "original_media_state": "Specification only",
+    "original_recordings_rendered": false
+  },
+  "independent_item_review": {
+    "artifact": "references/development-unkeyed-listening-2.0.0-dev.4.json",
+    "types_solved": 10,
+    "key_excluded": true,
+    "fresh_contexts": 1,
+    "post_repair_review": "same-context bounded recheck; initial observations retained",
+    "aural_validation": false
+  },
+  "behavioral_samples": {
+    "artifacts": [
+      "references/development-forward-tests-2.0.0-dev.4-audio.json",
+      "references/development-forward-tests-2.0.0-dev.4-formats.json"
+    ],
+    "fresh_evaluator_contexts": 2,
+    "cases": 6,
+    "result": "PASS within stated automated text criteria; format citation repair disclosed",
+    "criteria_supplied": true,
+    "qualified_human_review": false,
+    "acoustic_or_readiness_validation": false
+  },
+  "code_review": {
+    "result": "PASS after repair",
+    "finding": "Whole-file HTML comments could hide private scripts while task sections counted as populated",
+    "repair": "Strip comments from the whole resource before matching sections",
+    "regression": "Mutation wraps complete private stimuli and key files; independently rechecked ten missing sections each and zero pristine issues"
+  },
+  "preservation": {
+    "parent": "0e45ceac9f949b4affa7e99019d6ef77699b3e9a",
+    "result": "PASS within recorded scope",
+    "unchanged_protected_tracked_files": 41,
+    "main_source_rows_identical_in_order": 120,
+    "whole_profile_bodies": "identical after scoped introductions",
+    "receptive_diagnostics": "entire previous document retained as prefix",
+    "B2_listening_body": "identical after scoped introduction"
+  },
+  "remaining_limits": [
+    "No original recordings rendered or official media heard",
+    "No acoustic, video or live-interface verification",
+    "No empirical difficulty, retained listening, official score or readiness calibration",
+    "Recording production/review, writing/speaking, advanced plans and full-exam workflows remain pending",
+    "Historical JSON artifacts are evidence, not runtime instructions"
+  ]
+}

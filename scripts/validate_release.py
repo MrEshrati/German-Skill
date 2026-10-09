@@ -92,6 +92,25 @@ READING_TASKS = {
     **{f"D{n}": "Digital" for n in range(1, 8)},
     **{f"P{n}": "Paper" for n in range(1, 4)},
 }
+LISTENING_LEDGER = "references/testdaf-listening-source-ledger.md"
+LISTENING_FILES = (
+    LISTENING_LEDGER,
+    "references/testdaf-listening-digital.md",
+    "references/testdaf-listening-paper.md",
+    "references/academic-listening-practice.md",
+    "references/original-listening-stimuli.md",
+    "references/academic-listening-keys.md",
+    "references/listening-media-contract.md",
+    "references/listening-strategy-cards.md",
+    "references/receptive-diagnostics.md",
+)
+LISTENING_COVERAGE_HEADERS = (
+    "ID", "Format", "Type", "Card", "Learner task", "Stimulus spec", "Coach key", "Media state",
+)
+LISTENING_TASKS = {
+    **{f"D{n}": "Digital" for n in range(1, 8)},
+    **{f"P{n}": "Paper" for n in range(1, 4)},
+}
 
 UPGRADE_FILES = (
     "references/testdaf-c1-c2-upgrade-roadmap.md",
@@ -101,6 +120,7 @@ UPGRADE_FILES = (
     "references/testdaf-source-ledger.md",
     *TESTDAF_PROFILES,
     *READING_FILES,
+    *LISTENING_FILES,
 )
 LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
 RELEASE_STREAMS = (
@@ -619,9 +639,9 @@ def _provider_for_id(source_id: str) -> str | None:
         return "goethe"
     if source_id.startswith(("TELC-", "T-")):
         return "telc"
-    if source_id.startswith(("TD-D-", "READ-D-")):
+    if source_id.startswith(("TD-D-", "READ-D-", "LIST-D-")):
         return "testdaf-digital"
-    if source_id.startswith(("TD-P-", "READ-P-")):
+    if source_id.startswith(("TD-P-", "READ-P-", "LIST-P-")):
         return "testdaf-paper"
     if source_id.startswith(("TD-C-", "TD-A-")):
         return "testdaf"
@@ -949,6 +969,77 @@ def _validate_reading_coverage(texts: dict[str, str], source_ids: set[str], issu
         issues.append(Issue("INVALID_READING_GRAPHIC", asset, str(exc)))
 
 
+def _validate_listening_sources(
+    texts: dict[str, str], as_of: dt.date, issues: list[Issue],
+) -> set[str]:
+    """Listening's source review is independent of reading and whole profiles."""
+    text = texts.get(LISTENING_LEDGER, "")
+    if not text.strip():
+        issues.append(Issue("EMPTY_LISTENING_LEDGER", LISTENING_LEDGER, "listening source evidence is empty"))
+        return set()
+    value = _first_match(r"^Listening review:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text,
+                         "MISSING_LISTENING_SNAPSHOT", LISTENING_LEDGER, issues)
+    snapshot = _parse_date(value, "INVALID_LISTENING_SNAPSHOT", LISTENING_LEDGER, issues) if value else None
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("LISTENING_SNAPSHOT_FROM_FUTURE", LISTENING_LEDGER, str(snapshot)))
+    table = _section_table(text, "## Active source ledger", LISTENING_LEDGER, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", LISTENING_LEDGER, "expected exactly 11 source columns"))
+    if not table or len(table) < 2:
+        issues.append(Issue("EMPTY_LISTENING_LEDGER", LISTENING_LEDGER, "listening source records are missing"))
+    return _validate_source_ledger(table[1:] if table else [], LISTENING_LEDGER, snapshot,
+                                   as_of, issues, {}, staged=True)
+
+
+def _validate_listening_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
+    """Check specification coverage; never certify sound or actual playback."""
+    path = "references/listening-strategy-cards.md"
+    table = _section_table(texts.get(path, ""), "### TestDaF listening coverage", path, issues)
+    if table and tuple(table[0]) != LISTENING_COVERAGE_HEADERS:
+        issues.append(Issue("LISTENING_COVERAGE_SCHEMA", path, "expected eight coverage columns"))
+    seen: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(LISTENING_COVERAGE_HEADERS):
+            issues.append(Issue("LISTENING_COVERAGE_COLUMNS", path, str(row)))
+            continue
+        task, fmt, name, card, learner, stimulus, key, media = row
+        if task in seen:
+            issues.append(Issue("DUPLICATE_LISTENING_TASK", path, task))
+        seen.add(task)
+        expected_format = LISTENING_TASKS.get(task)
+        if not expected_format or fmt != expected_format:
+            issues.append(Issue("LISTENING_FORMAT_MISMATCH", path, task))
+            continue
+        expected_card = f"references/testdaf-listening-{fmt.lower()}.md"
+        expected_resources = (
+            expected_card, "references/academic-listening-practice.md",
+            "references/original-listening-stimuli.md", "references/academic-listening-keys.md",
+        )
+        if not name or (card, learner, stimulus, key) != expected_resources:
+            issues.append(Issue("LISTENING_ROUTE_MISMATCH", path, task))
+        if media != "Specification only":
+            issues.append(Issue("UNVERIFIED_LISTENING_MEDIA", path,
+                                f"{task}: this bundle contains specifications, not verified recordings"))
+        for resource in expected_resources:
+            active_text = re.sub(r"<!--.*?-->", "", texts.get(resource, ""), flags=re.DOTALL)
+            section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",
+                                active_text, re.MULTILINE | re.DOTALL)
+            if section is None:
+                issues.append(Issue("MISSING_LISTENING_TASK_SECTION", resource, task))
+            elif not re.sub(r"<!--.*?-->", "", section.group(1), flags=re.DOTALL).strip():
+                issues.append(Issue("EMPTY_LISTENING_TASK_SECTION", resource, task))
+    for task in LISTENING_TASKS.keys() - seen:
+        issues.append(Issue("MISSING_LISTENING_TASK", path, task))
+    contract = "references/listening-media-contract.md"
+    if not texts.get(contract, "").strip():
+        issues.append(Issue("EMPTY_LISTENING_MEDIA_CONTRACT", contract, "audio-access/fallback contract missing"))
+    for resource in LISTENING_FILES:
+        for cited in (source_id for source_id in _citation_ids(texts.get(resource, ""))
+                      if source_id.startswith("LIST-")):
+            if cited not in source_ids:
+                issues.append(Issue("UNRESOLVED_LISTENING_CITATION", resource, cited))
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -977,6 +1068,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.add("references/cefr-c1-c2-standard.md")
     if any((root / path).is_file() for path in READING_FILES[:5]):
         required.update(READING_FILES)
+    if any((root / path).is_file() for path in LISTENING_FILES[:6]):
+        required.update(LISTENING_FILES)
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
@@ -1011,6 +1104,12 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
             issues.append(Issue("DUPLICATE_SOURCE_ID", READING_LEDGER, duplicate))
         source_ids.update(reading_ids)
         _validate_reading_coverage(texts, source_ids, issues)
+    if LISTENING_LEDGER in texts:
+        listening_ids = _validate_listening_sources(texts, as_of, issues)
+        for duplicate in source_ids & listening_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", LISTENING_LEDGER, duplicate))
+        source_ids.update(listening_ids)
+        _validate_listening_coverage(texts, source_ids, issues)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)

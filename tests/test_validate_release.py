@@ -27,6 +27,8 @@ DIGITAL_PROFILE = "references/exam-testdaf-digital.md"
 PAPER_PROFILE = "references/exam-testdaf-paper.md"
 READING_LEDGER = "references/testdaf-reading-source-ledger.md"
 READING_INDEX = "references/reading-strategy-cards.md"
+LISTENING_LEDGER = "references/testdaf-listening-source-ledger.md"
+LISTENING_INDEX = "references/listening-strategy-cards.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -652,6 +654,161 @@ class ReleaseValidationTests(unittest.TestCase):
     def test_reading_source_exact_92_day_boundary_is_allowed(self):
         self._set_source_field(self._reading_provider_source(), "Retrieved",
                                (AS_OF - dt.timedelta(days=92)).isoformat(), READING_LEDGER)
+        issues = self._issues()
+        self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def _listening_provider_source(self):
+        for line in self._read(LISTENING_LEDGER).splitlines():
+            if line.startswith("| LIST-D-"):
+                cells = validate_release._row_cells(line)
+                if "official" in cells[1].casefold():
+                    return cells[0]
+        self.fail("fixture drift: no official digital listening source")
+
+    def test_listening_coverage_cannot_drop_a_type(self):
+        self._write(LISTENING_INDEX, "\n".join(
+            line for line in self._read(LISTENING_INDEX).splitlines()
+            if not line.startswith("| D7 |")
+        ) + "\n")
+        self._assert_only_issue("MISSING_LISTENING_TASK", LISTENING_INDEX)
+
+    def test_listening_coverage_cannot_duplicate_a_type(self):
+        lines, index = self._first_table_data_row(LISTENING_INDEX, "### TestDaF listening coverage")
+        lines.insert(index, lines[index])
+        self._write_lines(LISTENING_INDEX, lines)
+        self._assert_only_issue("DUPLICATE_LISTENING_TASK", LISTENING_INDEX)
+
+    def test_listening_format_cannot_relabel_a_type(self):
+        lines, index = self._first_table_data_row(LISTENING_INDEX, "### TestDaF listening coverage")
+        cells = validate_release._row_cells(lines[index])
+        cells[1] = "Paper"
+        lines[index] = self._render_row(cells)
+        self._write_lines(LISTENING_INDEX, lines)
+        self._assert_only_issue("LISTENING_FORMAT_MISMATCH", LISTENING_INDEX)
+
+    def test_listening_route_cannot_mix_formats_or_expose_keys_as_stimuli(self):
+        for column, bad_route in ((3, "references/testdaf-listening-paper.md"),
+                                  (5, "references/academic-listening-keys.md")):
+            original = self._read(LISTENING_INDEX)
+            with self.subTest(column=column):
+                lines, index = self._first_table_data_row(LISTENING_INDEX, "### TestDaF listening coverage")
+                cells = validate_release._row_cells(lines[index])
+                cells[column] = bad_route
+                lines[index] = self._render_row(cells)
+                self._write_lines(LISTENING_INDEX, lines)
+                self._assert_only_issue("LISTENING_ROUTE_MISMATCH", LISTENING_INDEX)
+                self._write(LISTENING_INDEX, original)
+
+    def test_listening_key_or_private_script_section_cannot_be_omitted(self):
+        for path in ("references/academic-listening-keys.md",
+                     "references/original-listening-stimuli.md"):
+            with self.subTest(resource=path):
+                self._replace_once(path, "## D4 —", "## X4 —")
+                self._assert_has_issue("MISSING_LISTENING_TASK_SECTION", path)
+
+    def test_heading_only_listening_resources_cannot_pass_coverage(self):
+        for path in ("references/testdaf-listening-digital.md",
+                     "references/academic-listening-practice.md",
+                     "references/original-listening-stimuli.md",
+                     "references/academic-listening-keys.md"):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                headings = re.findall(r"^## (?:D[1-7]|P[1-3])\s+—[^\n]*$", original, re.MULTILINE)
+                self.assertTrue(headings)
+                self._write(path, "\n\n".join(headings) + "\n")
+                self._assert_has_issue("EMPTY_LISTENING_TASK_SECTION", path)
+                self._write(path, original)
+
+    def test_empty_listening_keys_do_not_count_as_coverage(self):
+        path = "references/academic-listening-keys.md"
+        self._write(path, " \n\t")
+        self._assert_has_issue("MISSING_LISTENING_TASK_SECTION", path)
+
+    def test_commented_listening_sections_do_not_count_as_active_coverage(self):
+        for path in ("references/original-listening-stimuli.md",
+                     "references/academic-listening-keys.md"):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                self._write(path, "<!--\n" + original + "\n-->\n")
+                self._assert_has_issue("MISSING_LISTENING_TASK_SECTION", path)
+                self._write(path, original)
+
+    def test_unrendered_listening_bundle_cannot_claim_verified_media(self):
+        lines, index = self._first_table_data_row(LISTENING_INDEX, "### TestDaF listening coverage")
+        cells = validate_release._row_cells(lines[index])
+        cells[7] = "Verified audio"
+        lines[index] = self._render_row(cells)
+        self._write_lines(LISTENING_INDEX, lines)
+        self._assert_only_issue("UNVERIFIED_LISTENING_MEDIA", LISTENING_INDEX)
+
+    def test_empty_listening_media_contract_cannot_enable_route(self):
+        path = "references/listening-media-contract.md"
+        self._write(path, " \n\t")
+        self._assert_only_issue("EMPTY_LISTENING_MEDIA_CONTRACT", path)
+
+    def test_listening_citation_locators_and_groups_must_resolve(self):
+        for path, citation in (("references/testdaf-listening-digital.md", "[LIST-D-UNKNOWN p. 4]"),
+                               (LISTENING_INDEX, "[LIST-D-UNKNOWN; LIST-P-UNKNOWN]"),
+                               ("references/receptive-diagnostics.md", "[LIST-R-UNKNOWN p. 4]")):
+            original = self._read(path)
+            with self.subTest(citation=citation):
+                self._append(path, f"\nUnsupported citation {citation}.\n")
+                self._assert_has_issue("UNRESOLVED_LISTENING_CITATION", path)
+                self._write(path, original)
+
+    def test_empty_listening_ledger_cannot_enable_route(self):
+        for text in ("", " \n\t"):
+            with self.subTest(content=repr(text)):
+                self._write(LISTENING_LEDGER, text)
+                self._assert_has_issue("EMPTY_LISTENING_LEDGER", LISTENING_LEDGER)
+
+    def test_header_only_listening_ledger_is_empty(self):
+        self._write(LISTENING_LEDGER, "\n".join(
+            line for line in self._read(LISTENING_LEDGER).splitlines()
+            if not line.startswith("| LIST-")
+        ) + "\n")
+        self._assert_has_issue("EMPTY_LISTENING_LEDGER", LISTENING_LEDGER)
+
+    def test_listening_source_ids_must_be_unique(self):
+        source_id = self._listening_provider_source()
+        lines = self._read(LISTENING_LEDGER).splitlines()
+        index = next(i for i, line in enumerate(lines) if line.startswith(f"| {source_id} |"))
+        lines.insert(index, lines[index])
+        self._write_lines(LISTENING_LEDGER, lines)
+        self._assert_only_issue("DUPLICATE_SOURCE_ID", LISTENING_LEDGER)
+
+    def test_listening_source_cannot_duplicate_an_existing_reading_id(self):
+        self._set_source_field(self._listening_provider_source(), "ID",
+                               self._reading_provider_source(), LISTENING_LEDGER)
+        self._assert_has_issue("DUPLICATE_SOURCE_ID", LISTENING_LEDGER)
+
+    def test_listening_ledger_needs_its_own_review_date(self):
+        self._replace_once(LISTENING_LEDGER, "Listening review:", "Historical review:")
+        self._assert_has_issue("MISSING_LISTENING_SNAPSHOT", LISTENING_LEDGER)
+
+    def test_listening_review_cannot_come_from_the_future(self):
+        source = re.sub(r"^Listening review:.*$",
+                        f"Listening review: **{(AS_OF + dt.timedelta(days=1)).isoformat()}**",
+                        self._read(LISTENING_LEDGER), count=1, flags=re.MULTILINE)
+        self._write(LISTENING_LEDGER, source)
+        self._assert_only_issue("LISTENING_SNAPSHOT_FROM_FUTURE", LISTENING_LEDGER)
+
+    def test_listening_sources_cannot_postdate_their_own_review(self):
+        self._set_source_field(self._listening_provider_source(), "Retrieved",
+                               (AS_OF + dt.timedelta(days=1)).isoformat(), LISTENING_LEDGER)
+        self._assert_has_issue("SOURCE_AFTER_SNAPSHOT", LISTENING_LEDGER)
+        self._assert_has_issue("SOURCE_FROM_FUTURE", LISTENING_LEDGER)
+
+    def test_listening_namespace_freshness_ignores_issuer_punctuation(self):
+        source_id = self._listening_provider_source()
+        self._set_source_field(source_id, "Issuer", "g.a.s.t", LISTENING_LEDGER)
+        self._set_source_field(source_id, "Retrieved",
+                               (AS_OF - dt.timedelta(days=93)).isoformat(), LISTENING_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", LISTENING_LEDGER)
+
+    def test_listening_source_exact_92_day_boundary_is_allowed(self):
+        self._set_source_field(self._listening_provider_source(), "Retrieved",
+                               (AS_OF - dt.timedelta(days=92)).isoformat(), LISTENING_LEDGER)
         issues = self._issues()
         self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
 
