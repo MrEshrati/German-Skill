@@ -2,9 +2,9 @@
 
 ## Scope and use
 
-This reference implements the reading half of Work Package 4. It is a coaching and diagnostic layer, not a replacement for the selected provider profile. Load `receptive-diagnostics.md` with this file whenever the learner asks why an answer failed or when a strategy must be selected from observed evidence.
+This reference preserves the B2 reading half of Work Package 4 and adds the separately dated TestDaF reading route below. It is a coaching and diagnostic layer, not a replacement for the selected provider profile. Load `receptive-diagnostics.md` with this file whenever the learner asks why an answer failed or when a strategy must be selected from observed evidence.
 
-The source snapshot is **2026-08-26**. Public model tasks were analysed for mechanics and defensible distractor mechanisms; their passages and options are not reproduced here. The analysis supports mechanism descriptions, not frequency claims about secure live exams. The 2026-08-26 full official-source recheck found no change to the documented reading tasks, conversions, response procedures, or timing.
+The preserved B2 source snapshot is **2026-08-26**. Public model tasks were analysed for mechanics and defensible distractor mechanisms; their passages and options are not reproduced here. The analysis supports mechanism descriptions, not frequency claims about secure live exams. The 2026-08-26 full official-source recheck found no change to the documented B2 reading tasks, conversions, response procedures, or timing. The appended TestDaF reading route owns its **2026-10-09** review; it does not refresh this B2 snapshot or the Oct-5 whole-exam profiles.
 
 Before using a provider card, establish:
 
@@ -161,3 +161,32 @@ These links were first checked 2026-08-22 and rechecked 2026-08-26 as part of th
 - **ÖSD:** [current adult page](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), [adult 2026 reading model](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-LV.pdf), [current youth page](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/), [youth public model](https://www.osd.at/wp-content/uploads/2023/07/ZB2-Modellsatz-J-HP.pdf), and [execution rules, October 2023](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf). Adult candidate tasks are printed pp. 1–6 and solutions/evaluation pp. 7–8; youth reading tasks are pp. 1–6 and reading solutions pp. 20–21 of the full model.
 - **Goethe:** [current practice page](https://www.goethe.de/de/spr/prf/ueb/pb2.html), [adult model, second edition August 2025](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), and [youth model, second edition August 2025](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf). See the overview and candidate reading pages, printed pp. 6–16.
 - **telc:** [current B2 page](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), [Übungstest 1, tenth edition 2021](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), [B2 handbook](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf), format overview on printed p. 33 and reading specifications on pp. 34–36, and the [official Version 2 product page](https://shop.telc.net/de_DE/mock-examination-2-telc-deutsch-b2.html). The Version 2 preview corroborates only the task it exposes and is not counted as a complete model set.
+
+## TestDaF reading route — 2026-10-09
+
+Reading-specific strategy, original practice and item-level diagnosis are now available. Select [digital cards](testdaf-reading-digital.md) or [paper cards](testdaf-reading-paper.md) when mechanics matter; their [reading source ledger](testdaf-reading-source-ledger.md) owns this review. Full TestDaF mocks, TDN assignment, result checking and readiness remain pending. Use the selected profile for broader dated context without refreshing it by implication.
+
+For a general academic reading need, begin with a relevant original exercise without demanding an exam format. For a TestDaF task, infer the format from context or ask when the response/navigation rule changes the task. Load only that format's card. The default goal remains ≥TDN 4 in all four sections; optional broader C2 analysis does not become an extra admission-target requirement.
+
+Use the evidence-first cycle and rationale contract above. The [advanced reading diagnostic extension](receptive-diagnostics.md) distinguishes source ownership, qualified claims, cohesion, licensed inference, argument and response mapping. Read [original tasks](academic-reading-practice.md) and the selected [coach key](academic-reading-keys.md) privately to ensure a defensible exercise; show the complete selected task first and disclose the key only after the unchanged attempt. Static response IDs, shorter texts and typed answers are declared training substitutions. Never describe chat timing, an SVG/table or typed IDs as an exact live interface.
+
+### TestDaF reading coverage
+
+Every currently documented type has a separate card and an original exercise/key. Coverage establishes the existence and mechanics of coaching resources, not empirical difficulty or a score conversion.
+
+| ID | Format | Type | Card | Original task | Coach key |
+| --- | --- | --- | --- | --- | --- |
+| D1 | Digital | Lückentext ergänzen | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| D2 | Digital | Textabschnitte ordnen | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| D3 | Digital | Multiple-Choice | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| D4 | Digital | Sprachhandlungen zuordnen | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| D5 | Digital | Aussagen Kategorien zuordnen | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| D6 | Digital | Aussagen einem Begriffspaar zuordnen | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| D7 | Digital | Fehler in Zusammenfassung erkennen | references/testdaf-reading-digital.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| P1 | Paper | Bedürfnisse kurzen Texten zuordnen | references/testdaf-reading-paper.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| P2 | Paper | Multiple-Choice zu journalistischem Text | references/testdaf-reading-paper.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+| P3 | Paper | Ja / Nein / Text sagt dazu nichts | references/testdaf-reading-paper.md | references/academic-reading-practice.md | references/academic-reading-keys.md |
+
+For long academic texts, map paragraph moves and source owners before making a conclusion. Expand the evidence window when a pronoun, concession, comparison or hedge changes the claim. An absent fact is not a contradicted fact. A true statement can remain irrelevant to the requested concept/category; a plausible external explanation is not a licensed inference.
+
+Compare a strategy on fresh matched tasks before retaining it. Track accuracy, evidence quality, actual time and response fidelity separately. An untimed supported repair, a familiar reread and a later unseen attempt are different records. Do not turn success on this pack into a reading TDN, a full CEFR level, or university admission.

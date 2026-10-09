@@ -42,8 +42,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | 1 | Research TestDaF and admission requirements; map research preservation | Complete, 2026-10-05; pushed as `2106f21`; research evidence and limits in the staged ledger |
 | 2 | Define the C1–C2 competence model | Complete, 2026-10-06; pushed as `820be2c`; construct, sources, and verification in the advanced reference |
 | 3 | Refactor routing, identity, and release validation | Complete, 2026-10-07; pushed as `19a0d2a`; development version 2.0.0-dev.1; evidence in the step-3 verification record |
-| 4 | Extend grammar, vocabulary, and academic language coaching | Complete, 2026-10-08; development version 2.0.0-dev.2; evidence in the step-4 verification record |
-| 5 | Implement TestDaF reading and advanced reading coaching | Pending |
+| 4 | Extend grammar, vocabulary, and academic language coaching | Complete, 2026-10-08; pushed as `a33a4e2`; development version 2.0.0-dev.2; evidence in the step-4 verification record |
+| 5 | Implement TestDaF reading and advanced reading coaching | Complete, 2026-10-09; development version 2.0.0-dev.3; evidence in the step-5 verification record |
 | 6 | Implement TestDaF listening and advanced listening coaching | Pending |
 | 7 | Implement TestDaF writing and C1–C2 writing feedback | Pending |
 | 8 | Implement TestDaF speaking and C1–C2 oral coaching | Pending |
@@ -128,6 +128,8 @@ Refactor the release validator before advancing the major version: add TestDaF p
 **Acceptance:** Every task type is covered; each answer rationale is grounded in the supplied text and prompt. Strategy advice is tested on unseen tasks. No guessed official conversion from practice accuracy to TDN. Higher-level stretch tasks are distinguishable from admission-target practice.
 
 **Commit:** `feat: add TestDaF reading and academic comprehension coaching`
+
+**Completion — 2026-10-09:** Added all seven digital and three paper reading cards, ten original exercises with separate proposition-level keys and every-option explanations, an original graphic/table task, and optional C1/C2 academic source/stance work. Appended reading diagnostics and two bounded primary research publications while retaining historical bodies and source dates. The separate reading ledger records 25 entries, including seven unresolved tutorial-media attempts; fixed examples, current guidance and live-interface limits remain distinct. All 88 deterministic tests, repository validation and official skill-package validation passed. An independent unkeyed reviewer solved all ten types; two minor wording repairs were checked directly. Six cases from two fresh evaluator contexts passed within recorded access/exposure limits; code review closed five structural bypasses. [Step-5 evidence](development-evidence-2.0.0-dev.3.md) retains raw outputs, candidate identity, repairs and remaining gates. No practice-to-TDN conversion, C2 admission prerequisite or complete mock/readiness activation was introduced. Next: step 6, TestDaF listening and academic note-taking.
 
 ### Step 6 — TestDaF listening and academic note-taking
 

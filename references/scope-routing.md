@@ -16,20 +16,21 @@ Paper and digital TestDaF remain separate. Infer format from available context a
 | General academic C1/C2 learning | Advanced language/function coaching available | Source-located objectives, advanced grammar and lexical decisions, academic functions, original probes/practice and evidence-backed activity feedback; full receptive/productive/adaptive workflows remain in later milestones |
 | TestDaF format/rule and reported-result explanation | Verified research context available | Selected dated profile and sources; verify mutable claims before consequential use. Explain established official section results, never assign them from practice |
 | Programme-specific language-requirement comparison | Verification workflow available | Current official programme/category/stage/certificate requirement; report language evidence separately from admission |
-| TestDaF task-specific strategy cards and faithful simulation | Pending steps 5–8 | Offer clearly labelled original academic practice or verified format explanation; do not call it a faithful TestDaF task or apply B2 partner machinery |
+| TestDaF reading strategy/practice and item-level diagnosis | Implemented reading route | Separate digital/paper cards and Oct-9 reading sources; original tasks with evidence keys; declare static response and length/timing substitutions. No reading TDN from practice accuracy |
+| Remaining TestDaF task strategies and complete faithful simulation | Pending steps 6–8 and 10 | Listening/writing/speaking original academic fallback; no full mock, authentic-interface promise or B2 partner machinery |
 | TestDaF productive grading, full mock, result checker, and readiness forecast | Pending steps 7–10 | General feedback, target-gap explanation, and missing-evidence diagnosis; no TDN assignment, mock pass, predictive label, or scorer shortcut |
 | Dedicated TestDaF/C1–C2 adaptive planning | Pending step 9 | Reuse planning principles for a provisional diagnostic next cycle; no complete researched advanced calendar or timeline promise |
 | ÖSD ZB2, Goethe-Zertifikat B2, telc Deutsch B2 | Implemented secondary profiles | Preserve isolated teaching/practice/simulation/assessment/mock/readiness workflows for the documented selected variant |
 | Other C1/C2 certificate exams or specialist exams | No implemented profile | General language help and source research; no provider-authentic simulation, score, or readiness verdict |
 
-`Research-only` in the profile registry means the operational exam workflows are pending; it permits factual context use within the boundary above. A development push is not a completed stable 2.0.0 release.
+`Research-only` in the whole-exam profile registry does not enable complete simulation, scoring or readiness. The explicit reading capability above is independently implemented and reviewed; other workflows remain pending. The capability table controls each request, rather than treating a partial route as activation of the whole profile. A development push is not a completed stable 2.0.0 release.
 
 ## Choose one primary mode
 
 | Mode | Minimum evidence | Safe default | Output contract |
 | --- | --- | --- | --- |
 | Learn | Topic, word, sentence, or skill need | English explanation, German examples, level adjusted to observed control | Lead with the useful answer; distinguish language rules, curriculum choices, and available/timed control |
-| Practise | Target skill or safely inferred need | Original, untimed material at the apparent level | Give the task before the solution, preserve conditions, then diagnose; label academic fallback as general practice |
+| Practise | Target skill or safely inferred need | Original, untimed material at the apparent level | Give the task before the solution, preserve conditions, then diagnose; reading uses its implemented format cards and declared substitutions, other academic fallback remains general practice |
 | Simulate | Implemented route, provider/variant/task, relevant modality | For an unfinished route, switch explicitly to supported practice | Only implemented B2 routes use the guarded speaking protocol, selected card and provider roles; lock the attempt before feedback |
 | Assess | Unchanged performance, target standard, relevant prompt/stimulus/modality | Feedback within the observed scope and selected construct | B2 uses its implemented protocols; C1/C2 uses the advanced activity-profile procedure. No invented points or complete-level certification |
 | Explain official results / requirement | Established named results and certificate provenance; current institutional requirement for a specific comparison | Explain the general per-section target if institutional details are absent | Separate established results, practice estimates, future readiness, and admission; disclose scope/date |
@@ -70,7 +71,7 @@ Use the highest useful **eligible** scope: supported provider work, provider-awa
 - A C2 essay without a prompt gets text-visible language and discourse feedback; task fulfilment and whole-level claims stay unavailable.
 - Transcript-only advanced speech gets content/language feedback; sound criteria remain unobserved.
 - An unspecified TestDaF format permits general academic practice; clarify format before comparing timings, navigation or recording procedures.
-- A TestDaF simulation request gets a brief development boundary and an original academic exercise, without fictional exact exam timing, official tasks, scores or partner procedures.
+- A full TestDaF simulation request gets a brief development boundary and useful original practice. Reading tasks can use the verified selected card, with actual exercise conditions and static-interface substitutions disclosed; no fictional exact platform, official points or full-mock label.
 - An established TestDaF 5/5/5/3 profile misses the default four-section target; a stronger total cannot repair the deficient section. Institutional comparisons still require the actual requirement.
 - An official combined digital certificate needs its own provider-issued provenance and verified institutional acceptance; do not manufacture a certificate from best practice or mixed-format results.
 - A complete B2 writing task uses the selected legacy protocol/card; missing required tasks withhold the module outcome. telc writing alone remains a contribution rather than a standalone pass.

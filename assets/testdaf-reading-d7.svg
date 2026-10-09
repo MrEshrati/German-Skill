@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290" role="img" aria-labelledby="title desc">
+  <title id="title">Verfügbare Leseplätze am Jahresende</title>
+  <desc id="desc">Originale synthetische Daten: Ende 2024 80 Plätze, Ende 2025 100 Plätze, Ende 2026 120 Plätze. Absolute Anzahl, keine Nutzungsquote.</desc>
+  <rect width="700" height="290" fill="#ffffff"/>
+  <g font-family="Arial, sans-serif" fill="#172b3a">
+    <text x="35" y="32" font-size="20" font-weight="bold">Verfügbare Leseplätze am Jahresende</text>
+    <text x="35" y="54" font-size="13">Fiktive Hochschule Nordtal · ursprüngliche synthetische Übungsdaten</text>
+    <text x="85" y="95" font-size="16">2024</text>
+    <text x="85" y="150" font-size="16">2025</text>
+    <text x="85" y="205" font-size="16">2026</text>
+    <rect x="180" y="73" width="240" height="32" rx="3" fill="#347a96"/>
+    <rect x="180" y="128" width="300" height="32" rx="3" fill="#347a96"/>
+    <rect x="180" y="183" width="360" height="32" rx="3" fill="#347a96"/>
+    <text x="430" y="95" font-size="16">80</text>
+    <text x="490" y="150" font-size="16">100</text>
+    <text x="550" y="205" font-size="16">120</text>
+    <path d="M180 65 V232 H600" fill="none" stroke="#718391" stroke-width="1"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="180" y="252">0</text><text x="300" y="252">40</text>
+      <text x="420" y="252">80</text><text x="540" y="252">120</text>
+    </g>
+    <text x="390" y="276" font-size="13" text-anchor="middle">Anzahl der Plätze</text>
+  </g>
+</svg>

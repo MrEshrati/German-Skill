@@ -1,6 +1,6 @@
 # Paper TestDaF research profile
 
-**Status: research-only exam profile.** Verified on **2026-10-05**. The development coach may use this dated evidence for factual context under [scope-routing.md](scope-routing.md). Task-specific strategies, faithful simulation, productive grading, full mocks, and readiness remain pending. Source IDs resolve in [the TestDaF source ledger](testdaf-source-ledger.md). Keep this format separate from [digital TestDaF](exam-testdaf-digital.md); implement task cards and operational safeguards in later roadmap steps. The step-3 routing clarification does not refresh source retrievals.
+**Status: research-only whole-exam profile.** Verified on **2026-10-05**. The development coach may use this dated evidence for factual context under [scope-routing.md](scope-routing.md). The separate [paper reading cards](testdaf-reading-paper.md) now enable reading strategy/practice/diagnosis with their own Oct-9 review. Other task-specific workflows, complete faithful simulation, productive grading, full mocks and readiness remain pending. Source IDs here resolve in [the TestDaF source ledger](testdaf-source-ledger.md). Keep this format separate from [digital TestDaF](exam-testdaf-digital.md). Routing changes do not refresh this profile's retrievals.
 
 Contents: delivery and aids; reading; listening; writing; recorded speaking; scoring; results; public-material limits.
 

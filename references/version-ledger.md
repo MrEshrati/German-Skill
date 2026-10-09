@@ -2,7 +2,7 @@
 
 ## Staged upgrade research
 
-Historical release/source rows and retrieval dates remain intact. The [TestDaF staged ledger](testdaf-source-ledger.md) owns step-1 research dates and source-change decisions; the [advanced CEFR reference](cefr-c1-c2-standard.md) owns step-2 source records. The [preservation inventory](research-preservation-map.md) maps the complete checkpoint and its 91 historical sources to future work. Step 3 changes routing and metadata; step 4 supplements language research with independently dated `LANG-*` rows below, without relabelling historical evidence.
+Historical release/source rows and retrieval dates remain intact. The [TestDaF staged ledger](testdaf-source-ledger.md) owns step-1 research dates and source-change decisions; the [advanced CEFR reference](cefr-c1-c2-standard.md) owns step-2 source records. The [preservation inventory](research-preservation-map.md) maps the complete checkpoint and its 91 historical sources to future work. Step 3 changes routing and metadata; step 4 supplements language research with independently dated `LANG-*` rows below. Step 5 adds an independent [reading ledger](testdaf-reading-source-ledger.md), without relabelling historical evidence.
 
 | Date | Upgrade milestone | Release effect | Evidence route |
 | --- | --- | --- | --- |
@@ -10,19 +10,20 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 | 2026-10-06 | Step 2: C1–C2 academic competence, diagnostic design, and TestDaF boundaries | Research-only; B2 construct, 1.0.0 behaviour, original source rows/dates, and attestation retained | [Construct and verification](cefr-c1-c2-standard.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
 | 2026-10-07 | Step 3: renamed coach, capability-aware routes, and development release validation | Development integration; general advanced construct/factual context available; operational TestDaF workflows pending | [Scope authority](scope-routing.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
 | 2026-10-08 | Step 4: advanced grammar, lexical precision, observed errors and academic functions | Development integration; original language practice/feedback available; operational TestDaF workflows remain pending | [Academic functions](academic-language-functions.md), [upgrade progress](testdaf-c1-c2-upgrade-roadmap.md) |
+| 2026-10-09 | Step 5: digital/paper reading and advanced academic comprehension | Development integration; reading strategies, original practice/keys and diagnosis available; other modalities and complete exam workflows pending | [Reading route](reading-strategy-cards.md), [reading evidence](development-evidence-2.0.0-dev.3.md) |
 
 ## Current release
 
 | Field | Value |
 | --- | --- |
-| Version | 2.0.0-dev.2 |
-| Snapshot date | 2026-10-08 |
+| Version | 2.0.0-dev.3 |
+| Snapshot date | 2026-10-09 |
 | Release state | Development |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
 | Primary exam target | TestDaF ≥TDN 4 in each named section; preserve explicit user targets |
-| Current advanced scope | General academic objectives, advanced language/function coaching, original practice/diagnostics, and provisional activity feedback |
-| TestDaF scope | Dated factual format/result context and current institutional language-requirement verification |
-| Pending operational scope | TestDaF task strategies/simulation, productive grading, full mock/readiness/result checker, and dedicated advanced plans |
+| Current advanced scope | General academic objectives, advanced language/function and reading coaching, original practice/diagnostics, and provisional activity feedback |
+| TestDaF scope | Separate reading strategy/practice/diagnosis; dated whole-exam context and current institutional language-requirement verification |
+| Pending operational scope | Remaining TestDaF modalities, complete simulation, productive grading, full mock/readiness/result checker, and dedicated advanced plans |
 | Secondary implemented profiles | ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 |
 | Capability authority | references/scope-routing.md |
 | Preserved scorer snapshot | 2026-08-26; only the three B2 providers |
@@ -30,7 +31,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 ## Profile registry
 
-This registry records operational eligibility and separate provider snapshots. `Research-only` profiles permit dated factual context under the capability table, but not simulation, grading, or readiness. Source freshness is assessed against each actual retrieval/review; the integration date cannot erase age.
+This registry records whole-profile eligibility and separate provider snapshots. `Research-only` profiles permit dated context but do not enable complete simulation, grading or readiness. The capability table separately enables the implemented reading route, whose cards and ledger own their Oct-9 review. Source freshness is assessed against each actual retrieval/review; the integration date cannot erase age.
 
 | Profile | Resource | Source ledger | Snapshot | Status |
 | --- | --- | --- | --- | --- |
@@ -40,7 +41,7 @@ This registry records operational eligibility and separate provider snapshots. `
 | testdaf-digital | references/exam-testdaf-digital.md | references/testdaf-source-ledger.md | 2026-10-05 | Research-only |
 | testdaf-paper | references/exam-testdaf-paper.md | references/testdaf-source-ledger.md | 2026-10-05 | Research-only |
 
-The advanced construct's 2026-10-06 source records remain in its own [reference](cefr-c1-c2-standard.md). B2 mutable-source review remains due 2026-11-26; TestDaF due 2027-01-05; advanced live pages due 2027-01-06. Consequential use or a relevant change brings review forward.
+The advanced construct's 2026-10-06 source records remain in its own [reference](cefr-c1-c2-standard.md). B2 mutable-source review remains due 2026-11-26; whole-exam TestDaF due 2027-01-05; advanced live pages due 2027-01-06; independently reviewed reading sources due 2027-01-09. Consequential use or a relevant change brings review forward.
 
 ## Preserved 1.0.0 release profile
 
@@ -70,6 +71,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.0.0-dev.3 | 2026-10-09 | Development | Separate digital/paper reading cards, complete type coverage, original tasks and evidence keys, advanced reading diagnosis/research, and deterministic reading-source/coverage validation; no practice-to-TDN conversion |
 | 2.0.0-dev.2 | 2026-10-08 | Development | Advanced grammar, sense/frame and collocation contract, observable academic error overlays, four separate quality dimensions, academic argument/data/attribution functions and original retrieval/transfer tasks; new source records retain old dates and bounded applicability |
 | 2.0.0-dev.1 | 2026-10-07 | Development | Renamed coach-german; TestDaF-first targets and capability eligibility; general advanced construct/practice/feedback; preserved B2 workflow boundaries; independent profile snapshots; SemVer prereleases and version-independent stable release evidence gates |
 | 1.0.0 | 2026-08-26 | Complete | WP10 repeatable source-refresh and release-stop workflow, 92-day maximum review interval, explicit changed/unchanged/URL-moved/superseded/unresolved outcomes, deterministic offline release validation with mutation tests, separate scoring/package and independent behavioural gates, active provider-set recheck with no rule change and one moved ÖSD URL, and R118-R137 acceptance coverage |
@@ -215,6 +217,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-10-09 | 2.0.0-dev.3 | READ-D-01, READ-D-02, READ-D-03, READ-D-04, READ-D-05, READ-D-06, READ-D-07, READ-D-08, READ-P-01, READ-P-02, READ-P-03, READ-P-04, READ-P-05, READ-P-06, READ-P-07, READ-P-08, READ-R-YAPP-META-2021, READ-R-YAPP-HE-2023 | Added complete reading-type cards, original academic tasks/evidence keys, source/stance/cohesion/inference diagnosis and independently dated reading validation | Whole-exam profile dates and all historical source rows retained. Current overview and fixed samples remain distinct; failed tutorial attempts receive no content attestation, visual downloads were aborted, and no live platform was tested. Research informs original procedures without German-C2 efficacy, TDN conversion or readiness activation |
 | 2026-10-08 | 2.0.0-dev.2 | LANG-IDS-01, LANG-IDS-02, LANG-IDS-03, LANG-IDS-04, LANG-IDS-05, LANG-IDS-06, LANG-IDS-07, LANG-IDS-08, LANG-IDS-09, LANG-IDS-10, LANG-IDS-11, LANG-IDS-12, LANG-IDS-13, LANG-ORTHO-01, LANG-LEX-01, LANG-LEX-02, LANG-LEX-03, LANG-LEX-04, LANG-LEX-05, LANG-LEX-06, LANG-LEX-07, LANG-LEX-08, LANG-LEX-09, LANG-LEX-10, LANG-LEX-11, LANG-DIAG-INFO-2019, LANG-DIAG-REPORT-2026, LANG-DIAG-COLL-2026, LANG-ACQ-KARIM-NASSAJI-2020 | Supplemented advanced grammar/lexical/diagnostic research and original academic functions; activated general language coaching with four separate quality judgments and retrieval/transfer checks | Historical rows/dates and B2/TD profiles retained. DWDS access attempts remain unavailable, specific IDS/Duden substitutes are bounded; primary ESL abstract does not validate German C2 or the coach exercises. No exam-rule, productive scoring or readiness activation |
 | 2026-10-07 | 2.0.0-dev.1 | CEFR-2020, COE-RLD-LIVE, ADV-CV-2020, ADV-TD-CANDO, TD-C-01, TD-C-02 | Activated only general advanced construct use and TestDaF factual context; replaced ÖSD/A1–B2 default routing with TestDaF-first capability eligibility; introduced independent snapshots, prerelease metadata, and stable 2.x evidence gates | No external exam-rule change or blanket source refresh. Existing B2 sources, scorer, evidence and limits remain; pending operational TestDaF routes cannot inherit B2 grids, roles, calibration or forecasts. Legacy correction artifact C1 is explicitly distinguished from CEFR C1 |
 | 2026-08-26 | 1.0.0 | OSD-B2-ALIGN, GOETHE-B2-ALIGN, TELC-B2-ALIGN, OSD-REG-2026, OSD-EXEC-2023, OSD-WRITE-2024, OSD-WRITE-SAMPLES-2022, OSD-ZB2J-CLEANED-MODEL-2024, OSD-DIGITAL-TRAINING, OSD-SPEAK-2024, OSD-SPEAK-INDIVIDUAL-2024, OSD-SPEAK-CHECKLIST-2023, OSD-SPEAK-VIDEOS, OSD-SPEAK-TRIAL-2025, OSD-RESULT-2026, OSD-MODEL-2026, OSD-YOUTH-2026, OSD-MODEL-J-2025, OSD-OVERVIEW-2024, OSD-PATH-2026, GOETHE-PO-2025, GOETHE-DFB-2025, GOETHE-MODEL-A-2025, GOETHE-MODEL-Y-2025, GOETHE-PRACTICE, GOETHE-SPEAK-VIDEO, GOETHE-RESULTS-LIVE, TELC-REG-2025, TELC-MODEL-2021, TELC-HANDBOOK-2019, TELC-TIPS-2020, TELC-SPEAK-VIDEO-2014, TELC-MODEL2-PREVIEW, TELC-MODES-LIVE | Completed WP10's repeatable source-review and release-stop workflow, deterministic offline validation, separate scoring/package/independent behavioural gates, and R118-R137 acceptance coverage. The reachable active official provider sources were rechecked on 2026-08-26; all numeric, scoring, format, task, rubric, timing, delivery, examiner/rater, result, retake, and calibration-limit claims were unchanged. OSD-PATH-2026 moved URL only. OSD-SPEAK-VIDEOS, GOETHE-SPEAK-VIDEO, and TELC-SPEAK-VIDEO-2014 remained unavailable non-controlling endpoints and retain their last verified retrieval dates. Next provider-source review due 2026-11-26 | No new rule conflict or supersession was found. OSD-PATH-2026's dead URL was replaced while its unlimited-attempt, whole-Written-module, and recommended four-week-wait guidance remained unchanged. Existing decisions remain: current ÖSD general/result/model/rubric sources control older material; Goethe's 2025 rules/models control GOETHE-BFU-2018 conflicts; TELC-REG-2025 controls older note-paper and component-credit wording in TELC-TIPS-2020 and TELC-MODEL-2021 |

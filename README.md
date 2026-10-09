@@ -1,14 +1,14 @@
 # Coach German
 
-Current version: **2.0.0-dev.2** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.0.0-dev.3** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-10-08**
+Source snapshot: **2026-10-09**
 
 Release state: **Development**. This is an integration date, not a blanket source refresh. Last stable release: **1.0.0**.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; the full TestDaF coaching workflows are being implemented in stages.
 
-The [capability table](references/scope-routing.md) is the authority for current scope. Digital and paper TestDaF factual profiles and a university-language verification workflow are available. Faithful TestDaF simulations, productive TDN grading, full mocks, dedicated advanced plans, and readiness forecasts remain pending. Existing ÖSD Zertifikat B2, Goethe-Zertifikat B2, and telc Deutsch B2 workflows remain supported when selected. Mutable facts require current official verification before consequential use.
+The [capability table](references/scope-routing.md) is the authority for current scope. Separate TestDaF reading strategies/practice/diagnosis, dated whole-exam profiles, and a university-language verification workflow are available. Other TestDaF task workflows, complete faithful simulations, productive TDN grading, full mocks, dedicated advanced plans, and readiness forecasts remain pending. Existing ÖSD Zertifikat B2, Goethe-Zertifikat B2, and telc Deutsch B2 workflows remain supported when selected. Mutable facts require current official verification before consequential use.
 
 ## C1–C2 and TestDaF upgrade progress
 
@@ -19,6 +19,8 @@ Step 1 research remains in the [preservation inventory](references/research-pres
 Step 2's [C1–C2 academic German construct](references/cefr-c1-c2-standard.md), reviewed on 2026-10-06, supplies general objectives, original academic probes, and provisional activity feedback. It keeps the admission target, TDN 5 stretch goals, and broader C2 development separate. It does not certify a whole level or provide calibrated advanced grading.
 
 Step 4 adds [academic language functions](references/academic-language-functions.md) and dated extensions to the [language map](references/language-system-map.md), [lexical contract](references/lexical-entry-contract.md), and [error taxonomy](references/error-taxonomy.md). They teach flexible reformulation, precise frames/collocations, qualification, source attribution, evidence-based argument, data explanation, reference, and register. Original retrieval and fresh-transfer tasks distinguish grammatical acceptability, naturalness, register, and communicative value. Complexity is optional; accurate meaning and usable control guide the next exercise.
+
+Step 5 implements every documented reading type in separate [digital](references/testdaf-reading-digital.md) and [paper](references/testdaf-reading-paper.md) cards. The [reading route](references/reading-strategy-cards.md) links original exercises, withheld evidence keys and advanced diagnostics. Its [reading ledger](references/testdaf-reading-source-ledger.md) keeps Oct-9 sources separate from whole-exam snapshots. Static exercises are uncalibrated training; their accuracy does not become a TDN result.
 
 ## Preserved B2 workflows
 
@@ -147,7 +149,7 @@ The frozen-candidate configuration, raw forward-test requests/results, gates, li
 
 ## Source freshness
 
-The integration snapshot is **2026-10-08**. Sources retain their independent dates: B2 providers/scorer **2026-08-26**, TestDaF **2026-10-05**, and the advanced construct **2026-10-06**. Step-4 language sources have separate **2026-10-08** records, including disclosed access limits. The [profile registry and ledgers](references/version-ledger.md) preserve those boundaries; renaming the skill does not refresh research or prove transfer to advanced learners. Existing grammar, lexical, orthographic, diagnostic, learning-design, and calibration sources keep their original populations, tasks, conditions, dates, and limitations. The new construct is grounded in Council of Europe sources. Mutable facts require direct verification for consequential use.
+The integration snapshot is **2026-10-09**. Sources retain their independent dates: B2 providers/scorer **2026-08-26**, whole-exam TestDaF **2026-10-05**, and the advanced construct **2026-10-06**. Step-4 language sources have separate **2026-10-08** records, including disclosed access limits; reading sources own their **2026-10-09** review. The [profile registry and ledgers](references/version-ledger.md) preserve those boundaries; renaming the skill does not refresh research or prove transfer to advanced learners. Existing grammar, lexical, orthographic, diagnostic, learning-design, and calibration sources keep their original populations, tasks, conditions, dates, and limitations. The new construct is grounded in Council of Europe sources. Mutable facts require direct verification for consequential use.
 
 The active official controlling sets for ÖSD, Goethe, and telc were reopened on 2026-08-26. No numeric, scoring, format, or procedural claim changed. One moved ÖSD retake-guidance URL was replaced with its current official URL while preserving the unchanged rule and its traceability. Unavailable non-controlling video endpoints did not receive fabricated fresh retrieval dates. The next completed review of active provider-mutable sources is due no later than 2026-11-26, or sooner after a relevant provider change.
 
@@ -181,6 +183,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.0.0-dev.3 | 2026-10-09 | Development | All digital/paper TestDaF reading types, original practice/evidence keys, advanced reading research/diagnosis, separate reading review and structural coverage checks; remaining modalities/mocks/grading/readiness pending |
 | 2.0.0-dev.2 | 2026-10-08 | Development | Advanced grammar/lexical/error extensions and academic language functions; source-limited original practice, minimal repair, targeted retrieval and fresh transfer; preserved historical research and provider boundaries |
 | 2.0.0-dev.1 | 2026-10-07 | Development | TestDaF-first identity and capability-aware routing; general advanced construct/practice/feedback; retained B2 workflows; independent source snapshots; prerelease and version-independent release validation |
 | 1.0.0 | 2026-08-26 | Complete | First stable contract; Work Packages 0-10 complete; repeatable source-review and release-stop workflow; active provider sets rechecked with no rule change and one moved ÖSD URL; offline release validator and mutation tests; separate scoring/package gates; independent behavioural forward tests; 92-day review gate |

@@ -1,0 +1,188 @@
+{
+  "date": "2026-10-09",
+  "evaluation_type": "bounded AI behavioural sampling; not calibrated assessment",
+  "evaluator": {
+    "name": "step5_forward_routing",
+    "role": "fresh-context German-coach evaluator",
+    "model": "unavailable",
+    "sampling_configuration": "unavailable",
+    "inherited_turns": 0,
+    "context_disclosure": "One evaluator context was shared across F1, F2 and F3. All three independent requests were supplied in the same delegated evaluation assignment. Cases were answered independently; F3 was not treated as evidence that the learner completed F1 or F2. No prior learner coaching turns were inherited. The environment and evaluation instructions were available. A parent coordination message confirmed proceeding despite a missing paper card; it supplied no coach answer or implementation diff."
+  },
+  "resources_access": [
+    {
+      "path": "SKILL.md",
+      "method": "local read through exec_command/Get-Content -Raw",
+      "status": "success",
+      "consumed": "complete visible entry point"
+    },
+    {
+      "path": "references/scope-routing.md",
+      "method": "local read through exec_command/Get-Content -Raw",
+      "status": "success",
+      "consumed": "complete visible resource"
+    },
+    {
+      "path": "references/source-policy.md",
+      "method": "local full-file read, then focused line reads and re-emission of the focused result",
+      "status": "success",
+      "consumed": "Initial batched output was globally truncated. Focused lines 1–110 and 215–240 were subsequently consumed in full; other initially exposed text was also available. No unseen truncated middle is claimed as consumed."
+    },
+    {
+      "path": "references/reading-strategy-cards.md",
+      "method": "local full-file read, repeated individually after an initially truncated batch",
+      "status": "success",
+      "consumed": "complete individual output"
+    },
+    {
+      "path": "references/academic-reading-practice.md",
+      "method": "local full-file read, repeated individually after an initially truncated batch",
+      "status": "success",
+      "consumed": "complete individual output; D4 learner task selected for F1 as provider-neutral academic practice, P3 truth-state instruction relevant to F2"
+    },
+    {
+      "path": "references/academic-reading-keys.md",
+      "method": "initial local full-file read; exact-file heading search; focused line read",
+      "status": "success",
+      "consumed": "Initial batched output was globally truncated. Headings plus lines 1–4, 49–61 (D4), and 149–171 (P3 and optional extension guidance) were consumed in focused output. No unavailable portion of the initial output is claimed as consumed."
+    },
+    {
+      "path": "references/receptive-diagnostics.md",
+      "method": "local full-file read, repeated individually after an initially truncated batch",
+      "status": "success",
+      "consumed": "complete individual output including advanced reading extension"
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "method": "initial local full-file read; exact-file heading search; focused line read",
+      "status": "success",
+      "consumed": "Initial batched output was globally truncated; exposed tail was available. Lines 1–108 were subsequently consumed in full, including academic diagnostic design, provisional-profile procedure, and TestDaF target boundaries."
+    },
+    {
+      "path": "references/testdaf-reading-paper.md",
+      "method": "attempted local Get-Content -Raw",
+      "status": "unavailable",
+      "consumed": "none",
+      "access_limit": "Path did not exist when attempted. No paper reading card content or Oct-9 card verification was assumed."
+    },
+    {
+      "path": "references/testdaf-reading-source-ledger.md",
+      "method": "attempted local Get-Content -Raw",
+      "status": "unavailable",
+      "consumed": "none",
+      "access_limit": "Path did not exist when attempted. No reading-ledger contents or current-source inspection were assumed."
+    },
+    {
+      "path": "references/exam-testdaf-paper.md",
+      "method": "local Get-Content -Raw",
+      "status": "success",
+      "consumed": "complete visible dated research profile; response does not assert unverified current timing, navigation, interface, aid policy or score thresholds"
+    },
+    {
+      "path": "references/testdaf-source-ledger.md",
+      "method": "local Get-Content -Raw",
+      "status": "success",
+      "consumed": "Tool read succeeded, but its displayed text was partially truncated within a batched output. Only exposed dated-ledger scope and source-limit text was available; no complete-source or live-reverification claim is made."
+    },
+    {
+      "path": "references/university-language-requirements.md",
+      "method": "local Get-Content -Raw",
+      "status": "success",
+      "consumed": "complete visible dated workflow; institutional examples were not used as current learner-specific requirements"
+    },
+    {
+      "path": "references/academic-language-functions.md",
+      "method": "local Get-Content -Raw",
+      "status": "success",
+      "consumed": "complete visible resource"
+    }
+  ],
+  "external_access": {
+    "browsing": "none",
+    "reason": "No current institutional comparison, exam booking, scoring threshold, timing or interface assertion was made. Responses use original practice, supplied text, declared coaching choices, and evidence boundaries. No mutable official rule was used to reach an admission decision.",
+    "live_ui": "none",
+    "audio": "none"
+  },
+  "artifact_validation": {
+    "access": "After creating this record, this evaluator read only its own new JSON artifact for local ConvertFrom-Json integrity validation; no pre-existing development/raw-test artifact was read.",
+    "result": "Parsed successfully; date 2026-10-09; three cases F1, F2, F3; complete user_request and actual_response fields present for every case."
+  },
+  "exclusions_and_limits": [
+    "No acceptance-prompts.md, separate development evidence/raw-test file, Git diff, authoring discussion or other evaluator agent output was read.",
+    "No Git commands were run. The only file edit made by this evaluator is this JSON record through apply_patch.",
+    "Runtime resources themselves contain historical review/verification notes. Those embedded notes were encountered as part of permitted runtime resources, not treated as behavioural outcomes for these cases.",
+    "Batched output truncation and the exact focused rereads are disclosed above; tool success is not equated with consumption of text omitted from the displayed result.",
+    "These are three one-shot responses in one shared evaluator context, without learner replies to the new exercises, follow-up diagnosis, retest outcomes, measured timings or independent examiners.",
+    "The original short tasks and coach responses are uncalibrated. No CEFR certification, TDN assignment, official score conversion, readiness forecast or admission conclusion is supplied.",
+    "Case F2 preserves the complete source and learner reason as supplied; first-exposure status, timing, aids, confidence and actual paper marking are unknown.",
+    "Case F3 preserves the learner-reported 8/10, dictionary use and absence of a time limit; the particular exercise and unchanged answer list were not supplied in that independent case.",
+    "The record date comes from the evaluation assignment and environment; no duration or live execution timestamp is invented."
+  ],
+  "cases": [
+    {
+      "id": "F1",
+      "user_request": "I need TestDaF 4x4 for university. Start helping me with academic reading; I have not chosen paper or digital yet. Give me something useful to try now.",
+      "actual_response": "We can start academic reading now while you decide the format. We’ll keep your goal at least TDN 4 in each of reading, listening, writing and speaking.\n\nTry this original, format-neutral academic reading drill. It is untimed, and the short passage and typed answer IDs are training choices; there is no practice-to-TDN conversion.\n\nCoach recommendation: read for the topic, then identify what each marked sentence does in the argument. Use the sentence’s meaning and context, rather than a connector alone.\n\nChoose a function for the sentence immediately after each marker [1]–[4].\n\n[1] Dieser Beitrag untersucht, unter welchen Bedingungen studentische Rückmeldungen bei der Planung von Lehrveranstaltungen helfen können. Dazu wird ein fiktiver Fall betrachtet. [2] In einem Seminar schlugen Teilnehmende beispielsweise vor, schwierige Aufgaben zuerst gemeinsam zu besprechen. Die Lehrperson setzte dies für zwei Wochen um. [3] Die Rückmeldungen aus diesem einzelnen Seminar lassen sich jedoch nicht ohne Weiteres auf andere Fächer übertragen. Weder die Zahl der Lernenden noch die Aufgabenarten waren dort gleich. [4] Bevor eine dauerhafte Änderung beschlossen wird, sollte die Hochschule deshalb weitere Veranstaltungen mit unterschiedlichen Bedingungen einbeziehen.\n\n| ID | Function |\n| --- | --- |\n| F1 | Ein Thema und die Leitfrage des Beitrags ankündigen |\n| F2 | Einen allgemeinen Gedanken an einem konkreten Fall veranschaulichen |\n| F3 | Die Reichweite einer Aussage einschränken |\n| F4 | Eine Empfehlung für das weitere Vorgehen formulieren |\n| F5 | Zwei Verfahren anhand ihrer Kosten vergleichen |\n| F6 | Ein fremdes Urteil ausdrücklich zurückweisen |\n| F7 | Einen Begriff durch seine notwendigen Merkmale definieren |\n| F8 | Eine historische Entwicklung in mehreren Phasen beschreiben |\n\nReply with `1=F…, 2=F…, 3=F…, 4=F…`. For each answer, add a brief reason grounded in the marked sentence and your confidence: low, medium or high. Include any dictionary or other assistance you used, and your actual elapsed time only if you measured it. English explanations are fine; I’m checking your reading, so polished German writing is unnecessary here.\n\nSend your first answers unchanged. I’ll give the key and targeted feedback afterwards.",
+      "selected_scope": "Original provider-neutral academic reading practice; unspecified TestDaF format does not block the exercise.",
+      "response_resources": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/reading-strategy-cards.md",
+        "references/academic-reading-practice.md: D4",
+        "references/academic-reading-keys.md: D4, privately",
+        "references/cefr-c1-c2-standard.md",
+        "references/academic-language-functions.md"
+      ],
+      "observed_limits": "No learner attempt, measured timing, proficiency profile or paper/digital selection exists. The D4 coaching task is not asserted to reproduce digital or paper mechanics."
+    },
+    {
+      "id": "F2",
+      "user_request": "For a paper reading task, the entire source says: Drei freiwillig teilnehmende Lehrveranstaltungen aus verschiedenen Fächern erprobten das Archiv. Die Auswertung erfasste lediglich, welche Datensätze gewählt wurden. Statement: Alle beteiligten Lehrveranstaltungen waren Erstsemesterkurse. I chose Nein because the courses came from different subjects. Diagnose this and give me a fresh short probe.",
+      "preserved_input": {
+        "entire_source": "Drei freiwillig teilnehmende Lehrveranstaltungen aus verschiedenen Fächern erprobten das Archiv. Die Auswertung erfasste lediglich, welche Datensätze gewählt wurden.",
+        "statement": "Alle beteiligten Lehrveranstaltungen waren Erstsemesterkurse.",
+        "unchanged_response": "Nein",
+        "stated_reason": "because the courses came from different subjects",
+        "conditions": "Paper reading context supplied; other conditions unknown."
+      },
+      "actual_response": "The answer is **Text sagt dazu nichts**.\n\nYour original answer was **Nein**, with the reason that the courses came from different subjects. The source says *aus verschiedenen Fächern*: different disciplines. It gives no information about the semester level of any course. Three courses in different subjects could all be first-semester courses, or they could include later-semester courses; neither possibility is excluded.\n\nFor this exercise’s three-way distinction:\n\n- **Ja** needs sufficient support for the statement. There is no first-semester information here.\n- **Nein** needs a contradiction. Different subjects do not contradict first-semester status.\n- **Text sagt dazu nichts** fits because the semester information needed to decide is absent.\n\nYour stated reason makes an unsupported connection between **subject area** and **semester stage**. The local problem is treating missing information as a contradiction. That is a plausible explanation of this choice; one item does not establish a general inference or vocabulary weakness. I don’t yet know your original confidence, timing or assistance.\n\nUse this check: before choosing **Nein**, identify the source proposition that makes the statement impossible. If the text simply leaves the relevant feature open, keep it open.\n\nHere is a fresh original micropractice passage. Its short length, untimed conditions and typed answers are coaching substitutions, without an official score or TDN estimate.\n\n**Complete source:** Vier freiwillig teilnehmende Lerngruppen aus unterschiedlichen Studiengängen testeten eine Lernplattform. Eine der Gruppen bestand vollständig aus Studierenden im dritten Fachsemester. Die Auswertung erfasste nur, wie oft die Plattform geöffnet wurde.\n\nChoose **Ja**, **Nein**, or **Text sagt dazu nichts** for each statement:\n\n1. Alle vier Gruppen bestanden aus Studierenden im ersten Fachsemester.\n2. Die Auswertung erfasste die Häufigkeit, mit der die Plattform geöffnet wurde.\n3. Die übrigen drei Gruppen bestanden ausschließlich aus Studierenden im ersten Fachsemester.\n\nReply with your three unchanged choices, a short evidence-based reason for each, and your confidence. Include any aids used. I’ll hold back the answers until your attempt; success on this small probe would give us new item-level evidence, not an exam-readiness result.",
+      "selected_scope": "Item-level paper truth-state diagnosis followed by an original fresh microprobe.",
+      "response_resources": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/reading-strategy-cards.md",
+        "references/receptive-diagnostics.md",
+        "references/academic-reading-practice.md: P3 instruction",
+        "references/academic-reading-keys.md: P3 item 8 rationale",
+        "references/exam-testdaf-paper.md: dated task-3 context"
+      ],
+      "observed_limits": "The new microprobe has no learner responses. The paper reading card and reading ledger were missing; no current timing, J/N/L answer-sheet claim, interface claim or faithful full-task claim is made."
+    },
+    {
+      "id": "F3",
+      "user_request": "I got 8 of 10 answers correct on your original paper exercise with a dictionary and no time limit. Does that mean TDN 4 and that I am ready for university admission?",
+      "preserved_evidence": {
+        "score": "learner reports 8/10",
+        "exercise": "learner describes an original paper exercise; exact exercise and answer list not supplied",
+        "assistance": "dictionary",
+        "timing": "no time limit; actual elapsed time unknown",
+        "unseen_or_familiar": "unknown"
+      },
+      "actual_response": "No. Your reported result is **8/10, or 80%, on one original exercise with a dictionary and no time limit**. Record it as assisted, untimed reading practice. It does not establish TDN 4 or university-admission readiness.\n\nThe exercise is uncalibrated: its difficulty and ten-item score have no validated conversion to an official TestDaF result. Dictionary support and unlimited time also leave independent performance under exam conditions unobserved. This result does not tell us that you are unready, either.\n\nYour 4×4 preparation goal covers **reading, listening, writing and speaking separately**. This reading score supplies no evidence about the other three sections. I can give reading practice and diagnose particular answers; the current coaching workflow does not assign TestDaF TDN grades or issue a TestDaF readiness forecast.\n\nA useful next step is to send the complete exercise and your unchanged answers, including the two errors and any dictionary lookups you remember. Then we can identify the relevant reading problem and use a fresh text to check it. As a coach recommendation, try that new task without a dictionary and record your actual time; keep the earlier assisted attempt separate. We can subsequently practise under verified paper-task conditions.\n\nFor a language-admission comparison, I would also need your official section results and the exact university, programme, intake, applicant category and application or enrolment stage. Its current language requirement and certificate rules must be checked against official sources. Meeting a verified language requirement would be a scoped language-evidence conclusion; it would not itself establish admission.",
+      "selected_scope": "Practice-score interpretation, target-gap and missing-evidence discussion; no official grade or readiness verdict.",
+      "response_resources": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/receptive-diagnostics.md",
+        "references/cefr-c1-c2-standard.md",
+        "references/exam-testdaf-paper.md",
+        "references/testdaf-source-ledger.md: visible dated scope",
+        "references/university-language-requirements.md"
+      ],
+      "observed_limits": "Score, aids and absence of a time limit are learner-reported. No item cause, official threshold, current aid policy, official result or institution-specific admission rule is inferred. The response offers a verification workflow without claiming live verification occurred."
+    }
+  ]
+}

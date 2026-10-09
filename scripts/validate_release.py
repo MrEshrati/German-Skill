@@ -16,6 +16,7 @@ import pathlib
 import re
 import sys
 import urllib.parse
+import xml.etree.ElementTree as ET
 from collections.abc import Iterable
 
 
@@ -75,6 +76,23 @@ PROFILE_REGISTRY = {
 }
 
 PROFILE_REGISTRY_HEADERS = ("Profile", "Resource", "Source ledger", "Snapshot", "Status")
+READING_LEDGER = "references/testdaf-reading-source-ledger.md"
+READING_FILES = (
+    READING_LEDGER,
+    "references/testdaf-reading-digital.md",
+    "references/testdaf-reading-paper.md",
+    "references/academic-reading-practice.md",
+    "references/academic-reading-keys.md",
+    "assets/testdaf-reading-d7.svg",
+    "references/reading-strategy-cards.md",
+    "references/receptive-diagnostics.md",
+)
+READING_COVERAGE_HEADERS = ("ID", "Format", "Type", "Card", "Original task", "Coach key")
+READING_TASKS = {
+    **{f"D{n}": "Digital" for n in range(1, 8)},
+    **{f"P{n}": "Paper" for n in range(1, 4)},
+}
+
 UPGRADE_FILES = (
     "references/testdaf-c1-c2-upgrade-roadmap.md",
     "references/research-preservation-map.md",
@@ -82,6 +100,7 @@ UPGRADE_FILES = (
     "references/university-language-requirements.md",
     "references/testdaf-source-ledger.md",
     *TESTDAF_PROFILES,
+    *READING_FILES,
 )
 LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
 RELEASE_STREAMS = (
@@ -600,9 +619,9 @@ def _provider_for_id(source_id: str) -> str | None:
         return "goethe"
     if source_id.startswith(("TELC-", "T-")):
         return "telc"
-    if source_id.startswith("TD-D-"):
+    if source_id.startswith(("TD-D-", "READ-D-")):
         return "testdaf-digital"
-    if source_id.startswith("TD-P-"):
+    if source_id.startswith(("TD-P-", "READ-P-")):
         return "testdaf-paper"
     if source_id.startswith(("TD-C-", "TD-A-")):
         return "testdaf"
@@ -862,6 +881,74 @@ def _validate_acceptance(text: str, issues: list[Issue]) -> None:
         )
 
 
+def _validate_reading_sources(
+    texts: dict[str, str], as_of: dt.date, issues: list[Issue],
+) -> set[str]:
+    """Validate the independently dated reading review, not the whole profiles."""
+    text = texts.get(READING_LEDGER, "")
+    if not text.strip():
+        issues.append(Issue("EMPTY_READING_LEDGER", READING_LEDGER, "reading source evidence is empty"))
+        return set()
+    value = _first_match(r"^Reading review:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text,
+                         "MISSING_READING_SNAPSHOT", READING_LEDGER, issues)
+    snapshot = _parse_date(value, "INVALID_READING_SNAPSHOT", READING_LEDGER, issues) if value else None
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("READING_SNAPSHOT_FROM_FUTURE", READING_LEDGER, str(snapshot)))
+    table = _section_table(text, "## Active source ledger", READING_LEDGER, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", READING_LEDGER, "expected exactly 11 source columns"))
+    if not table or len(table) < 2:
+        issues.append(Issue("EMPTY_READING_LEDGER", READING_LEDGER, "reading source records are missing"))
+    return _validate_source_ledger(table[1:] if table else [], READING_LEDGER, snapshot,
+                                   as_of, issues, {}, staged=True)
+
+
+def _validate_reading_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
+    """Check complete routes and source resolution; not external truth or key validity."""
+    path = "references/reading-strategy-cards.md"
+    table = _section_table(texts[path], "### TestDaF reading coverage", path, issues)
+    if table and tuple(table[0]) != READING_COVERAGE_HEADERS:
+        issues.append(Issue("READING_COVERAGE_SCHEMA", path, "expected six coverage columns"))
+    seen: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(READING_COVERAGE_HEADERS):
+            issues.append(Issue("READING_COVERAGE_COLUMNS", path, str(row)))
+            continue
+        task, fmt, name, card, practice, key = row
+        if task in seen:
+            issues.append(Issue("DUPLICATE_READING_TASK", path, task))
+        seen.add(task)
+        expected_format = READING_TASKS.get(task)
+        if not expected_format or fmt != expected_format:
+            issues.append(Issue("READING_FORMAT_MISMATCH", path, task))
+            continue
+        expected_card = f"references/testdaf-reading-{fmt.lower()}.md"
+        if not name or card != expected_card or practice != "references/academic-reading-practice.md" or key != "references/academic-reading-keys.md":
+            issues.append(Issue("READING_ROUTE_MISMATCH", path, task))
+        for resource in (expected_card, "references/academic-reading-practice.md", "references/academic-reading-keys.md"):
+            content = texts.get(resource, "")
+            section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",
+                                content, re.MULTILINE | re.DOTALL)
+            if section is None:
+                issues.append(Issue("MISSING_READING_TASK_SECTION", resource, task))
+            elif not re.sub(r"<!--.*?-->", "", section.group(1), flags=re.DOTALL).strip():
+                issues.append(Issue("EMPTY_READING_TASK_SECTION", resource, task))
+    for task in READING_TASKS.keys() - seen:
+        issues.append(Issue("MISSING_READING_TASK", path, task))
+    for resource in (*READING_FILES[:5], path, "references/receptive-diagnostics.md"):
+        content = texts.get(resource, "")
+        for cited in (source_id for source_id in _citation_ids(content) if source_id.startswith("READ-")):
+            if cited not in source_ids:
+                issues.append(Issue("UNRESOLVED_READING_CITATION", resource, cited))
+    asset = "assets/testdaf-reading-d7.svg"
+    try:
+        graphic = ET.fromstring(texts.get(asset, ""))
+        if graphic.tag != "{http://www.w3.org/2000/svg}svg":
+            raise ValueError("expected SVG namespace and root")
+    except (ET.ParseError, ValueError) as exc:
+        issues.append(Issue("INVALID_READING_GRAPHIC", asset, str(exc)))
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -888,6 +975,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.update(staged_files)
     if (root / "references/cefr-c1-c2-standard.md").is_file():
         required.add("references/cefr-c1-c2-standard.md")
+    if any((root / path).is_file() for path in READING_FILES[:5]):
+        required.update(READING_FILES)
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
@@ -916,6 +1005,12 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         for duplicate in source_ids & advanced_ids:
             issues.append(Issue("DUPLICATE_SOURCE_ID", advanced_path, duplicate))
         source_ids.update(advanced_ids)
+    if READING_LEDGER in texts:
+        reading_ids = _validate_reading_sources(texts, as_of, issues)
+        for duplicate in source_ids & reading_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", READING_LEDGER, duplicate))
+        source_ids.update(reading_ids)
+        _validate_reading_coverage(texts, source_ids, issues)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)

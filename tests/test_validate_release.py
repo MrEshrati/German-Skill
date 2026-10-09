@@ -18,13 +18,15 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 8)
+AS_OF = dt.date(2026, 10, 9)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
 TD_LEDGER = "references/testdaf-source-ledger.md"
 DIGITAL_PROFILE = "references/exam-testdaf-digital.md"
 PAPER_PROFILE = "references/exam-testdaf-paper.md"
+READING_LEDGER = "references/testdaf-reading-source-ledger.md"
+READING_INDEX = "references/reading-strategy-cards.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -309,9 +311,11 @@ class ReleaseValidationTests(unittest.TestCase):
     def test_preserved_1_0_release_accepts_independent_staged_research_dates(self):
         # Reconstruct the historical active ledger: step-4 language records are
         # integrated development sources, not part of the 1.0.0 snapshot.
+        # Their later claim-change entries also belong to the development ledger.
         self._write(LEDGER, "\n".join(
             line for line in self._read(LEDGER).splitlines()
             if not line.startswith("| LANG-")
+            and not re.match(r"^\| 2026-10-\d{2} \| 2\.0\.0-dev\.\d+ \|", line)
         ) + "\n")
         lines, row_index = self._first_table_data_row(LEDGER, "## Claim change log")
         cells = validate_release._row_cells(lines[row_index])
@@ -521,6 +525,135 @@ class ReleaseValidationTests(unittest.TestCase):
         lines[index] = self._render_row(cells)
         self._write_lines(path, lines)
         self._assert_only_issue("STALE_ADVANCED_SOURCE", path)
+
+    def _reading_provider_source(self):
+        for line in self._read(READING_LEDGER).splitlines():
+            if line.startswith("| READ-D-"):
+                cells = validate_release._row_cells(line)
+                if "official" in cells[1].casefold():
+                    return cells[0]
+        self.fail("fixture drift: no official digital reading source")
+
+    def test_reading_coverage_cannot_drop_a_type(self):
+        self._write(READING_INDEX, "\n".join(
+            line for line in self._read(READING_INDEX).splitlines()
+            if not line.startswith("| D7 |")
+        ) + "\n")
+        self._assert_only_issue("MISSING_READING_TASK", READING_INDEX)
+
+    def test_reading_route_cannot_mix_formats(self):
+        lines, index = self._first_table_data_row(READING_INDEX, "### TestDaF reading coverage")
+        cells = validate_release._row_cells(lines[index])
+        cells[3] = "references/testdaf-reading-paper.md"
+        lines[index] = self._render_row(cells)
+        self._write_lines(READING_INDEX, lines)
+        self._assert_only_issue("READING_ROUTE_MISMATCH", READING_INDEX)
+
+    def test_reading_format_cannot_relabel_a_type(self):
+        lines, index = self._first_table_data_row(READING_INDEX, "### TestDaF reading coverage")
+        cells = validate_release._row_cells(lines[index])
+        cells[1] = "Paper"
+        lines[index] = self._render_row(cells)
+        self._write_lines(READING_INDEX, lines)
+        self._assert_only_issue("READING_FORMAT_MISMATCH", READING_INDEX)
+
+    def test_reading_key_section_cannot_be_omitted(self):
+        path = "references/academic-reading-keys.md"
+        self._replace_once(path, "## D4 —", "## X4 —")
+        self._assert_only_issue("MISSING_READING_TASK_SECTION", path)
+
+    def test_reading_citation_must_resolve(self):
+        path = "references/testdaf-reading-digital.md"
+        self._append(path, "\nUnsupported citation [READ-D-UNKNOWN].\n")
+        self._assert_only_issue("UNRESOLVED_READING_CITATION", path)
+
+    def test_empty_reading_evidence_does_not_enable_the_route(self):
+        for text in ("", " \n\t"):
+            with self.subTest(content=repr(text)):
+                self._write(READING_LEDGER, text)
+                self._assert_has_issue("EMPTY_READING_LEDGER", READING_LEDGER)
+
+    def test_empty_reading_keys_do_not_count_as_task_coverage(self):
+        path = "references/academic-reading-keys.md"
+        for text in ("", " \n\t"):
+            with self.subTest(content=repr(text)):
+                self._write(path, text)
+                self._assert_has_issue("MISSING_READING_TASK_SECTION", path)
+
+    def test_header_only_reading_ledger_is_empty(self):
+        source = self._read(READING_LEDGER)
+        self._write(READING_LEDGER, "\n".join(
+            line for line in source.splitlines() if not line.startswith("| READ-")
+        ) + "\n")
+        self._assert_has_issue("EMPTY_READING_LEDGER", READING_LEDGER)
+
+    def test_heading_only_reading_resources_cannot_pass_coverage(self):
+        for path in ("references/testdaf-reading-digital.md",
+                     "references/academic-reading-practice.md",
+                     "references/academic-reading-keys.md"):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                headings = re.findall(r"^## (?:D[1-7]|P[1-3])\s+—[^\n]*$", original, re.MULTILINE)
+                self.assertTrue(headings)
+                self._write(path, "\n\n".join(headings) + "\n")
+                self._assert_has_issue("EMPTY_READING_TASK_SECTION", path)
+                self._write(path, original)
+
+    def test_reading_citation_locators_and_groups_must_resolve(self):
+        for path, citation in (("references/testdaf-reading-digital.md", "[READ-D-UNKNOWN p. 4]"),
+                               (READING_INDEX, "[READ-D-UNKNOWN; READ-P-UNKNOWN]"),
+                               ("references/receptive-diagnostics.md", "[READ-R-UNKNOWN p. 4]")):
+            original = self._read(path)
+            with self.subTest(citation=citation):
+                self._append(path, f"\nUnsupported citation {citation}.\n")
+                self._assert_has_issue("UNRESOLVED_READING_CITATION", path)
+                self._write(path, original)
+
+    def test_reading_graphic_requires_a_valid_svg_root(self):
+        path = "assets/testdaf-reading-d7.svg"
+        for text in ("", " \n\t", "<not-svg />", "<svg>"):
+            with self.subTest(content=repr(text)):
+                self._write(path, text)
+                self._assert_only_issue("INVALID_READING_GRAPHIC", path)
+
+    def test_reading_namespace_freshness_does_not_depend_on_issuer_punctuation(self):
+        source_id = self._reading_provider_source()
+        self._set_source_field(source_id, "Issuer", "g.a.s.t", READING_LEDGER)
+        self._set_source_field(source_id, "Retrieved",
+                               (AS_OF - dt.timedelta(days=93)).isoformat(), READING_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", READING_LEDGER)
+
+    def test_reading_source_ids_must_be_unique(self):
+        source_id = self._reading_provider_source()
+        lines = self._read(READING_LEDGER).splitlines()
+        index = next(i for i, line in enumerate(lines) if line.startswith(f"| {source_id} |"))
+        lines.insert(index, lines[index])
+        self._write_lines(READING_LEDGER, lines)
+        self._assert_only_issue("DUPLICATE_SOURCE_ID", READING_LEDGER)
+
+    def test_reading_review_cannot_come_from_the_future(self):
+        source = self._read(READING_LEDGER)
+        source = re.sub(r"^Reading review:.*$", f"Reading review: **{(AS_OF + dt.timedelta(days=1)).isoformat()}**",
+                        source, count=1, flags=re.MULTILINE)
+        self._write(READING_LEDGER, source)
+        self._assert_only_issue("READING_SNAPSHOT_FROM_FUTURE", READING_LEDGER)
+
+    def test_reading_sources_cannot_postdate_their_own_review(self):
+        self._set_source_field(self._reading_provider_source(), "Retrieved",
+                               (AS_OF + dt.timedelta(days=1)).isoformat(), READING_LEDGER)
+        self._assert_has_issue("SOURCE_AFTER_SNAPSHOT", READING_LEDGER)
+        self._assert_has_issue("SOURCE_FROM_FUTURE", READING_LEDGER)
+
+    def test_reading_sources_have_the_same_92_day_maximum(self):
+        self._set_source_field(self._reading_provider_source(), "Retrieved",
+                               (AS_OF - dt.timedelta(days=93)).isoformat(), READING_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", READING_LEDGER)
+
+    def test_reading_source_exact_92_day_boundary_is_allowed(self):
+        self._set_source_field(self._reading_provider_source(), "Retrieved",
+                               (AS_OF - dt.timedelta(days=92)).isoformat(), READING_LEDGER)
+        issues = self._issues()
+        self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
 
     def test_stable_companion_volume_has_no_invented_quarterly_expiry(self):
         self._set_current_version("2.0.0-dev.1")

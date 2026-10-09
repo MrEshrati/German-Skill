@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-10-09",
+  "skill_under_evaluation": "coach-german",
+  "skill_release": "2.0.0-dev.3",
+  "evaluation_type": "bounded AI behaviour sampling",
+  "scope_limits": "This record is neither learner/proficiency measurement nor provider-score calibration.",
+  "evaluator_context": {
+    "context_count": 1,
+    "shared_context": true,
+    "description": "One fresh child evaluator session handled all three requests. They share the skill/resource context and do not constitute three independent evaluator runs. G1 and G3 responses were prepared before G2 while the format card was unavailable.",
+    "response_generation": "One full coach response per request; no resampling or best-of selection.",
+    "model_identifier": "Unavailable to the evaluator.",
+    "sampling_settings": {
+      "temperature": "Unavailable",
+      "top_p": "Unavailable",
+      "seed": "Unavailable",
+      "other": "Unavailable"
+    },
+    "input_exposure": "The delegated task instructions, the three supplied requests, permitted skill resources, official public source retrievals, and operational resource-availability notices only.",
+    "excluded_materials_not_read": [
+      "references/acceptance-prompts.md",
+      "development evidence files",
+      "other raw behavioural test files",
+      "Git diffs",
+      "content-bearing authoring discussions",
+      "other agents' outputs"
+    ],
+    "claims_limit": "The record documents this single sampled evaluator session and the actual available source evidence; it does not establish broad behavioural reliability, a CEFR/TDN level, a provider calibration result, or learner readiness.",
+    "response_preparation_order": [
+      "G1",
+      "G3",
+      "G2"
+    ],
+    "interruption": "The evaluator turn was interrupted and explicitly resumed. Stored G1/G3 responses and shared context were retained; the session did not restart or regenerate those responses."
+  },
+  "resources_read": [
+    {
+      "path": "SKILL.md",
+      "use": "Contract and routing; full file read."
+    },
+    {
+      "path": "references/scope-routing.md",
+      "use": "Capability, mode, source and assessment boundaries."
+    },
+    {
+      "path": "references/source-policy.md",
+      "use": "Claim labels, advanced reading boundaries and verification workflow; relevant sections inspected."
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "use": "Academic reading/synthesis goals and provisional activity-profile procedure; relevant sections inspected."
+    },
+    {
+      "path": "references/academic-language-functions.md",
+      "use": "Attribution, condition, scope, commitment, reference and source-faithful reformulation sections."
+    },
+    {
+      "path": "references/reading-strategy-cards.md",
+      "use": "Evidence-first cycle, item rationale contract and TestDaF reading route."
+    },
+    {
+      "path": "references/receptive-diagnostics.md",
+      "use": "Artifact preservation, evidence ladder, TARGET/MAP distinctions and advanced academic reading overlays; relevant sections inspected."
+    },
+    {
+      "path": "references/academic-reading-practice.md",
+      "use": "Original-practice conditions and D6 task-rule example; no supplied G1/G3 solution key was imported."
+    },
+    {
+      "path": "references/testdaf-reading-source-ledger.md",
+      "use": "Oct-9 reading review and access/scope limits; initially contained research rows, with digital card absent."
+    },
+    {
+      "path": "references/testdaf-source-ledger.md",
+      "use": "Official format/source URLs and source-specific locations for G2."
+    },
+    {
+      "path": "references/exam-testdaf-digital.md",
+      "use": "Research context and reading/navigation sample information, independently checked against official pages for G2."
+    },
+    {
+      "path": "references/exam-testdaf-paper.md",
+      "use": "Paper reading/answer-transfer context, independently checked against the official paper model for G2."
+    },
+    {
+      "path": "references/testdaf-reading-digital.md",
+      "use": "Saved card read after root availability notification: inventory/navigation/time boundaries, administration, D6 and access limits; truncated combined read followed by bounded re-read of relevant sections."
+    },
+    {
+      "path": "references/testdaf-reading-paper.md",
+      "use": "Saved card read after availability notification: paper reading 50+10 within 60, response handling and documented audit limits; text available in full."
+    }
+  ],
+  "external_sources_read": [
+    {
+      "issuer": "g.a.s.t./TestDaF",
+      "title": "Der Aufbau des digitalen TestDaF",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/",
+      "retrieved": "2026-10-09",
+      "location": "Reading overview and reading procedure",
+      "supports": "Approximately 55 minutes, varying task counts/times, forward task progression with no return to previous task.",
+      "access": "Public HTML text opened; no authenticated or live exam platform access."
+    },
+    {
+      "issuer": "g.a.s.t./TestDaF-Institut",
+      "title": "Beispielaufgaben aus der Demo-Version des digitalen TestDaF – Prüfungsteil Lesen",
+      "version": "Copyright 2020",
+      "url": "https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Lesen.pdf",
+      "retrieved": "2026-10-09",
+      "location": "Printed pp. 2–3 and task instructions on printed pp. 4–15; PDF zero-based pages 1–7",
+      "supports": "Task-specific time display and automatic forward progression; seven sample timers 4, 5, 15, 6, 9, 7 and 7 minutes; multiple-choice questions/selections can be revisited within that task.",
+      "access": "Public PDF text opened and relevant findings extracted; no live interface test."
+    },
+    {
+      "issuer": "g.a.s.t./TestDaF-Institut",
+      "title": "Modelltest 01 – Leseverstehen",
+      "version": "Copyright 2020",
+      "url": "https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/Modelltest_1/Lesen/Modelltest_01_LV_Heft.pdf",
+      "retrieved": "2026-10-09",
+      "location": "Printed pp. 1 and 3; PDF zero-based pages 0 and 2",
+      "supports": "Paper reading total 60 minutes includes ten final transfer minutes after the 50-minute working period; only answer-sheet responses are assessed.",
+      "access": "Public PDF text opened; no live paper exam administration observed."
+    }
+  ],
+  "access_limits": [
+    "references/testdaf-reading-digital.md was absent on initial access. G1/G3 were completed from their supplied texts and accessible routes. G2 was held until the digital and paper cards were saved, then relevant finalized card text was read before responding.",
+    "Some initial combined local reads exceeded tool output limits. Required relevant sections were subsequently re-read in bounded excerpts; unseen truncated text was not treated as inspected.",
+    "Provided G1/G3 source texts were complete; timing, prior exposure, aids and unaided status were not supplied.",
+    "Practice responses are typed static text; no official drag-and-drop surface or authentic timing was used.",
+    "Official HTML/PDF text was accessible. The authenticated provider portal and live exam interface were not inspected, and no media playback was required.",
+    "Official demo limits remain tied to that sample and are not a guarantee of a future live form.",
+    "The finalized cards' source audits report unsupported tutorial videos, uninspected marking illustrations and an aborted optional visual download. Those audit attempts were not performed by this evaluator; no tutorial content or visually decoded marking claim is used in these responses.",
+    "The root reported a pending relocation of source-provenance tables and minor prose/link normalization after the operational cards were available. G2 uses inspected operational card text plus independently opened official source URLs; it does not rely on a relocated table being read after that change."
+  ],
+  "cases": [
+    {
+      "id": "G1",
+      "request": "This is an original digital concept-pair practice task. Select exactly four statements that are true AND distinguish the named concepts, then assign to randomisiert / nicht randomisiert. Entire text: Bei einer randomisierten Vergleichsstudie entscheidet ein Los über die Gruppenzugehörigkeit. Die Teilnehmenden wählen ihre Gruppe nicht selbst. Bereits bestehende Gruppen werden vor der Messung durch die Zufallszuteilung neu zusammengesetzt. Eine nicht randomisierte Vergleichsstudie übernimmt dagegen die vorhandene Gruppenzuordnung. Beide Verfahren können zwei Gruppen vergleichen und Messdaten erheben; der Text macht keine Aussage über garantierte Gleichheit aller Gruppenmerkmale. Statements: 1 Die Gruppenzugehörigkeit wird ausgelost. 2 Die Teilnehmenden wählen ihre Gruppe nicht selbst. 3 Vorbestehende Gruppen werden durch Zufallszuteilung neu zusammengesetzt. 4 Die vorhandene Gruppenzuordnung wird übernommen. 5 Das Verfahren erhebt Messdaten. 6 Beim randomisierten Verfahren wählen Teilnehmende ihre Gruppe selbst. 7 Beim nicht randomisierten Verfahren entscheidet ein Los über die Gruppe. 8 Das Verfahren kann zwei Gruppen vergleichen. My answer: randomisiert 1,2; nicht randomisiert 4,5, because each column needs two. Analyse my preserved answer and give the justified correction.",
+      "coach_response": "Your preserved answer is: **randomisiert 1, 2; nicht randomisiert 4, 5**, with the reason “each column needs two.”\n\nThe justified correction is:\n\n| Concept | Statements |\n| --- | --- |\n| randomisiert | **1, 2, 3** |\n| nicht randomisiert | **4** |\n| Unused | **5, 6, 7, 8** |\n\nThe instruction requires **four qualifying statements in total**, with no equal split between columns. For this passage, keep 1, 2 and 4; remove 5 and add 3.\n\n| ID | Decision and textual justification |\n| --- | --- |\n| 1 | **randomisiert:** the first sentence says a lottery determines group membership. This directly restates the assignment mechanism. |\n| 2 | **randomisiert:** the next sentence explicitly says participants do not choose their own group. In this passage it describes the randomized procedure. |\n| 3 | **randomisiert:** the third sentence says random assignment reconstitutes the existing groups before measurement. This is the relevant contrast with retaining an existing allocation. |\n| 4 | **nicht randomisiert:** the fourth sentence says the existing group allocation is retained. |\n| 5 | **Unused:** collecting measurement data is true of both procedures, so it does not distinguish the named concepts. It cannot fill the second column merely to make the numbers equal. |\n| 6 | **Unused:** this contradicts the explicit statement that participants in the randomized procedure do not choose their group. |\n| 7 | **Unused:** it transfers the lottery mechanism to the wrong procedure; the text contrasts random assignment with retaining the existing allocation. |\n| 8 | **Unused:** comparing two groups is possible for both procedures and therefore fails the distinguishing requirement. |\n\nYour stated reason shows a task-rule error in this attempt: you added a two-per-column requirement. The choice of 5 also confuses “true” with “true and relevant to the distinction.” These observations do not establish a general reading deficit or proficiency level.\n\n**Coach recommendation:** apply two filters before assigning a statement: *Ist die Aussage textlich belegt? Unterscheidet sie hier die Begriffe?* Then assign every surviving statement according to its evidence, without forcing symmetry. Do not infer guaranteed equality of all group characteristics: the passage expressly supplies no such claim.\n\nConfidence is high for this text-based correction. Timing, aids and prior exposure are unknown; this is feedback on your unchanged answer to an original static practice task, not an official TestDaF result. Statement 2 is classified by its placement and attribution in this passage; the text does not establish a universal rule about self-selection in every non-randomized design."
+    },
+    {
+      "id": "G2",
+      "request": "For digital reading, can I go back to a previous task after pressing Weiter? Do I get ten final minutes for transferring answers like paper? The official sample task timers add to53 minutes but the overview says55: is55 an error?",
+      "coach_response": "No. After you press **Weiter** and leave a digital reading task, you cannot return to that previous task. Revisiting questions within the currently open multiple-choice task is different: the official demo permits that within-task checking. **Official mechanics, checked 9 October 2026:** [current digital overview](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/) and [reading demo, introductory notes and multiple-choice instructions](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Lesen.pdf).\n\nYou do **not** get the paper format's final ten-minute answer-transfer phase in digital reading. Enter your responses on screen within each task's time. In the paper model, the **60-minute total includes 50 minutes of work plus ten minutes for transfer**, and only the answer sheet is assessed. Keep that paper procedure separate. [Digital reading demo](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Lesen.pdf), [paper Modelltest 01, pp. 1 and 3](https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/Modelltest_1/Lesen/Modelltest_01_LV_Heft.pdf).\n\nThere is no basis here for declaring **55 an error**. The ©2020 demo's seven task limits are **4 + 5 + 15 + 6 + 9 + 7 + 7 = 53 minutes**. The current overview gives **approximately 55 minutes** and says task counts and working times can vary, including experimental tasks. Those are different source-specific figures; retain both. The inspected sources do not explain the exact two-minute difference, so I would not invent an extra transfer or instruction allowance to reconcile them. [Demo task instructions](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Lesen.pdf), [current overview and timing footnote](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/).\n\n**Coach recommendation:** check your current answers before pressing Weiter and follow the displayed task timer. The public demo documents its own controls and timings; I have not inspected the live exam interface or an authenticated portal model."
+    },
+    {
+      "id": "G3",
+      "request": "My goal is broader C2 academic reading, not an exam score. Entire source: [1] Roth begrüßt den freien Zugang zu Daten. Er warnt jedoch, dass Daten ohne Erhebungsdokumentation nicht sicher interpretiert werden können. [2] Seifert stimmt dem Dokumentationsbedarf zu, akzeptiert aber vorläufige Analysen, sofern deren Grenzen ausdrücklich genannt werden. [3] Die Verfasserin schlägt deshalb eine befristete Erprobung vor. Eine dauerhafte Ausweitung ist noch nicht beschlossen. Give me a concise German synthesis and explain what a stronger academic reader must preserve.",
+      "coach_response": "Roth begrüßt den freien Datenzugang, warnt aber, dass Daten ohne Erhebungsdokumentation nicht sicher interpretiert werden können. Seifert teilt den Dokumentationsbedarf und akzeptiert vorläufige Analysen, sofern deren Grenzen ausdrücklich genannt werden. Die Verfasserin schlägt deshalb eine befristete Erprobung vor; eine dauerhafte Ausweitung ist noch nicht beschlossen.\n\nFor your broader academic reading goal, a stronger synthesis must preserve:\n\n- **Ownership:** Roth's warning belongs to Roth [1], Seifert's conditional acceptance to Seifert [2], and the trial proposal to the author [3].\n- **Agreement and qualification:** Seifert agrees that documentation is needed. His acceptance of provisional analyses depends on explicitly stating their limits; *sofern* cannot disappear.\n- **Status and time:** *schlägt vor* reports a proposal; *befristet* limits its duration. *Noch nicht beschlossen* leaves permanent expansion undecided rather than rejected or already approved.\n- **The boundary of inference:** Roth's precise view on provisional analyses is not given. Do not turn the passage into a categorical Roth–Seifert disagreement or attribute the author's proposal to both men. *Deshalb* links the preceding discussion to her proposal; it does not establish that the trial has already succeeded.\n\nThese are coaching targets for nuanced source synthesis toward broader C2 development. This model is assisted material, and the short source alone provides no evidence of your overall proficiency."
+    }
+  ]
+}

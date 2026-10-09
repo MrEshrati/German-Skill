@@ -1,0 +1,626 @@
+{
+  "review_type": "Independent unkeyed content review of original academic reading exercises",
+  "request": "Independent unkeyed review of ORIGINAL reading items. Read ONLY C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-reading-practice.md and its SVG asset assets/testdaf-reading-d7.svg (or the explicitly equivalent data table). Do NOT read coach keys, other references, git diffs, acceptance prompts, authoring discussions or other agents. Solve every exercise D1–D7 and P1–P3 using supplied text only. Provide exact answers, evidence locations and any ambiguity/alternative defensible key, flawed option/wording or unsupported inference. Do not assume intended answers. Evaluate whether optional P3 extension admits accurate nuanced interpretation. Save full raw solutions/report to references/development-unkeyed-reading-2.0.0-dev.3.json (only permitted edit), with request, evaluator name, date2026-10-09, fork_turns none, actual resources/access method, limitations (shared agent across ten exercises; model settings not exposed), original solutions and defects. No git mutations. Return compact summary plus file path. This is a content review, not provider calibration or learner measurement.",
+  "evaluator_name": "/root/step5_blind_reading (Codex assistant)",
+  "date": "2026-10-09",
+  "fork_turns": "none",
+  "isolation_note": "The task requested a context-free fork. This review context contained the request and general tool instructions, with no keys, authoring discussion or other reviewer output. Spawn configuration was not separately inspected.",
+  "actual_resources_and_access": [
+    {
+      "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-reading-practice.md",
+      "access_method": "PowerShell Get-Content -LiteralPath -Raw via exec_command, complete raw text",
+      "usage": "Only supplied instructions, input and choices; linked keys and other references were not opened."
+    },
+    {
+      "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/assets/testdaf-reading-d7.svg",
+      "access_method": "PowerShell Get-Content -LiteralPath -Raw via exec_command, complete SVG source",
+      "usage": "Accessible description, labels, axis scale and bar sizes read. D7 used explicitly equivalent labelled table, cross-checked against source. No visual rendering."
+    }
+  ],
+  "limitations": [
+    "A single shared evaluator agent solved all ten exercises; these are not ten independent evaluator observations.",
+    "Model settings were not exposed. No exact model identifier, reasoning configuration, sampling seed or temperature is asserted.",
+    "Content review only, not provider calibration, psychometric validation, learner measurement, proficiency estimate or official TestDaF comparison.",
+    "SVG values and source consistency checked; rendered graphic layout/legibility not visually assessed. Labelled-table substitution recorded.",
+    "No coach key, other reference, git diff, acceptance prompt, authoring discussion or other agent accessed. No git commands or mutations.",
+    "Evidence locations are exercise headings, paragraph numbers, sentence/statement IDs in the learner document, not repository line numbers.",
+    "The first report-write command exceeded a Windows process command-length limit and failed before writing; the report was then saved with apply_patch."
+  ],
+  "original_solutions": {
+    "D1": {
+      "raw_response": "1=B, 2=A, 3=C, 4=D, 5=A",
+      "items": [
+        {
+          "id": 1,
+          "answer": "B",
+          "word": "Gruppe",
+          "evidence": "D1 sentences 2–3: voluntary survey participation; following 40 respondents",
+          "reason": "Results refer to the participating group; Ursache/Frist/Anordnung do not supply the referent."
+        },
+        {
+          "id": 2,
+          "answer": "A",
+          "word": "nicht",
+          "evidence": "D1 following sentence: no learning-success information in dataset",
+          "reason": "Exam results were not collected; the other options imply collection."
+        },
+        {
+          "id": 3,
+          "answer": "C",
+          "word": "offen",
+          "evidence": "D1 no exam results and no learning-success information",
+          "reason": "The causal effect remains undecided; neither proven nor excluded."
+        },
+        {
+          "id": 4,
+          "answer": "D",
+          "word": "Begründung",
+          "evidence": "D1 recommendation to retain service refers to positive feedback",
+          "reason": "Positive feedback supplies a reason for the recommendation."
+        },
+        {
+          "id": 5,
+          "answer": "A",
+          "word": "erweitern",
+          "evidence": "D1 final sentence: further investigation of existing data basis",
+          "reason": "Further investigation would expand the data basis, not conceal/abolish/confuse it."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "D2": {
+      "raw_response": "D, E, B, A, C",
+      "order": [
+        "D",
+        "E",
+        "B",
+        "A",
+        "C"
+      ],
+      "evidence_chain": [
+        {
+          "transition": "D → E",
+          "evidence": "D introduces conversion plan and working group; E: Gegen den Plan",
+          "reason": "The objection requires the plan."
+        },
+        {
+          "transition": "E → B",
+          "evidence": "B: Um diesen Einwand zu prüfen",
+          "reason": "Pilot tests the objection about neighboring corridor conversations."
+        },
+        {
+          "transition": "B → A",
+          "evidence": "B introduces an eight-week pilot; A evaluates it Nach acht Wochen",
+          "reason": "Evaluation follows the trial."
+        },
+        {
+          "transition": "A → C",
+          "evidence": "A limits conclusions due to building work; C refers to eingeschränkte Ergebnisse and trial after work ends",
+          "reason": "Follow-up responds to the stated limitation."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "D3": {
+      "raw_response": "1=B, 2=C, 3=A, 4=D, 5=B, 6=C, 7=A",
+      "items": [
+        {
+          "id": 1,
+          "answer": "B",
+          "evidence": "D3 [1], all-day reservations with only short actual use, followed by Deshalb",
+          "reason": "Reservation/use mismatch prompts trial; no table replacement, exclusion or proven quality decline."
+        },
+        {
+          "id": 2,
+          "answer": "C",
+          "evidence": "D3 [2], actual used booked time slots protokolliert; group sizes not counted",
+          "reason": "Counted utilized booked slots, not persons, group members or passed exams."
+        },
+        {
+          "id": 3,
+          "answer": "A",
+          "evidence": "D3 [2], 50% before and 70% during",
+          "reason": "Increase is 20 percentage points; relative increase is 40%, not 20%; not group counts or both buildings."
+        },
+        {
+          "id": 4,
+          "answer": "D",
+          "evidence": "D3 [3], concurrent exams and possible higher demand",
+          "reason": "Exam period may also explain use; other options contradict records, voluntary participation or scope."
+        },
+        {
+          "id": 5,
+          "answer": "B",
+          "evidence": "D3 [4], short meetings suitable; longer slots after justified request",
+          "reason": "Malik supports short bookings with justified exceptions, neither abolition nor universal short limits."
+        },
+        {
+          "id": 6,
+          "answer": "C",
+          "evidence": "D3 [2]–[3], observed change but causal share unknown, restricted sample and unmeasured quality",
+          "reason": "Observed use change does not isolate system effect; full causation, universal representation and quality effect unsupported."
+        },
+        {
+          "id": 7,
+          "answer": "A",
+          "evidence": "D3 [5], continued new-building study and exam-free phase data",
+          "reason": "Both-building rollout undecided; exception removal and exam grades are not the stated plan."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "D4": {
+      "raw_response": "1=F1, 2=F2, 3=F3, 4=F4",
+      "items": [
+        {
+          "id": 1,
+          "answer": "F1",
+          "evidence": "D4 sentence immediately after [1]",
+          "reason": "Announces topic and question about conditions for useful student feedback."
+        },
+        {
+          "id": 2,
+          "answer": "F2",
+          "evidence": "D4 sentence immediately after [2]",
+          "reason": "Specific seminar example illustrates general idea."
+        },
+        {
+          "id": 3,
+          "answer": "F3",
+          "evidence": "D4 sentence immediately after [3]",
+          "reason": "Limits transfer from this single seminar to other subjects."
+        },
+        {
+          "id": 4,
+          "answer": "F4",
+          "evidence": "D4 sentence immediately after [4]",
+          "reason": "Recommends further varied courses before permanent change."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": [],
+      "note": "No cost comparison, explicit rejection of someone else's judgment, definition or phased history appears."
+    },
+    "D5": {
+      "raw_response": "1=both, 2=A, 3=B, 4=neither, 5=B, 6=A, 7=neither",
+      "items": [
+        {
+          "id": 1,
+          "answer": "both",
+          "evidence": "D5 A: melden sich vorher an; B: Nach vorheriger Anmeldung",
+          "reason": "Both require registration."
+        },
+        {
+          "id": 2,
+          "answer": "A",
+          "evidence": "D5 A: online; B: campus and no digital access",
+          "reason": "Online mode permits home use under ordinary internet-access conditions; campus-only B does not."
+        },
+        {
+          "id": 3,
+          "answer": "B",
+          "evidence": "D5 B: joint work on longer drafts; A expressly excludes longer joint revision",
+          "reason": "Only B matches."
+        },
+        {
+          "id": 4,
+          "answer": "neither",
+          "evidence": "D5 both: all semesters",
+          "reason": "Exclusive first-semester access contradicted."
+        },
+        {
+          "id": 5,
+          "answer": "B",
+          "evidence": "D5 B Thursday; A Tuesday",
+          "reason": "Only B Thursday."
+        },
+        {
+          "id": 6,
+          "answer": "A",
+          "evidence": "D5 A: jeweils eine konkrete Frage mit einer Tutorin",
+          "reason": "Single concrete question is A's described purpose; B works on longer drafts."
+        },
+        {
+          "id": 7,
+          "answer": "neither",
+          "evidence": "D5 both: kostenlos",
+          "reason": "Neither charges fees."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": [],
+      "minor_inference_note": "Item 2 uses conventional implication from online to usable at home rather than explicit home wording. Ordinary internet access is assumed; no competing answer results."
+    },
+    "D6": {
+      "raw_response": "Querschnitt: 2, 3; Längsschnitt: 1, 4; unused: 5, 6, 7, 8",
+      "selected": {
+        "Querschnitt": [
+          2,
+          3
+        ],
+        "Längsschnitt": [
+          1,
+          4
+        ]
+      },
+      "unused": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "items": [
+        {
+          "id": 1,
+          "status": "selected",
+          "answer": "Längsschnitt",
+          "evidence": "D6: dieselben Personen zu mehreren Zeitpunkten",
+          "reason": "Same-person repeated observations distinguish the described longitudinal design."
+        },
+        {
+          "id": 2,
+          "status": "selected",
+          "answer": "Querschnitt",
+          "evidence": "D6 first sentence: mehrere Gruppen einmal zum gleichen Zeitpunkt",
+          "reason": "One-time common survey distinguishes cross-sectional design."
+        },
+        {
+          "id": 3,
+          "status": "selected",
+          "answer": "Querschnitt",
+          "evidence": "D6 second sentence: compare groups at that one time",
+          "reason": "Explicit cross-sectional comparison."
+        },
+        {
+          "id": 4,
+          "status": "selected",
+          "answer": "Längsschnitt",
+          "evidence": "D6 longitudinal sentence: observe respective changes; cross-sectional changes not followed",
+          "reason": "Individual change over time is the stated distinguishing feature."
+        },
+        {
+          "id": 5,
+          "status": "unused",
+          "evidence": "D6: neither procedure alone establishes secure causal relationship",
+          "reason": "Contradicted for both."
+        },
+        {
+          "id": 6,
+          "status": "unused",
+          "evidence": "D6: one-time cross-sectional survey does not follow individual change over time",
+          "reason": "Contradicted."
+        },
+        {
+          "id": 7,
+          "status": "unused",
+          "evidence": "D6: same persons longitudinally; one survey cross-sectionally",
+          "reason": "Exclusive new people at each survey is not described and conflicts with longitudinal design."
+        },
+        {
+          "id": 8,
+          "status": "unused",
+          "evidence": "D6 final sentence: both provide data requiring evaluation",
+          "reason": "True but not distinguishing, so explicitly ineligible."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "D7": {
+      "raw_response": "S2, S4, S6",
+      "incorrect_ids": [
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "graphic_substitution": "Explicitly equivalent labelled data table used and cross-checked against SVG source; no rendered visual.",
+      "data_used": {
+        "2024": 80,
+        "2025": 100,
+        "2026": 120
+      },
+      "source_consistency": "SVG description and labels show 80/100/120. Bar widths 240/300/360 match axis scale 3 SVG units per seat.",
+      "items": [
+        {
+          "id": "S1",
+          "status": "correct",
+          "evidence": "D7 table 2026 and SVG 2026 label",
+          "reason": "Year-end 2026 has 120 seats."
+        },
+        {
+          "id": "S2",
+          "status": "incorrect",
+          "evidence": "D7 table 2024/2026 and SVG labels",
+          "reason": "120 − 80 = 40 additional seats, not ten."
+        },
+        {
+          "id": "S3",
+          "status": "correct",
+          "evidence": "D7 passage sentence 3",
+          "reason": "Reservations possible since 2025."
+        },
+        {
+          "id": "S4",
+          "status": "incorrect",
+          "evidence": "D7 passage sentence 3: aller Semester",
+          "reason": "All semesters, not first semester only."
+        },
+        {
+          "id": "S5",
+          "status": "correct",
+          "evidence": "D7 survey sentence",
+          "reason": "Answers describe only voluntary respondents' perceptions."
+        },
+        {
+          "id": "S6",
+          "status": "incorrect",
+          "evidence": "D7 passage: Studienleistungen ... nicht gemessen",
+          "reason": "Directly reverses nonmeasurement."
+        },
+        {
+          "id": "S7",
+          "status": "correct",
+          "evidence": "D7 final sentence",
+          "reason": "Further use evaluation before expansion decision."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "P1": {
+      "raw_response": "1=G, 2=C, 3=F, 4=D, 5=H, 6=B, 7=E, 8=I, 9=I, 10=I",
+      "items": [
+        {
+          "id": 1,
+          "answer": "G",
+          "evidence": "P1 G: portal self-study, no fixed session, any time",
+          "reason": "Meets topic and variable-schedule requirement."
+        },
+        {
+          "id": 2,
+          "answer": "C",
+          "evidence": "P1 C: beginner statistics, Tuesday evening online, fee",
+          "reason": "Matches all requirements."
+        },
+        {
+          "id": 3,
+          "answer": "F",
+          "evidence": "P1 F: literature research Monday online for bachelor/master",
+          "reason": "Master eligibility and activity/time/mode match; required registration conflicts with no need."
+        },
+        {
+          "id": 4,
+          "answer": "D",
+          "evidence": "P1 D: enrolled doctoral students, Thursday morning, scholarship advice",
+          "reason": "Matches all requirements."
+        },
+        {
+          "id": 5,
+          "answer": "H",
+          "evidence": "P1 H: English argumentation Tuesday noon online",
+          "reason": "Matches all requirements."
+        },
+        {
+          "id": 6,
+          "answer": "B",
+          "evidence": "P1 B: German seminar texts, Saturday campus, free",
+          "reason": "Matches all requirements."
+        },
+        {
+          "id": 7,
+          "answer": "E",
+          "evidence": "P1 E: German conversation Tuesday evening campus",
+          "reason": "Matches all requirements."
+        },
+        {
+          "id": 8,
+          "answer": "I",
+          "evidence": "P1 need 8 requires Saturday; C runs Tuesday",
+          "reason": "No available beginner-statistics offer meets mandatory day."
+        },
+        {
+          "id": 9,
+          "answer": "I",
+          "evidence": "P1 all offers A–H; need 9 paid tutor job",
+          "reason": "No paid employment offer."
+        },
+        {
+          "id": 10,
+          "answer": "I",
+          "evidence": "P1 instructions: A already used and unavailable; only A Sunday tour",
+          "reason": "Substantive match A is unavailable, so I; A is not a defensible key under the explicit rule."
+        }
+      ],
+      "constraint_check": "B–H each used once, A not used, I used three times as permitted.",
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "P2": {
+      "raw_working_response": "1=B, 2=A, 3=C, 4=B, 5=C, 6=A, 7=B, 8=C, 9=A, 10=B",
+      "raw_final_answer_sheet_response": "1=B, 2=A, 3=C, 4=B, 5=C, 6=A, 7=B, 8=C, 9=A, 10=B",
+      "transfer_note": "Separate strings recorded but identical; no learner transfer or timing measurement.",
+      "items": [
+        {
+          "id": 1,
+          "answer": "B",
+          "evidence": "P2 [1], repeated organizational questions, explicitly not poor grades",
+          "reason": "B states the origin; telephone advice continued."
+        },
+        {
+          "id": 2,
+          "answer": "A",
+          "evidence": "P2 [1], organizational answers and no text evaluation; [2] confidential personal channel elsewhere",
+          "reason": "A describes forum scope; B/C misstate channel/purpose."
+        },
+        {
+          "id": 3,
+          "answer": "C",
+          "evidence": "P2 [2], nur an Werktagen",
+          "reason": "Weekdays only."
+        },
+        {
+          "id": 4,
+          "answer": "B",
+          "evidence": "P2 [2], urgent problems retain telephone advice",
+          "reason": "Existing telephone channel handles urgency."
+        },
+        {
+          "id": 5,
+          "answer": "C",
+          "evidence": "P2 [3]: 90 respondents; 54 users; 36 users prefer forum",
+          "reason": "54 answers the use-count question."
+        },
+        {
+          "id": 6,
+          "answer": "A",
+          "evidence": "P2 [3], negative-experience participants may respond less",
+          "reason": "Possible self-selection limits general preference inference."
+        },
+        {
+          "id": 7,
+          "answer": "B",
+          "evidence": "P2 [4], visible overview of open questions",
+          "reason": "Berger's explicit request."
+        },
+        {
+          "id": 8,
+          "answer": "C",
+          "evidence": "P2 [4], advice team accepts overview; weekend change undecided",
+          "reason": "Only overview accepted."
+        },
+        {
+          "id": 9,
+          "answer": "A",
+          "evidence": "P2 [5], next-semester trial/documentation before permanent decision",
+          "reason": "Follow-up evidence precedes continuation decision."
+        },
+        {
+          "id": 10,
+          "answer": "B",
+          "evidence": "P2 [5], quality unstudied and improvement open",
+          "reason": "Neither improvement nor deterioration proved."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": []
+    },
+    "P3": {
+      "raw_response": "1=Nein, 2=Ja, 3=Nein, 4=Ja, 5=Nein, 6=Ja, 7=Nein, 8=Text sagt dazu nichts, 9=Nein, 10=Text sagt dazu nichts",
+      "items": [
+        {
+          "id": 1,
+          "answer": "Nein",
+          "evidence": "P3 [1], preliminary observations allowed if clearly marked",
+          "reason": "Contradicts confirmed-results-only restriction."
+        },
+        {
+          "id": 2,
+          "answer": "Ja",
+          "evidence": "P3 [2], two questions: access versus interpretation",
+          "reason": "Directly stated distinction."
+        },
+        {
+          "id": 3,
+          "answer": "Nein",
+          "evidence": "P3 [2], accessible dataset can be unsuitable for a question",
+          "reason": "Contradicts universal suitability."
+        },
+        {
+          "id": 4,
+          "answer": "Ja",
+          "evidence": "P3 [3], required collection description, known limits and population",
+          "reason": "Both named particulars are required."
+        },
+        {
+          "id": 5,
+          "answer": "Nein",
+          "evidence": "P3 [4], repeat collection may be necessary after changed conditions/question",
+          "reason": "Her acceptance of needed repetition contradicts abolishing every repeat."
+        },
+        {
+          "id": 6,
+          "answer": "Ja",
+          "evidence": "P3 [5], not always impermissible; expressly exploratory process can be sensible",
+          "reason": "Seifert concedes legitimate post hoc exploration."
+        },
+        {
+          "id": 7,
+          "answer": "Nein",
+          "evidence": "P3 [6], Prüfungsnoten ... nicht erhoben",
+          "reason": "Direct contradiction."
+        },
+        {
+          "id": 8,
+          "answer": "Text sagt dazu nichts",
+          "evidence": "P3 [6], three voluntary courses with different subjects but no semester information",
+          "reason": "Subject diversity neither confirms nor contradicts all being first-semester bachelor courses."
+        },
+        {
+          "id": 9,
+          "answer": "Nein",
+          "evidence": "P3 [6], Erst danach ... über eine Ausweitung entschieden",
+          "reason": "Future decision after trial contradicts already-final expansion decision."
+        },
+        {
+          "id": 10,
+          "answer": "Text sagt dazu nichts",
+          "evidence": "P3 [7], effort/long-term viability to be tested; no amount or annual allocation anywhere",
+          "reason": "Unresolved workload does not decide whether an annual fixed sum exists."
+        }
+      ],
+      "alternative_defensible_key": null,
+      "defects": [],
+      "optional_extension": {
+        "raw_response_in_German": "Roth unterstützt das Archiv, weil vorhandene Daten dadurch leichter auffindbar werden und unnötige Doppelarbeit vermieden werden kann. Sie begrenzt jedoch den Anspruch dieses Nutzens: Wenn sich die Bedingungen geändert haben oder die alte Erhebung die neue Frage nicht beantwortet, kann eine erneute Erhebung erforderlich sein. Seifert begrüßt die begründete Nutzung vorhandener Daten, warnt aber davor, eine erst später gewählte Forschungsfrage als schon vor der Erhebung festgelegt darzustellen. Seine Konzession lautet, dass die Auswahl vorhandener Daten mit anschließender Anpassung der Frage bei einer ausdrücklich erkundenden Analyse sinnvoll und nicht grundsätzlich unzulässig sein kann. Roth begründet eine nachvollziehbare Entscheidung zwischen Nutzung und erneuter Erhebung; Seifert fordert ausdrücklich, die ursprüngliche Untersuchung von späteren Analysen klar zu unterscheiden. Der Vorschlag abgestufter Zugänge und nachvollziehbarer Beschreibungen in Absatz 7 stammt von der Verfasserin des Konzepts.\n\nDie Verfasserin schlägt abgestufte Zugänge und nachvollziehbare Beschreibungen vor, um den Zugang zu Daten und ihre wissenschaftliche Beurteilung zusammen zu behandeln, ohne beides gleichzusetzen. Ob dieser Ansatz dauerhaft tragbar und unter den jeweiligen Bedingungen nützlich ist, muss die Erprobung noch zeigen.",
+        "paragraph_4": {
+          "support": "Roth: discoverability reduces unnecessary duplication and supports traceable decisions.",
+          "limit": "Changed conditions or an unaddressed question can require fresh collection.",
+          "attribution": "Roth's rationale/qualified expectation; she does not explicitly demand banning repetition."
+        },
+        "paragraph_5": {
+          "support": "Seifert welcomes that thought; existing-data exploration can be legitimate.",
+          "limit": "Later questions must not be represented as pre-specified.",
+          "concession": "Dataset-first/question-later approach can be sensible for expressly exploratory analysis.",
+          "attribution": "Seifert explicitly demands distinguishing original inquiry and later analyses."
+        },
+        "paragraph_7_paraphrase_sentence_count": 2,
+        "paragraph_7_attribution": "The Verfasserin des Konzepts proposes graded access and traceable descriptions.",
+        "nuanced_interpretation_possible": true,
+        "nuance_checks": [
+          "Does not reject all fresh collection.",
+          "Does not reject all exploratory later analysis.",
+          "Separates post hoc exploration from misrepresenting pre-specification.",
+          "Keeps access and scientific interpretation distinct.",
+          "Attributes positions to Roth, Seifert and the concept author.",
+          "Keeps proposal/trial/expected usefulness separate from proven success."
+        ],
+        "minor_wording_issue": {
+          "location": "Optional instruction: authorship of each recommendation",
+          "issue": "The referent of each recommendation is not explicitly bounded: paragraphs 4–5 only or also paragraph 7? Paragraph 4 chiefly supplies a rationale/qualified expectation, not an explicit imperative.",
+          "impact": "Minor open-response scope ambiguity; accurate nuanced interpretation remains possible. This response covers all three actors.",
+          "suggested_clarification": "Nenne, welche Position Roth vertritt, welche Unterscheidung Seifert ausdrücklich fordert und wer den Vorschlag in Absatz 7 formuliert."
+        }
+      }
+    }
+  },
+  "overall_defects": {
+    "material_closed_answer_ambiguities": [],
+    "alternative_defensible_closed_answer_keys": [],
+    "flawed_options_that_prevent_solving": [],
+    "unsupported_inferences_required_for_key": [],
+    "minor_wording_or_inference_notes": [
+      {
+        "location": "D5 item 2",
+        "note": "Home access conventionally follows online delivery with ordinary internet access; home is not explicitly stated."
+      },
+      {
+        "location": "P3 optional extension",
+        "note": "Scope of each recommendation is slightly unclear; explicit actor-attribution wording would improve consistency."
+      }
+    ]
+  },
+  "conclusion": "All ten closed-response exercises admit a unique answer set from supplied input/instructions. D7 table values match SVG source. P3 extension permits accurate nuanced interpretation. No material unsupported causality, population or budget inference is required; two minor notes recorded."
+}

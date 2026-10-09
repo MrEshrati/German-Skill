@@ -1,6 +1,6 @@
 # Digital TestDaF — staged research profile
 
-Research snapshot: **2026-10-05**. Status: **research-only exam profile**. The development coach may use this dated evidence for factual context under [scope-routing.md](scope-routing.md). Task-specific strategies, faithful simulations, productive grading, full mocks, and readiness remain pending; the profile does not enable them or C2 certification. Source IDs resolve to the central [TestDaF source ledger](testdaf-source-ledger.md). The step-3 routing clarification does not refresh source retrievals.
+Research snapshot: **2026-10-05**. Status: **research-only whole-exam profile**. The development coach may use this dated evidence for factual context under [scope-routing.md](scope-routing.md). The separate [digital reading cards](testdaf-reading-digital.md) now enable reading strategy/practice/diagnosis with their own Oct-9 review. Other task-specific workflows, complete faithful simulation, productive grading, full mocks and readiness remain pending; this profile does not enable them or C2 certification. Source IDs here resolve to the central [TestDaF source ledger](testdaf-source-ledger.md). Routing changes do not refresh this profile's retrievals.
 
 ## Format and delivery
 
