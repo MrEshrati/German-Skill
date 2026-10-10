@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" role="img" aria-labelledby="title desc">
+  <title id="title">Bevorzugte Seminarform: hybrid</title>
+  <desc id="desc">Fiktive freiwillige Befragungen an einer Hochschule: 2022 bevorzugten 30 Prozent von 60 Befragten hybride Seminare; 2024 waren es 40 Prozent von 90 Befragten. Verschiedene Stichproben, keine Leistungsdaten.</desc>
+  <rect width="840" height="400" fill="#fff"/>
+  <g font-family="Arial, sans-serif" fill="#152d44">
+    <text x="30" y="40" font-size="24" font-weight="bold">Bevorzugte Seminarform: hybrid</text>
+    <text x="30" y="68" font-size="16">Anteil an den jeweils Befragten (%)</text>
+    <g stroke="#d9e1e8" stroke-width="1">
+      <path d="M150 95V255 M270 95V255 M390 95V255 M510 95V255 M630 95V255 M750 95V255"/>
+    </g>
+    <text x="30" y="139" font-size="18">2022</text><text x="30" y="162" font-size="15">n = 60</text>
+    <text x="30" y="214" font-size="18">2024</text><text x="30" y="237" font-size="15">n = 90</text>
+    <rect x="150" y="115" width="180" height="48" fill="#287aa3"/>
+    <rect x="150" y="190" width="240" height="48" fill="#287aa3"/>
+    <text x="343" y="146" font-size="18">30 %</text><text x="403" y="221" font-size="18">40 %</text>
+    <path d="M150 255H750" stroke="#152d44" stroke-width="2"/>
+    <g font-size="15" text-anchor="middle">
+      <text x="150" y="279">0</text><text x="270" y="279">20</text><text x="390" y="279">40</text>
+      <text x="510" y="279">60</text><text x="630" y="279">80</text><text x="750" y="279">100</text>
+    </g>
+    <text x="30" y="316" font-size="15">Quelle: fiktive Hochschulbefragungen; jeweils freiwillige Teilnahme.</text>
+    <text x="30" y="342" font-size="15">Unterschiedliche Stichproben. Keine Messung von Teilnahme oder Studienleistung.</text>
+    <text x="30" y="374" font-size="14">Originale Übungsgrafik, 2026-10-10. Keine offiziellen TestDaF-Daten.</text>
+  </g>
+</svg>

@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 9)
+AS_OF = dt.date(2026, 10, 10)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -29,6 +29,8 @@ READING_LEDGER = "references/testdaf-reading-source-ledger.md"
 READING_INDEX = "references/reading-strategy-cards.md"
 LISTENING_LEDGER = "references/testdaf-listening-source-ledger.md"
 LISTENING_INDEX = "references/listening-strategy-cards.md"
+WRITING_LEDGER = "references/testdaf-writing-source-ledger.md"
+WRITING_INDEX = "references/writing-provider-cards.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -811,6 +813,153 @@ class ReleaseValidationTests(unittest.TestCase):
                                (AS_OF - dt.timedelta(days=92)).isoformat(), LISTENING_LEDGER)
         issues = self._issues()
         self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
+
+    def _writing_provider_source(self):
+        return "WRITE-D-01"
+
+    def test_writing_coverage_cannot_drop_a_type(self):
+        self._write(WRITING_INDEX, "\n".join(line for line in self._read(WRITING_INDEX).splitlines()
+                                            if not line.startswith("| D2 |")) + "\n")
+        self._assert_only_issue("MISSING_WRITING_TASK", WRITING_INDEX)
+
+    def test_writing_coverage_cannot_duplicate_a_type(self):
+        lines, index = self._first_table_data_row(WRITING_INDEX, "### TestDaF writing coverage")
+        lines.insert(index, lines[index])
+        self._write_lines(WRITING_INDEX, lines)
+        self._assert_only_issue("DUPLICATE_WRITING_TASK", WRITING_INDEX)
+
+    def test_writing_format_cannot_relabel_a_type(self):
+        lines, index = self._first_table_data_row(WRITING_INDEX, "### TestDaF writing coverage")
+        cells = validate_release._row_cells(lines[index]); cells[1] = "Paper"
+        lines[index] = self._render_row(cells)
+        self._write_lines(WRITING_INDEX, lines)
+        self._assert_only_issue("WRITING_FORMAT_MISMATCH", WRITING_INDEX)
+
+    def test_writing_route_cannot_mix_formats_or_expose_guide_as_task(self):
+        original = self._read(WRITING_INDEX)
+        for column, route in ((3, "references/testdaf-writing-paper.md"),
+                              (4, "references/academic-writing-coach-guide.md")):
+            with self.subTest(column=column):
+                lines, index = self._first_table_data_row(WRITING_INDEX, "### TestDaF writing coverage")
+                cells = validate_release._row_cells(lines[index]); cells[column] = route
+                lines[index] = self._render_row(cells)
+                self._write_lines(WRITING_INDEX, lines)
+                self._assert_only_issue("WRITING_ROUTE_MISMATCH", WRITING_INDEX)
+                self._write(WRITING_INDEX, original)
+
+    def test_writing_guide_cannot_omit_a_type(self):
+        path = "references/academic-writing-coach-guide.md"
+        self._replace_once(path, "## D2 —", "## X2 —")
+        self._assert_only_issue("MISSING_WRITING_TASK_SECTION", path)
+
+    def test_writing_heading_only_resources_cannot_pass(self):
+        for path in ("references/testdaf-writing-digital.md", "references/academic-writing-practice.md",
+                     "references/academic-writing-coach-guide.md"):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                headings = re.findall(r"^## (?:D[12]|P1)\s+—[^\n]*$", original, re.MULTILINE)
+                self.assertTrue(headings)
+                self._write(path, "\n\n".join(headings) + "\n")
+                self._assert_has_issue("EMPTY_WRITING_TASK_SECTION", path)
+                self._write(path, original)
+
+    def test_commented_writing_resources_cannot_enable_coverage(self):
+        for path in (WRITING_INDEX, "references/academic-writing-coach-guide.md"):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                self._write(path, "<!--\n" + original + "\n-->\n")
+                code = "MISSING_WRITING_TASK" if path == WRITING_INDEX else "MISSING_WRITING_TASK_SECTION"
+                self._assert_has_issue(code, path)
+                self._write(path, original)
+
+    def test_empty_writing_feedback_cannot_enable_route(self):
+        path = "references/advanced-writing-feedback.md"
+        self._write(path, " \n\t")
+        self._assert_only_issue("EMPTY_WRITING_FEEDBACK_RESOURCE", path)
+
+    def test_fenced_or_unclosed_comment_tasks_cannot_enable_writing(self):
+        path = "references/academic-writing-practice.md"
+        original = self._read(path)
+        for text in ("```markdown\n" + original + "\n```\n", "~~~\n" + original + "\n~~~\n",
+                     "<!--\n" + original, "```\n" + original):
+            with self.subTest(content=text[:20]):
+                self._write(path, text)
+                self._assert_has_issue("MISSING_WRITING_TASK_SECTION", path)
+
+    def test_writing_citations_with_locators_and_groups_must_resolve(self):
+        for path, citation in (("references/testdaf-writing-digital.md", "[WRITE-D-UNKNOWN p. 4]"),
+                               (WRITING_INDEX, "[WRITE-D-UNKNOWN; WRITE-P-UNKNOWN]"),
+                               ("references/writing-evaluation-protocol.md", "[WRITE-R-UNKNOWN p. 4]")):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                self._append(path, f"\nUnsupported citation {citation}.\n")
+                self._assert_has_issue("UNRESOLVED_WRITING_CITATION", path)
+                self._write(path, original)
+
+    def test_writing_graphic_needs_a_valid_svg(self):
+        path = "assets/testdaf-writing-preferences.svg"
+        for text in ("", "<not-svg />", "<svg>", '<svg xmlns="http://www.w3.org/2000/svg"/>'):
+            with self.subTest(content=text):
+                self._write(path, text)
+                self._assert_only_issue("INVALID_WRITING_GRAPHIC", path)
+
+    def test_empty_or_commented_writing_ledger_is_not_evidence(self):
+        original = self._read(WRITING_LEDGER)
+        for text in ("", " \n\t", "<!--\n" + original + "\n-->\n"):
+            with self.subTest(content=text[:30]):
+                self._write(WRITING_LEDGER, text)
+                self._assert_has_issue("EMPTY_WRITING_LEDGER", WRITING_LEDGER)
+
+    def test_header_only_writing_ledger_is_empty(self):
+        self._write(WRITING_LEDGER, "\n".join(line for line in self._read(WRITING_LEDGER).splitlines()
+                                             if not line.startswith("| WRITE-")) + "\n")
+        self._assert_has_issue("EMPTY_WRITING_LEDGER", WRITING_LEDGER)
+
+    def test_writing_review_needs_an_independent_date(self):
+        self._replace_once(WRITING_LEDGER, "Writing review:", "Historical review:")
+        self._assert_has_issue("MISSING_WRITING_SNAPSHOT", WRITING_LEDGER)
+
+    def test_writing_review_cannot_be_from_future(self):
+        source = re.sub(r"^Writing review:.*$",
+                        f"Writing review: **{(AS_OF + dt.timedelta(days=1)).isoformat()}**",
+                        self._read(WRITING_LEDGER), count=1, flags=re.MULTILINE)
+        self._write(WRITING_LEDGER, source)
+        self._assert_only_issue("WRITING_SNAPSHOT_FROM_FUTURE", WRITING_LEDGER)
+
+    def test_writing_sources_cannot_postdate_their_review(self):
+        self._set_source_field(self._writing_provider_source(), "Retrieved",
+                               (AS_OF + dt.timedelta(days=1)).isoformat(), WRITING_LEDGER)
+        self._assert_has_issue("SOURCE_AFTER_SNAPSHOT", WRITING_LEDGER)
+        self._assert_has_issue("SOURCE_FROM_FUTURE", WRITING_LEDGER)
+
+    def test_writing_source_ids_cannot_duplicate(self):
+        lines, index = self._first_table_data_row(WRITING_LEDGER, "## Active source ledger")
+        lines.insert(index, lines[index])
+        self._write_lines(WRITING_LEDGER, lines)
+        self._assert_only_issue("DUPLICATE_SOURCE_ID", WRITING_LEDGER)
+
+    def test_writing_source_cannot_duplicate_a_listening_id(self):
+        self._set_source_field(self._writing_provider_source(), "ID", "LIST-D-01", WRITING_LEDGER)
+        self._assert_has_issue("DUPLICATE_SOURCE_ID", WRITING_LEDGER)
+
+    def test_writing_namespace_freshness_ignores_issuer_punctuation(self):
+        self._set_source_field(self._writing_provider_source(), "Issuer", "g.a.s.t", WRITING_LEDGER)
+        self._set_source_field(self._writing_provider_source(), "Retrieved",
+                               (AS_OF - dt.timedelta(days=93)).isoformat(), WRITING_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", WRITING_LEDGER)
+
+    def test_inactive_controlling_writing_source_cannot_escape_freshness(self):
+        for status in ("Superseded", "Unresolved"):
+            with self.subTest(status=status):
+                self._set_source_field(self._writing_provider_source(), "Status", status, WRITING_LEDGER)
+                self._set_source_field(self._writing_provider_source(), "Retrieved",
+                                       (AS_OF - dt.timedelta(days=93)).isoformat(), WRITING_LEDGER)
+                self._assert_has_issue("INACTIVE_WRITING_CONTROL_SOURCE", WRITING_LEDGER)
+
+    def test_writing_source_exact_92_day_boundary_is_allowed(self):
+        self._set_source_field(self._writing_provider_source(), "Retrieved",
+                               (AS_OF - dt.timedelta(days=92)).isoformat(), WRITING_LEDGER)
+        self.assertEqual(self._issues(), [])
 
     def test_stable_companion_volume_has_no_invented_quarterly_expiry(self):
         self._set_current_version("2.0.0-dev.1")

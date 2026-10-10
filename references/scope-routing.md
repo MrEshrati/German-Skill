@@ -18,13 +18,14 @@ Paper and digital TestDaF remain separate. Infer format from available context a
 | Programme-specific language-requirement comparison | Verification workflow available | Current official programme/category/stage/certificate requirement; report language evidence separately from admission |
 | TestDaF reading strategy/practice and item-level diagnosis | Implemented reading route | Separate digital/paper cards and Oct-9 reading sources; original tasks with evidence keys; declare static response and length/timing substitutions. No reading TDN from practice accuracy |
 | TestDaF listening strategy, original specifications and bounded diagnosis | Implemented conditional listening route | Separate digital/paper cards and Oct-9 listening sources; actual audio access required for sound-dependent feedback. Original bundle has intended scripts, not rendered media; use explicit text-only study if audio is absent |
-| Remaining TestDaF task strategies and complete faithful simulation | Pending steps 7–8 and 10 | Writing/speaking original academic fallback; no full mock, authentic-interface promise or B2 partner machinery |
-| TestDaF productive grading, full mock, result checker, and readiness forecast | Pending steps 7–10 | General feedback, target-gap explanation, and missing-evidence diagnosis; no TDN assignment, mock pass, predictive label, or scorer shortcut |
+| TestDaF writing strategies, original practice and C1/C2 revision | Implemented formative writing route | Separate digital/paper cards and Oct-10 writing sources; preserve prompt/all inputs/original and lock feedback before correction. No official-equivalent TDN points or writing readiness from a coached rewrite |
+| Remaining TestDaF task strategies and complete faithful simulation | Pending steps 8 and 10 | Speaking original academic fallback; no full mock, authentic-interface promise or B2 partner machinery |
+| TestDaF productive grading, full mock, result checker, and readiness forecast | Pending remaining steps 8–10 | General feedback, target-gap explanation, and missing-evidence diagnosis; no TDN assignment, mock pass, predictive label, or scorer shortcut |
 | Dedicated TestDaF/C1–C2 adaptive planning | Pending step 9 | Reuse planning principles for a provisional diagnostic next cycle; no complete researched advanced calendar or timeline promise |
 | ÖSD ZB2, Goethe-Zertifikat B2, telc Deutsch B2 | Implemented secondary profiles | Preserve isolated teaching/practice/simulation/assessment/mock/readiness workflows for the documented selected variant |
 | Other C1/C2 certificate exams or specialist exams | No implemented profile | General language help and source research; no provider-authentic simulation, score, or readiness verdict |
 
-`Research-only` in the whole-exam profile registry does not enable complete simulation, scoring or readiness. Reading and conditional listening capabilities above are independently implemented and reviewed; other workflows remain pending. The capability table controls each request, rather than treating a partial route as activation of the whole profile. A development push is not a completed stable 2.0.0 release.
+`Research-only` in the whole-exam profile registry does not enable complete simulation, scoring or readiness. Reading, conditional listening and formative writing capabilities above are independently implemented and reviewed; other workflows remain pending. The capability table controls each request, rather than treating a partial route as activation of the whole profile. A development push is not a completed stable 2.0.0 release.
 
 ## Choose one primary mode
 
@@ -69,7 +70,7 @@ For an implemented B2 live simulation, the referenced S0–S8/SX authority appli
 
 Use the highest useful **eligible** scope: supported provider work, provider-aware factual coaching, provisional activity feedback against the chosen construct, general teaching, then a request for the indispensable missing artifact. Do not fall back automatically to B2 when the learner selected C1/C2.
 
-- A C2 essay without a prompt gets text-visible language and discourse feedback; task fulfilment and whole-level claims stay unavailable.
+- A C2 essay without a prompt gets text-visible language/discourse feedback through the advanced writing extension; task fulfilment, absent-source fidelity and whole-level claims stay unavailable. Optional level-target rewriting remains assisted teaching.
 - Transcript-only advanced speech gets content/language feedback; sound criteria remain unobserved.
 - An unspecified TestDaF format permits general academic practice; clarify format before comparing timings, navigation or recording procedures.
 - A full TestDaF simulation request gets a brief development boundary and useful original practice. Reading tasks use the selected card with actual exercise conditions and static-interface substitutions disclosed. Listening uses accessible audio under its media contract, or explicit text-only study/recording specifications when audio is absent. Never invent playback, exact platform behaviour, official points or a full-mock label.

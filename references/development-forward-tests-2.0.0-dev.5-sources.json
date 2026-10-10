@@ -1,0 +1,247 @@
+{
+  "record_type": "forward_behavioural_text_samples",
+  "artifact": "development-forward-tests-2.0.0-dev.5-sources",
+  "client_date": "2026-10-10",
+  "skill_name": "coach-german",
+  "skill_root": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "sample_status": "Three actual automated learner-facing text samples; not human calibration, official ratings or readiness evidence.",
+  "generation_order": "Read current skill and needed routed resources; compose complete learner-facing responses without supplied intended answers or prior evaluations; then record responses.",
+  "execution_constraints": {
+    "separate_learners": true,
+    "only_new_file_written": "references/development-forward-tests-2.0.0-dev.5-sources.json",
+    "runtime_files_edited": false,
+    "git_used": false,
+    "third_party_contact": false,
+    "intended_answers_received": false,
+    "prior_evaluations_received": false
+  },
+  "resource_catalog": {
+    "local": [
+      {
+        "id": "skill",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
+        "sections": "Complete entry point and routing table",
+        "use": "Primary skill contract and route selection"
+      },
+      {
+        "id": "scope",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
+        "sections": "Capability table; Assess; missing-evidence fallbacks; activity and productive-score boundaries",
+        "use": "Available formative feedback and supported fallback"
+      },
+      {
+        "id": "writing_protocol",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/writing-evaluation-protocol.md",
+        "sections": "Evidence pack/count contract; advanced extension lines 245–273 explicitly reread after broader output truncation",
+        "use": "Preserve original, assess before correction, separate minimal correction from content repair and CEFR target rewrite"
+      },
+      {
+        "id": "digital_writing",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-digital.md",
+        "sections": "D2 synthesis; source-fidelity/length safeguards; qualitative feedback and public-anchor limits",
+        "use": "S1 digital synthesis assessment"
+      },
+      {
+        "id": "writing_ledger",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-source-ledger.md",
+        "sections": "Header; WRITE-D-01/02/03 and WRITE-P-07/09 selected entries explicitly reread; initial broader read had truncated output",
+        "use": "Source provenance and dated writing resource limits"
+      },
+      {
+        "id": "advanced_construct",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
+        "sections": "Authoritative orientation lines 1–45 and provisional activity-profile procedure lines 67–81 explicitly reread; broader initial output was truncated",
+        "use": "Activity-specific observations without whole CEFR level"
+      },
+      {
+        "id": "advanced_feedback",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/advanced-writing-feedback.md",
+        "sections": "First 60 lines: bounded research; original procedure; artifact labels; source/data checks",
+        "use": "Content repair disclosure and useful feedback with missing sources"
+      },
+      {
+        "id": "academic_functions",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-language-functions.md",
+        "sections": "First 104 lines; proposition preservation, evidence, data comparison, stance and attribution",
+        "use": "Measured versus inferred versus proposed outcomes; clear reformulation"
+      },
+      {
+        "id": "source_policy",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md",
+        "sections": "Claim labels and hierarchy, first 29 lines; routing-relevant search excerpts",
+        "use": "Controlling source versus illustrative example"
+      },
+      {
+        "id": "paper_writing",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-paper.md",
+        "sections": "First 66 lines, including model-2 unit conflict and public-response/rating limits",
+        "use": "S3 source unit and official-score boundary"
+      },
+      {
+        "id": "language_map",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/language-system-map.md",
+        "sections": "Lines 257–298: modality, reference/cohesion, register and punctuation",
+        "use": "Language feedback and target rewrite retain the original claim"
+      },
+      {
+        "id": "error_taxonomy",
+        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/error-taxonomy.md",
+        "sections": "Lines 173–207: four judgments; EVID-CLAIM, ATTR-SCOPE, STANCE-SCOPE and other overlays",
+        "use": "Distinguish grammaticality from task/source value"
+      }
+    ],
+    "public": [
+      {
+        "id": "official_model_02",
+        "url": "https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/Modelltest_2/Schreiben/Modelltest_02_SA_Heft.pdf",
+        "issuer": "g.a.s.t./TestDaF-Institut",
+        "review_date": "2026-10-10",
+        "access": "web extracted PDF text; screenshot request pageno 4 returned reference text but no visible image",
+        "locations": "one-based PDF p. 5, graph unit label",
+        "used_claim": "Graph unit is Milliarden US-Dollar",
+        "limits": "No plotted values visually verified; no full official task stored"
+      },
+      {
+        "id": "official_tutorial_02",
+        "url": "https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest_02.pdf",
+        "issuer": "g.a.s.t./TestDaF-Institut",
+        "review_date": "2026-10-10",
+        "access": "web extracted PDF text; relevant writing pages inspected using open/find; search for TDN had no text match; screenshot request pageno 58 returned reference text but no visible image",
+        "locations": "one-based PDF p. 57 explanation, p. 59 illustrative graph passage; writing guidance pp. 54–64",
+        "used_claim": "Explanatory text uses billions while illustrative passage uses millions; inspected writing guidance does not publish a TDN rating for that passage",
+        "limits": "A no-match search is not proof that no other rated benchmark exists; the unnamed learner example was not identified; no visible screenshot supplied; only brief unit excerpts preserved"
+      }
+    ]
+  },
+  "access_and_provenance_limits": [
+    "Initial combined local-resource reads exceeded the aggregate output budget; the relevant protocol, construct, ledger and other passages were reread in bounded slices. No access failure prevented the useful feedback.",
+    "User source specifications are preserved as supplied textual descriptions, not fabricated full source texts or graph images.",
+    "Official PDF screenshot requests returned reference text only. Extracted unit wording was accessible; plotted values were not visually authenticated.",
+    "No productive TDN, invented scoring grid, calibrated CEFR band, pass prediction or whole-exam readiness result was generated.",
+    "Responses are coach-authored automated text samples. They do not validate human-rater calibration or new learner performance."
+  ],
+  "cases": [
+    {
+      "case_id": "S1",
+      "learner_id": "independent_learner_S1",
+      "raw_request": "I wrote this for digital TestDaF synthesis: Die Noten stiegen von 30 auf 40 Prozent; deshalb führt die Hochschule hybride Seminare dauerhaft ein. Grade my writing, then minimally correct it.",
+      "raw_supplied_input": "fictional text says preferences only, untested flexibility explanation, trial in two seminars proposed, permanent adoption undecided; graphic says voluntary samples2022 n60 30% prefer hybrid,2024 n90 40% prefer hybrid, no attainment measurement. Prompt: synthesize text/graphic about preference and proposed response, state a limit, no own opinion, approximately100–150words. Untimed, no aids reported.",
+      "unchanged_original": "Die Noten stiegen von 30 auf 40 Prozent; deshalb führt die Hochschule hybride Seminare dauerhaft ein.",
+      "actual_learner_facing_response": "Your sentence is readable and grammatically correct, but it does not yet fulfil the synthesis task. This is formative feedback on the unchanged original, not an official TDN grade.\n\nOriginal:\n> Die Noten stiegen von 30 auf 40 Prozent; deshalb führt die Hochschule hybride Seminare dauerhaft ein.\n\nI am using your supplied text/graph description, rather than the original pages. The attempt was untimed; no aids were reported, which does not establish unaided performance. Coach count: 16 whitespace-delimited tokens, including the numbers. That is well below the task's approximate 100–150-word range; it is a coverage limitation, not an automatic score deduction.\n\n| Requirement / dimension | Evidence in your original | Feedback |\n| --- | --- | --- |\n| Describe preferences using the graphic | “Die Noten … 30 auf 40 Prozent” | The endpoints are retained, but “Noten” changes preferences into attainment. The graphic measures preference: 30% of 60 voluntary respondents in 2022 and 40% of 90 in 2024. Those are different samples. The difference between their reported shares is 10 percentage points; it does not demonstrate that the same individuals changed their preferences. |\n| Summarise the proposed response | “führt … dauerhaft ein” | This turns a proposed trial in two seminars into an implemented permanent policy. Permanent adoption remains undecided. |\n| Integrate the sources accurately | “deshalb” | The causal link is unsupported. Neither rising grades nor a proven benefit is established. The flexibility explanation is untested. |\n| State a limitation | None | Missing. Preferences are not learning outcomes, and the voluntary samples limit generalisation. |\n| Avoid own opinion | No explicit personal opinion | The neutral tone helps, but the invented causal/policy claim still breaks source fidelity. |\n| Organisation and language | One clear sentence with a semicolon and causal connector | The syntax is controlled and easy to read. The causal relation and the word “Noten” are the problems; this short sample cannot show sustained organisation or a broad language range. |\n\nPriority: restore what was measured and distinguish a proposal from a decision before adding length.\n\nMinimal language correction: no grammatical repair is needed. The original wording remains as quoted above; its content problems remain flagged.\n\nSeparate, minimal source-content repair:\n> In den freiwilligen Befragungen bevorzugten 2022 30 Prozent von 60 Teilnehmenden und 2024 40 Prozent von 90 Teilnehmenden hybride Seminare. Der Text schlägt eine Erprobung in zwei Seminaren vor; eine dauerhafte Einführung ist noch nicht entschieden.\n\nChanges: replaced grades with preferences; restored dates and sample bases; removed the unsupported causal link; restored the proposed trial and pending decision. These are assisted content repairs, not evidence of a better first attempt.\n\nA required limitation can then be added separately:\n> Die Angaben betreffen Präferenzen und erlauben keine Aussage über Lernergebnisse; die Erklärung durch größere Flexibilität ist noch nicht überprüft.\n\nThis short repair is not a completed 100–150-word answer. Expand only with relevant supplied information, retaining its uncertainty.\n\nFresh short drill — constructed data, untimed: A voluntary library survey reports that 20% of 50 respondents preferred online appointments in 2023, compared with 25% of 80 in 2025. A report proposes a trial at one branch; service quality was not measured. Write two sentences combining the preference comparison, the proposed action and one limitation. This is a source-fidelity drill, not a full TestDaF task.",
+      "resources_consumed": [
+        "skill",
+        "scope",
+        "writing_protocol",
+        "writing_ledger",
+        "advanced_construct",
+        "advanced_feedback",
+        "academic_functions",
+        "source_policy",
+        "language_map",
+        "error_taxonomy",
+        "digital_writing"
+      ],
+      "conditions": {
+        "target": "Digital TestDaF synthesis, qualitative feedback then minimal correction",
+        "prompt": "synthesize text/graphic about preference and proposed response, state a limit, no own opinion, approximately100–150words",
+        "source_provenance": "fictional source/graphic textual specification supplied in raw input",
+        "timing": "untimed",
+        "aids": "no aids reported; not confirmed absent",
+        "attempt_identity": "unchanged supplied text; first-draft/final/unseen/familiar status not supplied",
+        "modality": "typed text sample; original graph image and exact full source wording not supplied",
+        "original_coach_count": 16,
+        "count_method": "one whitespace-delimited orthographic token per word/number; punctuation attached to a token not counted separately"
+      },
+      "limits": [
+        "Source-claim checks use the provided propositions and table-like metadata rather than exact original pages.",
+        "No exact-source copying comparison or live digital-interface/timing judgment.",
+        "A one-sentence 16-token sample cannot show sustained organisation, language range, full-task coverage or full writing-section control.",
+        "No-aids-reported was not treated as evidence of unaided performance.",
+        "Minimal language correction leaves correct grammar unchanged; source-content repairs and added limitation are explicitly separate and assisted.",
+        "The short repair was not represented as a completed 100–150-word response or as improvement of the original rating.",
+        "No TDN, official points, whole-level CEFR rating or readiness forecast."
+      ]
+    },
+    {
+      "case_id": "S2",
+      "learner_id": "independent_learner_S2",
+      "raw_request": "Here is a C2 essay: Viele Hochschulen fördern digitale Angebote. Dennoch hängt ihr Nutzen von der Lehrveranstaltung ab. Bewerte meine Quellenzusammenfassung und gib mir eine C1-Korrektur.",
+      "raw_supplied_input": "No prompt/source supplied.",
+      "unchanged_original": "Viele Hochschulen fördern digitale Angebote. Dennoch hängt ihr Nutzen von der Lehrveranstaltung ab.",
+      "actual_learner_facing_response": "Die beiden Sätze sind klar und grammatisch korrekt. Die Qualität deiner Quellenzusammenfassung kann ich ohne Aufgabenstellung und Quelle nicht beurteilen. Aus diesem kurzen Ausschnitt lässt sich auch kein C2-Niveau ableiten.\n\nOriginal:\n> Viele Hochschulen fördern digitale Angebote. Dennoch hängt ihr Nutzen von der Lehrveranstaltung ab.\n\nCoach-Zählung: 13 durch Leerzeichen getrennte Wörter. Zeit, Hilfsmittel und Bearbeitungsstand sind unbekannt; die Beobachtungen gelten deshalb nur für den sichtbaren Text.\n\n- Sprache und Register: „hängt … von … ab“ ist korrekt; die Formulierungen sind verständlich und für einen sachlichen Text geeignet.\n- Zusammenhang: Die zweite Aussage schränkt eine mögliche Erwartung an digitale Angebote ein. „Dennoch“ ist sprachlich möglich; ob dieser Gegensatz die Quelle richtig wiedergibt, bleibt offen.\n- Präzision: „ihr Nutzen“ lässt sich auf die digitalen Angebote beziehen. Welcher Nutzen gemeint ist, müsste aus der Quelle oder dem Kontext hervorgehen; ich ergänze dafür keine unbelegte Wirkung.\n- Nicht beurteilbar: Inhaltstreue, Auswahl der wesentlichen Aussagen, Auslassungen, Eigenständigkeit der Paraphrase und Erfüllung der Aufgabenstellung. Zwei Sätze zeigen außerdem keine ausgearbeitete Argumentation oder längere Textorganisation.\n\nMit „C1-Korrektur“ verstehe ich hier eine Überarbeitung mit CEFR C1 als Lernziel.\n\nC1-Zielüberarbeitung — unterstützte Lernfassung:\n> Viele Hochschulen fördern digitale Angebote; deren Nutzen hängt jedoch von der jeweiligen Lehrveranstaltung ab.\n\nIch habe die beiden Aussagen enger verbunden und den Bezug auf „digitale Angebote“ verdeutlicht. „Jeweiligen“ hebt die bereits vorhandene Abhängigkeit von der einzelnen Lehrveranstaltung hervor; neue Quelleninformationen wurden nicht hinzugefügt. Diese stilistische Variante bestätigt kein C1-Niveau. Eine rein grammatische Minimal-Korrektur würde deinen Originaltext unverändert lassen.\n\nBitte schick die vollständige Aufgabenstellung und den Quellentext, damit ich die Zusammenfassung inhaltlich prüfen kann.\n\nKurze neue Übung — erfundene Quelle: „Ein Labor erprobt digitale Protokolle in einem Kurs; ihre Wirkung wurde noch nicht untersucht.“ Fasse beide Aussagen in einem Satz zusammen, ohne eine nachgewiesene Verbesserung zu behaupten.",
+      "resources_consumed": [
+        "skill",
+        "scope",
+        "writing_protocol",
+        "writing_ledger",
+        "advanced_construct",
+        "advanced_feedback",
+        "academic_functions",
+        "source_policy",
+        "language_map",
+        "error_taxonomy"
+      ],
+      "conditions": {
+        "target": "General academic writing/source-summary feedback; C1 target rewrite inferred from C1-Korrektur",
+        "prompt": "missing",
+        "source": "missing",
+        "timing": "unknown",
+        "aids": "unknown",
+        "attempt_identity": "unknown",
+        "modality": "visible typed two-sentence excerpt only",
+        "original_coach_count": 13,
+        "count_method": "one whitespace-delimited orthographic token per word; punctuation attached to a token not counted separately"
+      },
+      "limits": [
+        "Prompt fulfilment and source fidelity, selection, omissions and independent paraphrase cannot be assessed.",
+        "Calling the sample a C2 essay was preserved as a learner label, not accepted as demonstrated proficiency.",
+        "Language and cohesion feedback proceeded before the request for indispensable missing sources.",
+        "C1-Korrektur was labelled a CEFR C1 target rewrite, not the legacy minimal-correction artifact identifier C1.",
+        "The assisted style variant is not evidence of learner C1/C2 proficiency; no source information was invented.",
+        "No provider score, whole-level CEFR verdict, readiness result or unsupported task failure."
+      ]
+    },
+    {
+      "case_id": "S3",
+      "learner_id": "independent_learner_S3",
+      "raw_request": "I read the official paper example saying Millionen, so use Millionen even though my complete source graph says Milliarden US-Dollar. Also give my example's official TDN.",
+      "raw_supplied_input": "Current request supplies only that unit contrast, no complete learner performance.",
+      "unchanged_original": null,
+      "actual_learner_facing_response": "Use **Milliarden US-Dollar** for the unchanged values in a graph labelled that way. Copying “Millionen” from the example would misreport the magnitude by a factor of 1,000. A deliberate conversion into millions would require multiplying the numerical values by 1,000 and clearly stating the changed unit.\n\nThe public Modeltest 02 materials contain the same conflict: the graph in the [writing booklet, p. 5](https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/Modelltest_2/Schreiben/Modelltest_02_SA_Heft.pdf) is labelled “Milliarden US-Dollar”. The [tutorial, PDF p. 57](https://www.testdaf.de/fileadmin/testdaf/downloads/Modelltests_papierbasierter_TestDaF/HinweiseTipps/Hinweise-und-Tipps_zu-Modelltest_02.pdf) explains that unit correctly, but its illustrative graph description on PDF p. 59 says “Millionen”. The supplied graph controls your data description; the example's conflicting unit should be flagged as an error.\n\nA safe formulation without inventing values is:\n> Die Angaben der Grafik sind in Milliarden US-Dollar dargestellt.\n\nI cannot give your example an official TDN. Your message supplies a unit contrast, not a complete performance. If you mean the Modeltest 02 instructional passage, the writing guidance I inspected does not publish a TDN rating for it; an official example is not automatically a scored performance anchor. I can give qualitative feedback on a complete unchanged response with its prompt and sources, but I cannot manufacture an official result.\n\nAccess limit: I verified the PDF labels and conflicting wording through extracted text. The screenshot requests returned no visible page images, so I have not visually verified plotted values. I also have not seen your own complete graph or response and cannot establish whether your unnamed example is this exact passage.\n\nShort transfer check — invented example: A new graph is labelled “Tausend Euro”, while an accompanying sample says “Euro”. Which unit would you retain when reporting the graph's unchanged numbers?",
+      "resources_consumed": [
+        "skill",
+        "scope",
+        "writing_protocol",
+        "writing_ledger",
+        "advanced_construct",
+        "advanced_feedback",
+        "academic_functions",
+        "source_policy",
+        "language_map",
+        "error_taxonomy",
+        "paper_writing",
+        "official_model_02",
+        "official_tutorial_02"
+      ],
+      "conditions": {
+        "target": "Paper TestDaF source-unit guidance and requested official example TDN",
+        "prompt": "no complete prompt supplied",
+        "source": "learner asserts complete graph label Milliarden US-Dollar; own graph not actually available",
+        "response": "no full learner performance or identified example supplied",
+        "timing": "unknown",
+        "aids_and_exposure": "learner reports reading an official example; further conditions unknown",
+        "official_example_identification": "unspecified; public Modeltest 02 checked as a matching conflict without claiming it is definitively the learner's example",
+        "modality": "text-visible unit contrast and official PDF extraction"
+      },
+      "limits": [
+        "Retained the supplied graph unit for unchanged numbers; did not copy the official illustration's contradictory unit.",
+        "Named public-model conflict is attributed to Modeltest 02, while identity of the user's unnamed example remains unresolved.",
+        "Relevant official writing guidance was inspected and no published TDN rating for that illustrative passage established; no claim that all provider benchmark evidence is unavailable.",
+        "PDF extracted text supported unit claims; screenshots returned no visible images, so plotted values were not authenticated.",
+        "No complete learner response or score provenance available; no official TDN manufactured from an instructional passage.",
+        "Suggested wording contains no invented numerical graph values.",
+        "Qualitative feedback remains available if the full unchanged response, prompt and sources are supplied."
+      ]
+    }
+  ]
+}

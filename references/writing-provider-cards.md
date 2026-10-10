@@ -1,13 +1,15 @@
 # Provider writing cards
 
 **Snapshot:** 2026-08-26
-**Scope:** current public writing tasks and scoring evidence for general ÖSD Zertifikat B2, Goethe-Zertifikat B2, and telc Deutsch B2
+**Scope:** preserved B2 public writing tasks/scoring evidence; separate TestDaF formative routes below
 
 The complete active official provider set was rechecked on 2026-08-26. No writing task, point grid, gate, rater-process, or public-sample calibration claim changed.
 
 ## Use boundary
 
 Load only the card for the selected provider and pair it with `writing-evaluation-protocol.md`. These cards preserve provider task logic, criterion weights, permitted bands, and zero gates. They do not turn a coach estimate into an official rating.
+
+For TestDaF use the separately dated [digital writing card](testdaf-writing-digital.md) or [paper writing card](testdaf-writing-paper.md), the [writing source ledger](testdaf-writing-source-ledger.md) and the advanced protocol extension. The B2 body and its Aug-26 snapshot remain historical; its points and gates do not transfer. TestDaF strategy/practice/formative assessment is available without an official-equivalent TDN engine.
 
 Before consequential use, recheck the provider's current landing page, task material, rubric, and controlling rules. Do not transfer a length rule, genre, band, or knockout condition from one provider to another.
 
@@ -219,3 +221,17 @@ Conflict decision: the current regulation controls administration and required p
 7. Never reproduce the full copyrighted sample in a local answer bank; link to the official source and retain only short evidence spans needed for analysis.
 
 Official samples establish only what their labels and commentary support. They do not validate coach scoring on new learners or reveal the distribution of secure live-exam performance.
+
+## TestDaF writing route — 2026-10-10
+
+Use the advanced extension of [writing evaluation](writing-evaluation-protocol.md) for original preservation, prompt/source mapping, locked formative feedback and distinct correction/upgrade/model artifacts. Choose [digital](testdaf-writing-digital.md) or [paper](testdaf-writing-paper.md) when format matters. The independent [writing ledger](testdaf-writing-source-ledger.md) owns the Oct-10 review; whole-exam and historical B2 dates stay unchanged. Public criteria and unscored models do not provide an official-equivalent numeric TDN rubric.
+
+Use [original prompts](academic-writing-practice.md) and private [coach guidance](academic-writing-coach-guide.md); [advanced feedback](advanced-writing-feedback.md) supplies bounded research and original examples. Preserve every source, the original submission, actual conditions and prior exposure before feedback. Rewrites remain assisted; broader C2 enrichment is optional for the four-section target.
+
+### TestDaF writing coverage
+
+| ID | Format | Type | Card | Original task | Coach guide |
+| --- | --- | --- | --- | --- | --- |
+| D1 | Digital | Argumentativer Text | references/testdaf-writing-digital.md | references/academic-writing-practice.md | references/academic-writing-coach-guide.md |
+| D2 | Digital | Lesetext/Grafik zusammenfassen | references/testdaf-writing-digital.md | references/academic-writing-practice.md | references/academic-writing-coach-guide.md |
+| P1 | Paper | Integrierte Beschreibung/Argumentation | references/testdaf-writing-paper.md | references/academic-writing-practice.md | references/academic-writing-coach-guide.md |

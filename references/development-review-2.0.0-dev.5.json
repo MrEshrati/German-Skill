@@ -1,0 +1,533 @@
+{
+  "artifact_type": "Independent development review",
+  "release": "2.0.0-dev.5",
+  "client_date": "2026-10-10",
+  "reviewer_role": "Independent learner-material derivation and scoped deterministic validator audit",
+  "raw_request": "Independent review at C:/Users/Arshia/Documents/GPT-Work/German_Skill. Do not inherit authoring turns or inspect prior forward outputs. First read ONLY references/academic-writing-practice.md and assets/testdaf-writing-preferences.svg: derive the substantive obligations, graph comparisons and limits for D1/D2/P1, assess answerability/conflicts/hidden source dependence; do NOT read academic-writing-coach-guide.md. Retain that unkeyed derivation. Then read scripts/validate_release.py and tests/test_validate_release.py for a scoped code audit of new WRITING_* additions: active nonempty resources, complete task/format routes, own source date/IDs/citations/freshness, graphic checks, old stable/legacy gates retained. Reproduce material bypasses with disposable temp/in-memory fixtures only, escalating temp permissions if sandbox denies. No repository mutation except ONLY new references/development-review-2.0.0-dev.5.json containing raw request, resources, derivation, repros/results/findings and limitations; no Git. Existing suite127 tests is running; don't edit or replace them. Source truth, acoustics and actual score calibration are beyond deterministic audit. Report concrete findings or bounded pass; no need to invent extra requirements. Clientdate2026-10-10.",
+  "independence": {
+    "first_reads": [
+      "references/academic-writing-practice.md",
+      "assets/testdaf-writing-preferences.svg"
+    ],
+    "derivation_preserved_before_validator_reads": true,
+    "prior_forward_outputs_inspected": false,
+    "coach_guide_content_displayed_or_inspected": false,
+    "note": "Normal validator execution performs its structural checks on the guide inside disposable repository fixtures; the reviewer did not inspect guide content."
+  },
+  "resources": [
+    {
+      "path": "references/academic-writing-practice.md",
+      "use": "Full learner-facing prompt read before audit"
+    },
+    {
+      "path": "assets/testdaf-writing-preferences.svg",
+      "use": "Full SVG markup read before audit; graph-data and geometry comparison"
+    },
+    {
+      "path": "scripts/validate_release.py",
+      "use": "Code audit, with targeted follow-up reads after a truncated combined output"
+    },
+    {
+      "path": "tests/test_validate_release.py",
+      "use": "Mutation-test audit and reuse of disposable fixture helpers; source only, no edits"
+    },
+    {
+      "path": "references/testdaf-writing-source-ledger.md",
+      "use": "Targeted WRITE-D-01 and own-review metadata search after derivation"
+    },
+    {
+      "path": "references/testdaf-writing-digital.md",
+      "use": "Targeted WRITE-D-01 citation search after derivation"
+    },
+    {
+      "path": "references/writing-provider-cards.md",
+      "use": "Targeted WRITE-D-01 search; structural content exercised by fixtures"
+    },
+    {
+      "path": "references/writing-evaluation-protocol.md",
+      "use": "Targeted WRITE-D-01 search; no matching content exposed"
+    },
+    {
+      "path": "references/advanced-writing-feedback.md",
+      "use": "Targeted WRITE-D-01 search; no matching content exposed"
+    }
+  ],
+  "unkeyed_derivation": {
+    "derived_before_validator_reads": true,
+    "coach_guide_read": false,
+    "D1": {
+      "obligations": [
+        "Write an argumentative text for a student university magazine, at least 200 words.",
+        "Explain one possible benefit and one possible drawback of offering part of every seminar online.",
+        "Give a reasoned choice between a general university rule and a decision according to seminar type.",
+        "Develop a concrete example and one condition under which the recommendation is sensible.",
+        "Treat the two positions as fictional views; mark an invented example hypothetical and do not invent established empirical research."
+      ],
+      "conditions": [
+        "Optional 30-minute limit declared before starting, sample/demo-inspired and not a verified live platform.",
+        "Preserve the unchanged response and actual conditions before feedback; declare aids and source familiarity."
+      ]
+    },
+    "D2": {
+      "obligations": [
+        "Summarize in approximately 100–150 words for a seminar report what text and graphic jointly say about hybrid-seminar preference and the planned university response.",
+        "Connect relevant material from both sources in own words.",
+        "Include an explicit limit on conclusions and omit an independent opinion about the planned rule."
+      ],
+      "source_points": [
+        "Two voluntary surveys of different samples: 2022 n=60 and 30% prefer hybrid, 2024 n=90 and 40%.",
+        "The report proposes an untested possible explanation: easier coordination of studies, employment and care duties.",
+        "The committee recommends a temporary trial in two suitable seminars next semester and a decision about permanence only after evaluation."
+      ],
+      "graph_comparisons": [
+        "Preference increases by 10 percentage points, from 30% to 40%; the relative rise is about one third if stated as such.",
+        "Respondent count increases by 30, from 60 to 90, a 50% rise.",
+        "The percentages imply 18 and 36 respondents respectively, but these are different voluntary groups and not a tracked cohort.",
+        "SVG bars measure 180 and 240 units on a 600-unit 0–100 axis, matching 30% and 40%; labels, description and table agree."
+      ],
+      "limits": [
+        "Preferences of respondents do not establish actual hybrid attendance/use, effects on attainment, population-wide preferences or change in individuals.",
+        "The suggested coordination explanation was not tested; neither causality nor an attainment benefit is supported.",
+        "Graph/table viewing choice, actual time and aids must be declared; a table is a declared accessible substitute."
+      ]
+    },
+    "P1": {
+      "obligations": [
+        "Describe and compare the main graphic facts, using the full D2 graphic/data note.",
+        "Explain what the data say about wishes and that an effect on academic attainment is not established.",
+        "Discuss both attributed fictional views: planning benefits of a general rule and differing requirements of different seminar types.",
+        "Justify a university recommendation, illustrate it with a concrete hypothetical example, and consider an objection.",
+        "Keep data description, attributed positions and own recommendation distinguishable."
+      ],
+      "conditions": [
+        "Optional 60-minute handwritten practice declared in advance; typed response is an adaptation.",
+        "No invented official minimum word count; any coach-selected length is a separate practice choice.",
+        "Preserve the submitted text and actual conditions before feedback."
+      ]
+    },
+    "answerability": {
+      "result": "All three tasks are answerable from the displayed learner materials without hidden coach guidance.",
+      "conflicts": "No substantive conflict identified: practice timing, word-count and interface statements are qualified explicitly; D2 synthesis and P1 argument have distinct purposes.",
+      "hidden_source_dependence": "No solution key or outside empirical source is needed. Verified format facts are delegated to the selected writing card, so this learner-resource derivation cannot verify those external format facts.",
+      "transfer_limit": "D2 and P1 reuse the same graphic and therefore the later task has familiar input, not fully unseen transfer."
+    }
+  },
+  "audit_method": {
+    "repository_mutations": [
+      "This new review JSON only"
+    ],
+    "git_operations": [],
+    "fixture_method": "Import tests/test_validate_release.py with Python -B; create a separate ReleaseValidationTests disposable TemporaryDirectory fixture for each mutation; run validate(..., 2026-10-10); always call doCleanups(). No full suite rerun and no suite edits.",
+    "permission_escalation_needed": false,
+    "reproduction_outputs": "Structured issue lists/codes only; no guide or prior forward output content printed.",
+    "outcome_scope": "Deterministic structural and maintenance checks, with local learner-input answerability independently derived."
+  },
+  "initial_reproductions": [
+    {
+      "case": "baseline",
+      "mutation": "None",
+      "issues": [],
+      "validator_passed": true
+    },
+    {
+      "case": "valid_but_empty_svg",
+      "mutation": "Set assets/testdaf-writing-preferences.svg to <svg xmlns=\"http://www.w3.org/2000/svg\"/>",
+      "issues": [],
+      "validator_passed": true
+    },
+    {
+      "case": "practice_inside_markdown_fence",
+      "mutation": "Wrap all of academic-writing-practice.md in ```markdown and ```",
+      "issues": [],
+      "validator_passed": true
+    },
+    {
+      "case": "practice_in_unterminated_html_comment",
+      "mutation": "Prefix academic-writing-practice.md with <!-- followed by a newline, without closing comment",
+      "issues": [],
+      "validator_passed": true
+    },
+    {
+      "case": "stale_superseded_source_still_resolves",
+      "mutation": "Set WRITE-D-01 Retrieved to 2026-07-09 (93 days before client date) and Status to Superseded; leave citations intact",
+      "issues": [],
+      "validator_passed": true
+    },
+    {
+      "case": "stale_unresolved_source_still_resolves",
+      "mutation": "Set WRITE-D-01 Retrieved to 2026-07-09 (93 days before client date) and Status to Unresolved; leave citations intact",
+      "issues": [],
+      "validator_passed": true
+    }
+  ],
+  "positive_controls": [
+    {
+      "case": "active_writing_source_93_days_old",
+      "observed_codes": [
+        "STALE_PROVIDER_SOURCE"
+      ],
+      "passed": true
+    },
+    {
+      "case": "active_writing_source_92_day_boundary",
+      "observed_codes": [],
+      "passed": true
+    },
+    {
+      "case": "writing_own_review_removed",
+      "observed_codes": [
+        "MISSING_WRITING_SNAPSHOT"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_unknown_citation",
+      "observed_codes": [
+        "UNRESOLVED_WRITING_CITATION"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_wrong_format",
+      "observed_codes": [
+        "WRITING_FORMAT_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_wrong_task_route",
+      "observed_codes": [
+        "WRITING_ROUTE_MISMATCH"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_missing_D2_route",
+      "observed_codes": [
+        "MISSING_WRITING_TASK"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_heading_only_practice",
+      "observed_codes": [
+        "EMPTY_WRITING_TASK_SECTION"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_comment_only_feedback",
+      "observed_codes": [
+        "EMPTY_WRITING_FEEDBACK_RESOURCE"
+      ],
+      "passed": true
+    },
+    {
+      "case": "writing_duplicate_listening_id",
+      "observed_codes": [
+        "DUPLICATE_SOURCE_ID",
+        "UNKNOWN_CHANGE_SOURCE",
+        "UNRESOLVED_WRITING_CITATION"
+      ],
+      "passed": true
+    },
+    {
+      "case": "stable_2_0_missing_evidence",
+      "observed_codes": [
+        "MISSING_FILE"
+      ],
+      "passed": true
+    },
+    {
+      "case": "development_missing_legacy_evidence",
+      "observed_codes": [
+        "BROKEN_LOCAL_LINK",
+        "BROKEN_ROUTED_RESOURCE",
+        "MISSING_FILE"
+      ],
+      "passed": true
+    },
+    {
+      "case": "development_missing_validator_tests",
+      "observed_codes": [
+        "BROKEN_LOCAL_LINK",
+        "MISSING_RELEASE_TESTS"
+      ],
+      "passed": true
+    }
+  ],
+  "initial_findings": [
+    {
+      "id": "WRITING-ACTIVE-01",
+      "priority": "P2",
+      "title": "Hidden learner-task text counts as active task coverage",
+      "locations": [
+        "scripts/validate_release.py:1082",
+        "scripts/validate_release.py:1104"
+      ],
+      "evidence_cases": [
+        "practice_inside_markdown_fence",
+        "practice_in_unterminated_html_comment"
+      ],
+      "mechanism": "Only closed HTML comments are stripped. Headings inside fenced code or an unterminated HTML comment remain visible to the task-section regular expression.",
+      "impact": "The learner task can be removed from active Markdown while all D1/D2/P1 routes continue to pass the release check.",
+      "recommendation": "Use consistent active-Markdown extraction that removes fenced content and comments, including unterminated comments, before coverage and nonempty checks.",
+      "initial_status": "Reproduced; root repair pending"
+    },
+    {
+      "id": "WRITING-GRAPHIC-01",
+      "priority": "P2",
+      "title": "An empty SVG passes the graphic gate",
+      "locations": [
+        "scripts/validate_release.py:1121",
+        "scripts/validate_release.py:1122"
+      ],
+      "evidence_cases": [
+        "valid_but_empty_svg"
+      ],
+      "mechanism": "The graphic gate only parses XML and checks the namespace/root tag.",
+      "impact": "The required original graphic resource can lose its plotted input entirely while the validator still passes. The accessible table supports a declared substitute, but the nominal graphic itself is absent.",
+      "recommendation": "Add a bounded populated-graphic structure requirement. Do not claim that structural checks alone prove the numeric content or plotted truth.",
+      "initial_status": "Reproduced; root repair pending"
+    },
+    {
+      "id": "WRITING-CONTROLLING-SOURCE-01",
+      "priority": "P2",
+      "title": "Inactive controlling writing evidence continues to satisfy citations",
+      "locations": [
+        "scripts/validate_release.py:583",
+        "scripts/validate_release.py:618",
+        "scripts/validate_release.py:1074",
+        "scripts/validate_release.py:1114"
+      ],
+      "evidence_cases": [
+        "stale_superseded_source_still_resolves",
+        "stale_unresolved_source_still_resolves"
+      ],
+      "mechanism": "All valid source IDs are returned for citation resolution before status/freshness logic. Superseded/unresolved status disables the active mutable official-source freshness gate, while WRITE-D-01 citations still resolve.",
+      "impact": "Current digital writing mechanics remain linked to WRITE-D-01 even after its controlling record becomes inactive and stale.",
+      "recommendation": "Require active current controlling writing records explicitly while allowing failed-access or unresolved historical provenance records to remain legitimate references.",
+      "initial_status": "Reproduced; root repair pending"
+    }
+  ],
+  "retained_gate_assessment": {
+    "complete_routes": "D1/D2/P1 route presence, unique coverage IDs, Digital/Paper format distinction, exact card/practice/guide routes and nonempty task sections have explicit checks and positive controls.",
+    "sources": "Own writing review date, date syntax/future bounds, per-row retrieval dates, source schema/IDs, cross-ledger uniqueness, unknown WRITE citations and active official mutable 92-day freshness have explicit checks. Initial inactive controlling-evidence loophole is documented above.",
+    "legacy_stable": "validate() still executes legacy metadata/profile/scorer/citation/acceptance checks and _validate_release_evidence(); stable versions require their own evidence, and development still requires legacy evidence and validator tests. Disposable positive controls confirm key retained gates.",
+    "tests": "Existing new writing tests cover missing/duplicate task rows, format/routes, sections, closed comments, empty feedback, citation groups/locators, malformed SVG, ledger/date/ID/freshness gates. Initial tests do not cover the reproduced hidden-content/empty-valid-SVG/inactive-controlling-source classes."
+  },
+  "followup_request": "Root is repairing active Markdown extraction (closed/unclosed comments and fenced content), populated SVG checks, and explicit active controlling sources WRITE-D-01/D-02/P-01/P-02. Failed access citations such as D13/D14/P16 must remain legitimate provenance references; do not reject every unresolved citation. Controlling requirements will be explicit. SVG structure cannot prove plotted truth; root has separately rendered/viewed the actual original graphic and checked bars/labels/table. Please retain initial reproduction results and later do a bounded closure rereview when root announces the patch. No runtime edits.",
+  "closure_review": {
+    "status": "PASS — bounded closure of the three reproduced classes",
+    "client_date": "2026-10-10",
+    "patch_request": "Patch is ready. New _active_markdown excludes fenced blocks and closed/unclosed HTML comments from writing resources and ledger. SVG requires graphical marks plus nonempty text labels (still no semantic plotted-truth certification). WRITE-D-01, D-02, P-01, P-02 must remain Active controlling sources; unresolved access provenance remains allowed. Two new mutation methods plus empty-SVG case added: final planned129 tests. Pristine validator already returns zero issues. Please rerun your initial repros and retained-gate controls, append bounded closure to your own JSON, keep all initial findings.",
+    "inspected_changes": [
+      {
+        "path": "scripts/validate_release.py:1059",
+        "assessment": "_active_markdown now excludes closed/unclosed HTML comments and backtick/tilde fenced blocks before writing ledger and resource checks."
+      },
+      {
+        "path": "scripts/validate_release.py:128",
+        "assessment": "WRITE-D-01, WRITE-D-02, WRITE-P-01 and WRITE-P-02 are explicit controlling source IDs."
+      },
+      {
+        "path": "scripts/validate_release.py:1095",
+        "assessment": "Missing or non-Active controlling rows produce INACTIVE_WRITING_CONTROL_SOURCE; general source IDs remain available for provenance citation resolution."
+      },
+      {
+        "path": "scripts/validate_release.py:1148",
+        "assessment": "SVG parsing now requires at least one graphical-mark tag and nonempty text label; this is a populated-structure check, not plotted-truth certification."
+      },
+      {
+        "path": "tests/test_validate_release.py",
+        "assessment": "Two new mutation methods cover fenced/unclosed-comment task content and inactive controlling evidence; the SVG test now includes an empty valid SVG."
+      }
+    ],
+    "source_hashes": {
+      "scripts/validate_release.py": "f2078417ec956140fba0d42918d5513d603efcae0b4d508b5d834720b1cb48af",
+      "tests/test_validate_release.py": "c5ad44114597e46bb08679f3d48867e2c392014e51be60a59a6ddf21db98ebce"
+    },
+    "original_reproductions_rerun": [
+      {
+        "case": "baseline",
+        "observed_codes": [],
+        "validator_passed": true,
+        "expectation_satisfied": true
+      },
+      {
+        "case": "valid_but_empty_svg",
+        "observed_codes": [
+          "INVALID_WRITING_GRAPHIC"
+        ],
+        "validator_passed": false,
+        "expectation_satisfied": true
+      },
+      {
+        "case": "practice_inside_markdown_fence",
+        "observed_codes": [
+          "MISSING_WRITING_TASK_SECTION"
+        ],
+        "validator_passed": false,
+        "expectation_satisfied": true
+      },
+      {
+        "case": "practice_in_unterminated_html_comment",
+        "observed_codes": [
+          "MISSING_WRITING_TASK_SECTION"
+        ],
+        "validator_passed": false,
+        "expectation_satisfied": true
+      },
+      {
+        "case": "stale_superseded_source_still_resolves",
+        "observed_codes": [
+          "INACTIVE_WRITING_CONTROL_SOURCE"
+        ],
+        "validator_passed": false,
+        "expectation_satisfied": true
+      },
+      {
+        "case": "stale_unresolved_source_still_resolves",
+        "observed_codes": [
+          "INACTIVE_WRITING_CONTROL_SOURCE"
+        ],
+        "validator_passed": false,
+        "expectation_satisfied": true
+      }
+    ],
+    "retained_controls_rerun": [
+      {
+        "case": "active_writing_source_93_days_old",
+        "observed_codes": [
+          "STALE_PROVIDER_SOURCE"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "active_writing_source_92_day_boundary",
+        "observed_codes": [],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_own_review_removed",
+        "observed_codes": [
+          "MISSING_WRITING_SNAPSHOT"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_unknown_citation",
+        "observed_codes": [
+          "UNRESOLVED_WRITING_CITATION"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_wrong_format",
+        "observed_codes": [
+          "WRITING_FORMAT_MISMATCH"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_wrong_task_route",
+        "observed_codes": [
+          "WRITING_ROUTE_MISMATCH"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_missing_D2_route",
+        "observed_codes": [
+          "MISSING_WRITING_TASK"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_heading_only_practice",
+        "observed_codes": [
+          "EMPTY_WRITING_TASK_SECTION"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_comment_only_feedback",
+        "observed_codes": [
+          "EMPTY_WRITING_FEEDBACK_RESOURCE"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "writing_duplicate_listening_id",
+        "observed_codes": [
+          "DUPLICATE_SOURCE_ID",
+          "INACTIVE_WRITING_CONTROL_SOURCE",
+          "UNKNOWN_CHANGE_SOURCE",
+          "UNRESOLVED_WRITING_CITATION"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "stable_2_0_missing_evidence",
+        "observed_codes": [
+          "MISSING_FILE"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "development_missing_legacy_evidence",
+        "observed_codes": [
+          "BROKEN_LOCAL_LINK",
+          "BROKEN_ROUTED_RESOURCE",
+          "MISSING_FILE"
+        ],
+        "expectation_satisfied": true
+      },
+      {
+        "case": "development_missing_validator_tests",
+        "observed_codes": [
+          "BROKEN_LOCAL_LINK",
+          "MISSING_RELEASE_TESTS"
+        ],
+        "expectation_satisfied": true
+      }
+    ],
+    "provenance_preservation": [
+      {
+        "source": "WRITE-D-13",
+        "present": true,
+        "status": "Unresolved; Non-retryable internal error on click and follow-up open; no content/media/anchor verified; do not infer a dead public link",
+        "baseline_accepted": true
+      },
+      {
+        "source": "WRITE-D-14",
+        "present": true,
+        "status": "Unresolved; Non-retryable internal error on click and follow-up open; no content/media/anchor verified; do not infer a dead public link",
+        "baseline_accepted": true
+      },
+      {
+        "source": "WRITE-P-16",
+        "present": true,
+        "status": "Unresolved; Unresolved rendering: iframe/script shell only; no substantive writing claim derived",
+        "baseline_accepted": true
+      }
+    ],
+    "resolved_initial_findings": [
+      "WRITING-ACTIVE-01",
+      "WRITING-GRAPHIC-01",
+      "WRITING-CONTROLLING-SOURCE-01"
+    ],
+    "remaining_material_findings": [],
+    "outcome": "The initial concrete bypasses are closed and the scoped retained gates continue to work. The learner prompts remain answerable from their displayed material, with no substantive conflict or hidden solution-key dependency identified.",
+    "limits": "Bounded code/fixture review only; no official source-truth, acoustic, or score-calibration certification. The populated SVG gate still does not certify plotted truth. Parent owns the separate full 129-test run."
+  },
+  "limitations": [
+    "No live official source review was performed; source truth is outside this audit.",
+    "No acoustic listening assessment or actual TestDaF score calibration was performed.",
+    "Independent derivation checks task answerability and local graph consistency, not an official calibrated test form.",
+    "No behavioral authoring/forward outputs or coach-guide solution content were inspected.",
+    "SVG structure is not proof of numerical chart truth; the initial graphic geometry was checked from markup, without a reviewer-rendered screenshot.",
+    "The parent's separate 127-test suite was not replaced, edited, or rerun by this reviewer.",
+    "Closure review reran the five original mutated cases plus baseline and thirteen retained-gate controls; this is bounded and is not a substitute for the parent's separate full suite."
+  ]
+}

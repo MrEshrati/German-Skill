@@ -111,6 +111,21 @@ LISTENING_TASKS = {
     **{f"D{n}": "Digital" for n in range(1, 8)},
     **{f"P{n}": "Paper" for n in range(1, 4)},
 }
+WRITING_LEDGER = "references/testdaf-writing-source-ledger.md"
+WRITING_FILES = (
+    WRITING_LEDGER,
+    "references/testdaf-writing-digital.md",
+    "references/testdaf-writing-paper.md",
+    "references/academic-writing-practice.md",
+    "references/academic-writing-coach-guide.md",
+    "references/advanced-writing-feedback.md",
+    "assets/testdaf-writing-preferences.svg",
+    "references/writing-provider-cards.md",
+    "references/writing-evaluation-protocol.md",
+)
+WRITING_COVERAGE_HEADERS = ("ID", "Format", "Type", "Card", "Original task", "Coach guide")
+WRITING_TASKS = {"D1": "Digital", "D2": "Digital", "P1": "Paper"}
+WRITING_CONTROLLING_SOURCES = {"WRITE-D-01", "WRITE-D-02", "WRITE-P-01", "WRITE-P-02"}
 
 UPGRADE_FILES = (
     "references/testdaf-c1-c2-upgrade-roadmap.md",
@@ -121,6 +136,7 @@ UPGRADE_FILES = (
     *TESTDAF_PROFILES,
     *READING_FILES,
     *LISTENING_FILES,
+    *WRITING_FILES,
 )
 LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
 RELEASE_STREAMS = (
@@ -639,9 +655,9 @@ def _provider_for_id(source_id: str) -> str | None:
         return "goethe"
     if source_id.startswith(("TELC-", "T-")):
         return "telc"
-    if source_id.startswith(("TD-D-", "READ-D-", "LIST-D-")):
+    if source_id.startswith(("TD-D-", "READ-D-", "LIST-D-", "WRITE-D-")):
         return "testdaf-digital"
-    if source_id.startswith(("TD-P-", "READ-P-", "LIST-P-")):
+    if source_id.startswith(("TD-P-", "READ-P-", "LIST-P-", "WRITE-P-")):
         return "testdaf-paper"
     if source_id.startswith(("TD-C-", "TD-A-")):
         return "testdaf"
@@ -1040,6 +1056,104 @@ def _validate_listening_coverage(texts: dict[str, str], source_ids: set[str], is
                 issues.append(Issue("UNRESOLVED_LISTENING_CITATION", resource, cited))
 
 
+def _active_markdown(text: str) -> str:
+    """Exclude inactive comments and fenced examples, including unclosed blocks."""
+    text = re.sub(r"<!--.*?(?:-->|\Z)", "", text, flags=re.DOTALL)
+    kept: list[str] = []
+    fence: tuple[str, int] | None = None
+    for line in text.splitlines(keepends=True):
+        marker = re.match(r"^[ \t]{0,3}(`{3,}|~{3,})(.*)$", line.rstrip("\r\n"))
+        if fence is None:
+            if marker:
+                fence = (marker[1][0], len(marker[1]))
+            else:
+                kept.append(line)
+        elif marker and marker[1][0] == fence[0] and len(marker[1]) >= fence[1] and not marker[2].strip():
+            fence = None
+    return "".join(kept)
+
+
+def _validate_writing_sources(texts: dict[str, str], as_of: dt.date, issues: list[Issue]) -> set[str]:
+    """Writing owns its review; publication dates and earlier profiles stay separate."""
+    text = _active_markdown(texts.get(WRITING_LEDGER, ""))
+    if not text.strip():
+        issues.append(Issue("EMPTY_WRITING_LEDGER", WRITING_LEDGER, "writing source evidence is empty"))
+        return set()
+    value = _first_match(r"^Writing review:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text,
+                         "MISSING_WRITING_SNAPSHOT", WRITING_LEDGER, issues)
+    snapshot = _parse_date(value, "INVALID_WRITING_SNAPSHOT", WRITING_LEDGER, issues) if value else None
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("WRITING_SNAPSHOT_FROM_FUTURE", WRITING_LEDGER, str(snapshot)))
+    table = _section_table(text, "## Active source ledger", WRITING_LEDGER, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", WRITING_LEDGER, "expected exactly 11 source columns"))
+    if not table or len(table) < 2:
+        issues.append(Issue("EMPTY_WRITING_LEDGER", WRITING_LEDGER, "writing source records are missing"))
+    rows = table[1:] if table else []
+    source_ids = _validate_source_ledger(rows, WRITING_LEDGER, snapshot, as_of, issues, {}, staged=True)
+    records = {row[0]: row for row in rows if len(row) == len(SOURCE_HEADERS)}
+    for source in WRITING_CONTROLLING_SOURCES:
+        row = records.get(source)
+        if row is None or not row[-1].casefold().startswith("active"):
+            issues.append(Issue("INACTIVE_WRITING_CONTROL_SOURCE", WRITING_LEDGER, source))
+    return source_ids
+
+
+def _validate_writing_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
+    """Verify active resources and source resolution, not a writing score or source truth."""
+    path = "references/writing-provider-cards.md"
+    active = {resource: _active_markdown(texts.get(resource, ""))
+              for resource in WRITING_FILES}
+    table = _section_table(active[path], "### TestDaF writing coverage", path, issues)
+    if table and tuple(table[0]) != WRITING_COVERAGE_HEADERS:
+        issues.append(Issue("WRITING_COVERAGE_SCHEMA", path, "expected six coverage columns"))
+    seen: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(WRITING_COVERAGE_HEADERS):
+            issues.append(Issue("WRITING_COVERAGE_COLUMNS", path, str(row)))
+            continue
+        task, fmt, name, card, practice, guide = row
+        if task in seen:
+            issues.append(Issue("DUPLICATE_WRITING_TASK", path, task))
+        seen.add(task)
+        expected_format = WRITING_TASKS.get(task)
+        if not expected_format or fmt != expected_format:
+            issues.append(Issue("WRITING_FORMAT_MISMATCH", path, task))
+            continue
+        expected = (f"references/testdaf-writing-{fmt.lower()}.md",
+                    "references/academic-writing-practice.md", "references/academic-writing-coach-guide.md")
+        if not name or (card, practice, guide) != expected:
+            issues.append(Issue("WRITING_ROUTE_MISMATCH", path, task))
+        for resource in expected:
+            section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",
+                                active[resource], re.MULTILINE | re.DOTALL)
+            if section is None:
+                issues.append(Issue("MISSING_WRITING_TASK_SECTION", resource, task))
+            elif not section.group(1).strip():
+                issues.append(Issue("EMPTY_WRITING_TASK_SECTION", resource, task))
+    for task in WRITING_TASKS.keys() - seen:
+        issues.append(Issue("MISSING_WRITING_TASK", path, task))
+    for resource, content in active.items():
+        for cited in (source_id for source_id in _citation_ids(content) if source_id.startswith("WRITE-")):
+            if cited not in source_ids:
+                issues.append(Issue("UNRESOLVED_WRITING_CITATION", resource, cited))
+    for resource in ("references/advanced-writing-feedback.md", "references/writing-evaluation-protocol.md"):
+        if not active[resource].strip():
+            issues.append(Issue("EMPTY_WRITING_FEEDBACK_RESOURCE", resource, "formative feedback procedure missing"))
+    asset = "assets/testdaf-writing-preferences.svg"
+    try:
+        graphic = ET.fromstring(active[asset])
+        if graphic.tag != "{http://www.w3.org/2000/svg}svg":
+            raise ValueError("expected SVG namespace and root")
+        tags = {element.tag.rsplit("}", 1)[-1] for element in graphic.iter()}
+        labelled = any(element.tag.endswith("}text") and "".join(element.itertext()).strip()
+                       for element in graphic.iter())
+        if not labelled or not tags.intersection({"rect", "path", "line", "circle", "ellipse", "polygon", "polyline", "image", "use"}):
+            raise ValueError("expected populated graphic marks and labels; XML alone is insufficient")
+    except (ET.ParseError, ValueError) as exc:
+        issues.append(Issue("INVALID_WRITING_GRAPHIC", asset, str(exc)))
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -1070,6 +1184,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.update(READING_FILES)
     if any((root / path).is_file() for path in LISTENING_FILES[:6]):
         required.update(LISTENING_FILES)
+    if any((root / path).is_file() for path in WRITING_FILES[:6]):
+        required.update(WRITING_FILES)
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
@@ -1110,6 +1226,12 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
             issues.append(Issue("DUPLICATE_SOURCE_ID", LISTENING_LEDGER, duplicate))
         source_ids.update(listening_ids)
         _validate_listening_coverage(texts, source_ids, issues)
+    if WRITING_LEDGER in texts:
+        writing_ids = _validate_writing_sources(texts, as_of, issues)
+        for duplicate in source_ids & writing_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", WRITING_LEDGER, duplicate))
+        source_ids.update(writing_ids)
+        _validate_writing_coverage(texts, source_ids, issues)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)

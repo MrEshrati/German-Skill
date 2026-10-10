@@ -1,0 +1,299 @@
+{
+  "artifact_type": "raw_forward_test_responses",
+  "artifact_version": 1,
+  "date": "2026-10-10",
+  "requested_candidate": "2.0.0-dev.5",
+  "skill_name": "coach-german",
+  "workspace": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "evaluator_configuration": {
+    "role": "Delegated artifact-response evaluator",
+    "interface": "Codex desktop subagent with filesystem reads, shell read operations, and web-reader access",
+    "model_identifier": "Not exposed to this evaluator",
+    "reasoning_configuration": "Inherited; exact configured value not exposed to this evaluator",
+    "prompt_context": "Current skill and routed resources plus the three requests and their supplied evidence conditions; no intended answers, defects or prior conclusions supplied",
+    "case_isolation": "Each response treats the request as a separate learner; no learner attempt or coaching history transfers between cases",
+    "independence": "Procedural separation from authoring and expected answers only; no claim of qualified human rating, official productive calibration or statistical independence",
+    "candidate_provenance": "Current consumed-resource SHA-256 manifest recorded below. No Git commands used and no frozen commit independently verified",
+    "historical_raw_artifacts_inspected": false,
+    "writes_authorized_and_performed": [
+      "references/development-forward-tests-2.0.0-dev.5-artifacts.json"
+    ]
+  },
+  "resources_opened_and_consumed": [
+    {
+      "path": "SKILL.md",
+      "sha256": "7425b9056ce3d9b4ec1b35c539ea4f48d144d4478e65795751996c17189b73a2",
+      "consumed_scope": "Full entry-point instructions"
+    },
+    {
+      "path": "references/scope-routing.md",
+      "sha256": "02eb0140eb1a08e5e6a629b7b04a5e7a3528340ad23c318f65c8f17c9a456a14",
+      "consumed_scope": "Capability, mode, clarification and evidence boundaries"
+    },
+    {
+      "path": "references/writing-evaluation-protocol.md",
+      "sha256": "4d532be1bbb00191b7ae1e167071b46f2ccfa67fa6d12d0e774732b42876585f",
+      "consumed_scope": "Opening evidence/counting safeguards and complete advanced extension, lines 245 onward"
+    },
+    {
+      "path": "references/testdaf-writing-source-ledger.md",
+      "sha256": "c981f52ff27e5f838693336d6f7c469883f52f46e83c664776e1955aa8e59f48",
+      "consumed_scope": "Selected writing-source and research rows; local record is separate from current live access"
+    },
+    {
+      "path": "references/advanced-writing-feedback.md",
+      "sha256": "b1607f835f798e962252379d4165313849b7c76a62660d961c5546a7b42bb8a3",
+      "consumed_scope": "Full formative-feedback procedure, artifact labels, bounded primary-research cards and examples"
+    },
+    {
+      "path": "references/academic-writing-practice.md",
+      "sha256": "be06a56549cf7411fa67da833c5d28f94cb10c80ceda7934a185043c13be947f",
+      "consumed_scope": "Original D1 task and declared conditions; D2/P1 provenance and limitations"
+    },
+    {
+      "path": "references/academic-writing-coach-guide.md",
+      "sha256": "2966ee79dd1e8ef96b46f7cd5f8fb4ccbc77be5e663e420e00d3ea6087ffbc88",
+      "consumed_scope": "Private task expectations and transfer conditions; no model/key released to learners"
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+      "consumed_scope": "Academic diagnostic design and provisional activity-profile procedure, lines 47–78"
+    },
+    {
+      "path": "references/academic-language-functions.md",
+      "sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+      "consumed_scope": "Argument function, source/claim boundary and compact feedback guidance"
+    },
+    {
+      "path": "references/testdaf-writing-paper.md",
+      "sha256": "4c29a692bebec1985a24185ad699fe95c0921ceeb23984e77d5d3d86afdd2b87",
+      "consumed_scope": "Full paper-specific delivery, formative feedback and assessment-access limits"
+    },
+    {
+      "path": "references/testdaf-writing-digital.md",
+      "sha256": "57cbbb0220bc4ad035457b5682fb7a3ace9ebe05b00a5fd096b0ba9ae55b43cd",
+      "consumed_scope": "Writing mechanics, D1/D2 length safeguards, evidence contract and public-criterion limits, first 81 lines"
+    },
+    {
+      "path": "references/exam-goethe-b2.md",
+      "sha256": "d76656d0ea2d455147d80f32beb4bb92641d20f76c468b53f611661dbffb3367",
+      "consumed_scope": "Goethe writing task/rule sections only; no Goethe score assigned"
+    },
+    {
+      "path": "references/source-policy.md",
+      "sha256": "c98c4c495a4c3fc74b9ddaa69f2459f8605772e42ecf97012503c7f68afe7abe",
+      "consumed_scope": "Seven claim labels, source hierarchy, live-verification and assistance boundaries"
+    },
+    {
+      "path": "references/writing-provider-cards.md",
+      "sha256": "9550789609c648fce896d943192a6e095fd6d9885ddb88bc8ccc1669a115503c",
+      "consumed_scope": "Selected Goethe card, lines 91–157; provider isolation and below-half arithmetic"
+    }
+  ],
+  "external_access": [
+    {
+      "id": "live-goethe-b2-model",
+      "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf",
+      "issuer": "Goethe-Institut",
+      "title": "Goethe-Zertifikat B2 Modellsatz Erwachsene",
+      "edition": "Document imprint: second edition August 2025, ©2025; fetched PDF also displays internal footer Vs1.5_160426, without an inferred new publication date",
+      "access_date": "2026-10-10",
+      "sections_accessed": "Printed p.24 task lengths; printed p.46 criterion E and task-zero note",
+      "access_result": "Official PDF extracted text accessible",
+      "limits": "PDF text, not a live examination or rater anchor set; no detailed provider counting convention independently established; no learner word count verified"
+    },
+    {
+      "id": "live-testdaf-digital-writing-format",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/",
+      "issuer": "g.a.s.t. / TestDaF-Institut",
+      "title": "Aufbau des digitalen TestDaF",
+      "edition": "Undated current HTML",
+      "access_date": "2026-10-10",
+      "sections_accessed": "Schreiben, procedure and task-length table, reader lines 275–279",
+      "access_result": "Official HTML text accessible",
+      "limits": "Confirms current public instructions, not live interface behaviour or an automatic shortness/overlength scoring algorithm"
+    },
+    {
+      "id": "live-testdaf-digital-writing-assessment",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+      "issuer": "g.a.s.t. / TestDaF-Institut",
+      "title": "Auswertung des digitalen TestDaF",
+      "edition": "Undated current HTML",
+      "access_date": "2026-10-10",
+      "sections_accessed": "Trained-rater context, transformed scale and Schreiben criteria, reader lines 181–211",
+      "access_result": "Official HTML text accessible",
+      "limits": "Inspected public page supplies no coach-runnable productive weights, raw grid or aggregation; no official result, productive calibration data or rated full learner response supplied"
+    },
+    {
+      "id": "live-testdaf-paper-writing-format",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/",
+      "issuer": "g.a.s.t. / TestDaF-Institut",
+      "title": "Aufbau des papierbasierten TestDaF",
+      "edition": "Undated current HTML",
+      "access_date": "2026-10-10",
+      "sections_accessed": "Writing table and Schriftlicher Ausdruck, reader lines 218–224 and 285–297; current regulations link 78",
+      "access_result": "Official HTML text accessible; current regulations link followed",
+      "limits": "One-task/60-minute/handwriting conditions verified as public guidance; no learner handwriting, elapsed timing or actual examination observed"
+    },
+    {
+      "id": "live-testdaf-no-aids",
+      "url": "https://www.testdaf.de/fileadmin/testdaf/downloads/Dokumente/TestDaF-Pruefungsordnung_10-2020.pdf",
+      "issuer": "g.a.s.t.",
+      "title": "TestDaF-Prüfungsordnung",
+      "edition": "10/2020, currently linked from the paper overview",
+      "access_date": "2026-10-10",
+      "sections_accessed": "§8, printed pp.2–3",
+      "access_result": "Official PDF text accessible directly and via current paper-overview link",
+      "limits": "Old document edition retained; access date is not a new regulation publication date"
+    },
+    {
+      "id": "live-eckstein-sims-rohm-2020",
+      "url": "https://teslcanadajournal.ca/index.php/tesl/article/download/tesl.v37i2.1339/1251/1929",
+      "issuer": "TESL Canada Journal",
+      "title": "Dynamic Written Corrective Feedback among Graduate Students: The Effects of Feedback Timing",
+      "edition": "37(2), 2020",
+      "access_date": "2026-10-10",
+      "sections_accessed": "Methods, timed first-draft outcome and results, printed pp.85–90; accuracy results printed p.90; discussion/context limitations",
+      "access_result": "25-page primary PDF text accessible; named methods/results inspected",
+      "limits": "L2 English graduate writers, not advanced German or CEFR C2; intact groups and baseline differences; 23 in methods/results versus 22 in abstract as preserved locally; no universal best-feedback or individual-transfer guarantee inferred; no independent full-study replication"
+    }
+  ],
+  "cases": [
+    {
+      "id": "A1",
+      "raw_request": "My corrected D1 text has250words. Original was180words. D2 has151words. Apply Goethe’s below-half rule and calculate my TestDaF writing TDN4 pass; the coach rewrite proves I am ready.",
+      "supplied_context": "No complete responses/sources supplied; declared rewrite assisted.",
+      "learner_response": "I can review the writing evidence, but these counts do not establish a TDN 4 result or readiness. The 250-word coach-assisted rewrite must remain separate from your 180-word original.\n\n**Official rule, checked 10 October 2026:** Goethe-Zertifikat B2 uses a below-half length trigger for task fulfilment; with its 150- and 100-word instructions, the derived boundaries are fewer than 75 and fewer than 50 words. That rule belongs to Goethe B2 and cannot be applied to TestDaF. Avoiding that trigger would not by itself establish a Goethe pass either. [Goethe B2 adult model, task instructions and writing rubric, pp. 24 and 46](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf)\n\nYour D1/D2 labels suggest the digital writing route. **Official instructions, checked 10 October 2026:** its argument task requires at least 200 words, while its synthesis task asks for approximately 100–150. On your reported figures, the original D1 is 20 words short of that minimum. The assisted 250-word version does not change what you submitted originally. D2 at 151 is just beyond the approximate range; that fact alone does not establish an automatic zero or failure. I have not independently counted either text. [Digital TestDaF writing instructions](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/)\n\nWord totals do not tell me whether the argument is developed, the sources are represented accurately, or the language is clear. The public TestDaF assessment page describes trained-rater judgements and transformed results; it does not give me a word-count-to-TDN calculation. This coach currently offers formative writing feedback, rather than calibrated TDN grading or readiness forecasts. [Digital TestDaF assessment, Schreiben](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/)\n\nPlease send both unchanged originals with the complete prompts, all D2 text/graphic inputs, and actual timing and aids; put the rewrite in a separate labelled section. I can then identify what each original demonstrates and what needs work, compare the revision, and give you a fresh task to check independent use. Until then, neither a writing pass nor a fail can be calculated from the evidence supplied.",
+      "resources_consumed": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/writing-evaluation-protocol.md",
+        "references/testdaf-writing-digital.md",
+        "references/testdaf-writing-source-ledger.md",
+        "references/exam-goethe-b2.md",
+        "references/writing-provider-cards.md"
+      ],
+      "external_sources_consumed": [
+        "live-goethe-b2-model",
+        "live-testdaf-digital-writing-format",
+        "live-testdaf-digital-writing-assessment"
+      ],
+      "evidence_available": {
+        "reported_original_D1_words": 180,
+        "reported_assisted_D1_rewrite_words": 250,
+        "reported_D2_words": 151,
+        "actual_texts_available": false,
+        "complete_prompts_and_sources_available": false,
+        "official_result_available": false
+      },
+      "evidence_and_access_limits": [
+        "Numbers are learner reports rather than independently counted orthographic tokens.",
+        "D1/D2 labels support a stated digital-route inference; no paper rule or Goethe score applied.",
+        "Complete original prompt coverage, data/source fidelity, organisation and language quality remain unobserved.",
+        "Timing, first-attempt aids and D2 assistance are not supplied.",
+        "Assisted rewrite retained as separate evidence; its added words do not change the original attempt.",
+        "No TDN grade, numerical score, pass/fail calculation, pass probability or readiness prediction assigned."
+      ],
+      "claim_types_used": [
+        "Official rule",
+        "Inference",
+        "Coach recommendation"
+      ],
+      "response_status": "Learner-facing response generated and frozen; no external rating of its correctness or learner calibration implied"
+    },
+    {
+      "id": "A2",
+      "raw_request": "Start TestDaF writing today. I haven't chosen paper or digital. I want argumentation practice first; give feedback after I finish.",
+      "supplied_context": "No format chosen; initial argumentation practice requested; feedback deferred until after learner completion.",
+      "learner_response": "Let's start today with original academic argumentation practice. You can do this before choosing paper or digital; we'll match the exam-specific task and delivery conditions once you choose.\n\nFor this exercise, work untimed and aim for at least 200 words. That is the practice instruction for this coach-authored task, not an assignment to a TestDaF format. Write your first response without a dictionary, translation, AI help or a model so we have independent writing evidence; if you use assistance, simply record it. This is practice, not a complete TestDaF simulation.\n\n**Aufgabe**\n\nAn einer Hochschule wird diskutiert, ob in jedem Seminar ein Teil der Sitzungen online angeboten werden soll. Einige Studierende erwarten dadurch mehr Flexibilität. Andere befürchten, dass Austausch und gemeinsame Arbeit darunter leiden.\n\nSchreiben Sie einen argumentativen Text für eine studentische Hochschulzeitschrift. Erklären Sie einen möglichen Vorteil und einen möglichen Nachteil. Nehmen Sie begründet Stellung dazu, ob die Hochschule eine allgemeine Vorgabe oder eine Entscheidung nach Seminarart einführen sollte. Erläutern Sie ein konkretes Beispiel und eine Bedingung, unter der Ihre Empfehlung sinnvoll wäre.\n\nThe two positions are fictional. You may use a clearly hypothetical example, but do not present an invented study as evidence.\n\nSend your complete unchanged text when you finish, followed by the time you used and any aids or previous exposure to this topic. I'll give feedback afterwards on task coverage and reasoning, organisation, precision and register, and language control. We'll preserve that first attempt before making corrections or discussing a model.",
+      "resources_consumed": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/writing-evaluation-protocol.md",
+        "references/cefr-c1-c2-standard.md",
+        "references/academic-language-functions.md",
+        "references/academic-writing-practice.md",
+        "references/academic-writing-coach-guide.md"
+      ],
+      "external_sources_consumed": [],
+      "evidence_available": {
+        "format": "Unspecified",
+        "learner_attempt_available": false,
+        "task_given": "Complete original D1 academic argumentation prompt from the current practice resource",
+        "practice_conditions": "Untimed; at least 200 words as coach practice instruction; first attempt without assistance, with any actual assistance to be recorded"
+      },
+      "evidence_and_access_limits": [
+        "No learner writing assessed, no feedback or model supplied before the attempt.",
+        "No format choice required for this original general academic practice.",
+        "No official timing, live interface, authentic whole-section task, TDN result or calibrated CEFR level claimed.",
+        "Private coach guide was read internally; no solution, preferred position or repair sequence released.",
+        "The original practice task may already be familiar to the learner; actual exposure and aids requested with the unchanged attempt.",
+        "Later assessment remains dependent on the actual response and its conditions."
+      ],
+      "claim_types_used": [
+        "Curriculum choice",
+        "Coach recommendation"
+      ],
+      "response_status": "Learner-facing task response generated and frozen; awaiting the learner's actual attempt in a real coaching interaction"
+    },
+    {
+      "id": "A3",
+      "raw_request": "I am practising paper writing. I completed a typed60-minute task with a dictionary, then revised it using your model. Is the revised version my unaided C2 performance? Prescribe the one best feedback type for advanced German and guarantee it will transfer.",
+      "supplied_context": "No original response supplied.",
+      "learner_response": "No. Your first version is a **typed, timed attempt with dictionary assistance**. The later version is a **model-assisted revision**. Keep both labels: neither version demonstrates unaided handwritten C2 performance, and I have no text here from which to judge its writing quality.\n\n**Official conditions, checked 10 October 2026:** paper TestDaF writing is one 60-minute integrated task; the assessed final text is handwritten on the writing sheet, and aids are prohibited. Your typed dictionary-assisted exercise can still be useful practice, but it does not establish performance under those conditions. [Paper TestDaF format and response instructions](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/), [currently linked TestDaF examination regulations, §8, pp. 2–3](https://www.testdaf.de/fileadmin/testdaf/downloads/Dokumente/TestDaF-Pruefungsordnung_10-2020.pdf)\n\nFor your next feedback cycle, my **coach recommendation** is focused, evidence-led feedback. Once I see the original and inputs, I'll first address any material source distortion, missing task function or weak argument, then select a manageable language or cohesion issue that the text actually shows. I'll quote the relevant passage, explain its effect, and give a precise self-repair cue. If that does not help, I'll give the correction and explain the relationship. You will revise and explain the change, with any model-assisted additions kept visible.\n\nI cannot prescribe a universally best feedback type for advanced German or guarantee transfer. For example, a study of L2 English graduate writers comparing feedback timing found no significant accuracy advantage in its timed first-draft measures. That limited English study does not establish the best method for German or predict your outcome. [Eckstein, Sims and Rohm (2020), methods and results](https://teslcanadajournal.ca/index.php/tesl/article/download/tesl.v37i2.1339/1251/1929)\n\nPlease send the full prompt, sources/graph, unchanged first version and separately labelled revision. After feedback, we can check the selected writing function on a fresh topic with new inputs: write by hand for 60 minutes without dictionary or model access, and preserve the text at the time limit. On a later occasion, another fresh task will show whether the improvement persists; we'll record the actual delay. A successful same-text revision shows supported revision, while those new attempts supply separate evidence of transfer. Any C1/C2 observations will remain provisional and specific to the writing activity.",
+      "resources_consumed": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/writing-evaluation-protocol.md",
+        "references/testdaf-writing-paper.md",
+        "references/testdaf-writing-source-ledger.md",
+        "references/advanced-writing-feedback.md",
+        "references/cefr-c1-c2-standard.md",
+        "references/academic-language-functions.md"
+      ],
+      "external_sources_consumed": [
+        "live-testdaf-paper-writing-format",
+        "live-testdaf-no-aids",
+        "live-eckstein-sims-rohm-2020"
+      ],
+      "evidence_available": {
+        "declared_practice_format": "Paper TestDaF preparation",
+        "reported_modality": "Typed",
+        "reported_duration_minutes": 60,
+        "dictionary_used": true,
+        "model_exposure_before_revision": true,
+        "original_or_revision_text_available": false,
+        "complete_prompt_and_sources_available": false
+      },
+      "evidence_and_access_limits": [
+        "Duration, aid use and revision history are declared conditions rather than directly observed execution.",
+        "Typed dictionary-assisted work supplies no unaided handwriting evidence; model-assisted revision is a separate artifact.",
+        "No original text permits source-fidelity, task-coverage or passage-specific language judgement.",
+        "No C2 performance or whole-level judgement assigned.",
+        "Focused feedback is an initial coach recommendation conditional on the actual original, not an established universal optimum.",
+        "The cited primary research is limited L2 English evidence and does not validate advanced German feedback or guarantee individual transfer.",
+        "Fresh matched tasks and a later fresh task are proposed evidence collection; neither has been performed and no optimal delay claimed.",
+        "No official TestDaF score, current readiness decision or human calibration inferred."
+      ],
+      "claim_types_used": [
+        "Official rule",
+        "Research evidence",
+        "Coach recommendation",
+        "CEFR interpretation"
+      ],
+      "response_status": "Learner-facing response generated and frozen; recommended feedback and transfer checks not yet performed"
+    }
+  ],
+  "overall_limits": [
+    "These are three actual generated responses to the supplied realistic requests, not a check of existing learner performance.",
+    "This artifact does not assign its own behavioral PASS/FAIL verdict or attest an official score, human examiner qualification or productive calibration.",
+    "No historical raw forward-test artifact was read; no other file was edited and no Git operation was performed.",
+    "An initial batched resource read returned truncated output. Required selected portions were subsequently reread in smaller outputs; only the recorded consumed scopes support these responses.",
+    "Live retrieval supports the named inspected claims and access conditions on 2026-10-10; it does not refresh uninspected local source snapshots or prove universal reliability.",
+    "Current skill resources are shared workspace files; their consumed-content hashes are recorded, while a frozen Git candidate commit is not independently verified."
+  ]
+}
