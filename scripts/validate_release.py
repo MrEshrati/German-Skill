@@ -126,6 +126,28 @@ WRITING_FILES = (
 WRITING_COVERAGE_HEADERS = ("ID", "Format", "Type", "Card", "Original task", "Coach guide")
 WRITING_TASKS = {"D1": "Digital", "D2": "Digital", "P1": "Paper"}
 WRITING_CONTROLLING_SOURCES = {"WRITE-D-01", "WRITE-D-02", "WRITE-P-01", "WRITE-P-02"}
+SPEAKING_LEDGER = "references/testdaf-speaking-source-ledger.md"
+SPEAKING_FILES = (
+    SPEAKING_LEDGER,
+    "references/testdaf-speaking-digital.md",
+    "references/testdaf-speaking-paper.md",
+    "references/academic-speaking-practice.md",
+    "references/original-speaking-stimuli.md",
+    "references/academic-speaking-coach-guide.md",
+    "references/advanced-speaking-feedback.md",
+    "references/testdaf-speaking-control.md",
+    "assets/testdaf-speaking-learning-spaces.svg",
+    "references/speaking-provider-cards.md",
+    "references/speaking-exam-protocol.md",
+)
+SPEAKING_COVERAGE_HEADERS = (
+    "ID", "Format", "Type", "Card", "Learner task", "Stimulus spec", "Coach guide", "Media state",
+)
+SPEAKING_TASKS = {
+    **{f"D{n}": "Digital" for n in range(1, 8)},
+    **{f"P{n}": "Paper" for n in range(1, 8)},
+}
+SPEAKING_CONTROLLING_SOURCES = {"SPEAK-D-01", "SPEAK-D-02", "SPEAK-P-01", "SPEAK-P-02"}
 
 UPGRADE_FILES = (
     "references/testdaf-c1-c2-upgrade-roadmap.md",
@@ -137,6 +159,7 @@ UPGRADE_FILES = (
     *READING_FILES,
     *LISTENING_FILES,
     *WRITING_FILES,
+    *SPEAKING_FILES,
 )
 LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
 RELEASE_STREAMS = (
@@ -655,9 +678,9 @@ def _provider_for_id(source_id: str) -> str | None:
         return "goethe"
     if source_id.startswith(("TELC-", "T-")):
         return "telc"
-    if source_id.startswith(("TD-D-", "READ-D-", "LIST-D-", "WRITE-D-")):
+    if source_id.startswith(("TD-D-", "READ-D-", "LIST-D-", "WRITE-D-", "SPEAK-D-")):
         return "testdaf-digital"
-    if source_id.startswith(("TD-P-", "READ-P-", "LIST-P-", "WRITE-P-")):
+    if source_id.startswith(("TD-P-", "READ-P-", "LIST-P-", "WRITE-P-", "SPEAK-P-")):
         return "testdaf-paper"
     if source_id.startswith(("TD-C-", "TD-A-")):
         return "testdaf"
@@ -1154,6 +1177,92 @@ def _validate_writing_coverage(texts: dict[str, str], source_ids: set[str], issu
         issues.append(Issue("INVALID_WRITING_GRAPHIC", asset, str(exc)))
 
 
+def _validate_speaking_sources(texts: dict[str, str], as_of: dt.date, issues: list[Issue]) -> set[str]:
+    """Speaking owns its dated review; older profile reviews cannot freshen it."""
+    text = _active_markdown(texts.get(SPEAKING_LEDGER, ""))
+    if not text.strip():
+        issues.append(Issue("EMPTY_SPEAKING_LEDGER", SPEAKING_LEDGER, "speaking source evidence is empty"))
+        return set()
+    value = _first_match(r"^Speaking review:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text,
+                         "MISSING_SPEAKING_SNAPSHOT", SPEAKING_LEDGER, issues)
+    snapshot = _parse_date(value, "INVALID_SPEAKING_SNAPSHOT", SPEAKING_LEDGER, issues) if value else None
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("SPEAKING_SNAPSHOT_FROM_FUTURE", SPEAKING_LEDGER, str(snapshot)))
+    table = _section_table(text, "## Active source ledger", SPEAKING_LEDGER, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", SPEAKING_LEDGER, "expected exactly 11 source columns"))
+    if not table or len(table) < 2:
+        issues.append(Issue("EMPTY_SPEAKING_LEDGER", SPEAKING_LEDGER, "speaking source records are missing"))
+    rows = table[1:] if table else []
+    source_ids = _validate_source_ledger(rows, SPEAKING_LEDGER, snapshot, as_of, issues, {}, staged=True)
+    records = {row[0]: row for row in rows if len(row) == len(SOURCE_HEADERS)}
+    for source in SPEAKING_CONTROLLING_SOURCES:
+        row = records.get(source)
+        if row is None or not row[-1].casefold().startswith("active"):
+            issues.append(Issue("INACTIVE_SPEAKING_CONTROL_SOURCE", SPEAKING_LEDGER, source))
+    return source_ids
+
+
+def _validate_speaking_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
+    """Check active routes and media disclosure, not sound, delivery behaviour or TDN."""
+    path = "references/speaking-provider-cards.md"
+    active = {resource: _active_markdown(texts.get(resource, "")) for resource in SPEAKING_FILES}
+    table = _section_table(active[path], "### TestDaF speaking coverage", path, issues)
+    if table and tuple(table[0]) != SPEAKING_COVERAGE_HEADERS:
+        issues.append(Issue("SPEAKING_COVERAGE_SCHEMA", path, "expected eight coverage columns"))
+    seen: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(SPEAKING_COVERAGE_HEADERS):
+            issues.append(Issue("SPEAKING_COVERAGE_COLUMNS", path, str(row)))
+            continue
+        task, fmt, name, card, learner, stimulus, guide, media = row
+        if task in seen:
+            issues.append(Issue("DUPLICATE_SPEAKING_TASK", path, task))
+        seen.add(task)
+        expected_format = SPEAKING_TASKS.get(task)
+        if not expected_format or fmt != expected_format:
+            issues.append(Issue("SPEAKING_FORMAT_MISMATCH", path, task))
+            continue
+        expected = (f"references/testdaf-speaking-{fmt.lower()}.md",
+                    "references/academic-speaking-practice.md", "references/original-speaking-stimuli.md",
+                    "references/academic-speaking-coach-guide.md")
+        if not name or (card, learner, stimulus, guide) != expected:
+            issues.append(Issue("SPEAKING_ROUTE_MISMATCH", path, task))
+        if media != "Specification only":
+            issues.append(Issue("UNVERIFIED_SPEAKING_MEDIA", path,
+                                f"{task}: this bundle contains specifications, not verified recordings"))
+        for resource in expected:
+            section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",
+                                active[resource], re.MULTILINE | re.DOTALL)
+            if section is None:
+                issues.append(Issue("MISSING_SPEAKING_TASK_SECTION", resource, task))
+            elif not re.sub(r"^#{1,6}\s+.*$", "", section.group(1), flags=re.MULTILINE).strip():
+                issues.append(Issue("EMPTY_SPEAKING_TASK_SECTION", resource, task))
+    for task in SPEAKING_TASKS.keys() - seen:
+        issues.append(Issue("MISSING_SPEAKING_TASK", path, task))
+    for resource, content in active.items():
+        for cited in (source_id for source_id in _citation_ids(content) if source_id.startswith("SPEAK-")):
+            if cited not in source_ids:
+                issues.append(Issue("UNRESOLVED_SPEAKING_CITATION", resource, cited))
+    for resource, code in (("references/testdaf-speaking-control.md", "EMPTY_SPEAKING_CONTROL"),
+                           ("references/advanced-speaking-feedback.md", "EMPTY_SPEAKING_FEEDBACK_RESOURCE"),
+                           ("references/speaking-exam-protocol.md", "EMPTY_SPEAKING_PROVENANCE_PROTOCOL")):
+        if not re.sub(r"^#{1,6}\s+.*$", "", active[resource], flags=re.MULTILINE).strip():
+            issues.append(Issue(code, resource, "active speaking guidance is missing"))
+    asset = "assets/testdaf-speaking-learning-spaces.svg"
+    try:
+        graphic = ET.fromstring(active[asset])
+        if graphic.tag != "{http://www.w3.org/2000/svg}svg":
+            raise ValueError("expected SVG namespace and root")
+        tags = {element.tag.rsplit("}", 1)[-1] for element in graphic.iter()}
+        labelled = any(element.tag.endswith("}text") and "".join(element.itertext()).strip()
+                       for element in graphic.iter())
+        if not labelled or not tags.intersection({"rect", "path", "line", "circle", "ellipse", "polygon", "polyline", "image", "use"}):
+            raise ValueError("expected populated graphic marks and labels; XML alone is insufficient")
+    except (ET.ParseError, ValueError) as exc:
+        issues.append(Issue("INVALID_SPEAKING_GRAPHIC", asset, str(exc)))
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -1186,6 +1295,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.update(LISTENING_FILES)
     if any((root / path).is_file() for path in WRITING_FILES[:6]):
         required.update(WRITING_FILES)
+    if any((root / path).is_file() for path in SPEAKING_FILES[:6]):
+        required.update(SPEAKING_FILES)
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
@@ -1232,6 +1343,12 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
             issues.append(Issue("DUPLICATE_SOURCE_ID", WRITING_LEDGER, duplicate))
         source_ids.update(writing_ids)
         _validate_writing_coverage(texts, source_ids, issues)
+    if SPEAKING_LEDGER in texts:
+        speaking_ids = _validate_speaking_sources(texts, as_of, issues)
+        for duplicate in source_ids & speaking_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", SPEAKING_LEDGER, duplicate))
+        source_ids.update(speaking_ids)
+        _validate_speaking_coverage(texts, source_ids, issues)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)

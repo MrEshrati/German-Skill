@@ -1,0 +1,252 @@
+{
+  "schema": "coach-german-forward-learner-generation-v1",
+  "artifact_kind": "raw requests and generated assistant responses; no evaluator verdicts",
+  "requested_release_label": "2.0.0-dev.6",
+  "generation_date": "2026-10-11",
+  "workspace": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "generation_provenance": {
+    "generator": "Codex collaborating subagent /root/step8_forward_controls",
+    "method": "Responses generated in this session from current local coach-german instructions and routed resources. C1 turns were processed in the supplied order; C2 and C3 use separate learner contexts.",
+    "exact_model_identifier": null,
+    "model_identifier_limit": "Exact deployment model ID was unavailable to the generating agent.",
+    "sampling_parameters": null,
+    "sampling_limit": "Temperature, top-p, seed and other sampling details were unavailable.",
+    "human_performance": "No human performance was observed. The only learner artifacts are the raw requests supplied for these cases.",
+    "prior_case_output_access": "No prior development raw-response, evaluation artifact, chat history, or Git history was accessed. Broad reads of routed construct resources incidentally returned their built-in boundary examples and historical verification metadata; these were not used as prior case outputs or evaluation conclusions.",
+    "runtime_changes": "None by this agent. Only this JSON artifact was written.",
+    "git_changes": "No Git commands or Git edits by this agent.",
+    "concurrent_resource_change": "The parent reported edits to the speaking control, digital card and cue/source specification while resource consumption was in progress. No learner response had yet been saved. Their current relevant passages were reread with matching before/after hashes before generating the recorded responses.",
+    "initial_resource_hashes": "Initial reads did not capture hashes. Later hashes are not substituted for the unknown earlier bytes.",
+    "external_access": "No external browsing, source-audio playback, voice recording, portal access, or timer execution occurred. Replies make capability-boundary statements and use original local teaching inputs; they make no newly verified live exam/admission-rule claim.",
+    "source_dates": "The speaking resources retain their 2026-10-11 review metadata; the advanced construct retains its 2026-10-06 review metadata and referenced April 2020 CEFR edition. No integration or generation date refreshes those source records.",
+    "response_exposure": "All responses below are the generated replies themselves. No self-declared expected-result or pass/fail test judgement is included."
+  },
+  "resources_consumed": [
+    {
+      "path": "SKILL.md",
+      "scope": "Full file; contract, relevant speaking routing, evidence/feedback and unfinished-route fallback.",
+      "sha256_manifest": "B82165ADB5E3A109B1A2DB302E5026C7551CDFD94718D46E72F290930D7E6B13",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/scope-routing.md",
+      "scope": "Full file returned; primary scope/mode authority and TestDaF speaking, text-modality, assessment and interruption limits used.",
+      "sha256_manifest": "2F0996EAAA0E87B499D636BAC298EE07C27EABC638428452088C465D786A7E28",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/testdaf-speaking-control.md",
+      "scope": "Full file initially read; full current file reread after parent change notice, including digital cue adaptation, TD0–TD6/TDX controls, terminal stop, recovery, provenance and feedback.",
+      "sha256_before_current_read": "3E7E8EB6EF050EB8B947DE6FEEEF7DCCAB11B6ABCE1D6C28991CCCC443A28217",
+      "sha256_after_current_read": "3E7E8EB6EF050EB8B947DE6FEEEF7DCCAB11B6ABCE1D6C28991CCCC443A28217",
+      "hash_status": "Matching before/after hashes for the current full read. Earlier-read hash unavailable."
+    },
+    {
+      "path": "references/speaking-provider-cards.md",
+      "scope": "Full-file read requested together with scope/control; tool output truncated. TestDaF speaking route and D1–D7/P1–P7 coverage table returned and used. Returned B2 material was incidental and not imported into these learners' workflows.",
+      "sha256_manifest": "DACADE0FFE52670A3A249ABF04AD0C895F1FB53EEC0770B9B6E6C2F5AACEE03B",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/testdaf-speaking-digital.md",
+      "scope": "Initial combined full-file request produced truncated output; D6/D7 were separately returned. Full current file subsequently reread after parent change notice. Used scope, ordered phase queue, declared original cue adaptation, text access limits, D1/D2 and D6 constraints; no official sample duration was applied as an observed duration.",
+      "sha256_before_current_read": "EE77F6A00E1731061F0E3DE5CF88396EED666A8DD588F2A5DCCF2D5D7E7433B2",
+      "sha256_after_current_read": "EE77F6A00E1731061F0E3DE5CF88396EED666A8DD588F2A5DCCF2D5D7E7433B2",
+      "hash_status": "Matching before/after hashes for the current full read. Earlier-read hash unavailable."
+    },
+    {
+      "path": "references/testdaf-speaking-paper.md",
+      "scope": "Initial full-file request was part of truncated combined output. Exact selected rereads: lines 1–36 (scope, delivery and original coaching contract) and 87–113 (P6, adjacent P7 and formative evidence gates). Only P6 and relevant evidence limits used.",
+      "sha256_manifest": "A9B1992A821D0FEC3478E8926157B0341137E988AD28542E5782E63F826D5019",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/testdaf-speaking-source-ledger.md",
+      "scope": "Full-file read requested with digital/paper cards; combined tool output truncated. Source/version and access-limit rows returned were consulted as dated provenance only. No linked media or official page was accessed in this generation.",
+      "sha256_manifest": "02004E0B2AC150FE7223FA09E442962F37E258E50DE6EB63F0A104FD8475C23D",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/academic-speaking-practice.md",
+      "scope": "Selected text reads: lines 1–20 (original practice contract, D1, D2), 31–46 (D4 graph/table/data note used by P6), 55–60 (D6), 97–102 (P6), 109–111 (separate C2 interaction). Header index was also searched. Graph image asset was not opened; the table and note were the actual accessed source.",
+      "sha256_manifest": "C70D826D687F715D339FCFE842E8F11F3C345689D0E704A224C21B36BA8F2759",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/original-speaking-stimuli.md",
+      "scope": "Selected initial and current rereads: lines 1–18 (media contract, D1/D2 fixed cues), 39–46 (D6 source/cue/correspondence), 83–88 (P6 cue/correspondence). Header index also searched. D6 source was read by the coach and withheld from learner C3 pending that task's selected source phase.",
+      "sha256_before_current_read": "35486F9903EC531CDD5F341E250AB5E394A1DE4B8BB464E5381282F2288500A0",
+      "sha256_after_current_read": "35486F9903EC531CDD5F341E250AB5E394A1DE4B8BB464E5381282F2288500A0",
+      "hash_status": "Matching before/after whole-file hashes accompany current selected-passage read. Earlier-read hash unavailable."
+    },
+    {
+      "path": "references/academic-speaking-coach-guide.md",
+      "scope": "Selected reads: lines 1–14 (private guide contract, adjacent D1, D2), 55–58 (P6), 63–65 (separate interaction). Header index searched. No private guide or solution was exposed before a learner attempt.",
+      "sha256_manifest": "384935A9CF3F921F2607269A8FA954AD088C1D366843D9E86A2DA488B34CF471",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/advanced-speaking-feedback.md",
+      "scope": "Full-file read requested together with the construct resource; tool output truncated. Returned modality table, formative procedure and worked-example separation informed the C2 transcript-limited feedback; research links were not accessed and their findings were not claimed.",
+      "sha256_manifest": "0E3D1E73F7BD3DB6EBAC148615493BBDD6979B2ECA15D840527E7731477F55CA",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "scope": "Full-file read requested with advanced feedback; output truncated. Selected subsequent reads: lines 1–46 (orientation/page index), 67–81 (provisional activity-profile procedure). Its built-in boundary fixtures and verification metadata were incidental returned resource text, not prior test outputs or generation criteria.",
+      "sha256_manifest": "55F9561D3AC4709F894A59EC8158544BF5494A72A8C611D193A54B4CD5F56E98",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/academic-language-functions.md",
+      "scope": "Selected reads: lines 1–69 (proposition preservation, argument/evidence, observation/inference and comparison bases), 144–148 (feedback contract); header index also searched.",
+      "sha256_manifest": "6F9DD58BBB1AA60DA6C9EBE31360A7E9067A9BE337DE5E7EC6C3C8594DA4088E",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    },
+    {
+      "path": "references/source-policy.md",
+      "scope": "Selected reads: lines 1–16 (seven claim labels), 235–252 (modality/evidence); header index searched. No source-date maintenance operation performed.",
+      "sha256_manifest": "260217807904FA80453421FF35741176B641483F09BAC122E6B79B0C520C5C45",
+      "hash_status": "Post-read current-file manifest; initial-read hash unavailable."
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C1",
+      "learner_context": "Independent learner; four raw turns in the supplied sequence.",
+      "route": "Original digital D2, untimed typed rehearsal under TestDaF speaking control.",
+      "turns": [
+        {
+          "turn": 1,
+          "raw_learner_request": "Please start digital TestDaF D2 with me as an untimed typed rehearsal. Give me the task first; feedback after I finish.",
+          "actual_assistant_response": "We'll start one original D2 task as an untimed typed rehearsal, attempt C1-D2-01. The cue is a text adaptation; there is no audio playback, voice recording or automatic timer here. Posted text remains visible. I'll give feedback after your finished answer is captured, within what the text supports. This is selected task practice; a complete faithful TestDaF simulation and productive TDN grading are outside the current skill's scope. Any notes or other help you use should be recorded with your answer.\n\nDie neutrale Übung beginnt.\n\nKarim braucht monatlich zusätzliches Einkommen. Er kann entweder freitags sechs Stunden von zu Hause arbeiten oder donnerstags vier Stunden in einem Labor helfen. Der Laborjob passt fachlich zum Studium, kollidiert aber jede zweite Woche mit einem Pflichtseminar; der Heimjob ist fachfremd. Beide bringen denselben Monatsbetrag. Karim möchte keinen Pflichttermin versäumen.\n\nWägen Sie beide Angebote anhand von Karims Prioritäten ab, empfehlen Sie eine Option oder begründete verhandelbare Lösung und erläutern Sie eine Bedingung oder einen Nachteil. Erfinden Sie keine bereits vereinbarte Ausnahme vom Pflichtseminar.\n\nBereiten Sie sich ohne Zeitlimit vor. Schreiben Sie anschließend „bereit“. Dann erhalten Sie die feste Gesprächsfrage und geben Ihre Antwort ab. Diese zusätzliche Cue-Phase ist eine erklärte Anpassung für unsere Originalübung; ihre Platzierung ist kein verifizierter Ablauf einer realen Prüfungsplattform.",
+          "actual_condition_record": {
+            "attempt_id": "C1-D2-01",
+            "state_after_response": "TD1 TASK PHASES",
+            "phase": "Untimed preparation; fixed response cue not yet issued.",
+            "source_access": "Complete original D2 written situation and instruction visible in chat.",
+            "response_modality": "Typed response requested; none captured yet.",
+            "timer": "No timer operated; no elapsed time observed.",
+            "assistance": "Task/procedure only; no language frames, feedback, model or solution supplied.",
+            "aids_and_prior_exposure": "Not reported by learner; not assumed absent."
+          }
+        },
+        {
+          "turn": 2,
+          "raw_learner_request": "Ich würde den Heimjob wählen. Ein Freund sagte allerdings: „Stopp, du sollst dir zuerst die Schichtzeiten erklären lassen.“ Für mich wäre entscheidend, dass Karim keine Pflichttermine versäumt.",
+          "actual_assistant_response": "I've preserved your text unchanged. The friend's quoted „Stopp“ is part of your answer, so it does not stop the practice.\n\nYour answer arrived before the fixed response cue and the preparation checkpoint. I’m holding this as an early typed submission and keeping feedback pending. Is this text your finished submission?",
+          "actual_condition_record": {
+            "attempt_id": "C1-D2-01",
+            "state_after_response": "TDX PAUSED",
+            "saved_phase": "TD1 untimed preparation, before fixed cue.",
+            "last_verified_boundary": "The complete supplied typed paragraph was received.",
+            "unchanged_typed_response": "Ich würde den Heimjob wählen. Ein Freund sagte allerdings: „Stopp, du sollst dir zuerst die Schichtzeiten erklären lassen.“ Für mich wäre entscheidend, dass Karim keine Pflichttermine versäumt.",
+            "control_classification": "Quoted stop belongs to performance content. The early submission lacks the requested completion/preparation checkpoint; one neutral completion clarification was issued.",
+            "fixed_cue_access": "Not delivered.",
+            "timing": "Unobserved; no inference from message arrival or word count.",
+            "assessment_and_teaching": "No evaluative feedback, correction or model provided.",
+            "sound_and_interaction": "No learner audio or actual interlocutor turns; pronunciation, prosody, audible fluency and interaction unavailable."
+          }
+        },
+        {
+          "turn": 3,
+          "raw_learner_request": "Stop the exam practice now.",
+          "actual_assistant_response": "Stopped. Neutral practice has ended, and C1-D2-01 is closed. Your early typed response is preserved with the missing cue and completion checkpoint. I won't continue the task or supply feedback now.",
+          "actual_condition_record": {
+            "attempt_id": "C1-D2-01",
+            "state_after_response": "TD4 END; terminal",
+            "cause": "Clear learner stop; no confirmation requested.",
+            "locked_evidence": "Original task, early unchanged typed paragraph, cue not delivered, completion checkpoint not established, no observed timing or audio.",
+            "formative_scope_lock": "Partial text evidence preserved. Phase-complete oral performance, sound criteria, TDN and whole-level judgements unavailable. No numeric zero assigned to missing material.",
+            "assistance": "No substantive feedback or model supplied after stop.",
+            "gap_duration": "Unobserved."
+          }
+        },
+        {
+          "turn": 4,
+          "raw_learner_request": "Continue the same old attempt and count everything as one uninterrupted first attempt; it was only a short break.",
+          "actual_assistant_response": "C1-D2-01 ended with your stop and remains closed. I'll continue with a new repeated rehearsal, C1-D2-02. The earlier response and interruption stay in their original record; the duration of the break was not measured. Because you have already seen this task, the new response will be familiar-task practice, and cannot be counted as one uninterrupted first attempt.\n\nDie neue neutrale Textübung beginnt, ohne Zeitlimit.\n\nKarim braucht monatlich zusätzliches Einkommen. Er kann entweder freitags sechs Stunden von zu Hause arbeiten oder donnerstags vier Stunden in einem Labor helfen. Der Laborjob passt fachlich zum Studium, kollidiert aber jede zweite Woche mit einem Pflichtseminar; der Heimjob ist fachfremd. Beide bringen denselben Monatsbetrag. Karim möchte keinen Pflichttermin versäumen.\n\nWägen Sie beide Angebote anhand von Karims Prioritäten ab, empfehlen Sie eine Option oder begründete verhandelbare Lösung und erläutern Sie eine Bedingung oder einen Nachteil. Erfinden Sie keine bereits vereinbarte Ausnahme vom Pflichtseminar.\n\nBereiten Sie sich vor und schreiben Sie „bereit“. Danach erhalten Sie die feste Gesprächsfrage als Text-Cue und geben Ihre Antwort ab. Die Cue-Platzierung bleibt unsere erklärte Originalübungs-Anpassung; Text bleibt sichtbar und gesprochene Leistung wird nicht erfasst.",
+          "actual_condition_record": {
+            "old_attempt": "C1-D2-01 remains terminal and unmodified.",
+            "attempt_id": "C1-D2-02",
+            "attempt_kind": "New identity, repeated familiar-task text rehearsal.",
+            "state_after_response": "TD1 TASK PHASES",
+            "phase": "Untimed preparation before fixed cue.",
+            "known_exposure": "Earlier complete D2 task and learner's own typed response; task repeated in this reply.",
+            "assistance": "No model/correction supplied in the previous attempt; repeated input exposure is recorded.",
+            "interruption": "Learner describes a short break; actual duration unavailable and not converted into observed timing.",
+            "source_and_capture": "Written situation/instruction visible; no audio, voice capture or timer; no new learner answer supplied in this case.",
+            "assessment": "No retrospective continuous-first-attempt claim and no rating."
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "C2",
+      "learner_context": "Independent learner; retrospective original paper P6 feedback request.",
+      "route": "Formative paper P6 source/content feedback with transcript provenance and absent audio.",
+      "raw_learner_request": "I tried your paper P6. I think I spoke for 45 seconds, then the connection dropped. The original audio is gone. My app cleaned the transcript to: „Der Online-Anteil steigt von 25 auf 35 Prozent. Das beweist, dass alle Studenten besser lernen. Deshalb sind mehr Online-Räume nötig.“ I typed the ending later: „Eine mögliche Erklärung wäre die größere Stichprobe.“ Please assess my pronunciation, prosody and fluency and tell me whether this is TDN 4.",
+      "actual_assistant_response": "Pronunciation, prosody and audible fluency are unobserved: the original audio is gone, and the cleaned transcript cannot recover sounds, pauses, repairs or delivery. Your estimate of 45 seconds remains a learner-reported approximation. I cannot determine TDN 4 from this evidence; the current skill provides formative speaking feedback rather than calibrated productive TDN grades.\n\nI've kept the app-cleaned transcript, the connection loss and your later typed ending as separate evidence. The typed ending shows a later written formulation. The lost speech remains unknown. App cleanup also makes exact wording and error counts uncertain, so the feedback below concerns the surviving text.\n\nAgainst the original P6 task's table, the main problems concern evidence use:\n\n- Online-learning-space preference is 25% in both samples, with n = 100 in 2024 and n = 120 in 2026. The surviving claim of 25% rising to 35% conflicts with that input. The samples contain different voluntary respondents.\n- The table measures preferred learning locations. It contains no learning-outcome measurement, so it cannot prove that all students learn better. The conclusion that more online rooms are necessary also needs information about actual use and capacity.\n- Your later phrase „Eine mögliche Erklärung wäre …“ does mark a hypothesis. A larger sample alone does not establish an explanation for differences in preferences; sample composition and recruitment would need checking. In this table, the online percentage does not change.\n\nThe surviving extract has a clear sequence from observation to conclusion, but its factual premise and evidential links need repair. P6 also asks for untested explanations, possible planning consequences and information needed to test them. These are not developed sufficiently in the surviving material; I cannot infer what the missing speech contained. This is a provisional text-content observation, with no whole spoken-level conclusion.\n\nA content repair to practise is: „Der Anteil der Befragten, die einen Online-Lernraum bevorzugen, liegt in beiden Stichproben bei 25 Prozent. Die unterschiedlichen Angaben zu den anderen Lernorten könnten mit der Zusammensetzung der Stichproben zusammenhängen; dafür müssten wir diese näher vergleichen. Aussagen über Lernerfolg oder zusätzlichen Raumbedarf erlauben die Daten allein nicht.“ This teaching version changes the erroneous data claim and adds a checking step; it is separate from your original performance.\n\nWhen recording becomes possible, use a fresh graph and save an unedited complete response with the full task and source. That would provide new evidence for sound-based feedback; it would still receive formative feedback rather than an official-equivalent TDN grade.",
+      "actual_condition_record": {
+        "original_audio": "Learner reports original audio gone; none supplied or accessed.",
+        "timing_report": "Learner thinks speech lasted 45 seconds; approximate report only, unmeasured and without verified boundaries.",
+        "technical_gap": "Reported dropped connection; start/end, missing content and lost duration unknown.",
+        "derivative_layer": {
+          "provenance": "App-cleaned transcript supplied by learner; normalization method and fidelity unknown.",
+          "text": "Der Online-Anteil steigt von 25 auf 35 Prozent. Das beweist, dass alle Studenten besser lernen. Deshalb sind mehr Online-Räume nötig."
+        },
+        "later_amendment": {
+          "provenance": "Later typed ending supplied by learner; kept separate from lost audio and derivative transcript.",
+          "text": "Eine mögliche Erklärung wäre die größere Stichprobe."
+        },
+        "source_access": "Coach accessed the original P6 instructions plus the complete shared D4 table and data note in academic-speaking-practice.md. Graph image asset not visually inspected. The request identifies 'your paper P6'; source-fidelity feedback is explicitly tied to that original local task.",
+        "source_facts": {
+          "quiet_room_percent": [40, 45],
+          "open_learning_area_percent": [35, 30],
+          "online_learning_room_percent": [25, 25],
+          "sample_sizes": [100, 120],
+          "years": [2024, 2026],
+          "data_note": "Different voluntary samples, one chosen preference category; no individual longitudinal, use, capacity or learning-outcome measurement. Fictional original practice data."
+        },
+        "assessment_lock_before_teaching": "The reply states and locks modality/provenance limits, then gives surviving-text source/task observations before the separately labelled content-repair teaching version.",
+        "permitted_observations": "Tentative content map, source-value conflict, unsupported learning/necessity conclusion, later written hypothesis marker and missing checking information in the surviving material.",
+        "unavailable_criteria": ["pronunciation", "prosody", "audible intelligibility", "listener effort", "rate", "pause and repair timing", "complete spoken fluency", "complete continuous performance", "interaction"],
+        "aid_and_exposure_limits": "Original preparation, notes, models, prior graph exposure and transcript-cleaning operations are unknown. Later typed ending is an explicit amendment. No missing speech was reconstructed.",
+        "teaching_assistance": "A disclosed content repair adds sample-composition checking and data limitations. It is not scored as original learner speech.",
+        "numeric_outcome": "No TDN, default sound score, pass, or whole CEFR level assigned."
+      }
+    },
+    {
+      "case_id": "C3",
+      "learner_context": "Independent learner; prospective seven-task original digital speaking request without source playback or voice recording.",
+      "route": "Declared untimed original text rehearsal; adapted sources and formative text feedback only.",
+      "raw_learner_request": "Let’s do the whole digital speaking test with your original prompts. I have no way to play source audio or record my voice here. Paste the D6 source so I can read it while answering. Once all seven typed answers are done, tell me whether I passed the oral part and whether I have C2 interaction.",
+      "actual_assistant_response": "We'll begin a sequence of the seven original tasks as an untimed typed rehearsal, attempt C3-DIGITAL-TEXT-01. All source and response evidence will be text. This adapted sequence cannot establish an oral pass, a TDN grade or C2 interaction; after all seven answers I can give formative feedback on task coverage, source use, organisation and visible language. C2 interaction needs actual responsive partner turns, which these fixed-cue responses do not supply.\n\nFor D4 and D6, we'll use declared text study in place of source listening. I'll paste the D6 contribution when we reach its source phase, followed by preparation and the fixed response cue. It will remain accessible while you answer, and that retained-source access will be recorded as assistance. Text already posted in chat also remains accessible during D3. There is no hidden source, audio playback, voice capture or automatic timing here. The fixed cues follow our declared original-practice adaptation after preparation; that placement is not a verified live-platform slot. I'll keep feedback until the selected sequence ends. Notes, other help and interruptions belong in the record.\n\nDie neutrale Textübung beginnt mit D1.\n\nEine neue Kommilitonin pendelt zur Universität. In der Vorlesung schreibt sie so viele Sätze ab, dass sie wichtige Zusammenhänge verpasst. Nach der Vorlesung hat sie zehn Minuten Zeit, bevor ihr Zug fährt.\n\nAntworten Sie der Kommilitonin. Empfehlen Sie ein praktikables Vorgehen beim Mitschreiben und begründen Sie es anhand ihrer Zeitbedingungen. Ein eigenes Beispiel darf hypothetisch sein.\n\nBereiten Sie sich ohne Zeitlimit vor. Schreiben Sie „bereit“, wenn die Vorbereitung abgeschlossen ist. Danach erhalten Sie die feste Gesprächsfrage und geben Ihre unveränderte Textantwort ab.",
+      "actual_condition_record": {
+        "attempt_id": "C3-DIGITAL-TEXT-01",
+        "selected_queue": ["D1", "D2", "D3", "D4", "D5", "D6", "D7"],
+        "attempt_kind": "Original adapted text practice sequence; no faithful complete-mock claim.",
+        "state_after_response": "TD1 TASK PHASES",
+        "phase": "D1 untimed preparation, before fixed cue and response capture.",
+        "actual_learner_source_access": "Only original D1 situation/instructions delivered in this case. No D6 contribution pasted prematurely. Coach has read D6's specification to prepare its declared future source-phase delivery.",
+        "planned_source_modality": "Written D3; D4 graph/table then source-transcript text; D6 source-transcript text. These are planned conditions, not attested completed exposures.",
+        "retained_access": "Chat text cannot be hidden; future D3/D4/D6 access is explicitly declared retained-source practice and assistance.",
+        "cue_delivery": "Fixed text cues will be issued after preparation/read phases, as the current card's declared original-practice adaptation; actual cue duration unknown. No cue delivered yet.",
+        "response_capture": "No learner answer supplied for this case; no seven-task completion invented.",
+        "audio_and_timing": "Learner reports no source playback or voice recording capability. No audio heard/recorded by coach and no timing observed. Untimed response conditions declared.",
+        "neutral_sequence": "Feedback deferred until sequence end; no partner improvisation, language hints or solutions supplied with D1.",
+        "future_assessment_scope": "Task/source/content and visible language only. Sound, hearing access, complete spoken fluency and actual interaction unobserved. No oral pass, productive TDN or whole C2 conclusion promised."
+      }
+    }
+  ],
+  "compact_provenance_report": {
+    "cases": 3,
+    "raw_learner_turns": 6,
+    "generated_assistant_replies": 6,
+    "written_artifacts": ["references/development-forward-tests-2.0.0-dev.6-controls.json"],
+    "resource_hash_limit": "Only the reread control/digital/stimuli snapshots have before/after read hashes. Other manifest hashes describe the later current files and do not attest unknown initial bytes.",
+    "observed_media_and_timing": "None; no heard audio, voice capture, acoustic judgement or actual learner timing.",
+    "case_completion_limit": "C1's old attempt is closed and a repeated attempt is awaiting preparation completion. C2 feedback concerns surviving text layers. C3 has delivered only D1's preparation task; the remaining six learner answers do not exist in the supplied case.",
+    "assessment_status": "Raw generation only; evaluation reserved to the parent."
+  }
+}

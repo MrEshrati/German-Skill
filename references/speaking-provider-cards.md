@@ -1,4 +1,4 @@
-# B2 speaking provider cards
+# Speaking provider cards
 
 **Snapshot:** 2026-08-26
 
@@ -20,6 +20,8 @@ Do not transfer:
 - component pass logic.
 
 Every point estimate is provisional. The provider's authorised examiners and result process control official outcomes.
+
+For TestDaF, use the separately dated [digital](testdaf-speaking-digital.md) or [paper](testdaf-speaking-paper.md) card, independent [speaking ledger](testdaf-speaking-source-ledger.md) and [recorded-response control](testdaf-speaking-control.md). Task strategies and formative feedback are available; this route does not import the B2 point grids or paired roles. Its original prompt recordings remain Specification only, with declared text alternatives. The following B2 body and Aug-26 snapshot remain intact.
 
 ## ÖSD Zertifikat B2
 
@@ -297,3 +299,26 @@ Use these materials for limited criterion/process comparison, not as a multi-ban
 - **TELC-SPEAK-VIDEO-2014:** telc gGmbH, [*Mündliche Prüfung telc Deutsch B2*](https://www.youtube.com/watch?v=D2epCDXIZ2g), published 2014-07-21.
 
 Use about 15 minutes pair and 25 minutes trio from the current landing/model over the older guide's approximately 16-minute wording. Use current task names over the 2014 video's `Präsentation` and `Problemlösung`. The 2025 regulations control administration, group/solo authorisation, and task/note handling over older guidance. Paper speaking is on site; hybrid/digital speaking uses conferencing software without changing the content or rubric.
+
+## TestDaF speaking route — 2026-10-11
+
+Use the selected format card's ordered phases with [recorded-response control](testdaf-speaking-control.md); source reading, listening, preparation and cues are task-specific. Use [original learner prompts](academic-speaking-practice.md), [private cue/source specifications](original-speaking-stimuli.md) and [private coach guidance](academic-speaking-coach-guide.md). Original media is Specification only; a declared text adaptation cannot supply sound or auditory-source evidence. [Advanced feedback](advanced-speaking-feedback.md) adds bounded research and original procedures. Qualitative criteria inform teaching without numeric TDN grading or a complete-mock claim.
+
+### TestDaF speaking coverage
+
+| ID | Format | Type | Card | Learner task | Stimulus spec | Coach guide | Media state |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| D1 | Digital | Rat geben | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| D2 | Digital | Optionen abwägen | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| D3 | Digital | Text zusammenfassen | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| D4 | Digital | Informationen abgleichen, Stellung nehmen | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| D5 | Digital | Thema präsentieren | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| D6 | Digital | Argumente wiedergeben, Stellung nehmen | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| D7 | Digital | Maßnahmen kritisieren | references/testdaf-speaking-digital.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P1 | Paper | Informationen erfragen | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P2 | Paper | Situation erläutern | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P3 | Paper | Grafik beschreiben | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P4 | Paper | Stellung nehmen und begründen | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P5 | Paper | Alternativen abwägen und beraten | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P6 | Paper | Hypothesen anhand von Daten entwickeln | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |
+| P7 | Paper | Empfehlung begründen | references/testdaf-speaking-paper.md | references/academic-speaking-practice.md | references/original-speaking-stimuli.md | references/academic-speaking-coach-guide.md | Specification only |

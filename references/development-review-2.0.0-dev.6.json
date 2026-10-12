@@ -1,0 +1,242 @@
+{
+  "review_id": "development-review-2.0.0-dev.6",
+  "raw_request": "Independent review in C:/Users/Arshia/Documents/GPT-Work/German_Skill for step8. Do not inspect authoring turns, prior raw forward evidence or private academic-speaking-coach-guide content. First read ONLY references/academic-speaking-practice.md, references/original-speaking-stimuli.md and assets/testdaf-speaking-learning-spaces.svg. Independently derive prompt obligations/cue correspondence/source facts and limits for all14 D1-D7/P1-P7; check answerability/conflicts, graph markup against displayed table, and source-access/audio conditions. Preserve this derivation before other resource reads. Then review testdaf-speaking-control.md and actual skill/routing/index for operational clarity (stop/help/end/capture/phase/order/media/ASR) without privateguide. Audit scripts/validate_release.py + tests/test_validate_release.py for new speaking gates and retained stable/B2 gates using disposable copies/mutations if useful; root is currently consolidating sourceledger/metadata, so do not call missing ledger an authoring defect. You may write ONLY new references/development-review-2.0.0-dev.6.json containing rawrequest/resources/accessscope/derivation/findings/reproductions/limitations and any bounded closure later. Runtimefiles/Git untouched, no externalmessages/media production. No intended answers, suspected bugs or prior conclusions supplied. Separate structural/source-text consistency from actual acoustic/human score calibration. Root will send integrationready shortly for baseline audit. Report actionable findings with observed evidence rather than asserting generic possibilities.",
+  "access_scope": {
+    "initial_reads_only": ["references/academic-speaking-practice.md", "references/original-speaking-stimuli.md", "assets/testdaf-speaking-learning-spaces.svg"],
+    "excluded": ["authoring turns", "prior raw forward evidence", "references/academic-speaking-coach-guide.md"],
+    "write_scope": "Only this new review JSON; runtime files and Git remain untouched.",
+    "external_messages_or_media_production": "None authorized or performed.",
+    "derivation_preserved_before_other_resource_reads": true
+  },
+  "resources": [
+    {"path": "references/academic-speaking-practice.md", "access": "Full source text, initial independent read"},
+    {"path": "references/original-speaking-stimuli.md", "access": "Full source text, initial independent read"},
+    {"path": "assets/testdaf-speaking-learning-spaces.svg", "access": "Full SVG markup, initial independent read; no rendered-image inspection"},
+    {"path": "references/testdaf-speaking-control.md", "access": "Read after derivation preservation; changed passages rechecked after root repair"},
+    {"path": "SKILL.md", "access": "Actual route read after derivation preservation"},
+    {"path": "references/scope-routing.md", "access": "Actual capability authority read after derivation preservation"},
+    {"path": "references/speaking-provider-cards.md", "access": "Actual speaking coverage index and B2 isolation body read after derivation preservation"},
+    {"path": "references/testdaf-speaking-digital.md", "access": "Public task card read; repaired original-cue adaptation rechecked"},
+    {"path": "references/testdaf-speaking-paper.md", "access": "Public task card read; repaired opening route rechecked"},
+    {"path": "references/speaking-exam-protocol.md", "access": "Historical provenance/B2 scope header and relevant references inspected; no private coach guide"},
+    {"path": "scripts/validate_release.py", "access": "Implementation read and independent baseline/in-memory mutations executed with bytecode writes disabled"},
+    {"path": "tests/test_validate_release.py", "access": "Fixture and mutation tests read; disposable-copy suite executed"},
+    {"path": "validator-transitive runtime resources", "access": "Automated structural validation and test copying only, including the private guide; private guide body never displayed, semantically inspected or used in independent derivation"}
+  ],
+  "independent_derivation": {
+    "status": "Preserved before control, routing, index or validator access",
+    "scope": "Obligations and evidence bounds derived from learner prompts, original cue/source specifications and graph markup only; no private coach guide or scoring assumptions.",
+    "tasks": [
+      {"id": "D1", "obligations": ["Address the commuting classmate with a practical note-taking recommendation", "Explain its fit to the ten-minute interval before the train", "Any personal example may be hypothetical"], "cue_correspondence": "The fixed cue asks how to organize notes and retains the imminent train constraint. The exact ten-minute fact is carried by the written situation, not repeated in the cue.", "source_facts_and_limits": ["Copying many sentences makes the classmate miss connections", "Ten minutes remain after the lecture", "No live partner discussion or coach rescue"], "answerability": "Complete written situation plus fixed cue; no unavailable facts are required."},
+      {"id": "D2", "obligations": ["Compare the offers using Karim's priorities", "Recommend an offer or a justified negotiable solution", "Explain a condition or drawback", "Do not invent a seminar exemption"], "cue_correspondence": "The cue asks for a choice under the written conditions and does not resolve the timetable conflict.", "source_facts_and_limits": ["Home job: Friday six hours, unrelated to study", "Lab job: Thursday four hours, study-related, conflicts with a compulsory seminar every other week", "Equal monthly income", "Karim wants to miss no compulsory appointment"], "answerability": "An unconditional lab recommendation would conflict with the known seminar condition; a conditional negotiation remains possible because the prompt expressly permits it."},
+      {"id": "D3", "obligations": ["Summarize the problem, proposed trial and still-open decision for two peers", "Use own words", "Separate preferences, proposed actions and results not yet obtained", "No added personal evaluation is required"], "cue_correspondence": "The cue asks what the library plans and what remains open; the fuller problem/result-separation requirements remain in the written assignment. The cue is not a duplicate source.", "source_facts_and_limits": ["Current group-room access is spontaneous", "Voluntary survey records wishes, not measured occupancy", "Some groups want dependable booking and others fear reserved empty rooms", "Only half of rooms would be bookable", "Booking lapses after ten minutes of nonarrival", "Only necessary booking contact data would be retained then deleted after the appointment", "Actual reservation use and continuing spontaneous access would be checked before a permanent decision", "No proven learning benefit or decided full conversion"], "answerability": "The complete source is present in the learner sheet. Access must be limited after the selected reading phase to the extent the actual surface permits, with visible-source support disclosed."},
+      {"id": "D4", "obligations": ["Compare the source contribution with the graph", "Identify relevant agreement or contradiction using source evidence", "Take a justified position on the proposed decision", "Keep causal or outcome claims distinct from displayed observations"], "cue_correspondence": "The fixed response cue aligns with comparison and position. The separate source intentionally contains incorrect and unsupported assertions; it must not be silently corrected.", "source_facts_and_limits": ["Graph: quiet room 40% to 45%, open learning area 35% to 30%, online learning room 25% to 25%", "Source says online preference rose 25% to 35%", "Source proposes closing all open areas and replacing them with online offers", "Source claims the alleged higher share proves better examination results", "Independent voluntary samples of 100 and 120; one category per response", "Preference is not individual change, usage, capacity or learning outcome", "Table is an accessible alternative; actual graph/table use is recorded"], "answerability": "Critical comparison is answerable when the source contribution is delivered in its source phase. The deliberate online-number conflict is explicit and does not make the assignment internally unanswerable."},
+      {"id": "D5", "obligations": ["Orient the audience to the presentation structure", "Explain dependable planning, spontaneous use and rule design", "Use an expressly hypothetical example", "Weigh a tension and give a reasoned proposal"], "cue_correspondence": "The cue points to the written outline and a proposal without adding a model or new argument.", "source_facts_and_limits": ["Topic is exclusive reservation access to learning rooms", "No empirical studies are supplied", "Do not claim a proven achievement gain"], "answerability": "The prompt asks for reasoning and hypothetical illustration rather than missing research facts."},
+      {"id": "D6", "obligations": ["Report the relevant source arguments with clear attribution", "Then explain an own stance", "Support it with reasoning and an appropriate qualification"], "cue_correspondence": "The fixed cue requests argument reproduction followed by an own position. The hearing source is one attributed contribution, not a dialogue with new coach arguments.", "source_facts_and_limits": ["Speaker supports reservable group rooms for reliable planning, especially for long commuters", "Nonarrival should cause bookings to lapse shortly", "Full compulsory reservation could exclude spontaneous groups and is opposed", "Only necessary contact data should be stored and deleted after the appointment", "Speaker proposes a partial trial and evaluation", "Learning improvement remains explicitly unknown"], "answerability": "Source text contains the grounds, limitations and proposed approach required for attributed reporting; delivery belongs to the selected source phase."},
+      {"id": "D7", "obligations": ["Give reasoned criticism of the proposed measures", "Distinguish planning aim from implementation", "Suggest a practical change", "Consider a possible objection to the alternative"], "cue_correspondence": "The cue elicits judgment, reasons and a change; the written assignment additionally requires considering an objection. No conflicting cue obligation is present.", "source_facts_and_limits": ["All learning places would require online booking", "One missed appointment would automatically trigger a thirty-day ban", "No process for explaining an absence", "Even briefly free places cannot be used without booking", "It is a proposal, not an effective university rule"], "answerability": "The written proposal supplies concrete measures to criticize; the alternative/objection may be reasoned without added facts."},
+      {"id": "P1", "obligations": ["Introduce oneself", "Explain interest in a literature-search workshop", "Ask about enrollment and available dates"], "cue_correspondence": "The library greeting invites the learner's purpose and questions; it supplies no answers to them.", "source_facts_and_limits": ["One prerecorded opening", "Practice name permitted", "No improvised live-examiner answers inside the neutral attempt"], "answerability": "The task is to ask for information, so no actual registration rules or dates are needed."},
+      {"id": "P2", "obligations": ["Explain where students in the learner's home country normally study together", "Provide a concrete example", "Explain one difficulty", "Use known experience or explicitly declare an invented location/adapted known study place"], "cue_correspondence": "The cue asks the same home-country setting and difficulties. Specification permits a clearly declared hypothetical description; the learner prompt requires that adaptation to be explicit.", "source_facts_and_limits": ["No home-country facts are supplied", "Do not invent statistics", "Alternate known study setting is a declared teaching adaptation"], "answerability": "Personal experience is variable, but an explicit adaptation is permitted; this must remain visible in the attempt record."},
+      {"id": "P3", "obligations": ["Explain the graph to a course group", "Compare the main data from both surveys", "Name subject, years and percentage basis", "Describe the salient pattern", "Distinguish preference from actual use"], "cue_correspondence": "The cue asks for the graph and principal differences. D4's full graph, table and note are explicitly incorporated.", "source_facts_and_limits": ["Quiet room 40% to 45%; open area 35% to 30%; online 25% to 25%", "2024 n=100 and 2026 n=120, different voluntary samples", "One category selected", "No political recommendation or unsupported cause analysis requested", "Previous exposure counts as source familiarity"], "answerability": "All input is available by the explicit D4 inclusion; referenced graph must actually be delivered with its note/table rather than just the P3 paragraph."},
+      {"id": "P4", "obligations": ["Discuss advantages and disadvantages of exclusively bookable group rooms", "Give a reasoned position", "Explain a hypothetical example or recommendation condition", "Address the formal discussion leader"], "cue_correspondence": "Formal cue directly requests a reasoned position on exclusive reservations. Written assignment carries both-sides and example/condition obligations.", "source_facts_and_limits": ["Supporters cite dependable meetings", "Critics want spontaneous access", "These are fictional positions, not research findings", "No B2 partner negotiation"], "answerability": "The two fictional positions and task permit a complete reasoned response."},
+      {"id": "P5", "obligations": ["Compare Mara's alternatives under her conditions", "Advise and justify the recommendation", "Identify a condition to clarify before deciding", "Keep unknown shift arrangements unknown"], "cue_correspondence": "The cue asks for advice under the written conditions; it does not settle the timetable.", "source_facts_and_limits": ["Homeoffice twelve work hours weekly", "Lab nine work hours plus two travel hours weekly", "Same monthly income", "Mara wants practical experience and cares for relatives on two afternoons", "Exact shift allocation is not agreed"], "answerability": "Comparison and conditional advice are possible; a claim that a specific schedule is already compatible would add unsupported facts."},
+      {"id": "P6", "obligations": ["Develop possible explanations for the differing stated preferences", "Develop possible implications for learning-room planning", "Connect hypotheses to data", "Label them untested", "Name additional information needed to test them"], "cue_correspondence": "The cue asks how to explain the figures and possible planning consequences. The written note carries independent-sample and preference bounds.", "source_facts_and_limits": ["Same full D4 graph/table/note", "Repeat use is familiar-source practice", "Different samples do not measure individual change", "No proven causal mechanism", "Merely repeating P3 description does not satisfy hypothesis development"], "answerability": "The graph gives observable differences to anchor hypotheses; task requires testable reasoning rather than evidence proving a cause."},
+      {"id": "P7", "obligations": ["Give Leon a reasoned recommendation about a regular study group or solo study", "Account for delayed follow-up despite text comprehension", "Account for variable evening work and flexibility", "Give a practical implementation or qualification"], "cue_correspondence": "The cue highlights a regular study group despite changing work times; the full written situation also carries delayed follow-up and comprehension facts.", "source_facts_and_limits": ["Leon understands the specialist texts", "He often postpones follow-up", "Evening work varies", "Only a fixed cue, no reciprocal counseling test"], "answerability": "Both relevant constraints are explicit, permitting a bounded recommendation without inventing personal facts."}
+    ],
+    "graph_markup_consistency": {
+      "table_values": {"Ruhiger Raum": [40, 45], "Offener Lernbereich": [35, 30], "Online-Lernraum": [25, 25]},
+      "svg_values": {"Ruhiger Raum": [40, 45], "Offener Lernbereich": [35, 30], "Online-Lernraum": [25, 25]},
+      "bar_widths_in_svg_order": [224, 252, 196, 168, 140, 140],
+      "scale": "Axis 0 at x=210 and 100 at x=770 gives 5.6 pixels per percentage point; all six widths match that scale.",
+      "sample_sizes": "SVG legend/description and learner table all use 2024 n=100 and 2026 n=120.",
+      "limits": "Markup title, description and visible footer consistently describe fictional voluntary samples and preference rather than use or learning success. Displayed table and SVG labels agree. No image-rendering claim is made."
+    },
+    "source_access_and_media": [
+      "All original cue/source media are explicitly Specification only; no recording production, duration, playback or acoustic review is asserted.",
+      "Auditory practice requires actual reviewed audio; text-mode rehearsal is an explicitly selected substitution.",
+      "D4/D6 source contributions must appear in their selected source-listening phase; cue placement comes from the selected format card.",
+      "D3 reading access ends only as the actual interface permits; retained visibility is disclosed as support, and permitted notes remain.",
+      "Private coach guide remains withheld until unchanged original capture; every source and original attempt are preserved before feedback.",
+      "D4/P3/P6 graph reuse and D3/D6 booking-theme reuse must be recorded as familiarity.",
+      "Typed answers cannot establish audible fluency or pronunciation; scripts alone cannot establish audible duration or intelligibility."
+    ],
+    "initial_findings": "No actionable learner-prompt/cue/source-text contradiction identified in the initial independent read. Written obligations can exceed the short response cue without conflict because both are part of the task. D4's deliberate source error is answerable against the controlling displayed data."
+  },
+  "operational_review": {
+    "status": "Control, actual SKILL.md, scope-routing.md, speaking-provider-cards.md and both selected format cards reviewed without private guide inspection",
+    "stop_and_end": "Clear stop/end/withdrawal at TD0–TD3 or TDX goes immediately to TD4 without confirmation. TD4 is terminal; later continuation creates a new/repeated attempt. Quoted stop inside performance does not terminate by itself. Missing packets are not silence or a default zero.",
+    "help_and_roles": "Neutral German delivery, fixed fictional cues and no improvised follow-ups are explicit. During TD1–TD3 substantive help is declined; choosing teaching requires ending/locking first. No between-task evaluative feedback in a neutral selected sequence. Accidental hints/models/translations are contamination.",
+    "capture_and_recovery": "Attempt/task/state/phase, verified boundary, capture/transcript condition, gaps/clipping/speaker uncertainty, timer reliability, exposure and help are retained at interruption. Only learner-chosen continuation at a known boundary resumes; repeats gain extra exposure/time and cannot become an unseen baseline. Unknown speech/timing is not reconstructed.",
+    "media_and_asr": "Specification-only scripts never become playback, hearing, recording or duration evidence. Typed/manual/ASR rehearsals remain text evidence. Raw, normalised, recalled and amended layers are separated; audio controls conflicts. Normalised/uncertain ASR cannot support reliable exact errors, sound or timing.",
+    "assessment": "TD5 locks evidence and unavailable criteria before TD6 teaching. Source-supported facts, attribution, inference and recommendation remain distinct; no TDN weights, task bands, productive engine, readiness or whole C1/C2 certification is claimed.",
+    "routing": "The actual skill, capability table and index route speaking to TD control and isolated format cards. The index includes all D1–D7/P1–P7 with learner/specification/private-guide roles and Specification only state. Historical B2 protocol explicitly redirects TestDaF to TD and preserves its own S states.",
+    "phase_order": "Paper card explicitly gives situation/instructions → preparation → fixed interlocutor cue → response. Digital card gives task-specific source/preparation/response queues but does not assign original fixed response cues to a queue slot, although control/specification require that selected-card slot. An original-practice adaptation can resolve this without inventing unverified official cue timing."
+  },
+  "validator_audit": {
+    "status": "Baseline independently zero; initial 132-test suite preserved with one fixture failure; corrected failed method and direct long-fenced-index mutation pass; parent owns final full-suite verification",
+    "as_of": "2026-10-11",
+    "baseline": {"ok": true, "issues": [], "exit_code": 0},
+    "new_speaking_gates": [
+      "Any staged speaking resource enables required-file checks; major>=2 also requires all speaking resources.",
+      "Independent speaking review date, real calendar dates, future dates, source-after-snapshot dates, full 11-column schema and nonempty active ledger are checked.",
+      "Global duplicate source IDs are checked across legacy, TestDaF, advanced, reading, listening, writing and speaking ledgers.",
+      "Four controlling provider sources must be present and active; namespace-based freshness reaches g.a.s.t punctuation variants. Exact 92 days is allowed; 93 days is stale. Unresolved access records do not become verified evidence by being retained.",
+      "All 14 task IDs, row uniqueness/schema, exact format/card/learner/specification/private-guide routing and Specification only media disclosure are checked.",
+      "Each indexed resource needs a substantive active task section. Comments and fenced blocks are stripped. Control/research/provenance guidance cannot be empty or headings only.",
+      "Speaking source citations must resolve. SVG must parse with correct namespace/root and have marks plus populated text labels."
+    ],
+    "retained_stable_and_b2_gates": [
+      "SemVer lifecycle distinguishes prerelease development from stable/candidate; later major/prerelease labels do not skip core quality gates.",
+      "Historical 1.0.0 attestation identity/full frozen commit is still required; stable later releases require their own complete identity and all four distinct PASS/evidence streams. Candidate state is not an escape.",
+      "Legacy WP10 integration/acceptance and validator tests remain required.",
+      "Legacy profile registry dates and scorer snapshot remain tied to their own B2 reviews. Integration dates do not refresh the B2 sources.",
+      "Whole profiles and B2 provider-card blocks still reject foreign provider citations; B2 route/card resources, canonical acceptance cases and source/freshness rules remain checked."
+    ],
+    "independent_mutation_method": "Mutation transforms replaced the validator's read result in memory for one named resource per case. No runtime file or Git change was made. The exact current repository baseline returned no issues before mutations.",
+    "structural_boundaries_observed": [
+      "Changing one SVG numeric label from 40% to 99% returned no validator issue. The current independent semantic derivation verifies all displayed values against the table, but the SVG gate itself is structural.",
+      "Appending a resolved SPEAK-P-01 citation to the digital speaking card returned no issue. New cards check citation resolution and route-format isolation, not foreign-format source namespaces. No such erroneous cross-format citation was found in the current cards.",
+      "Passing deterministic checks does not attest phase behavior in a live session, real playback/capture, ASR accuracy, source truth, acoustic performance or calibrated scoring."
+    ]
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "priority": "P2",
+      "path": "references/testdaf-speaking-digital.md",
+      "title": "Original digital response cues lack an executable phase position",
+      "observed_evidence": [
+        "Digital ordered-phase table specifies D1 Prepare 0:30 → record 0:45 and analogous queues for D2–D7, with source audio positions for D4/D6; no fixed response cue appears in any queue.",
+        "Control says to use exactly the selected card's ordered phases and states that fictional-interlocutor cues can occur in different positions.",
+        "Original-speaking-stimuli says fixed response cues belong where the selected card places the interlocutor cue.",
+        "Digital access record says prompt/interlocutor-cue durations are unverified and no complete digital master-prompt script was retrieved."
+      ],
+      "impact": "A neutral original digital attempt cannot derive where to release the fixed cue from its selected card. Choosing a slot silently would add an undisclosed adaptation; using paper order would import unsupported mechanics.",
+      "recommended_fix": "Define a disclosed original-practice cue placement in the digital card/control while keeping verified source/preparation/response order. Explicitly distinguish that coaching slot from unresolved official cue placement/duration.",
+      "status": "Closed by independently checked root repair",
+      "closure": "Digital card now declares fixed original-bank cue after the last preparation/read phase and before capture, with actual duration/uncertainty recorded as a coaching adaptation. It preserves source-phase order and D3 withdrawal, denies source re-exposure and any further unlabelled planning interval. Control and stimulus specification match; no official cue-slot or duration claim is introduced."
+    },
+    {
+      "id": "F2",
+      "priority": "P3",
+      "path": "references/testdaf-speaking-paper.md",
+      "title": "Paper opening points to historical B2 protocol instead of controlling TD route",
+      "observed_evidence": [
+        "Opening paragraph says original recorded-response practice operates under [the speaking protocol](speaking-exam-protocol.md).",
+        "That linked protocol declares S0–S8 authoritative for supported B2 routes and redirects TestDaF to separate TD control in its header.",
+        "Actual SKILL.md and provider index correctly select testdaf-speaking-control.md for TestDaF."
+      ],
+      "impact": "The opening sends a reader through a historical authority whose state machine is explicitly ineligible for TestDaF, despite a correct redirect preventing a direct protocol contradiction.",
+      "recommended_fix": "Link the paper opening directly to testdaf-speaking-control.md, retaining the historical protocol only for its separately named provenance contract.",
+      "status": "Closed by independently checked root repair",
+      "closure": "Paper opening directly links recorded-response control to testdaf-speaking-control.md. Historical provenance/B2 contract retains its separate scope."
+    },
+    {
+      "id": "F3",
+      "priority": "P2",
+      "path": "tests/test_validate_release.py",
+      "title": "Hidden-index fixture collides with embedded triple-backtick fences",
+      "observed_evidence": [
+        "Full 132-test run fails only test_hidden_speaking_index_cannot_enable_coverage in its fenced subcase. It wraps the full provider index in a triple-backtick markdown fence and expects MISSING_SPEAKING_TASK, but actual issues are [].",
+        "The provider index contains six embedded triple-backtick fence lines. An embedded bare closing fence can close the same-length outer wrapper; the resulting Markdown does not keep the entire index hidden.",
+        "Independent _active_markdown reproduction: a triple-backtick wrapper leaves speaking_table_active=True and 24308 active characters. A four-backtick wrapper leaves speaking_table_active=False and zero active characters."
+      ],
+      "impact": "The suite's asserted hidden-index premise is false for the current index, so a correct parser fails a required release test. The initial failure is a fixture construction defect rather than evidence that a correctly fenced index bypasses the gate.",
+      "recommended_fix": "Use an outer fence longer than all embedded fence runs (four backticks suffice for this fixture), then rerun the failing test and the applicable full suite.",
+      "status": "Closed by independently checked fixture repair and bounded rerun",
+      "closure": "Root changed only the index test's outer wrapper to four backticks and added an embedded-fence explanation. The formerly failing method passed in 0.728s. A direct four-backtick in-memory full-index mutation produced MISSING_SECTION plus all 14 MISSING_SPEAKING_TASK findings, while a fresh baseline again returned []. No runtime validator code change was required."
+    }
+  ],
+  "reproductions": [
+    {"id": "R1", "action": "python -B scripts/validate_release.py --as-of 2026-10-11 --json", "observed": "exit 0; ok=true; issues=[]"},
+    {"id": "R2", "action": "Initial sandboxed python -B -m unittest discover -s tests -p test_validate_release.py", "observed": "132 tests could not reach their assertions because disposable Temp/repo directory creation and cleanup hit WinError 5. Reported 264 setup/cleanup errors. This is an environment failure, not a validator defect."},
+    {"id": "R3", "action": "Same 132-test command rerun with requested escalation", "observed": "Ran 132 tests in 122.183s; 131 passed and one failed: hidden speaking index triple-backtick fixture expected MISSING_SPEAKING_TASK, got [].", "raw_final_output": "======================================================================\nFAIL: test_hidden_speaking_index_cannot_enable_coverage (test_validate_release.ReleaseValidationTests.test_hidden_speaking_index_cannot_enable_coverage) (content='```markdown\\n# Speaki')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\tests\\test_validate_release.py\", line 1038, in test_hidden_speaking_index_cannot_enable_coverage\n    self._assert_has_issue(\"MISSING_SPEAKING_TASK\", SPEAKING_INDEX)\n  File \"C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\tests\\test_validate_release.py\", line 178, in _assert_has_issue\n    self.assertIn((code, path), [(issue.code, issue.path) for issue in issues],\n                  [issue.as_dict() for issue in issues])\nAssertionError: ('MISSING_SPEAKING_TASK', 'references/speaking-provider-cards.md') not found in [] : []\n\n----------------------------------------------------------------------\nRan 132 tests in 122.183s\n\nFAILED (failures=1)\n"},
+    {"id": "R4", "mutation": "Append [SPEAK-R-999] to control", "observed": "UNRESOLVED_SPEAKING_CITATION for control and SPEAK-R-999"},
+    {"id": "R5", "mutation": "Change D1 learner route to academic-speaking-coach-guide.md", "observed": "SPEAKING_ROUTE_MISMATCH for provider index D1"},
+    {"id": "R6", "mutation": "Remove complete D7 learner section", "observed": "MISSING_SPEAKING_TASK_SECTION for academic-speaking-practice.md D7"},
+    {"id": "R7", "mutation": "Change D1 media state from Specification only to Verified audio", "observed": "UNVERIFIED_SPEAKING_MEDIA for provider index D1"},
+    {"id": "R8", "mutation": "Set active SPEAK-D-01 retrieval to exactly 93 days before as-of", "observed": "STALE_PROVIDER_SOURCE for speaking ledger; 93 days old"},
+    {"id": "R9", "mutation": "Fence entire control in a triple-backtick block", "observed": "EMPTY_SPEAKING_CONTROL"},
+    {"id": "R10", "mutation": "Replace graph by empty valid SVG root", "observed": "INVALID_SPEAKING_GRAPHIC: populated marks and labels required"},
+    {"id": "R11", "mutation": "Change SVG 40% numeric label to 99%", "observed": "issues=[]; observed structural boundary, current graph unmodified and independently consistent"},
+    {"id": "R12", "mutation": "Append resolved paper SPEAK-P-01 citation to digital card", "observed": "issues=[]; observed source-namespace boundary, no current foreign-format claim established"},
+    {"id": "R13", "action": "Run _active_markdown on the public index inside three- and four-backtick wrappers", "observed": "Three: 24308 active characters, coverage table active. Four: zero active characters, coverage table inactive. Embedded fence count=6."},
+    {"id": "R14", "action": "python -B -m unittest discover -s tests -p test_validate_release.py -k hidden_speaking_index after fixture repair", "observed": "Ran 1 test in 0.728s; OK; exit 0"},
+    {"id": "R15", "action": "Fresh baseline plus direct in-memory four-backtick wrapper around entire public speaking index", "observed": "Baseline issues=[]. Hidden-index mutation: MISSING_SECTION for coverage plus MISSING_SPEAKING_TASK for each D1–D7/P1–P7 (15 findings total)."}
+  ],
+  "limitations": [
+    "No private coach-guide content, prior raw forward evidence or authoring turns were inspected.",
+    "This derivation supports structural and source-text consistency only, not acoustic delivery, ASR accuracy, task-difficulty equivalence, numerical score calibration or human-scored readiness.",
+    "No original audio exists in the inspected specifications; hearing and acoustic properties cannot be reviewed from text.",
+    "Graph verification covers markup, numeric labels, widths and text correspondence; rendered layout has not been visually inspected."
+  ],
+  "bounded_closure": {
+    "status": "Independent derivation, operational review and code audit complete; all three reported findings repaired and independently checked; no unresolved actionable finding in inspected current content",
+    "unkeyed_semantic_result": "All 14 assignments are answerable and source-text consistent within the declared input/familiarity bounds. Current graph values/table/markup agree.",
+    "operational_result": "After F1/F2 repairs, clear stop, fixed roles, source/cue phase disclosure, capture/recovery, ASR provenance, evidence lock and teaching boundaries are coherent in the inspected routing and controls.",
+    "validator_result": "Current baseline is zero. Independent speaking guard mutations behave as specified, with explicit numeric/source-namespace limits. Initial 132-test failure is retained; its corrected method and direct long-fence fixture pass. No second independent full 132-test pass is claimed; parent is responsible for the final full suite.",
+    "not_established": "Actual acoustic/source-audio intelligibility, playback duration, live interface behavior, human rating agreement, scoring calibration, full mock equivalence and admission readiness."
+  },
+  "bounded_closure_followup_2026_10_12": {
+    "date": "2026-10-12",
+    "status": "Bounded current-repository closure passed; original derivation, findings, failed-run chronology, mutation outputs and limitations retained unchanged.",
+    "scope": "Read this existing review, the repaired hidden-index fixture, the adjacent speaking hiding test, validator CLI, and relevant repaired public digital/control/paper/stimulus passages. Wrote only this review JSON. No implementation, test, other documentation or Git changes; no new full-suite run or mutation experiment.",
+    "repair_recheck": {
+      "F1": "Digital card line 27 places original D1-D7 fixed response cues after the last preparation/read phase and before capture, preserving the source-phase order. It declares a coaching adaptation and actual duration or uncertainty, withdraws the D3 source where feasible, disallows re-exposure and a further unlabelled planning interval, and does not claim a verified live-platform cue slot. Control evidence/delivery contract and stimulus specification agree with this placement.",
+      "F2": "Paper opening links directly to testdaf-speaking-control.md as recorded-response authority. Its inspected phase description remains situation/instructions, preparation, prerecorded interlocutor cue, response. Historical provenance is separately named in control; no B2 S-state authority is imported.",
+      "F3": "Current test_hidden_speaking_index_cannot_enable_coverage wraps the full index in four backticks, with a comment explaining the embedded triple-backtick blocks, and retains the HTML-comment subcase. The formerly failing fixture now passes together with the adjacent fenced/unclosed-comment speaking-task hiding regression. The current four-backtick subcase is the explicit long-outer-fence test; no additional test method named long-fence exists in the inspected file."
+    },
+    "commands": [
+      {
+        "id": "R16",
+        "action": "python -B scripts/validate_release.py --as-of 2026-10-12 --json",
+        "execution": "Sandboxed repository validator, after inspecting its CLI",
+        "exit_code": 0,
+        "tool_wall_seconds": 2.6944683,
+        "observed": {"ok": true, "as_of": "2026-10-12", "issues": []},
+        "raw_output": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\n{\n  \"ok\": true,\n  \"root\": \"C:\\\\Users\\\\Arshia\\\\Documents\\\\GPT-Work\\\\German_Skill\",\n  \"as_of\": \"2026-10-12\",\n  \"issues\": []\n}\n"
+      },
+      {
+        "id": "R17",
+        "action": "python -B -m unittest discover -s tests -p test_validate_release.py -k hidden_speaking_index -k fenced_or_unclosed_comment_speaking_tasks",
+        "execution": "Initial sandboxed bounded rerun",
+        "exit_code": 1,
+        "tests_selected": 2,
+        "reported_test_seconds": 0.025,
+        "errors": 4,
+        "observed": "Both selected methods stopped before assertions because disposable Temp/repo copy creation and subsequent Temp cleanup raised PermissionError [WinError 5]. This is an environment failure; no validator or fixture assertion result was reached.",
+        "raw_final_output": "----------------------------------------------------------------------\nRan 2 tests in 0.025s\n\nFAILED (errors=4)\n"
+      },
+      {
+        "id": "R18",
+        "action": "python -B -m unittest discover -s tests -p test_validate_release.py -k hidden_speaking_index -k fenced_or_unclosed_comment_speaking_tasks",
+        "execution": "Same bounded command rerun with requested escalation for disposable test-copy creation and cleanup",
+        "exit_code": 0,
+        "tests_selected": 2,
+        "reported_test_seconds": 2.062,
+        "tool_wall_seconds": 2.428765,
+        "observed": "Both selected methods passed. Tests keep their fixture AS_OF constant at 2026-10-11; R16 independently validates current repository freshness at 2026-10-12.",
+        "raw_output": "..\n----------------------------------------------------------------------\nRan 2 tests in 2.062s\n\nOK\n"
+      }
+    ],
+    "file_hashes": {
+      "algorithm": "SHA-256",
+      "meaning": "Current input file bytes hashed on 2026-10-12 after R16-R18 and before this append. The existing-review hash identifies the pre-append artifact; a final review hash must be recorded externally to avoid self-reference.",
+      "references/development-review-2.0.0-dev.6.json (before this append)": "f4fdf5dd716c20682d8e6664737ae559f2dd4e25cef703d6d7752c1d20d58fa7",
+      "scripts/validate_release.py": "d5fa16b72a1b1a9044b56b5963242a032b951b6a781d1b3ccef930c92e269769",
+      "tests/test_validate_release.py": "25ac6082685b7b14641844b9c5186e56a863f417cdc1418ae7b6fb702894b48a",
+      "references/testdaf-speaking-control.md": "3e7e8eb6ef050eb8b947de6feef7dccab11b6abce1d6c28991cccc443a28217",
+      "references/testdaf-speaking-digital.md": "ee77f6a00e1731061f0e3de5cf88396eed666a8dd588f2a5dccf2d5d7e7433b2",
+      "references/testdaf-speaking-paper.md": "a9b1992a821d0fec3478e8926157b0341137e988ad28542e5782e63f826d5019",
+      "references/original-speaking-stimuli.md": "35486f9903ec531cdd5f341e250ab5e394a1de4b8bb464e5381282f2288500a0",
+      "references/speaking-provider-cards.md": "dacade0ffe52670a3a249abf04ad0c895f1fb53eec0770b9b6e6c2f5aacee03b",
+      "references/academic-speaking-practice.md": "c70d826d687f715d339fcfe842e8f11f3c345689d0e704a224c21b36ba8f2759",
+      "assets/testdaf-speaking-learning-spaces.svg": "83723a7df7fc2c553f8fc1bffd7e2f11b8b2c203610be23a27450a35429dd27d"
+    },
+    "limits": [
+      "This follow-up establishes repaired passage consistency, two bounded test methods and a zero-issue repository validator at the stated dates. The original failed 132-test run and original mutation outputs remain preserved; this is not a second independent full-suite pass.",
+      "Root owns the final full-suite run and its evidence. No full-suite result supplied later may be attributed to this bounded reviewer run.",
+      "No private coach-guide body or new authoring/raw-forward evidence was semantically inspected. Validator/test copying may transitively read or copy private runtime resources without displaying or using their content for the review.",
+      "No actual source/cue audio, measured playback, reliable live timer, capture behavior, ASR accuracy, acoustic performance, rendered graph inspection, human rating agreement, scoring calibration, faithful mock equivalence or readiness is established. Original media remain Specification only."
+    ]
+  }
+}

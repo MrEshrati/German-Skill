@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 10)
+AS_OF = dt.date(2026, 10, 11)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -31,6 +31,8 @@ LISTENING_LEDGER = "references/testdaf-listening-source-ledger.md"
 LISTENING_INDEX = "references/listening-strategy-cards.md"
 WRITING_LEDGER = "references/testdaf-writing-source-ledger.md"
 WRITING_INDEX = "references/writing-provider-cards.md"
+SPEAKING_LEDGER = "references/testdaf-speaking-source-ledger.md"
+SPEAKING_INDEX = "references/speaking-provider-cards.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -959,6 +961,207 @@ class ReleaseValidationTests(unittest.TestCase):
     def test_writing_source_exact_92_day_boundary_is_allowed(self):
         self._set_source_field(self._writing_provider_source(), "Retrieved",
                                (AS_OF - dt.timedelta(days=92)).isoformat(), WRITING_LEDGER)
+        self.assertEqual(self._issues(), [])
+
+    def test_speaking_coverage_cannot_drop_a_format_type(self):
+        original = self._read(SPEAKING_INDEX)
+        for task in ("D7", "P7"):
+            with self.subTest(task=task):
+                self._write(SPEAKING_INDEX, "\n".join(line for line in original.splitlines()
+                                                    if not line.startswith(f"| {task} |")) + "\n")
+                self._assert_only_issue("MISSING_SPEAKING_TASK", SPEAKING_INDEX)
+
+    def test_speaking_coverage_cannot_duplicate_a_type(self):
+        lines, index = self._first_table_data_row(SPEAKING_INDEX, "### TestDaF speaking coverage")
+        lines.insert(index, lines[index])
+        self._write_lines(SPEAKING_INDEX, lines)
+        self._assert_only_issue("DUPLICATE_SPEAKING_TASK", SPEAKING_INDEX)
+
+    def test_speaking_coverage_schema_and_rows_are_enforced(self):
+        original = self._read(SPEAKING_INDEX)
+        lines, index = self._first_table_data_row(SPEAKING_INDEX, "### TestDaF speaking coverage")
+        cells = validate_release._row_cells(lines[index - 2])
+        cells[-1] = "Evidence status"
+        lines[index - 2] = self._render_row(cells)
+        self._write_lines(SPEAKING_INDEX, lines)
+        self._assert_only_issue("SPEAKING_COVERAGE_SCHEMA", SPEAKING_INDEX)
+        self._write(SPEAKING_INDEX, original)
+        lines, index = self._first_table_data_row(SPEAKING_INDEX, "### TestDaF speaking coverage")
+        lines[index] = self._render_row(validate_release._row_cells(lines[index])[:-1])
+        self._write_lines(SPEAKING_INDEX, lines)
+        self._assert_has_issue("SPEAKING_COVERAGE_COLUMNS", SPEAKING_INDEX)
+
+    def test_speaking_format_cannot_relabel_a_type(self):
+        lines, index = self._first_table_data_row(SPEAKING_INDEX, "### TestDaF speaking coverage")
+        cells = validate_release._row_cells(lines[index]); cells[1] = "Paper"
+        lines[index] = self._render_row(cells)
+        self._write_lines(SPEAKING_INDEX, lines)
+        self._assert_only_issue("SPEAKING_FORMAT_MISMATCH", SPEAKING_INDEX)
+
+    def test_speaking_routes_cannot_mix_formats_or_expose_private_inputs(self):
+        original = self._read(SPEAKING_INDEX)
+        for column, route in ((3, "references/testdaf-speaking-paper.md"),
+                              (4, "references/academic-speaking-coach-guide.md"),
+                              (5, "references/academic-speaking-coach-guide.md"),
+                              (6, "references/academic-speaking-practice.md")):
+            with self.subTest(column=column):
+                self._write(SPEAKING_INDEX, original)
+                lines, index = self._first_table_data_row(SPEAKING_INDEX, "### TestDaF speaking coverage")
+                cells = validate_release._row_cells(lines[index]); cells[column] = route
+                lines[index] = self._render_row(cells)
+                self._write_lines(SPEAKING_INDEX, lines)
+                self._assert_only_issue("SPEAKING_ROUTE_MISMATCH", SPEAKING_INDEX)
+
+    def test_speaking_scripts_and_guidance_cannot_omit_a_type(self):
+        for path in ("references/original-speaking-stimuli.md", "references/academic-speaking-coach-guide.md"):
+            with self.subTest(resource=path):
+                self._replace_once(path, "## P6 —", "## X6 —")
+                self._assert_has_issue("MISSING_SPEAKING_TASK_SECTION", path)
+
+    def test_heading_only_speaking_resources_cannot_enable_coverage(self):
+        for path in ("references/testdaf-speaking-digital.md", "references/testdaf-speaking-paper.md",
+                     "references/academic-speaking-practice.md", "references/original-speaking-stimuli.md",
+                     "references/academic-speaking-coach-guide.md"):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                headings = re.findall(r"^## (?:D[1-7]|P[1-7])\s+—[^\n]*$", original, re.MULTILINE)
+                self.assertTrue(headings)
+                self._write(path, "\n\n".join(headings) + "\n")
+                self._assert_has_issue("EMPTY_SPEAKING_TASK_SECTION", path)
+                self._write(path, original)
+
+    def test_hidden_speaking_index_cannot_enable_coverage(self):
+        original = self._read(SPEAKING_INDEX)
+        # The B2 body already contains triple-backtick blocks. A longer outer
+        # fence keeps the entire index inactive instead of closing inside it.
+        for text in ("<!--\n" + original + "\n-->\n", "````markdown\n" + original + "\n````\n"):
+            with self.subTest(content=text[:20]):
+                self._write(SPEAKING_INDEX, text)
+                self._assert_has_issue("MISSING_SPEAKING_TASK", SPEAKING_INDEX)
+
+    def test_fenced_or_unclosed_comment_speaking_tasks_are_inactive(self):
+        path = "references/academic-speaking-practice.md"
+        original = self._read(path)
+        for text in ("```markdown\n" + original + "\n```\n", "~~~\n" + original + "\n~~~\n",
+                     "<!--\n" + original, "```\n" + original):
+            with self.subTest(content=text[:20]):
+                self._write(path, text)
+                self._assert_has_issue("MISSING_SPEAKING_TASK_SECTION", path)
+
+    def test_missing_speaking_resource_cannot_enable_route(self):
+        path = "references/original-speaking-stimuli.md"
+        (self.repo / path).unlink()
+        self._assert_has_issue("MISSING_FILE", path)
+
+    def test_unproduced_speaking_media_cannot_be_labelled_verified(self):
+        original = self._read(SPEAKING_INDEX)
+        for media in ("Verified audio", "Recorded", ""):
+            with self.subTest(media=media):
+                self._write(SPEAKING_INDEX, original)
+                lines, index = self._first_table_data_row(SPEAKING_INDEX, "### TestDaF speaking coverage")
+                cells = validate_release._row_cells(lines[index]); cells[7] = media
+                lines[index] = self._render_row(cells)
+                self._write_lines(SPEAKING_INDEX, lines)
+                self._assert_only_issue("UNVERIFIED_SPEAKING_MEDIA", SPEAKING_INDEX)
+
+    def test_empty_or_hidden_speaking_control_and_research_are_rejected(self):
+        for path, code in (("references/testdaf-speaking-control.md", "EMPTY_SPEAKING_CONTROL"),
+                           ("references/advanced-speaking-feedback.md", "EMPTY_SPEAKING_FEEDBACK_RESOURCE"),
+                           ("references/speaking-exam-protocol.md", "EMPTY_SPEAKING_PROVENANCE_PROTOCOL")):
+            original = self._read(path)
+            for text in (" \n\t", "# Guidance\n\n## Content\n", "<!--\n" + original,
+                         "~~~\n" + original + "\n~~~\n"):
+                with self.subTest(resource=path, content=text[:20]):
+                    self._write(path, text)
+                    self._assert_has_issue(code, path)
+            self._write(path, original)
+
+    def test_speaking_citations_with_groups_and_locators_must_resolve(self):
+        for path, citation in (("references/testdaf-speaking-digital.md", "[SPEAK-D-UNKNOWN p. 4]"),
+                               (SPEAKING_INDEX, "[SPEAK-D-UNKNOWN; SPEAK-P-UNKNOWN]"),
+                               ("references/testdaf-speaking-control.md", "[SPEAK-R-UNKNOWN, table 2]")):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                self._append(path, f"\nUnsupported citation {citation}.\n")
+                self._assert_has_issue("UNRESOLVED_SPEAKING_CITATION", path)
+                self._write(path, original)
+
+    def test_speaking_graphic_requires_marks_and_labels_in_valid_svg(self):
+        path = "assets/testdaf-speaking-learning-spaces.svg"
+        for text in ("", "<not-svg />", "<svg>", '<svg xmlns="http://www.w3.org/2000/svg"/>',
+                     '<svg xmlns="http://www.w3.org/2000/svg"><text>Label</text></svg>',
+                     '<svg xmlns="http://www.w3.org/2000/svg"><rect width="4" height="4"/></svg>'):
+            with self.subTest(content=text):
+                self._write(path, text)
+                self._assert_only_issue("INVALID_SPEAKING_GRAPHIC", path)
+
+    def test_empty_or_hidden_speaking_ledger_is_not_evidence(self):
+        original = self._read(SPEAKING_LEDGER)
+        for text in ("", " \n\t", "<!--\n" + original + "\n-->\n", "```\n" + original):
+            with self.subTest(content=text[:25]):
+                self._write(SPEAKING_LEDGER, text)
+                self._assert_has_issue("EMPTY_SPEAKING_LEDGER", SPEAKING_LEDGER)
+
+    def test_header_only_speaking_ledger_is_empty(self):
+        self._write(SPEAKING_LEDGER, "\n".join(line for line in self._read(SPEAKING_LEDGER).splitlines()
+                                             if not line.startswith("| SPEAK-")) + "\n")
+        self._assert_has_issue("EMPTY_SPEAKING_LEDGER", SPEAKING_LEDGER)
+
+    def test_speaking_review_needs_its_own_valid_date(self):
+        original = self._read(SPEAKING_LEDGER)
+        self._replace_once(SPEAKING_LEDGER, "Speaking review:", "Historical review:")
+        self._assert_has_issue("MISSING_SPEAKING_SNAPSHOT", SPEAKING_LEDGER)
+        self._write(SPEAKING_LEDGER, re.sub(r"^Speaking review:.*$", "Speaking review: **2026-02-30**",
+                                          original, count=1, flags=re.MULTILINE))
+        self._assert_has_issue("INVALID_SPEAKING_SNAPSHOT", SPEAKING_LEDGER)
+
+    def test_speaking_review_cannot_be_from_future(self):
+        self._write(SPEAKING_LEDGER, re.sub(r"^Speaking review:.*$",
+                                           f"Speaking review: **{(AS_OF + dt.timedelta(days=1)).isoformat()}**",
+                                           self._read(SPEAKING_LEDGER), count=1, flags=re.MULTILINE))
+        self._assert_only_issue("SPEAKING_SNAPSHOT_FROM_FUTURE", SPEAKING_LEDGER)
+
+    def test_speaking_sources_cannot_postdate_their_review(self):
+        self._set_source_field("SPEAK-D-01", "Retrieved", (AS_OF + dt.timedelta(days=1)).isoformat(), SPEAKING_LEDGER)
+        self._assert_has_issue("SOURCE_AFTER_SNAPSHOT", SPEAKING_LEDGER)
+        self._assert_has_issue("SOURCE_FROM_FUTURE", SPEAKING_LEDGER)
+
+    def test_speaking_source_ids_cannot_duplicate(self):
+        lines, index = self._first_table_data_row(SPEAKING_LEDGER, "## Active source ledger")
+        lines.insert(index, lines[index])
+        self._write_lines(SPEAKING_LEDGER, lines)
+        self._assert_only_issue("DUPLICATE_SOURCE_ID", SPEAKING_LEDGER)
+
+    def test_speaking_source_cannot_duplicate_any_previous_ledger(self):
+        original = self._read(SPEAKING_LEDGER)
+        for previous in ("OSD-REG-2026", "TD-D-01", "ADV-CV-2020", "READ-D-01", "LIST-D-01", "WRITE-D-01"):
+            with self.subTest(source=previous):
+                self._write(SPEAKING_LEDGER, original)
+                self._set_source_field("SPEAK-D-01", "ID", previous, SPEAKING_LEDGER)
+                self._assert_has_issue("DUPLICATE_SOURCE_ID", SPEAKING_LEDGER)
+
+    def test_speaking_namespace_freshness_ignores_issuer_punctuation(self):
+        self._set_source_field("SPEAK-D-01", "Issuer", "g.a.s.t", SPEAKING_LEDGER)
+        self._set_source_field("SPEAK-D-01", "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), SPEAKING_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", SPEAKING_LEDGER)
+
+    def test_inactive_controlling_speaking_sources_cannot_escape_freshness(self):
+        original = self._read(SPEAKING_LEDGER)
+        for source, status in (("SPEAK-D-01", "Superseded"), ("SPEAK-D-02", "Unresolved"),
+                               ("SPEAK-P-01", "Superseded"), ("SPEAK-P-02", "Unresolved")):
+            with self.subTest(source=source, status=status):
+                self._write(SPEAKING_LEDGER, original)
+                self._set_source_field(source, "Status", status, SPEAKING_LEDGER)
+                self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), SPEAKING_LEDGER)
+                self._assert_has_issue("INACTIVE_SPEAKING_CONTROL_SOURCE", SPEAKING_LEDGER)
+
+    def test_speaking_exact_92_day_boundary_and_unresolved_provenance_are_allowed(self):
+        self._set_source_field("SPEAK-D-01", "Retrieved", (AS_OF - dt.timedelta(days=92)).isoformat(), SPEAKING_LEDGER)
+        lines = self._read(SPEAKING_LEDGER).splitlines()
+        unresolved = [validate_release._row_cells(line)[0] for line in lines if line.startswith("| SPEAK-")
+                      and validate_release._row_cells(line)[-1].casefold().startswith("unresolved")]
+        self.assertTrue(unresolved, "fixture drift: unresolved access provenance must stay explicit")
+        self._set_source_field(unresolved[0], "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), SPEAKING_LEDGER)
         self.assertEqual(self._issues(), [])
 
     def test_stable_companion_volume_has_no_invented_quarterly_expiry(self):
