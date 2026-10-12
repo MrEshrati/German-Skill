@@ -1,0 +1,322 @@
+{
+  "review_type": "independent development review",
+  "review_date": "2026-10-12",
+  "scope": "Step 9 planning materials first; later validator audit only after integration-ready notice",
+  "status": "independent planning, public task correspondence, research and isolated validator review completed; no actionable blocker established",
+  "independence": {
+    "initial_sources": [
+      "references/testdaf-c1-c2-adaptive-plan.md",
+      "references/testdaf-c1-c2-plan-examples.md",
+      "references/adaptive-learning-plan.md"
+    ],
+    "before_implementation_or_tests": true,
+    "excluded": [
+      "private keys and coach guides",
+      "prior Step 9 evidence",
+      "raw forward trials",
+      "authoring turns",
+      "live learner, timer and audio actions"
+    ],
+    "writes": "Only this review artifact; no Git or runtime file edits"
+  },
+  "chronology": [
+    {
+      "stage": 1,
+      "label": "Initial independent planning derivation",
+      "sources_read": [
+        "references/testdaf-c1-c2-adaptive-plan.md",
+        "references/testdaf-c1-c2-plan-examples.md",
+        "references/adaptive-learning-plan.md"
+      ],
+      "source_hash_observation": {
+        "algorithm": "SHA256",
+        "timing_limit": "These hashes were collected after the first reads. The root subsequently reported ongoing planning clarifications; the initial passages below preserve what was actually read, and later hashes must not be substituted retrospectively.",
+        "references/testdaf-c1-c2-adaptive-plan.md": "DD327DE93FB5AC40384D541A74D6B2A5372DBF43B28205EE9064928229C6E9C4",
+        "references/testdaf-c1-c2-plan-examples.md": "8E27B4B20BD4FF0B8C6D82FD110E06189BD26634649000D6E401E275B942050B",
+        "references/adaptive-learning-plan.md": "EC0CCE2225C233A034F00FD2616FCDBFBB75550B7815C54704D81A839F2A4113"
+      },
+      "initial_findings": [],
+      "finding_basis": "No actionable arithmetic, target-preservation, baseline-to-priority or phase-transition contradiction was established in the three initial planning sources. Task correspondence and research claims remain separate checks. A planned probe is not an observed result.",
+      "preserved_source_passages": [
+        {
+          "source": "references/testdaf-c1-c2-adaptive-plan.md, P0",
+          "passage": "A verified requirement specifies higher named minima or a distribution such as each section ≥4 and at least two sections ≥5 ... preserve that complete constraint. It is mandatory admission work, not optional stretch that disappears in recovery."
+        },
+        {
+          "source": "references/testdaf-c1-c2-plan-examples.md:3",
+          "passage": "No learner, certificate, university requirement, audio performance, or deadline has actually been verified here. The observations described below are invented case inputs, not real assessment records."
+        },
+        {
+          "source": "references/testdaf-c1-c2-plan-examples.md:14",
+          "passage": "If a complete task cannot fit its allocated block, defer it to a feasible longer slot or choose an explicitly narrower general task; preserve the unsampled section gap rather than truncating a task and claiming completion."
+        },
+        {
+          "source": "references/adaptive-learning-plan.md, P7",
+          "passage": "Every plan must contain ... Evidence and assumptions ... Horizon and capacity ... Priority table ... Near-term schedule ... Later phases ... Cumulative retrieval queue ... Feedback contract ... Reassessment ... Recovery plan ... Claims boundary."
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "label": "Current planning reread, public task correspondence and finished research inspection",
+      "scope": "Still before implementation/test inspection. Root confirmed research files final; current application and shared introduction were reread.",
+      "current_hashes": {
+        "references/testdaf-c1-c2-adaptive-plan.md": "DD327DE93FB5AC40384D541A74D6B2A5372DBF43B28205EE9064928229C6E9C4",
+        "references/testdaf-c1-c2-plan-examples.md": "8E27B4B20BD4FF0B8C6D82FD110E06189BD26634649000D6E401E275B942050B",
+        "references/adaptive-learning-plan.md": "EC0CCE2225C233A034F00FD2616FCDBFBB75550B7815C54704D81A839F2A4113",
+        "references/advanced-learning-design-evidence.md": "5BE7221BBABDFE9BE5DFBF34667148ABAA68ED1292A32DF146C4E7C1C2C49F75",
+        "references/testdaf-plan-source-ledger.md": "999F796B0ECE90ACF57DEB62EF05AEC354620C953C7EC81AD2B65BE3FCCB04A3"
+      },
+      "planning_recheck": "Hashes observed at this stage match the first hash observations for all three planning sources; no earlier bytes or findings were backfilled. The reread preserves mandatory constraints, distinct provider/reported/practice evidence, and inactive TestDaF grading/mock/readiness scope.",
+      "public_resources_consulted": [
+        "references/academic-reading-practice.md",
+        "references/academic-listening-practice.md",
+        "references/academic-writing-practice.md",
+        "references/academic-speaking-practice.md",
+        "references/testdaf-speaking-control.md",
+        "references/listening-media-contract.md",
+        "references/testdaf-speaking-digital.md",
+        "references/testdaf-speaking-paper.md"
+      ],
+      "task_correspondence": [
+        "Reading D4 contains four function matches; D3 contains seven four-choice items; D6 requires exactly four distinguishing true statements plus unused IDs. The examples do not impose D6 pairing or confuse the item counts.",
+        "Listening D1 has five fields with at most two words, D2 has four entries without that limit, D3 reveals its summary after source input and requests exactly two errors. Paper P1 has eight keyword answers and no D1 word cap. Their specification-only status agrees with the examples' conditional auditory blocks.",
+        "Writing D2 uses both complete text and graphic, about 100-150 words and optional 30-minute original practice; P1 uses the full reused graphic/data note, extra positions and declared 60-minute handwriting practice. The narrow general summaries are labelled separately, and later full synthesis must use new complete inputs.",
+        "Speaking D1 advice follows the commute constraint; D2 weighs actual options/constraints; D3 source access/removal is recorded; paper P4 uses a formal reasoned position. Fixed cue and text/capture adaptations are declared. Actual co-constructed C2 interaction is distinct from recorded TestDaF monologue tasks.",
+        "All actual task durations, rendered input availability and capture remain unmeasured. Small-slot feasibility is a conditional design with an explicit defer/narrower-general-task path, not proved provider-faithful completion."
+      ],
+      "findings": [],
+      "recheck_outcome": "No actionable target, budget, public task-obligation or research-boundary contradiction established. No learner outcome, audio/timer action or private key/guide was inspected."
+    },
+    {
+      "stage": 3,
+      "label": "Separate validator and tests audit after integration-ready notice",
+      "coordination": "Root explicitly reported validator integration ready; reviewer notified root before opening implementation/tests. Validator author later reported focused tests stable. Earlier planning derivation and research findings were retained.",
+      "inspected_hashes": {
+        "scripts/validate_release.py": "1818FD33D63CAF843814CA0DE357DFB0B6AFAFA9A4B7676DF1297737B35A2331",
+        "tests/test_validate_release.py": "2491091107B224F8D7D2CFBD962EF7A5CC6C7F046EE31CE0A0E7BCB9C000B916"
+      },
+      "audit_locations": [
+        "scripts/validate_release.py:151: planning constants/dependencies",
+        "scripts/validate_release.py:1288: independent planning source review",
+        "scripts/validate_release.py:1316: numbered active states/examples",
+        "scripts/validate_release.py:1358: row-level core/optional arithmetic and recovery capacity",
+        "scripts/validate_release.py:1412: active content/source resolution/exact routes",
+        "scripts/validate_release.py:1460: required-resource and source-union integration",
+        "tests/test_validate_release.py:1204: new planning test region"
+      ],
+      "execution": "Ran direct planning source/coverage functions on in-memory copies only, with actual declared research IDs from public ledgers and LD card headings. Imported validator with bytecode writing disabled. Did not invoke complete validate_release(), author fixture suite, private-key inspection or root's final full suite.",
+      "findings": [],
+      "repairs": [],
+      "recheck_outcome": "No blocking implementation defect established. The guards fit their documented structural scope. Ten invalid structural controls were rejected and three legitimate allowances preserved; four invalid semantic counterexamples returned no issue, documenting a real limit rather than a passed language/efficacy check."
+    }
+  ],
+  "independent_contract": {
+    "target": [
+      "TestDaF defaults to at least TDN 4 in each section, with no averaging compensation.",
+      "Chosen higher per-section targets persist after workload reduction. Verified higher minima and combination constraints are mandatory admission work; elective stretch may be deferred.",
+      "TDN 5 does not diagnose C2. General C2 can use activity-specific objectives without selecting an exam; it is optional alongside admission preparation."
+    ],
+    "evidence": [
+      "Separate Lesen, Hören, Schreiben and Sprechen; unknown consequential sections require diagnosis before intensive remediation.",
+      "Keep established provider results, learner reports and unchanged uncalibrated practice in distinct fields; preserve issuer, sitting/date, format and official combined provenance where applicable.",
+      "Record complete inputs, original response, modality, timing/uncertainty, aids, prior exposure and interruption/capture state; older results do not erase newer adverse observations.",
+      "Transcripts and typed reconstructions cannot demonstrate hearing, sound or exact original speech. Interaction needs attributable real partner turns.",
+      "Recognition, controlled production, available production and timed control differ. Same-item repair, delayed retention and fresh transfer differ."
+    ],
+    "budget_and_tasks": [
+      "Core must fit the reliable floor; optional minutes add separately and shared activities count once.",
+      "Task blocks include setup/input, selected phases, response/capture and named feedback/retrieval. Feasible complete-task status is conditional on actual resource duration and controls.",
+      "Missing reviewed accessible audio leaves listening unknown; declared transcript study keeps useful work moving without changing the evidence claim.",
+      "Fresh transfer requires new unseen complete input and checked obligations. Reused graph/theme and same-source questions retain familiarity.",
+      "Neutral attempts lock originals before feedback; selected multi-task neutral sequences receive feedback after the entire selected sequence."
+    ],
+    "phase_relationships": [
+      "P0 target/conditions and P1 baseline inform P2 ordinal consequence/confidence priorities; P3 fits those needs to real capacity.",
+      "P4 builds model/repair/meaningful production/feedback/delayed retrieval/fresh matched use; first diagnostics precede their models and keys.",
+      "P5 uses outcome-sensitive flexible delay bands; planned next-session checks establish no retained gain.",
+      "P7 details the next week, preserves conditional later phases and publication/recovery/claims fields; no deadline gives a rolling four-week horizon.",
+      "P8 advances/tapers only on relevant delayed/fresh evidence, re-diagnoses same-task-only or high-effort failure, re-probes fatigue/access problems and rebases missed work without catch-up debt.",
+      "Weekly cadence and phase lengths are operational design, not research-validated schedules or readiness guarantees."
+    ]
+  },
+  "independently_recomputed_cases": [
+    {
+      "id": "E1",
+      "source": "references/testdaf-c1-c2-plan-examples.md:16-40",
+      "target": "Digital 4/4/4/4; no deadline; rolling four-week horizon",
+      "evidence_to_priority": "Self-ratings do not diagnose; reading inference/stance and delayed transfer are unsampled, hearing unavailable, aided writing overstates source status, typed speaking reconstruction has unknown exact words/sound. First cycle diagnoses all four, with one provisional source-fidelity writing loop.",
+      "core_components": [[10, 20, 30], [20, 15, 15, 10], [30, 10, 10, 10]],
+      "core_sessions": [60, 60, 60],
+      "optional_components": [[20, 10]],
+      "core_total_minutes": 180,
+      "optional_total_minutes": 30,
+      "maximum_minutes": 210,
+      "hours": {"core": 3, "optional": 0.5, "maximum": 3.5},
+      "task_checks_needed": "D4 four function matches; D1 listening five fields/two-word limit; D2 both sources/about 100-150 words/declared 30 minutes; D1 advice matches commute constraint; D6 must be previously unseen.",
+      "planned_phase_evidence": "Repair after first lock, unaided retrieval sessions 2/3, fresh synthesis session 3 and new delayed summary next week. Two comparable independent successes may taper the local source-fidelity need only.",
+      "recovery": "At two sessions, remove optional work, retain writing/retrieval and rotate one diagnostic; carry unresolved sections."
+    },
+    {
+      "id": "E2",
+      "source": "references/testdaf-c1-c2-plan-examples.md:42-69",
+      "target": "Paper 4/4/4/4; hypothetical learner-reported exam in six weeks; no verified application deadline",
+      "evidence_to_priority": "Reading has one available success without replication; prior P1 is transcript evidence; handwriting confuses percentage points/relative change and scope despite controlled repair; typed P4 lacks reasoning and has no sound. Writing leads, auditory baseline remains blocking, speaking is secondary.",
+      "core_components": [[35, 15, 10], [35, 15, 10], [60], [15, 15, 20, 10], [20, 20, 10, 10]],
+      "core_sessions": [60, 60, 60, 60, 60],
+      "optional_components": [[30], [30]],
+      "core_total_minutes": 300,
+      "optional_total_minutes": 60,
+      "maximum_minutes": 360,
+      "hours": {"core": 5, "optional": 1, "maximum": 6},
+      "six_week_calendar_hours": {"core": 30, "optional_maximum": 6, "maximum": 36},
+      "task_checks_needed": "Paper listening P1 has no digital D1 two-word rule; full writing P1 uses all inputs and 60-minute original practice; speaking P4 requires formal, reasoned position; 20-minute general summary is narrower transfer, not whole-writing proof.",
+      "planned_phase_evidence": "Retrieve data/scope moves later week and next week; narrow summary checks local transfer; new full handwritten integrated task in later 60-minute slot must precede full-task improvement inference.",
+      "recovery": "At three sessions, rebase to 180; prioritise writing/auditory baseline, rotate reading/speaking; near-exam taper preserves evidence and recovery without readiness claim."
+    },
+    {
+      "id": "E3",
+      "source": "references/testdaf-c1-c2-plan-examples.md:71-99",
+      "target": "Digital 5/4/5/4; hypothetical established single-sitting result vector 5/4/4/3; no deadline",
+      "evidence_to_priority": "Reading/hearing have zero numerical target gap but current fresh/audio baselines are missing; writing has an elective 4-to-5 gap with attribution breakdown; speaking 3-to-4 is the admission gap without usable recording. Speaking diagnosis outranks writing stretch; no result averaging.",
+      "core_components": [[15, 10, 15, 10, 10], [30, 15, 15], [35, 10, 15], [30, 10, 10, 10], [15, 10, 30, 5], [15, 10, 10, 15, 10]],
+      "core_sessions": [60, 60, 60, 60, 60, 60],
+      "optional_components": [[30, 15], [20, 15, 10]],
+      "core_total_minutes": 360,
+      "optional_total_minutes": 90,
+      "maximum_minutes": 450,
+      "hours": {"core": 6, "optional": 1.5, "maximum": 7.5},
+      "task_checks_needed": "Reading D3 seven responses; listening D3 summary withheld until source ends/exactly two errors/original notes; writing D2 integrates both sources; speaking D2 compares options under constraints; optional writing D1 full argument functions.",
+      "planned_phase_evidence": "First speech lock then model/replay/new decision; new speaking and writing inputs session 5; delayed reasoning/retrieval session 6; next-week attribution target remains planned. Numerical gaps change with new established results or chosen target, not practice.",
+      "recovery": "Remove optional work/defer discretionary writing volume; preserve 5/4/5/4 goal, speaking/retrieval and rotation. Mandatory higher requirements could not be treated as elective."
+    },
+    {
+      "id": "E4",
+      "source": "references/testdaf-c1-c2-plan-examples.md:101-127",
+      "target": "Digital 4/4/4/4 core; optional broader C2 activity; no deadline or actual certificate",
+      "evidence_to_priority": "Reading qualified claims have only same-session evidence; hearing absent; writing overgeneralises voluntary sample; verbatim transcript supports content but no sound. Core repairs source/population scope and diagnoses modalities; C2 stance/audience/interaction work is optional.",
+      "core_components": [[30, 15, 15], [30, 15, 15], [30, 15, 15], [20, 10, 15, 15]],
+      "core_sessions": [60, 60, 60, 60],
+      "optional_components": [[25, 10, 10], [15, 10, 10, 10]],
+      "optional_fallback_components": [30, 15],
+      "optional_fallback_count_rule": "Written audience adaptation replaces the interaction slot; do not add both.",
+      "core_total_minutes": 240,
+      "optional_total_minutes": 90,
+      "maximum_minutes": 330,
+      "hours": {"core": 4, "optional": 1.5, "maximum": 5.5},
+      "task_checks_needed": "Listening D2 four speaker/condition entries; speaking D3 complete phases and source access limits; longer reading P3/extension is exposed-text general activity; C2 interaction needs actual turns; fallback establishes writing only.",
+      "planned_phase_evidence": "New summary after targeted repair; next-session/next-week retrieval; next full synthesis must use new source/graph; new optional source/audience/objection next cycle, assessed by activity and uncertainty.",
+      "recovery": "Remove optional C2 when it displaces core or overloads; retain one core loop and rotating maintenance; no optional debt."
+    },
+    {
+      "id": "E5",
+      "source": "references/testdaf-c1-c2-plan-examples.md:129-154",
+      "target": "Digital 4/4/4/4 persists after capacity rebase; no supplied deadline",
+      "evidence_to_priority": "Earlier reading success lacks delayed replication; hearing is still transcript-only; writing condition omission repairs only with cue; speaking advice is typed with no sound/timing. Capacity change is non-completion evidence, not regression. Condition preservation leads the rebased cycle.",
+      "previous_core_minutes": 300,
+      "core_components": [[30, 10, 5], [10, 10, 15, 10], [15, 15, 10, 5]],
+      "core_sessions": [45, 45, 45],
+      "optional_components": [[8, 7], [10, 5]],
+      "core_total_minutes": 135,
+      "optional_total_minutes": 30,
+      "maximum_minutes": 165,
+      "hours": {"core": 2.25, "optional": 0.5, "maximum": 2.75},
+      "task_checks_needed": "30-minute complete D2-shaped synthesis; short D1 listening/advice and D4-shaped reading require complete valid original inputs and actual setup/capture fit; otherwise declare narrower general task and defer section probe.",
+      "planned_phase_evidence": "Retrieve condition/attribution session 2, fresh narrower summary session 3, delayed target next week. Narrow success must bridge to new full synthesis before full-task claim; fatigue calls for comparable rested re-probe.",
+      "recovery": "No 300-minute carryover or missed-work debt; optional first, rotating maintenance next; retain leading loop/review and rebase again if core remains infeasible."
+    }
+  ],
+  "research_review": {
+    "status": "finished source/count/boundary review with independent targeted primary-source checks",
+    "actual_file_counts": {"new_records": 5, "full_article_text_records": 3, "partial_discovery_records": 2},
+    "independence_limit": "Five access records do not mean five experiments: Yu/Poehner 2023 and 2025 concern the same project. Earlier cards are locally applicability-reviewed, not freshly reinspected; this reviewer did not re-open the whole preserved historical corpus.",
+    "new_primary_checks": [
+      {
+        "id": "PLAN-R-WANG-COHEN-2023",
+        "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/311796388/Wang_CohenAL2022Self_accessStrategyInstruction.pdf",
+        "access": "Article text returned; targeted method, process, burden and conclusion sections inspected.",
+        "locations": "Archive printed pp. 9-13, 22, 29-31",
+        "assessment": "Four selected 25-year-old Chinese doctoral English learners, supported self-access sessions, mean seven encounters and reported fatigue are consistent with the card. Qualitative engagement and mixed vocabulary fine-tuning outcomes do not establish causal proficiency or independent delayed transfer. The review correctly avoids fixed learning-style routing and German-C2 inference."
+      },
+      {
+        "id": "PLAN-R-YU-POEHNER-2025",
+        "url": "https://journals.sagepub.com/doi/pdf/10.1177/13621688251352266?download=true",
+        "access": "Publisher article text/tables returned; targeted participants, Table 2 timeline, transfer task and limits inspected.",
+        "locations": "Printed pp. 7-10, 19-21; Table 2",
+        "assessment": "Thirteen learners allocated 6/7, five individual weekly approximately hour-long instruction sessions and new three-source transfer match the card. Week 9 mediation immediately precedes week 10 independent transfer; treating this as near transfer rather than clean withdrawal retention is warranted. Small sample, individual teaching and missing measured CEFR/test-aid/time details remain explicit."
+      },
+      {
+        "id": "PLAN-R-YANG-LIU-XU-2022",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.1027266/full",
+        "access": "Publisher article text/tables returned; targeted participants, Tables 2/6/7/8 and discussion inspected.",
+        "locations": "Methodology; Tables 2, 6-8; Discussion",
+        "assessment": "Intact classes allocated 35/35, multidraft package versus single-draft feedback, week-10 last treatment draft, week-11 post-test and week-15 delayed task agree. Between-group language-use differences are nonsignificant, and table/prose discrepancies warrant avoiding numerical forecasts. The supplement preserves package attribution, self-report and same-genre English limits rather than isolating reflection efficacy."
+      },
+      {
+        "id": "PLAN-R-TENG-ZHANG-2020",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1060374319303923",
+        "access": "Reviewer direct open returned Internal Error; no content attestation or method claim is added.",
+        "assessment": "Finished local ledger labels partial discovery and failed direct access, and excludes this record from consequential method rules. Its indexed preview is not independently reverified here."
+      },
+      {
+        "id": "PLAN-R-YU-POEHNER-2023",
+        "url": "https://pure.psu.edu/en/publications/developing-l2-writing-abilities-through-an-instructional-enrichme/",
+        "access": "Primary institutional metadata/abstract returned; publisher full text not inspected by this reviewer.",
+        "assessment": "The primary record confirms the same 13-learner 6/7 enrichment comparison. The supplement correctly preserves this as earlier-project/partial discovery rather than independent replication or stronger method authority."
+      }
+    ],
+    "claims_limits": [
+      "The new evidence is English-specific and writing-heavy; no inspected primary study validates this full four-section adult German/TestDaF adaptive intervention.",
+      "Coverage, flexible retrieval, diagnosis-informed repair and rebase are bounded coach synthesis. No source supports an optimal time ratio, weekly review cadence, cross-skill spacing ladder, repetition quota or hours-to-level forecast.",
+      "Supported process, fresh independent response, delayed retention and transfer to specified changes are distinct; new topics/sources do not establish cross-language, cross-genre, oral, full timed-section or exam transfer.",
+      "Research/access dates do not refresh provider rules or admission requirements; structural checks cannot attest experimental efficacy, actual audio or learner readiness."
+    ],
+    "actionable_findings": []
+  },
+  "validator_review": {
+    "status": "completed separate static audit and selected independent in-memory controls",
+    "test_methods_observed": 29,
+    "test_count_basis": "Parsed the actual AST in the new planning-test region; no expected count was used to alter the tests or outcome. The author/root own fixture execution and final full-suite evidence.",
+    "guard_assessment": [
+      "New planning resources are required with the upgrade and when their bundle is present; active content excludes comments/fences, P0-P8 and E1-E5 must be complete, unique and ordered.",
+      "Track records, section records and exact public workflow/practice routes are structurally checked; cited and bare advanced research IDs must resolve.",
+      "Dedicated plan-ledger dates/namespace/status/columns and source-union duplicates are checked while fixed research acquires no provider expiry. Generic mutable official-provider records retain freshness checks.",
+      "Budget rows require positive integer minutes, core/optional status, nonempty purpose/follow-up, normalized unique labels, declared row-sum agreement and core fit to reliable capacity; E5 requires recorded capacity reduction. Zero optional work is allowed."
+    ],
+    "isolated_controls": [
+      {"control": "Unchanged coverage baseline", "observed_codes": [], "interpretation": "isolated structural baseline clean"},
+      {"control": "Unchanged planning source baseline", "observed_codes": [], "interpretation": "isolated structural source baseline clean"},
+      {"control": "E1 reliable floor reduced to 179 beneath independently computed 180 core", "observed_codes": ["PLAN_CORE_OVER_CAPACITY"]},
+      {"control": "E1 first row enlarged from 60 to 61 without total update", "observed_codes": ["PLAN_BUDGET_TOTAL_MISMATCH", "PLAN_CORE_OVER_CAPACITY"]},
+      {"control": "E5 previous capacity set to 135, equal to current floor", "observed_codes": ["PLAN_RECOVERY_CAPACITY"]},
+      {"control": "P4 body hidden in HTML comment while heading stays active", "observed_codes": ["EMPTY_PLAN_STATE"]},
+      {"control": "Hören workflow substituted with writing evaluation route", "observed_codes": ["PLAN_SECTION_ROUTE_MISMATCH"]},
+      {"control": "E3 heading changed to duplicate E2", "observed_codes": ["PLAN_EXAMPLE_SEQUENCE"]},
+      {"control": "Plan review advanced to 2026-10-13 under Oct-12 as-of", "observed_codes": ["PLAN_SNAPSHOT_FROM_FUTURE"]},
+      {"control": "First plan source retrieval advanced beyond review/as-of", "observed_codes": ["SOURCE_AFTER_SNAPSHOT", "SOURCE_FROM_FUTURE"]},
+      {"control": "First plan source record duplicated", "observed_codes": ["DUPLICATE_SOURCE_ID"]},
+      {"control": "Bare nonexistent LD research ID added", "observed_codes": ["UNRESOLVED_PLAN_CITATION"]},
+      {"control": "Missing research IDs present only inside comment/fence", "observed_codes": [], "interpretation": "legitimate inactive examples ignored"},
+      {"control": "E1 optional declaration set to zero and optional row removed", "observed_codes": [], "interpretation": "legitimate removable optional work accepted"},
+      {"control": "Fixed article retrieval set to 2020-01-01", "observed_codes": [], "interpretation": "no invented quarterly fixed-research expiry"},
+      {"control": "Default target prose illicitly lowered from at least TDN4 to at least TDN3 while structure unchanged", "observed_codes": [], "interpretation": "semantic target preservation is unguarded by this deterministic check"},
+      {"control": "E1 first 60-minute row's inner components changed from 10+20+30 to 40+40+30", "observed_codes": [], "interpretation": "arithmetic guard checks row totals/markers, not component arithmetic in prose"},
+      {"control": "Unsupported claim that live recordings/timers were verified added as prose", "observed_codes": [], "interpretation": "source shape cannot attest media, timing or capture truth"},
+      {"control": "Planned fresh synthesis relabelled proven retained whole-C2 gain", "observed_codes": [], "interpretation": "claims/phase evidence semantics require separate review"}
+    ],
+    "observed_control_counts": {"total": 19, "unchanged_baselines": 2, "invalid_structural_controls_detected": 10, "legitimate_allowances_preserved": 3, "semantic_limit_demonstrations": 4},
+    "unresolved_limits": [
+      "Duplicate shared activities with different row labels, full task validity/duration and internal component arithmetic are not semantically resolved; this reviewer recomputed the actual current cases independently.",
+      "Nonempty evidence tables and phases do not prove valid baseline provenance, mandatory target preservation, achieved retention/transfer, appropriate repair or true research claims.",
+      "Source identity/schema/date guards do not certify article findings, access reports, official rules, learner progress, sound, interaction or readiness.",
+      "The 29 author test methods were inspected but not independently executed here. Root's final full-suite and complete release-validator result must remain a separate observed stream."
+    ]
+  },
+  "overall_actionable_findings": [],
+  "overall_conclusion": "The inspected current planning resources are coherent as fictional, revisable coach designs with bounded evidence claims. The actual workload arithmetic agrees. The research supplement preserves access/population/assistance/delay/transfer limits. The validator enforces structural dependencies, source records and row-level budgets; independent semantic review remains necessary. No repair request or blocking contradiction was established within this review scope.",
+  "limitations": [
+    "This is review of fictional planned designs, not observed learner outcomes or validation of an entire timetable.",
+    "Numerical workload fit does not authenticate a certificate, establish actual media access or prove provider task conditions.",
+    "No private source material, live timer/audio/capture, learner assessment or admission-readiness forecast was performed."
+  ]
+}

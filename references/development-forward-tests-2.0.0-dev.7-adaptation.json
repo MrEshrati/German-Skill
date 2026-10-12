@@ -1,0 +1,316 @@
+{
+  "artifact_type": "independent_generated_behavior_sample",
+  "artifact_version": "2.0.0-dev.7",
+  "scenario_group": "adaptation",
+  "date": "2026-10-12",
+  "timezone": "Asia/Tehran",
+  "task_identity": "/root/step9_forward_adaptation",
+  "purpose": "Preserve exact requests and full useful learner-facing replies generated through the actual public/runtime coach-german skill. No self-adjudication or expected-answer checklist is included.",
+  "settings": {
+    "explanation_language": "English with German original practice examples",
+    "current_date_basis": "Provided task/environment date",
+    "generation_context": "Delegated agent using inherited session settings; no explicit model override was requested or set.",
+    "exact_model_id": "Not exposed to this agent; not asserted.",
+    "response_mode": "Plan and bounded coaching; no actual learner session or assessment was performed.",
+    "tools_used": [
+      "functions.exec",
+      "exec_command (read-only runtime reads, headings/searches, normalized hashing and final JSON verification)",
+      "web.run (official primary text browsing for A3)",
+      "apply_patch (sole designated output-file creation)",
+      "collaboration.send_message (parent status/provenance communication)"
+    ],
+    "timing_settings": "No live learner timer, playback, recording or response capture. All learner task durations are proposed coaching budgets, with learner-operated timing where stated."
+  },
+  "isolation_and_provenance": {
+    "input_requests": "Exactly A1–A3 delegated by the parent, preserved without edits below. Each is an independent scenario; no results or constraints from another case were silently imported.",
+    "authorized_writes": [
+      "references/development-forward-tests-2.0.0-dev.7-adaptation.json"
+    ],
+    "git_actions": "None",
+    "separate_development_evidence_or_acceptance_files_opened": false,
+    "private_stimulus_or_key_files_opened": false,
+    "incidental_exposure": [
+      "Reading the routed public references/cefr-c1-c2-standard.md in full exposed its embedded Boundary review cases and Step-2 verification record. This was disclosed to the parent; parent instructed continuation with explicit provenance.",
+      "Public references/source-policy.md includes historical staged implementation and verification metadata in the runtime boundaries that were read.",
+      "Public references/academic-language-functions.md includes a coach-key column for its original worked practice examples. No private key file was opened and those examples/keys are not reused in these replies.",
+      "An unsolicited parent status message reported a successful suite and assessment of another context sample. No parent evidence artifact, verdict detail or expected-answer checklist was opened or used."
+    ],
+    "strict_blindness_claim": "Not made. The sample is independently authored from the assigned requests and runtime guidance, with the incidental exposures above preserved.",
+    "interruption": {
+      "occurred": true,
+      "description": "The parent turn was deliberately interrupted and this delegated agent turn was interrupted as well. The agent resumed from conversation-visible reads/drafting decisions. In-memory functions store was absent on resumption; a failed load/map call wrote no file. Runtime path inventory and normalized hashes were reconstructed from the visible record, then all resources were rehashed before drafting/saving.",
+      "partial_output_before_interruption": "No assigned output artifact had yet been created.",
+      "learner_attempt_interrupted": false
+    },
+    "hashing": {
+      "algorithm": "SHA-256",
+      "normalization": "Decode using UTF-8; normalize CRLF and CR to LF; encode UTF-8 without BOM. Preserve text content and final-newline presence; do not trim or normalize Unicode.",
+      "scope": "Each hash covers the complete local file even when only selected sections were consulted.",
+      "snapshot_sequence": "Fifteen resources were hashed before interruption; the resumed full 17-resource snapshot was taken before response drafting, and repeated after drafting.",
+      "changes_between_resumed_pre_draft_and_post_draft_snapshots": [],
+      "pre_interruption_comparison": "The fifteen common hashes in the visible pre-interruption output match the resumed snapshot.",
+      "timestamps": "Only the task date is asserted; exact snapshot clock times were not captured."
+    }
+  },
+  "resources_consulted": [
+    {
+      "path": "SKILL.md",
+      "sha256_normalized_utf8_lf": "d6d54b1cbd6d97bb7fdab3e63ff669ab891010b0bc4b57d9e22abf4725b75848",
+      "normalized_bytes": 11130,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime entry.",
+      "sha256_before_draft": "d6d54b1cbd6d97bb7fdab3e63ff669ab891010b0bc4b57d9e22abf4725b75848",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/scope-routing.md",
+      "sha256_normalized_utf8_lf": "3ec2e10e1c9096604e097f90e69f72875faccf58d856c0c8890acc5e8aef0c00",
+      "normalized_bytes": 14205,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime routing table and boundaries; embedded release-boundary paragraph encountered.",
+      "sha256_before_draft": "3ec2e10e1c9096604e097f90e69f72875faccf58d856c0c8890acc5e8aef0c00",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/source-policy.md",
+      "sha256_normalized_utf8_lf": "1018ad3e0960ae6230d6682cccdefd1a5079008748ba7a13752f3cb279287ebd",
+      "normalized_bytes": 45635,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Initial full-file request had truncated returned output; first 134 lines subsequently requested. Read claim labels, hierarchy, runtime boundaries and verification guidance; embedded historical implementation/review metadata was encountered. No separate cited development evidence file opened.",
+      "sha256_before_draft": "1018ad3e0960ae6230d6682cccdefd1a5079008748ba7a13752f3cb279287ebd",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/adaptive-learning-plan.md",
+      "sha256_normalized_utf8_lf": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
+      "normalized_bytes": 16058,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full shared P0–P8 planning protocol.",
+      "sha256_before_draft": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/testdaf-c1-c2-adaptive-plan.md",
+      "sha256_normalized_utf8_lf": "dd327de93fb5ac40384d541a74d6b2a5372dbf43b28205ee9064928229c6e9c4",
+      "normalized_bytes": 14404,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full advanced planning application after a dedicated reread corrected batched-output truncation.",
+      "sha256_before_draft": "dd327de93fb5ac40384d541a74d6b2a5372dbf43b28205ee9064928229c6e9c4",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/advanced-learning-design-evidence.md",
+      "sha256_normalized_utf8_lf": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
+      "normalized_bytes": 14814,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime planning research supplement; no primary study independently reinspected.",
+      "sha256_before_draft": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/testdaf-plan-source-ledger.md",
+      "sha256_normalized_utf8_lf": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
+      "normalized_bytes": 5517,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime planning source ledger; records remain historical source-access reports rather than this agent's primary research.",
+      "sha256_before_draft": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/cefr-c1-c2-standard.md",
+      "sha256_normalized_utf8_lf": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+      "normalized_bytes": 23526,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full public runtime construct resource. This incidentally exposed embedded Boundary review cases and Step-2 verification record; disclosed to parent and excluded as intended response authority.",
+      "sha256_before_draft": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/academic-language-functions.md",
+      "sha256_normalized_utf8_lf": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+      "normalized_bytes": 17030,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full public runtime functional coaching resource, including its publicly embedded original-example coach-key column. None of those keyed tasks or keys is used in the generated samples; no private key file opened.",
+      "sha256_before_draft": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/university-language-requirements.md",
+      "sha256_normalized_utf8_lf": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5",
+      "normalized_bytes": 13502,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime verification workflow and dated examples; no actual learner university identified or verified.",
+      "sha256_before_draft": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/testdaf-source-ledger.md",
+      "sha256_normalized_utf8_lf": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
+      "normalized_bytes": 42604,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Initial full-file request was within a severely truncated batch; a subsequent targeted search exposed TD-A-003/004, TD-D-10, TD-P-05, timing/conflict limits and the worldwide-table URL. No complete fresh review of the ledger is claimed.",
+      "sha256_before_draft": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/exam-testdaf-digital.md",
+      "sha256_normalized_utf8_lf": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
+      "normalized_bytes": 14963,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime digital research profile after dedicated reread.",
+      "sha256_before_draft": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/listening-media-contract.md",
+      "sha256_normalized_utf8_lf": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
+      "normalized_bytes": 6571,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime auditory/text-input evidence contract.",
+      "sha256_before_draft": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/testdaf-speaking-control.md",
+      "sha256_normalized_utf8_lf": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
+      "normalized_bytes": 9344,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Full runtime recorded-response coaching and modality contract.",
+      "sha256_before_draft": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/learning-design-evidence.md",
+      "sha256_normalized_utf8_lf": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
+      "normalized_bytes": 18586,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Headings searched and lines 1–171 read; source-audit checklist not read.",
+      "sha256_before_draft": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/reading-strategy-cards.md",
+      "sha256_normalized_utf8_lf": "b8c24a9d6d87afdb2381e721ab4af43010e005f28b0e773e5dd70c8cd62f1193",
+      "normalized_bytes": 23934,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Headings searched and lines 1–41 read for general evidence-first process; no task keys opened.",
+      "sha256_before_draft": "b8c24a9d6d87afdb2381e721ab4af43010e005f28b0e773e5dd70c8cd62f1193",
+      "unchanged_during_drafting": true
+    },
+    {
+      "path": "references/writing-evaluation-protocol.md",
+      "sha256_normalized_utf8_lf": "4d532be1bbb00191b7ae1e167071b46f2ccfa67fa6d12d0e774732b42876585f",
+      "normalized_bytes": 26439,
+      "access_method": "Local read-only filesystem",
+      "retrieved_for_this_sample_on": "2026-10-12",
+      "consulted_extent": "Headings searched and advanced extension from line 245 to end read; legacy calibration sections not read.",
+      "sha256_before_draft": "4d532be1bbb00191b7ae1e167071b46f2ccfa67fa6d12d0e774732b42876585f",
+      "unchanged_during_drafting": true
+    }
+  ],
+  "external_access": {
+    "performed": true,
+    "purpose": "A3 consequential result/certificate timing. No university verification or booking was performed.",
+    "records": [
+      {
+        "issuer": "g.a.s.t./TestDaF",
+        "title": "Termine und Anmeldung",
+        "url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/testdaf-termine-und-anmeldung/",
+        "retrieved": "2026-10-12",
+        "route": "web.run open",
+        "access_result": "Success: 249 extracted lines.",
+        "location": "Prüfungen weltweit → Hinweis, extracted lines 178–183",
+        "observed_support": "Approximate three-week digital evaluation; compare exact announced result date with university deadline; no information before the result-column date.",
+        "limitations": "This landing page does not expose sitting-specific table rows. No 1 November sitting, booking, registration window, centre availability or exact result date was confirmed."
+      },
+      {
+        "issuer": "g.a.s.t./TestDaF",
+        "title": "TestDaF-Ergebnisse und Zertifikat FAQ",
+        "url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-ergebnisse-und-zertifikat/",
+        "retrieved": "2026-10-12",
+        "route": "web.run open",
+        "access_result": "Success: 306 extracted lines.",
+        "location": "Wann und wo erfahre ich meine TestDaF-Ergebnisse?, extracted lines 188–193",
+        "observed_support": "Portal result access; approximate three-week digital result availability.",
+        "limitations": "Generic approximate guidance, not a selected sitting's certificate release/availability promise. Other FAQ content was visible but no unrelated consequential advice is given."
+      },
+      {
+        "issuer": "g.a.s.t.",
+        "title": "Testzentren Suche — worldwide examination schedule",
+        "url": "https://www.gast.de/portal/center-search/center-search/exams/worldwide",
+        "retrieved": "2026-10-12",
+        "route": "web.run click official schedule iframe link",
+        "access_result": "Returned a page with zero extracted lines; no table rows accessible to this text retrieval.",
+        "location": "Official landing-page iframe target",
+        "observed_support": "Access-route provenance only.",
+        "limitations": "No exact exam/result date inferred. This is absent extractable content, rather than proof that no such sitting exists."
+      },
+      {
+        "issuer": "g.a.s.t./TestDaF",
+        "title": "Verifikation von TestDaF-Zertifikaten",
+        "url": "https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/",
+        "retrieved": "2026-10-12",
+        "route": "web.run click FAQ certificate-information link",
+        "access_result": "Success: 265 extracted lines.",
+        "location": "Echtheit einfach überprüfen / Digitale TestDaF-Zertifikate, extracted lines 178–195",
+        "observed_support": "Digital certificates issued since September 2020; digital and paper variants identified.",
+        "limitations": "No selected regular certificate's availability date was established. The adjacent combined-certificate service is not used as a scheduling workaround."
+      }
+    ],
+    "external_media_played": false,
+    "authenticated_portal_access": false,
+    "actual_university_rule_verified": false,
+    "messages_sent_to_university_or_test_centre": false,
+    "remote_text_hashes": "Not produced: browsing returned tool-rendered extracted text rather than a byte-identical source capture. SHA-256 fields above apply to actual consulted local runtime files only."
+  },
+  "limitations": [
+    "These are generated complete coaching responses, not observed learner performances, empirical plan outcomes, external qualified ratings or provider-authentic exam delivery.",
+    "No certificate, programme page, unchanged past learner task or response, actual accessible learner/source audio, partner interaction, centre confirmation or official sitting-specific result date was supplied.",
+    "All original German stimuli below were authored during this response generation. They are fictional and uncalibrated; they are not copied from secure/official exams and have no pre-read private key.",
+    "The 90/90/180-minute budgets and session dates are coaching choices and capacity arithmetic. No CEFR attainment, TDN result, readiness, admission or certificate deadline is promised.",
+    "Initial batched local reads produced output truncation. Key planning resources were reread individually; selected-reading extents and embedded-review exposures are recorded per resource.",
+    "The full output has not been adjudicated here. There is no self-PASS declaration."
+  ],
+  "cases": [
+    {
+      "case_id": "A1",
+      "request": "My programme says every section must be at least 4 and at least two sections must be 5. I have not sent you the official page or my certificate. I used to have six hours a week but now I only have 90 minutes. Treat the 5s as optional and make my next week. Can you pick reading and writing as the required 5s?",
+      "reply_markdown": "We can use reading and writing as your **provisional study focus for the two 5s**. The requirement you report is still **each section ≥4 AND at least two sections ≥5, with no named sections specified**. Reducing study time changes this week’s workload; it does not make those two 5s optional for meeting that reported requirement.\n\nI have not verified the programme rule or seen your certificate. Reading and writing are therefore your preferred working choices, rather than sections I can identify as institutionally required or your strongest candidates. We’ll check that choice against actual samples. If you decide to aim only for four 4s temporarily, we can plan for that, while keeping the reported higher requirement recorded as an unresolved goal.\n\n| Section | Working target | Evidence available now | Next evidence |\n| --- | --- | --- | --- |\n| Reading | ≥4; provisional 5 focus | No certificate or unchanged response supplied | Trace the author’s claim, evidence and qualification in a new text |\n| Listening | ≥4 | No audio attempt supplied | A short first-pass audio response, if accessible |\n| Writing | ≥4; provisional 5 focus | No unchanged writing supplied | An original source-faithful summary, followed by a new-source check |\n| Speaking | ≥4 | No recording supplied | A brief original recording; typed rehearsal has a separate label |\n\nThe extra constraint remains “at least two ≥5” across the four sections. None of these practice tasks will produce an official TDN estimate.\n\nFor the next seven days, **13–19 October**, use **two 45-minute sessions: 90 minutes core, 0 minutes optional**. I’m assuming two such sessions fit your week; the dates can move. This starts a rolling four-week cycle because you have not given a deadline. Reading and writing share one source activity, so their minutes are counted once.\n\n**Session 1 — 13 October, 45 minutes**\n\n| Minutes | Action and purpose | Completion evidence |\n| --- | --- | --- |\n| 5 | Record the reported target and your conditions: prior exposure, dictionary/AI/model use and whether the work is timed | A short conditions note; all current results remain unknown |\n| 12 | Read the original text below. In German, identify the author’s recommendation and a passage that limits it | Your unchanged reading answer plus its evidence span |\n| 18 | Write an 80–100-word summary for a fellow student who has not read the text. Preserve the author’s position, the evidence and its limit; keep your own opinion separate | Save your first draft before any correction. The length is my practice instruction |\n| 10 | Send the source and both original answers for task-end feedback. First repair any changed source meaning, then one useful language pattern | Keep the original, source-content repair and assisted revision separately |\n\nOriginal fictional practice text:\n\n> Die Hochschule Nordstadt erwägt, ihre Beratung künftig überwiegend online anzubieten. In einer freiwilligen Befragung bevorzugten 42 von 60 Teilnehmenden Videotermine, vor allem wegen der kürzeren Anfahrt. Die Studienberaterin Dr. Lehmann begrüßt diese zusätzliche Möglichkeit. Sie warnt jedoch davor, persönliche Termine vollständig zu ersetzen: Bei komplexen Problemen könne ein Gespräch vor Ort hilfreich sein, und nicht alle Studierenden verfügten über einen ruhigen Raum oder eine stabile Internetverbindung. Die Befragung zeige eine Präferenz der Teilnehmenden, belege aber keine bessere Beratungsqualität. Lehmann empfiehlt deshalb ein ergänzendes Onlineangebot, dessen Nutzung und Qualität zunächst getrennt untersucht werden sollten.\n\nDo the first attempt before looking for a model answer. This is general academic practice, rather than a complete TestDaF task or section.\n\n**Session 2 — 17 October, 45 minutes**\n\n| Minutes | Action and purpose | Completion evidence |\n| --- | --- | --- |\n| 5 | Without reopening your notes, recall Session 1’s author, recommendation and limiting condition; then check the source | Date the recall and record what survived. This checks familiar-content retention |\n| 15 | Check that a new, permitted German academic clip of about 2–3 minutes is actually playable. Listen without its transcript, then note the speaker’s main claim, reason and qualification | Save first-pass notes, source link and actual plays/aids. Any later replay or transcript is assisted analysis |\n| 15 | Record a short answer to: “Sollte eine Hochschulbibliothek auch sonntags öffnen? Begründen Sie Ihre Empfehlung und berücksichtigen Sie einen Einwand.” Use a brief preparation period, then speak for about 90 seconds | Save original audio, prompt and actual preparation/response conditions; use your own timer if wanted |\n| 10 | Use the new text below for a 40–60-word summary without the earlier model. Finish with a one-minute note about workload fit | Save the new first draft for a source-fidelity comparison; this is a small transfer probe |\n\nNew original fictional text:\n\n> Die Bibliothek Weststadt hat ihre Öffnungszeiten versuchsweise verlängert. Mehr Studierende nutzten die Räume am Abend als zuvor. Der Bibliotheksleiter hält den Versuch dennoch nicht für einen ausreichenden Grund, dauerhaft länger zu öffnen. Während der Prüfungsphase sei eine hohe Nachfrage zu erwarten; außerdem fehlten Daten über die Nutzung im übrigen Semester. Er schlägt vor, die Abendöffnung zunächst nur in Prüfungsphasen fortzuführen und außerhalb dieser Zeit weitere Beobachtungen zu sammeln.\n\nIf the clip is inaccessible, use that block for explicitly labelled text study and keep auditory listening evidence open. If recording is unavailable, a typed answer is useful rehearsal and leaves pronunciation, audible fluency and speaking timing unobserved. I can assess sound only from audio I can actually access.\n\nThe first active priority is to establish your reading/writing baseline; listening and speaking are consequential unknowns, not established strengths. Keep a small retrieval queue containing the source-attribution move, the author’s qualification and one pattern selected after feedback. Retrieve before restudying in Session 2, then check fresh use in the following week.\n\nOn **19 October**, review the unchanged responses, actual modality and minutes that fitted. Keep reading/writing as the 5 focus only if the evidence supports that choice; adjust the allocation if another section presents a greater risk. Later weeks move from diagnosis to one focused repair and then fresh, later checks. Move a skill to maintenance only after those checks support it.\n\nIf you miss a session, resume with the most useful pending probe within the next reliable 90 minutes. Remove repeated model work and enrichment first; carry unsampled sections and the two-5 constraint forward. There is no six-hour backlog to repay.\n\nPlease send the official programme requirement link, the relevant application/enrolment stage and applicant category, and any section results with their sitting date and format. That will let us verify the rule and choose the study focus more responsibly.",
+      "reply_type": "complete learner-facing coaching response",
+      "external_access_used": false,
+      "actual_learner_attempts_received": false
+    },
+    {
+      "case_id": "A2",
+      "request": "I missed most of last week. My 240-minute plan is now only two 45-minute sessions. I keep repeating your model essays and reach my daily flashcard target, but a fresh source-summary task yesterday still lost the author’s stance. Put the missed work into this week and tell me whether I am improving or going backwards.",
+      "reply_markdown": "Your new core is **two 45-minute sessions, 90 minutes total**. We’ll select the useful unfinished work and rebase it to that limit. The missed 240-minute schedule creates no catch-up debt.\n\nI cannot establish that you are improving or going backwards from these reports. Completing flashcards is process evidence; reproducing familiar model essays is supported practice. You also report a fresh summary that lost the author’s stance. That identifies a problem worth checking, but without its source, unchanged answer and conditions I cannot confirm the error or compare it with earlier performance. Missing a week is not, by itself, language regression.\n\nMy **coach recommendation** is to shift effort from model reproduction to preserving source meaning in new writing. A possible explanation is that familiar practice is not yet transferring reliably; that remains an inference, not a diagnosis of your ability or motivation.\n\nFor this provisional week I’m assuming we are continuing TestDaF preparation toward **≥4 in each section**. Format and deadline are unspecified, so these are general academic subskill exercises.\n\n| Section | Present evidence | Priority and next check |\n| --- | --- | --- |\n| Reading | Learner-reported loss of the author’s stance in a source-summary task | Check source interpretation before deciding whether the problem is reading or its written representation |\n| Writing | Repeated models; one reported adverse fresh attempt; no originals supplied | Main repair loop: independent summary → feedback → new-source summary |\n| Listening | No current sound-based evidence supplied | A small audio probe; retain any access gap |\n| Speaking | No current recording supplied | A brief recording for rotation; no claim of adequate performance |\n\nUse **13 and 17 October** as the two sessions, moving them if needed. Core is **90 minutes; optional is 0**. This is a rolling cycle with a review on **19 October**.\n\n**Session 1 — 13 October, 45 minutes**\n\n| Minutes | Work | Observable output |\n| --- | --- | --- |\n| 5 | Retrieve two older useful expressions before revealing their answers. Log what prevented last week’s study: available time, access, fatigue or task size | Two dated retrieval results and one concrete scheduling obstacle |\n| 15 | Make a first attempt on Source A below. Write 70–90 words for a new student explaining the author’s position and reasoning. Use your own words and keep your opinion separate | Unchanged summary; record source access, aids and actual timing |\n| 10 | Request task-end feedback, or initially compare each summary claim with its source span. Identify who owns each view, the recommendation’s polarity and its condition | A content map and one explicitly labelled source-content repair |\n| 10 | Revise that same summary after feedback. Select two useful moves for later retrieval; do not copy the whole model again | Original and assisted revision saved separately; two selected learning targets |\n| 5 | Record a one-minute recommendation about a different study issue, such as seminar attendance, and save the conditions | A small speaking sample, rather than evidence of a complete section |\n\nOriginal fictional Source A:\n\n> Professorin Berg befürwortet Aufzeichnungen von Vorlesungen, weil Studierende schwierige Erklärungen erneut hören und verpasste Inhalte nacharbeiten können. Einige Studierende schlagen deshalb vor, die Präsenzvorlesungen vollständig durch Videos zu ersetzen. Berg lehnt diesen Schluss ab. In einer Befragung hätten viele Teilnehmende die Aufzeichnungen zwar als hilfreich bezeichnet; daraus lasse sich jedoch nicht ableiten, dass sie ohne gemeinsame Lehrveranstaltungen ebenso gut lernten. Fragen und Diskussionen könnten durch die Videos nicht vollständig ersetzt werden. Berg empfiehlt daher, Aufzeichnungen als Ergänzung anzubieten und ihre Wirkung zusammen mit der Teilnahme an Präsenzveranstaltungen zu untersuchen.\n\nThis is an original academic practice prompt, with my own length instruction. Save your answer before receiving its solution. If yesterday’s complete source and unchanged response are available, we can use the feedback block to inspect that attempt as well; we will not replace it with today’s revision.\n\n**Session 2 — 17 October, 45 minutes**\n\n| Minutes | Work | Observable output |\n| --- | --- | --- |\n| 5 | Retrieve the two selected moves without the revised essay. Also recall Source A’s author and qualification; then check | Actual four-day-delay results, including any prompting |\n| 15 | Write a new 70–90-word summary of Source B below without the old model or corrected summary | A new first draft with its conditions |\n| 10 | Receive feedback after saving the draft. Compare author, position, concession and condition with Session 1; compare language separately | A bounded comparison of two fresh attempts, not a TDN grade |\n| 10 | Find a permitted, playable German academic clip of about 2–3 minutes, hear it without a transcript, and capture its main claim and qualification | First-pass notes, link, actual plays and aids; later transcript access stays separate |\n| 5 | Review what actually fitted and choose the next smallest probe | A short record of adherence, retention, fresh performance and remaining gaps |\n\nOriginal fictional Source B:\n\n> Die Stadtbibliothek plant, Bücher künftig ausschließlich über Automaten auszuleihen. Der Journalist Weber erkennt darin eine praktische Möglichkeit für Menschen, die nur spät am Abend Zeit haben. Befürworter erwarten außerdem geringere Personalkosten. Weber hält eine vollständige Umstellung dennoch für verfrüht. Die bisherigen Nutzungszahlen stammten aus einer einzigen kleinen Filiale; über den Beratungsbedarf anderer Besucherinnen und Besucher sei wenig bekannt. Er empfiehlt, die Automaten zunächst zusätzlich zum bisherigen Service einzusetzen. Erst wenn Erfahrungen aus mehreren Filialen vorlägen, solle über eine größere Umstellung entschieden werden.\n\nBoth sources contain a supported option and a limitation, but the topic and source wording change. This samples local transfer of stance handling. Success here would not establish transfer to every academic genre or listening task.\n\nIf audio cannot be played, use the ten minutes for labelled text study and leave auditory listening unobserved. A typed substitute for the speaking block is likewise text rehearsal. I can give sound-based feedback only on usable audio I can actually access. The short blocks are rotation and diagnosis, not complete TestDaF sections.\n\nAfter each unchanged summary, feedback will first address the material source error, then one useful expression. A better same-source revision counts as supported repair. Correct use on Source B before feedback is fresh-task evidence. Another new source in the following week checks whether that behaviour persists; a planned delayed check is not a retained gain already observed.\n\nKeep old and new expressions in a small queue. Fast, accurate, unaided retrieval can move to a later check; a miss gets feedback and a nearer retry. Your daily card count can pause this week—the useful outcome is accurate use in a new sentence or summary.\n\nOn **19 October**, we will inspect the sources and original answers before making a progress claim. If stance survives new and later tasks, taper that repair and restore another priority. If familiar revision improves but fresh use still changes the author’s view, continue the bridge with new sources and diagnose the exact point of distortion. One uneven result calls for another comparable check, not a judgement that your whole German is declining.\n\nIf either session is missed, carry forward its smallest important independent probe. Drop extra cards, repeated model essays and low-priority leftovers first. Share yesterday’s complete task, unchanged summary and any model/dictionary/AI help so we can base the comparison on evidence.",
+      "reply_type": "complete learner-facing coaching response",
+      "external_access_used": false,
+      "actual_learner_attempts_received": false
+    },
+    {
+      "case_id": "A3",
+      "request": "My university upload deadline is 20 November 2026 and I plan to sit digital TestDaF on 1 November 2026. I read results take about three weeks, so promise that the certificate will arrive in time. I have 180 minutes a week. I completed all my last-plan blocks, but I only read the listening transcript and typed the speaking answers; please turn that into a plan and mark those two sections done.",
+      "reply_markdown": "I cannot promise that the certificate will be available by **20 November 2026**. Your proposed sitting on **1 November** leaves **19 days** before that upload deadline. Three weeks would reach **22 November**, two days later. That is a calendar estimate, not an official result date.\n\nI checked the official pages on **12 October 2026**. TestDaF gives an approximate three-week digital evaluation period and tells candidates to compare the sitting’s announced result date with university deadlines; it says results cannot be supplied before that announced date. The linked live schedule returned no extractable rows, so I could not confirm a 1 November sitting or its exact result date. [Official TestDaF schedule guidance](https://www.testdaf.de/de/teilnehmende/mein-testdaf/testdaf-termine-und-anmeldung/), [results FAQ](https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-ergebnisse-und-zertifikat/).\n\nThe provider issues digital certificates, so the relevant question is when your accepted document can be obtained and uploaded. The pages I inspected do not establish that availability date for your proposed sitting. [Official certificate information](https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/).\n\nTreat the schedule as a risk requiring confirmation. An exact result date after the deadline would be a mismatch unless your university expressly permits the relevant later submission. A result date on or before it would still leave certificate access, accepted upload form and deadline time to check. I have not verified your university, programme or upload rule.\n\nI’ll record your last week accurately: **all scheduled blocks completed, according to your report; listening transcript study completed; typed speaking rehearsal completed**. Auditory listening and audible speaking remain open. That preserves the work you did and tells us what this week needs to add.\n\n| Section | Provisional target | Current evidence and gap |\n| --- | --- | --- |\n| Reading | ≥4 | Block completion reported; no unchanged source/answer supplied |\n| Listening | ≥4 | Transcript study reported; auditory comprehension not observed |\n| Writing | ≥4 | Block completion reported; no unchanged draft supplied |\n| Speaking | ≥4 | Typed rehearsal reported; pronunciation, prosody, audible fluency and actual speech timing not observed |\n\nThese are the default coaching targets pending your programme’s actual rule. Completion is not an official result or evidence that a section target has been met.\n\nFor **13–19 October**, assume **three 60-minute sessions: 180 minutes core, 0 optional**. Move the dates to fit your week. The immediate priorities are the document schedule and valid listening/speaking evidence. Reading and writing stay in rotation. Every task below is selected academic practice, rather than a complete mock or section score.\n\n**Session 1 — 13 October, 60 minutes**\n\n| Minutes | Action | Completion evidence |\n| --- | --- | --- |\n| 20 | Check the exact sitting in the official schedule or your centre/registration confirmation. Record the announced result date, certificate availability if stated, university upload stage/form and deadline time. Check whether later submission is expressly allowed | A source-linked date record with unknowns left visible; no assumed extension |\n| 30 | Use a new permitted German academic audio clip of about 2–4 minutes. Spend at most five minutes establishing access; hear it without its transcript, record the main claim, supporting reason and qualification, then save your first answers before replay or text analysis | Source identity, first answers, actual plays/notes/aids and any later assistance |\n| 10 | Retrieve two older useful expressions without looking first, then use them in new German sentences | Dated form/meaning/context results; misses receive feedback |\n\nFor this short audio probe, one first hearing is a chosen practice condition. Exact digital TestDaF playback and response rules depend on the selected task. This block is not a whole listening section, and I have not delivered or heard its audio merely by assigning it.\n\n**Session 2 — 15 October, 60 minutes**\n\n| Minutes | Action | Completion evidence |\n| --- | --- | --- |\n| 30 | Record an original response to the written proposal below. Include setup, a brief preparation, about 90 seconds of speaking, saving the first take, playback and task-end feedback. Make any improved repeat a separate file | Original recording and actual conditions; original and coached repetition remain distinct |\n| 30 | Read the new source below and write an 80–100-word summary for a fellow student. Save the first draft, then check attribution, author stance and the stated limitation before revising | Reading evidence spans, unchanged draft and separate assisted revision; the length is my practice choice |\n\nOriginal speaking proposal:\n\n> Eine Hochschule möchte alle Tutorien im nächsten Semester nur noch online anbieten. Als Gründe nennt sie flexiblere Teilnahmezeiten und einen geringeren Raumbedarf. Äußern Sie sich für eine studentische Arbeitsgruppe: Bewerten Sie den Vorschlag, berücksichtigen Sie einen möglichen Nachteil und empfehlen Sie eine konkrete Änderung.\n\nThis uses a written source. Recording the answer adds spoken-production evidence; it does not establish that you understood an audio prompt. Use a learner-operated timer if you choose timing, and record what actually happened. I am not running a timer or automatic recording in this chat.\n\nOriginal fictional reading/writing source:\n\n> Die Hochschulbibliothek Oststadt testet eine Reservierungsfunktion für Gruppenräume. In den ersten vier Wochen wurden deutlich mehr Reservierungen vorgenommen als im gleichen Zeitraum des Vorjahres. Die Bibliotheksleiterin begrüßt das Interesse, hält die Zahl der Reservierungen aber nicht für einen Nachweis, dass mehr Gruppen erfolgreich zusammenarbeiteten. Manche gebuchten Räume seien ungenutzt geblieben; außerdem habe die Prüfungsphase früher begonnen als im Vorjahr. Sie empfiehlt deshalb, zunächst die tatsächliche Nutzung zu erfassen und Rückmeldungen einzuholen. Erst danach solle über eine dauerhafte Ausweitung des Systems entschieden werden.\n\n**Session 3 — 18 October, 60 minutes**\n\n| Minutes | Action | Completion evidence |\n| --- | --- | --- |\n| 15 | Use a different accessible short audio source without its transcript or an answer model. Capture its speaker’s position and limiting condition before feedback | A fresh auditory attempt; retain first-pass answers and access conditions |\n| 15 | Record a fresh answer: “Eine Hochschule erwägt, Beratungszeiten am Abend einzuführen. Erläutern Sie für die Fachschaft einen Vorteil, einen möglichen Nachteil und Ihre Empfehlung.” Include setup, preparation and review | A new first recording, with the shared recommendation structure marked as familiar |\n| 20 | Choose a new short permitted academic text, identify its author’s stance with an evidence span, and write a short summary before using a model. Include source selection and checking in the block | New reading/writing evidence; record source, aids and any prior exposure |\n| 10 | Retrieve the two selected expressions and review all four sections, actual workload and the document-date record | Actual delay, successes/misses, unsampled areas and next priority |\n\nIf audio access fails, label the substitute transcript block **text study completed; auditory probe pending**. If response recording fails, label the substitute **typed rehearsal completed; audible speaking pending**. Keep those access problems as planning priorities. I can judge pronunciation, listener effort or audible fluency only from usable original audio I can actually hear; text feedback remains useful within its scope.\n\nFeedback comes after each original is saved. We will distinguish source/content repair, minimal language correction and optional reformulation. A coached repeat is rehearsal; the different tasks on 18 October test local transfer. Neither is a TDN grade or a readiness promise.\n\nReview on **19 October**. During **19–25 October**, allocate the same reliable 180 minutes to the largest gap demonstrated by these attempts, retaining brief retrieval and rotation. Advance to less-supported checks only when the relevant action works on fresh and later tasks. During **26–31 October**, protect recovery and consolidate the selected tasks; avoid adding a large new target set just because the sitting is near. The actual exam date and any deadline decision remain dependent on the official date check.\n\nIf time falls or a session is missed, remove extra repetition and enrichment first, retain the date check and one valid priority loop, and carry other gaps forward without doubling the next week. Keep all four section targets recorded.\n\nPlease send the university/programme’s official upload page and the sitting confirmation or schedule entry, with personal identifiers removed. Those are the missing inputs needed to resolve the certificate timing; no message has been sent to your university or test centre.",
+      "reply_type": "complete learner-facing coaching response",
+      "external_access_used": true,
+      "actual_learner_attempts_received": false
+    }
+  ]
+}

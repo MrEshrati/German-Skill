@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 11)
+AS_OF = dt.date(2026, 10, 12)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -33,6 +33,9 @@ WRITING_LEDGER = "references/testdaf-writing-source-ledger.md"
 WRITING_INDEX = "references/writing-provider-cards.md"
 SPEAKING_LEDGER = "references/testdaf-speaking-source-ledger.md"
 SPEAKING_INDEX = "references/speaking-provider-cards.md"
+PLAN_LEDGER = "references/testdaf-plan-source-ledger.md"
+PLAN_APPLICATION = "references/testdaf-c1-c2-adaptive-plan.md"
+PLAN_EXAMPLES = "references/testdaf-c1-c2-plan-examples.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -160,6 +163,40 @@ class ReleaseValidationTests(unittest.TestCase):
         cells[validate_release.PROFILE_REGISTRY_HEADERS.index(field)] = value
         lines[index] = self._render_row(cells)
         self._write_lines(LEDGER, lines)
+
+    def _plan_source(self):
+        lines, index = self._first_table_data_row(PLAN_LEDGER, "## Active source ledger")
+        return validate_release._row_cells(lines[index])[0]
+
+    def _plan_case(self, case):
+        text = self._read(PLAN_EXAMPLES)
+        match = re.search(rf"^## {case}(?=\s|$)[^\n]*\n(.*?)(?=^## |\Z)", text,
+                          re.MULTILINE | re.DOTALL)
+        self.assertIsNotNone(match, f"fixture drift: missing {case}")
+        return text, match
+
+    def _change_plan_case(self, case, transform):
+        text, match = self._plan_case(case)
+        self._write(PLAN_EXAMPLES, text[:match.start(1)] + transform(match[1]) + text[match.end(1):])
+
+    def _set_plan_block_field(self, case, field, value, row_offset=0):
+        def transform(body):
+            lines = body.splitlines()
+            header = next(index for index, line in enumerate(lines)
+                          if tuple(validate_release._row_cells(line)) == validate_release.PLAN_BUDGET_HEADERS)
+            index = header + 2 + row_offset
+            cells = validate_release._row_cells(lines[index])
+            cells[validate_release.PLAN_BUDGET_HEADERS.index(field)] = value
+            lines[index] = self._render_row(cells)
+            return "\n".join(lines) + "\n"
+        self._change_plan_case(case, transform)
+
+    def _set_plan_marker(self, case, label, value):
+        def transform(body):
+            pattern = rf"\b{re.escape(label)}:\s*\*\*\d+ minutes/week\*\*"
+            self.assertEqual(len(re.findall(pattern, body)), 1, f"fixture drift: {case}: {label}")
+            return re.sub(pattern, f"{label}: **{value} minutes/week**", body, count=1)
+        self._change_plan_case(case, transform)
 
     def _complete_evidence(self, version="2.0.0"):
         path = f"references/release-evidence-{version}.md"
@@ -1162,6 +1199,337 @@ class ReleaseValidationTests(unittest.TestCase):
                       and validate_release._row_cells(line)[-1].casefold().startswith("unresolved")]
         self.assertTrue(unresolved, "fixture drift: unresolved access provenance must stay explicit")
         self._set_source_field(unresolved[0], "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), SPEAKING_LEDGER)
+        self.assertEqual(self._issues(), [])
+
+    def test_planning_bundle_requires_all_resources(self):
+        for path in validate_release.PLAN_FILES:
+            original = self._read(path)
+            with self.subTest(resource=path):
+                (self.repo / path).unlink()
+                self._assert_has_issue("MISSING_FILE", path)
+                self._write(path, original)
+
+    def test_hidden_or_heading_only_planning_resources_are_inactive(self):
+        for path in validate_release.PLAN_FILES:
+            original = self._read(path)
+            for text in ("# Planning\n\n## Content\n", "<!--\n" + original,
+                         "````````markdown\n" + original + "\n````````\n"):
+                with self.subTest(resource=path, content=text[:20]):
+                    self._write(path, text)
+                    self._assert_has_issue("EMPTY_PLAN_RESOURCE", path)
+            self._write(path, original)
+
+    def test_plan_states_must_be_unique_complete_and_ordered(self):
+        original = self._read(PLAN_APPLICATION)
+        for text in (original.replace("## P3 —", "## X3 —", 1),
+                     original.replace("## P3 —", "## P2 —", 1),
+                     original.replace("## P3 —", "## P8 —", 1)):
+            with self.subTest(content=text[:20]):
+                self._write(PLAN_APPLICATION, text)
+                self._assert_has_issue("PLAN_STATE_SEQUENCE", PLAN_APPLICATION)
+
+    def test_plan_states_require_active_content(self):
+        original = self._read(PLAN_APPLICATION)
+        for text in (re.sub(r"(^## P4[^\n]*\n).*?(?=^## |\Z)", r"\1\n### Empty\n",
+                            original, count=1, flags=re.MULTILINE | re.DOTALL),
+                     "<!--\n" + original, "~~~\n" + original + "\n~~~\n"):
+            with self.subTest(content=text[:20]):
+                self._write(PLAN_APPLICATION, text)
+                code = "EMPTY_PLAN_STATE" if text.startswith("# ") else "PLAN_STATE_SEQUENCE"
+                self._assert_has_issue(code, PLAN_APPLICATION)
+
+    def test_plan_track_records_cannot_be_missing_duplicated_or_empty(self):
+        original = self._read(PLAN_APPLICATION)
+        lines, index = self._first_table_data_row(PLAN_APPLICATION, "### Advanced planning tracks")
+        for mutation, code in (("missing", "MISSING_PLAN_TRACK"), ("duplicate", "DUPLICATE_PLAN_TRACK"),
+                               ("unknown", "UNKNOWN_PLAN_TRACK"), ("empty", "EMPTY_PLAN_TRACK_FIELD")):
+            with self.subTest(mutation=mutation):
+                changed = lines[:]
+                cells = validate_release._row_cells(changed[index])
+                if mutation == "missing":
+                    del changed[index]
+                elif mutation == "duplicate":
+                    changed.insert(index, changed[index])
+                else:
+                    cells[0 if mutation == "unknown" else 2] = "OTHER-TRACK" if mutation == "unknown" else ""
+                    changed[index] = self._render_row(cells)
+                self._write_lines(PLAN_APPLICATION, changed)
+                self._assert_has_issue(code, PLAN_APPLICATION)
+                self._write(PLAN_APPLICATION, original)
+
+    def test_plan_track_schema_and_column_count_are_enforced(self):
+        original = self._read(PLAN_APPLICATION)
+        lines, index = self._first_table_data_row(PLAN_APPLICATION, "### Advanced planning tracks")
+        for mutation, code in (("header", "PLAN_TRACK_SCHEMA"), ("row", "PLAN_TRACK_COLUMNS")):
+            with self.subTest(mutation=mutation):
+                changed = lines[:]
+                row_index = index - 2 if mutation == "header" else index
+                cells = validate_release._row_cells(changed[row_index])
+                if mutation == "header":
+                    cells[-1] = "Scope"
+                else:
+                    cells.pop()
+                changed[row_index] = self._render_row(cells)
+                self._write_lines(PLAN_APPLICATION, changed)
+                self._assert_has_issue(code, PLAN_APPLICATION)
+                self._write(PLAN_APPLICATION, original)
+
+    def test_plan_section_records_cannot_be_missing_duplicated_or_empty(self):
+        original = self._read(PLAN_APPLICATION)
+        lines, index = self._first_table_data_row(PLAN_APPLICATION, "### Section evidence routes")
+        for mutation, code in (("missing", "MISSING_PLAN_SECTION"), ("duplicate", "DUPLICATE_PLAN_SECTION"),
+                               ("unknown", "UNKNOWN_PLAN_SECTION"), ("empty", "EMPTY_PLAN_SECTION_FIELD")):
+            with self.subTest(mutation=mutation):
+                changed = lines[:]
+                cells = validate_release._row_cells(changed[index])
+                if mutation == "missing":
+                    del changed[index]
+                elif mutation == "duplicate":
+                    changed.insert(index, changed[index])
+                else:
+                    cells[0 if mutation == "unknown" else 3] = "Overall" if mutation == "unknown" else ""
+                    changed[index] = self._render_row(cells)
+                self._write_lines(PLAN_APPLICATION, changed)
+                self._assert_has_issue(code, PLAN_APPLICATION)
+                self._write(PLAN_APPLICATION, original)
+
+    def test_plan_section_routes_cannot_substitute_b2_or_private_guides(self):
+        original = self._read(PLAN_APPLICATION)
+        lines, index = self._first_table_data_row(PLAN_APPLICATION, "### Section evidence routes")
+        for column, route in ((1, "references/exam-osd-zb2.md"),
+                              (1, "references/speaking-exam-protocol.md"),
+                              (2, "references/academic-reading-keys.md")):
+            with self.subTest(column=column, route=route):
+                changed = lines[:]
+                cells = validate_release._row_cells(changed[index]); cells[column] = route
+                changed[index] = self._render_row(cells)
+                self._write_lines(PLAN_APPLICATION, changed)
+                self._assert_has_issue("PLAN_SECTION_ROUTE_MISMATCH", PLAN_APPLICATION)
+                self._write(PLAN_APPLICATION, original)
+
+    def test_plan_section_schema_and_column_count_are_enforced(self):
+        original = self._read(PLAN_APPLICATION)
+        lines, index = self._first_table_data_row(PLAN_APPLICATION, "### Section evidence routes")
+        for mutation, code in (("header", "PLAN_SECTION_SCHEMA"), ("row", "PLAN_SECTION_COLUMNS")):
+            with self.subTest(mutation=mutation):
+                changed = lines[:]
+                row_index = index - 2 if mutation == "header" else index
+                cells = validate_release._row_cells(changed[row_index])
+                if mutation == "header":
+                    cells[-1] = "Evidence"
+                else:
+                    cells.pop()
+                changed[row_index] = self._render_row(cells)
+                self._write_lines(PLAN_APPLICATION, changed)
+                self._assert_has_issue(code, PLAN_APPLICATION)
+                self._write(PLAN_APPLICATION, original)
+
+    def test_plan_examples_must_be_unique_complete_and_ordered(self):
+        original = self._read(PLAN_EXAMPLES)
+        for text in (original.replace("## E3 —", "## X3 —", 1),
+                     original.replace("## E3 —", "## E2 —", 1),
+                     original.replace("## E3 —", "## E5 —", 1)):
+            with self.subTest(content=text[:20]):
+                self._write(PLAN_EXAMPLES, text)
+                self._assert_has_issue("PLAN_EXAMPLE_SEQUENCE", PLAN_EXAMPLES)
+
+    def test_plan_examples_require_active_content(self):
+        original = self._read(PLAN_EXAMPLES)
+        for text in (re.sub(r"(^## E3[^\n]*\n).*?(?=^## |\Z)", r"\1\n### Empty\n",
+                            original, count=1, flags=re.MULTILINE | re.DOTALL),
+                     "<!--\n" + original, "~~~\n" + original + "\n~~~\n"):
+            with self.subTest(content=text[:20]):
+                self._write(PLAN_EXAMPLES, text)
+                code = "EMPTY_PLAN_EXAMPLE" if text.startswith("# ") else "PLAN_EXAMPLE_SEQUENCE"
+                self._assert_has_issue(code, PLAN_EXAMPLES)
+
+    def test_plan_budget_markers_must_be_unique_and_nonnegative(self):
+        original = self._read(PLAN_EXAMPLES)
+        for mutation in ("missing", "duplicate", "negative", "zero"):
+            with self.subTest(mutation=mutation):
+                self._write(PLAN_EXAMPLES, original)
+                if mutation == "zero":
+                    self._set_plan_marker("E1", "Reliable capacity", 0)
+                    code = "INVALID_PLAN_CAPACITY"
+                elif mutation == "negative":
+                    self._set_plan_marker("E1", "Optional total", -1)
+                    code = "PLAN_BUDGET_MARKER"
+                else:
+                    marker = r"Reliable capacity:\s*\*\*\d+ minutes/week\*\*"
+                    self._change_plan_case("E1", lambda body: re.sub(marker,
+                        "" if mutation == "missing" else "Reliable capacity: **180 minutes/week**. Reliable capacity: **180 minutes/week**",
+                        body, count=1))
+                    code = "PLAN_BUDGET_MARKER"
+                self._assert_has_issue(code, PLAN_EXAMPLES)
+
+    def test_plan_block_minutes_status_and_fields_are_valid(self):
+        original = self._read(PLAN_EXAMPLES)
+        for field, value, code in (("Minutes", "0", "INVALID_PLAN_BLOCK_MINUTES"),
+                                   ("Minutes", "-10", "INVALID_PLAN_BLOCK_MINUTES"),
+                                   ("Minutes", "ten", "INVALID_PLAN_BLOCK_MINUTES"),
+                                   ("Status", "extra", "INVALID_PLAN_BLOCK_STATUS"),
+                                   ("Block", "", "EMPTY_PLAN_BLOCK_FIELD"),
+                                   ("Purpose / evidence", "", "EMPTY_PLAN_BLOCK_FIELD"),
+                                   ("Completion / follow-up", "", "EMPTY_PLAN_BLOCK_FIELD")):
+            with self.subTest(field=field, value=value):
+                self._write(PLAN_EXAMPLES, original)
+                self._set_plan_block_field("E1", field, value)
+                self._assert_has_issue(code, PLAN_EXAMPLES)
+
+    def test_plan_core_and_optional_totals_match_rows(self):
+        original = self._read(PLAN_EXAMPLES)
+        for label in ("Core total", "Optional total"):
+            with self.subTest(label=label):
+                self._write(PLAN_EXAMPLES, original)
+                self._set_plan_marker("E1", label, 1)
+                self._assert_has_issue("PLAN_BUDGET_TOTAL_MISMATCH", PLAN_EXAMPLES)
+
+    def test_plan_core_cannot_exceed_reliable_capacity(self):
+        self._set_plan_marker("E1", "Reliable capacity", 179)
+        self._assert_only_issue("PLAN_CORE_OVER_CAPACITY", PLAN_EXAMPLES)
+
+    def test_shared_plan_blocks_cannot_be_counted_twice(self):
+        self._set_plan_block_field("E1", "Block", "  e1   FIRST session  ", row_offset=1)
+        self._assert_only_issue("DUPLICATE_PLAN_BLOCK", PLAN_EXAMPLES)
+
+    def test_plan_budget_table_schema_rows_and_uniqueness_are_enforced(self):
+        original = self._read(PLAN_EXAMPLES)
+        header = "| Block | Minutes | Status | Purpose / evidence | Completion / follow-up |"
+        for mutation, code in (("missing", "MISSING_PLAN_BUDGET_TABLE"), ("header", "PLAN_BUDGET_SCHEMA"),
+                               ("row", "PLAN_BUDGET_COLUMNS"), ("separator", "MALFORMED_TABLE"),
+                               ("duplicate", "DUPLICATE_PLAN_BUDGET_TABLE")):
+            with self.subTest(mutation=mutation):
+                self._write(PLAN_EXAMPLES, original)
+                def transform(body):
+                    lines = body.splitlines()
+                    index = lines.index(header)
+                    if mutation == "missing":
+                        end = index
+                        while end < len(lines) and lines[end].startswith("|"):
+                            end += 1
+                        del lines[index:end]
+                    elif mutation == "header":
+                        lines[index] = header.replace("Completion / follow-up", "Completion")
+                    elif mutation == "row":
+                        lines[index + 2] = self._render_row(validate_release._row_cells(lines[index + 2])[:-1])
+                    elif mutation == "separator":
+                        lines[index + 1] = "| broken | separator | row | is | invalid |"
+                    else:
+                        end = index
+                        while end < len(lines) and lines[end].startswith("|"):
+                            end += 1
+                        lines[end:end] = ["", *lines[index:end]]
+                    return "\n".join(lines) + "\n"
+                self._change_plan_case("E1", transform)
+                self._assert_has_issue(code, PLAN_EXAMPLES)
+
+    def test_recovery_example_requires_a_recorded_capacity_reduction(self):
+        original = self._read(PLAN_EXAMPLES)
+        self._set_plan_marker("E5", "Previous capacity", 135)
+        self._assert_only_issue("PLAN_RECOVERY_CAPACITY", PLAN_EXAMPLES)
+        self._write(PLAN_EXAMPLES, original)
+        self._change_plan_case("E5", lambda body: re.sub(r"Previous capacity:\s*\*\*\d+ minutes/week\*\*", "", body))
+        self._assert_only_issue("PLAN_BUDGET_MARKER", PLAN_EXAMPLES)
+
+    def test_plan_ledger_requires_active_source_records(self):
+        original = self._read(PLAN_LEDGER)
+        for text in ("", "<!--\n" + original, "~~~\n" + original + "\n~~~\n",
+                     "\n".join(line for line in original.splitlines() if not line.startswith("| PLAN-"))):
+            with self.subTest(content=text[:20]):
+                self._write(PLAN_LEDGER, text)
+                self._assert_has_issue("EMPTY_PLAN_LEDGER", PLAN_LEDGER)
+
+    def test_plan_source_schema_and_column_count_are_enforced(self):
+        original = self._read(PLAN_LEDGER)
+        lines, index = self._first_table_data_row(PLAN_LEDGER, "## Active source ledger")
+        for mutation, code in (("header", "SOURCE_LEDGER_SCHEMA"), ("row", "SOURCE_LEDGER_COLUMNS")):
+            with self.subTest(mutation=mutation):
+                changed = lines[:]
+                row_index = index - 2 if mutation == "header" else index
+                cells = validate_release._row_cells(changed[row_index])
+                if mutation == "header":
+                    cells[-1] = "Source state"
+                else:
+                    cells.pop()
+                changed[row_index] = self._render_row(cells)
+                self._write_lines(PLAN_LEDGER, changed)
+                self._assert_has_issue(code, PLAN_LEDGER)
+                self._write(PLAN_LEDGER, original)
+
+    def test_plan_review_requires_its_own_valid_date(self):
+        original = self._read(PLAN_LEDGER)
+        self._replace_once(PLAN_LEDGER, "Plan review:", "Historical review:")
+        self._assert_has_issue("MISSING_PLAN_SNAPSHOT", PLAN_LEDGER)
+        self._write(PLAN_LEDGER, re.sub(r"^Plan review:.*$", "Plan review: **2026-02-30**",
+                                      original, count=1, flags=re.MULTILINE))
+        self._assert_has_issue("INVALID_PLAN_SNAPSHOT", PLAN_LEDGER)
+
+    def test_plan_review_cannot_be_from_future(self):
+        self._write(PLAN_LEDGER, re.sub(r"^Plan review:.*$",
+            f"Plan review: **{(AS_OF + dt.timedelta(days=1)).isoformat()}**",
+            self._read(PLAN_LEDGER), count=1, flags=re.MULTILINE))
+        self._assert_only_issue("PLAN_SNAPSHOT_FROM_FUTURE", PLAN_LEDGER)
+
+    def test_plan_sources_cannot_postdate_their_review(self):
+        self._set_source_field(self._plan_source(), "Retrieved", (AS_OF + dt.timedelta(days=1)).isoformat(), PLAN_LEDGER)
+        self._assert_has_issue("SOURCE_AFTER_SNAPSHOT", PLAN_LEDGER)
+        self._assert_has_issue("SOURCE_FROM_FUTURE", PLAN_LEDGER)
+
+    def test_plan_source_identity_dates_status_and_urls_are_valid(self):
+        original = self._read(PLAN_LEDGER)
+        source = self._plan_source()
+        for field, value, code in (("ID", "OTHER-R-SOURCE", "INVALID_PLAN_SOURCE_ID"),
+                                   ("Retrieved", "2026-02-30", "INVALID_RETRIEVAL_DATE"),
+                                   ("Status", "Verified somehow", "INVALID_PLAN_SOURCE_STATUS"),
+                                   ("Status", "", "EMPTY_SOURCE_FIELD"),
+                                   ("Claims supported", "", "EMPTY_SOURCE_FIELD"),
+                                   ("Direct URL", "http://example.invalid", "INVALID_SOURCE_URL")):
+            with self.subTest(field=field, value=value):
+                self._write(PLAN_LEDGER, original)
+                self._set_source_field(source, field, value, PLAN_LEDGER)
+                self._assert_has_issue(code, PLAN_LEDGER)
+
+    def test_plan_source_ids_cannot_duplicate_any_ledger(self):
+        original = self._read(PLAN_LEDGER)
+        lines, index = self._first_table_data_row(PLAN_LEDGER, "## Active source ledger")
+        lines.insert(index, lines[index])
+        self._write_lines(PLAN_LEDGER, lines)
+        self._assert_only_issue("DUPLICATE_SOURCE_ID", PLAN_LEDGER)
+        for previous in ("OSD-REG-2026", "TD-D-01", "ADV-CV-2020", "READ-D-01", "LIST-D-01", "WRITE-D-01", "SPEAK-D-01"):
+            with self.subTest(source=previous):
+                self._write(PLAN_LEDGER, original)
+                self._set_source_field(self._plan_source(), "ID", previous, PLAN_LEDGER)
+                self._assert_has_issue("DUPLICATE_SOURCE_ID", PLAN_LEDGER)
+
+    def test_plan_citations_and_bare_applicability_ids_must_resolve(self):
+        for path, citation in ((PLAN_APPLICATION, "[PLAN-R-UNKNOWN p. 4]"),
+                               ("references/advanced-learning-design-evidence.md", "[PLAN-R-UNKNOWN; LD-UNKNOWN]"),
+                               (PLAN_EXAMPLES, "LD-UNKNOWN")):
+            original = self._read(path)
+            with self.subTest(resource=path):
+                self._append(path, f"\nUnsupported source {citation}.\n")
+                self._assert_has_issue("UNRESOLVED_PLAN_CITATION", path)
+                self._write(path, original)
+
+    def test_inactive_plan_citations_and_zero_optional_capacity_are_allowed(self):
+        self._append(PLAN_APPLICATION, "\nSource namespace: PLAN-R-*.\n<!-- [PLAN-R-UNKNOWN] -->\n~~~\n[LD-UNKNOWN]\n~~~\n")
+        self._set_plan_marker("E1", "Optional total", 0)
+        self._change_plan_case("E1", lambda body: "\n".join(line for line in body.splitlines()
+            if not (line.startswith("| ") and len(validate_release._row_cells(line)) == 5
+                    and validate_release._row_cells(line)[2] == "optional")) + "\n")
+        self.assertEqual(self._issues(), [])
+
+    def test_fixed_plan_research_has_no_invented_quarterly_expiry(self):
+        self._set_source_field(self._plan_source(), "Retrieved", "2020-01-01", PLAN_LEDGER)
+        self.assertEqual(self._issues(), [])
+
+    def test_plan_ledger_retains_generic_official_provider_freshness(self):
+        source = self._plan_source()
+        for field, value in (("Issuer", "TestDaF g.a.s.t."), ("Evidence type", "Official provider guidance"),
+                             ("Mutable?", "Yes"), ("Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat())):
+            self._set_source_field(source, field, value, PLAN_LEDGER)
+        self._assert_only_issue("STALE_PROVIDER_SOURCE", PLAN_LEDGER)
+        self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=92)).isoformat(), PLAN_LEDGER)
         self.assertEqual(self._issues(), [])
 
     def test_stable_companion_volume_has_no_invented_quarterly_expiry(self):

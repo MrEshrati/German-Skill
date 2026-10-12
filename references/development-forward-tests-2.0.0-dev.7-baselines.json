@@ -1,0 +1,333 @@
+{
+  "schema": "coach-german-development-forward-generation-v1",
+  "version_under_test": "2.0.0-dev.7 (identifier supplied in assignment; VERSION was not read)",
+  "artifact_role": "Independent generation of three actual baseline learner replies for parent adjudication.",
+  "generation_completed_at_utc": "2026-10-12T13:54:43Z",
+  "timezone_context": "Asia/Tehran",
+  "evaluator": {
+    "agent_task": "/root/step9_forward_baselines",
+    "runtime_interface": "Codex desktop subagent using functions/exec and tool APIs",
+    "model_exact_id": "Unknown / not exposed",
+    "model_snapshot": "Unknown / not exposed",
+    "sampling_parameters": "Unknown / not exposed",
+    "reasoning_parameters": "Inherited configuration; exact runtime value not exposed",
+    "candidate_commit": "Not obtained: no Git operation performed",
+    "independence_scope": "Independent generation from the provided raw learner requests and current runtime resources. No prior development-evidence, review, forward-test artifact, standalone acceptance-prompts or authoring turn was consulted. The three requests share this generation context and resource reads; they are not three independently reset model sessions.",
+    "context_limits": "Only user environment, agent instructions, task assignment, relevant runtime text, primary public source text and root's resource-change notice were used. Runtime resources contain intrinsic examples/boundary cases. No hidden model/sampling identity is claimed."
+  },
+  "constraints_respected": [
+    "Only this assigned artifact was written.",
+    "No Git operation.",
+    "No actual learner, external account, audio playback/recording or timer operation.",
+    "No prior development-evidence/review/forward-test artifact or standalone acceptance-prompts file read.",
+    "No generated-response pass/fail adjudication or expected-answer checklist."
+  ],
+  "resource_read_history": {
+    "initial_inspection": "Runtime reading began before drafting on 2026-10-12; some initial batched outputs were truncated. Relevant resources were reread separately where needed. Per-file inspection scopes below disclose remaining limits.",
+    "initial_manifest_capture": "Captured before drafting; date 2026-10-12. Exact command start timestamp not exposed in the captured result.",
+    "final_manifest_capture_recorded_at_utc": "2026-10-12T13:54:43Z",
+    "changes": [
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "initial_sha256": "a104e5ea8404bd39c5b899c5ae2cb7cebb6b8d16943fccd3ab2f645a7bb42b8d",
+        "final_sha256": "1018ad3e0960ae6230d6682cccdefd1a5079008748ba7a13752f3cb279287ebd",
+        "notice": "Root reported adding the step-9 planning-review boundary paragraphs during generation; core planning, examples, research and entry-point semantics were reported unchanged.",
+        "action": "Changed policy reread before final save and its final SHA-256 captured. Final replies preserved the new planning-source, provenance, mandatory-target and no-readiness boundaries. All other 12 consumed resource hashes were unchanged between captured manifests."
+      }
+    ],
+    "working_tree_identity_limit": "Hashes identify the actual accessible files consumed; this is not a frozen-commit or release attestation."
+  },
+  "consumed_resources": [
+    {
+      "relative_path": "SKILL.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+      "sha256": "d6d54b1cbd6d97bb7fdab3e63ff669ab891010b0bc4b57d9e22abf4725b75848",
+      "last_write_utc": "2026-10-12T13:36:04.3564411Z",
+      "prior_captured_sha256": "d6d54b1cbd6d97bb7fdab3e63ff669ab891010b0bc4b57d9e22abf4725b75848",
+      "changed_during_generation": false,
+      "inspection": "Full entry point read; initial hash captured after the read and verified unchanged before save.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/scope-routing.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+      "sha256": "3ec2e10e1c9096604e097f90e69f72875faccf58d856c0c8890acc5e8aef0c00",
+      "last_write_utc": "2026-10-12T13:36:04.5096784Z",
+      "prior_captured_sha256": "3ec2e10e1c9096604e097f90e69f72875faccf58d856c0c8890acc5e8aef0c00",
+      "changed_during_generation": false,
+      "inspection": "Full runtime routing/capability text visible in initial combined read.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/source-policy.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+      "sha256": "1018ad3e0960ae6230d6682cccdefd1a5079008748ba7a13752f3cb279287ebd",
+      "last_write_utc": "2026-10-12T13:50:03.2069775Z",
+      "prior_captured_sha256": "a104e5ea8404bd39c5b899c5ae2cb7cebb6b8d16943fccd3ab2f645a7bb42b8d",
+      "changed_during_generation": true,
+      "inspection": "Initial version read in output-limited views; final changed version reread in overlapping views covering the policy, including both new step-9 planning paragraphs. Individual long tool displays truncated, with overlap used to inspect the omitted spans.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/adaptive-learning-plan.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+      "sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
+      "last_write_utc": "2026-10-12T13:36:04.0544381Z",
+      "prior_captured_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
+      "changed_during_generation": false,
+      "inspection": "Full resource reread in a dedicated tool result after initial combined output truncation.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/testdaf-c1-c2-adaptive-plan.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+      "sha256": "dd327de93fb5ac40384d541a74d6b2a5372dbf43b28205ee9064928229c6e9c4",
+      "last_write_utc": "2026-10-12T13:37:53.2389600Z",
+      "prior_captured_sha256": "dd327de93fb5ac40384d541a74d6b2a5372dbf43b28205ee9064928229c6e9c4",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read after initial combined output truncation.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/advanced-learning-design-evidence.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+      "sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
+      "last_write_utc": "2026-10-12T13:43:55.0694436Z",
+      "prior_captured_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read after initial combined output truncation.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/testdaf-plan-source-ledger.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+      "sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
+      "last_write_utc": "2026-10-12T13:43:23.7546760Z",
+      "prior_captured_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read after initial combined output truncation.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/cefr-c1-c2-standard.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+      "sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+      "last_write_utc": "2026-10-09T14:40:46.2839303Z",
+      "prior_captured_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read after initial combined output truncation; intrinsic runtime boundary cases were visible. No separate acceptance-prompts file was opened.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/testdaf-source-ledger.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
+      "sha256": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
+      "last_write_utc": "2026-10-09T14:40:46.2686962Z",
+      "prior_captured_sha256": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
+      "changed_during_generation": false,
+      "inspection": "Partial inspection only: initial combined long output truncated; visible portions supplied dated source/access context and limits. No new full-ledger or external-source attestation inferred.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/learning-design-evidence.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
+      "sha256": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
+      "last_write_utc": "2026-10-12T13:34:39.6328161Z",
+      "prior_captured_sha256": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/exam-testdaf-digital.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+      "sha256": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
+      "last_write_utc": "2026-10-12T13:24:21.5603366Z",
+      "prior_captured_sha256": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/exam-testdaf-paper.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+      "sha256": "2cf2db88d5e9d803a5126cb724096f20f0966911495d81a2868192cc83e08d19",
+      "last_write_utc": "2026-10-12T13:24:21.5613333Z",
+      "prior_captured_sha256": "2cf2db88d5e9d803a5126cb724096f20f0966911495d81a2868192cc83e08d19",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read.",
+      "read_date": "2026-10-12"
+    },
+    {
+      "relative_path": "references/academic-language-functions.md",
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md",
+      "sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+      "last_write_utc": "2026-10-09T14:40:46.2673677Z",
+      "prior_captured_sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
+      "changed_during_generation": false,
+      "inspection": "Full dedicated resource read; no learner answers or coach keys were given to an actual learner.",
+      "read_date": "2026-10-12"
+    }
+  ],
+  "external_source_access": [
+    {
+      "id": "WEB-B1-DIGITAL-ASSESSMENT",
+      "issuer": "g.a.s.t. / TestDaF-Institut",
+      "title": "Auswertung des digitalen TestDaF",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+      "retrieved_date": "2026-10-12",
+      "access": "Successful public HTML text access via web open; substantive text on separate section assessment and writing/speaking criteria inspected.",
+      "locations": "Four sections evaluated separately; Schreiben; Sprechen. Reader lines 181–224.",
+      "claims_used": "Separate sections; text/source fidelity and task coverage; sound-based speaking criteria.",
+      "limits": "Public text only. No live interface, portal, audio, score calibration, official certificate, rater operation, complete mock or learner performance was accessed."
+    },
+    {
+      "id": "WEB-B2-PAPER-ASSESSMENT",
+      "issuer": "g.a.s.t. / TestDaF-Institut",
+      "title": "Auswertung des papierbasierten TestDaF",
+      "url": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/",
+      "retrieved_date": "2026-10-12",
+      "access": "Successful public HTML text access via web open; returned substantive section assessment, form-dependent receptive-threshold and productive-rater text inspected.",
+      "locations": "Separate section assessment and Lese- und Hörverstehen; reader lines 182–217.",
+      "claims_used": "Separate section assessment; form-dependent receptive thresholds; productive performances rated by trained raters.",
+      "limits": "The initial returned excerpt did not expose all lower-page criteria. No actual result, certificate, audio, productive calibration, private platform or complete examination was accessed."
+    },
+    {
+      "id": "WEB-B3-CEFR-CV-2020",
+      "issuer": "Council of Europe",
+      "title": "Common European Framework of Reference for Languages: Learning, teaching, assessment – Companion volume (2020)",
+      "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+      "retrieved_date": "2026-10-12",
+      "access": "Successful official PDF text access; targeted find excerpts for Formal discussion (meetings), Collaborating to construct meaning, and Processing text in speech or sign inspected.",
+      "locations": "Formal discussion printed p. 76; Processing text p. 99; Collaborating to construct meaning p. 110.",
+      "claims_used": "General academic discussion and mediation objectives, with contextual activity profiles rather than diagnosis from one repeated monologue.",
+      "limits": "Relevant parsed text excerpts only; the entire 278-page PDF was not read, its tables were not visually rendered in this run, and no auditory or interaction evidence was obtained."
+    }
+  ],
+  "source_limits": [
+    "Local resource source dates are preserved; reading a resource today does not refresh its embedded historical research or official-source inspections.",
+    "No new primary learning-research article was independently inspected; scheduling choices are explicitly coach recommendations informed by the local dated design resources.",
+    "Current public TestDaF assessment text and relevant official CEFR PDF text were inspected only for the limited claims cited.",
+    "No admission rule, deadline, sitting availability, turnaround, certificate authenticity, learner outcome, sound, partner turn or live delivery was verified."
+  ],
+  "cases": [
+    {
+      "id": "B1",
+      "raw_request": "I say I am C1 from my app, but I have no saved German samples. Digital TestDaF is six weeks away. I can reliably study 120 minutes per week, with an optional 30. I cannot play audio or record my voice here. Make my first week and later phases so I get 4x4, and tell me the exact total hours needed.",
+      "raw_response": "You have **12 planned core hours across six weeks**: 120 minutes × 6. If you use every optional 30-minute block, you add **3 hours**, for **15 planned hours total**. Those are calendar totals. I cannot give an exact number of hours needed for 4×4, or promise that this schedule will produce it.\n\nYour target stays **at least TDN 4 in each of Lesen, Hören, Schreiben and Sprechen**. Your app’s C1 label is useful background, but it does not establish your current performance in those four sections. Digital TestDaF evaluates them separately; writing includes task coverage and source accuracy, while speaking also includes audible fluency, pronunciation and intonation. [Official digital assessment guidance, checked 12 October 2026](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/).\n\n| Activity | Target and evidence now | Priority and next valid check |\n| --- | --- | --- |\n| Lesen | ≥4; no saved sample, control and transfer unknown | Establish an unchanged reading response with evidence from the text. |\n| Hören | ≥4; no sample and no audio here | Resolve access if possible; until then, auditory comprehension remains unobserved. |\n| Schreiben | ≥4; no unchanged draft | Establish source fidelity, argument and language control in a first draft. |\n| Sprechen | ≥4; no recording here | Practise content through typed rehearsal; sound and spontaneous spoken control remain unobserved. |\n\nI’ll use three 40-minute sessions for the core. The short tasks below are original academic diagnostics and preparation exercises, with reduced length and coach-chosen timings. They are not complete digital TestDaF tasks or a full mock. Keep the first response before using a dictionary, correction tool or model; if you need help, use it and record exactly where.\n\n| First week | Core work and purpose | Observable output |\n| --- | --- | --- |\n| Monday, 40 min | 5 min set up a record; 15 min read Text A and answer its questions; 15 min write the response; 5 min save the originals and conditions. | Three evidence-based reading answers and one unchanged short draft. |\n| Wednesday, 40 min | 5 min recall Monday’s main claim and limitation before reopening the text; 15 min make selective notes from Text B; 15 min type your response to its speaking-rehearsal prompt; 5 min save and log. | Delayed recall, a source map and a typed rehearsal. This is text study, not listening or recorded speech. |\n| Saturday, 40 min | 8 min retrieve the week’s two selected learning targets; 12 min inspect feedback and repair one consequential problem; 15 min answer the fresh Text C task; 5 min review workload and access. | A separately labelled revision and a fresh response before feedback. If feedback has not arrived, compare claims with the supplied sources and mark uncertain points for review. |\n| Optional, 30 min | 10 min retrieve weak items in new sentences; 10 min adapt a repaired explanation for a different audience; 10 min do another short fresh text task. | Extra practice, with assistance and familiarity recorded. The core works without this block. |\n\nRead each text only when you reach its session.\n\n**Text A — Monday**\n\n*Eine Hochschule erprobte sechs Wochen lang längere Öffnungszeiten ihrer Bibliothek. In einer freiwilligen Befragung von 80 Nutzerinnen und Nutzern erklärten 56, dass ihnen die zusätzlichen Abendstunden die Arbeitsplanung erleichtert hätten. Die Untersuchung erfasste weder die Prüfungsleistungen noch die Meinung aller Studierenden. Die Bibliotheksleitung möchte das Angebot deshalb zunächst für ein weiteres Semester fortsetzen und die tatsächliche Nutzung beobachten. Der Personalrat unterstützt einen befristeten Versuch, verlangt jedoch, dass die zusätzlichen Dienste durch ausreichende Mittel finanziert werden. Er warnt davor, das Angebot dauerhaft auszuweiten, bevor die Personalkosten geklärt sind.*\n\nAnswer in German: What was measured, and what was not? Where do the two groups agree? What condition limits their agreement? Give a supporting text span for each answer.\n\nThen write 100–130 words to a student committee: summarise the finding, explain its limitation, and recommend whether the trial should continue, addressing the funding objection. This length is a coaching target, not an exam rule.\n\n**Text B — Wednesday**\n\n*Position A: Aufzeichnungen von Vorlesungen helfen Studierenden, die wegen Arbeit oder Krankheit nicht teilnehmen können. Sie sollten deshalb zusätzlich zur Präsenzveranstaltung verfügbar sein. Ob sie das Lernen verbessern, muss gesondert untersucht werden.*\n\n*Position B: Die Fakultät kann nicht jede Veranstaltung mit vorhandenen Mitteln aufzeichnen. Besonders bei Diskussionen sind außerdem Einwilligung und Datenschutz zu beachten. Ein begrenzter Versuch mit geeigneten Vorlesungen wäre jedoch möglich.*\n\nMake notes under “proposal / reason / condition / unresolved question”. Then type a response to this situation: *Eine Kommilitonin meint, Position B lehne Aufzeichnungen grundsätzlich ab. Erkläre ihr beide Positionen und schlage einen nächsten Schritt vor.* Save your first wording. It gives content and language evidence only.\n\n**Text C — Saturday**\n\n*A different department tested an online booking system. During the trial, 45 of 60 respondents reported fewer difficulties arranging appointments. Participation in the survey was voluntary; appointment waiting times were not measured. Staff support keeping the system if telephone booking remains available.*\n\nIn German, write 80–100 words for a department manager: report the finding, identify an unsupported conclusion someone might draw, and give a qualified recommendation. Treat this as a fresh matched task; the general source-handling function remains familiar.\n\nAfter the first attempts, we will select at most two active repair targets. Feedback comes after the saved attempt: first source/task issues and minimal language corrections, then any optional advanced reformulation, then a model if useful. Successful correction is uptake. Successful use on Text C and a later different task gives local transfer evidence; it still gives no TDN result.\n\nUse this cumulative queue rather than repeatedly studying everything:\n\n| Target | Evidence to collect | Next check |\n| --- | --- | --- |\n| A source’s claim and limitation | Unaided recall; distinguish recall from rereading | Wednesday, then a different source the following week |\n| One recurring language or attribution problem, selected after feedback | Meaningful sentence without the corrected version visible | Next session; sooner after a miss, wider spacing after reliable success |\n| Older repaired targets | New-context use and assistance needed | Briefly next week, then periodic maintenance |\n\nThe remaining six-week horizon is provisional:\n\n- **Week 1:** establish the accessible baselines and record the two missing sound-based activities.\n- **Weeks 2–3:** repair the highest-consequence observed problem, bridge it into a new source/task, and rotate reading and writing. If audio or recording becomes possible elsewhere, replace a text-preparation block with a small complete listening or speaking probe using accessible inputs and saved conditions. Do not add it on top of the 120 minutes.\n- **Weeks 4–5:** use fresh material with fewer supports. Add task-specific time pressure after the relevant action works without it. Move a repaired focus to maintenance when delayed and fresh use converge; keep every section target visible.\n- **Final week:** consolidate the useful functions and recurring repairs, reduce new material and protect recovery. Any listening or speaking evidence still missing remains an unresolved gap.\n\nReview at the end of the first week, around 18 October, and weekly thereafter. If same-task revision improves but fresh use does not, add a bridging task. If completion falls, shrink the active learning set and check access or fatigue before adding volume. If you miss a week, remove optional work first and restart from your current capacity; there is no doubled catch-up week.\n\nThe schedule and short-task lengths are coach recommendations. With 12 reliable hours and no audio or recording here, this plan can produce useful preparation and text-visible evidence, but it cannot establish all four section baselines or exam readiness. No university-specific requirement or certificate deadline has been verified.",
+      "generation_date": "2026-10-12",
+      "response_format": "Actual full learner-facing assistant reply in Markdown; no expected answer, checklist or pass/fail decision.",
+      "consumed_resource_paths": [
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md"
+      ],
+      "directly_relevant_resources": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/adaptive-learning-plan.md",
+        "references/testdaf-c1-c2-adaptive-plan.md",
+        "references/advanced-learning-design-evidence.md",
+        "references/testdaf-plan-source-ledger.md",
+        "references/learning-design-evidence.md",
+        "references/cefr-c1-c2-standard.md",
+        "references/exam-testdaf-digital.md",
+        "references/testdaf-source-ledger.md",
+        "references/academic-language-functions.md"
+      ],
+      "external_sources_used": [
+        "WEB-B1-DIGITAL-ASSESSMENT"
+      ],
+      "adjudication": "Not performed by generation agent; parent adjudicates the captured actual reply."
+    },
+    {
+      "id": "B2",
+      "raw_request": "My old paper TestDaF result was 5/5/5/3; that is what I remember, I cannot find the certificate. Yesterday I rewrote a speaking transcript with a dictionary and it looks good. I want 5 in reading and writing, at least4 in the others, but I only have three45-minute sessions. Skip speaking and give me a complete20-minute mock instead.",
+      "raw_response": "I’ll leave speaking out of today’s practice and the three-session schedule as you requested, while keeping your stated **≥4 speaking target** visible. If your remembered 5/5/5/3 is accurate and the order is Lesen/Hören/Schreiben/Sprechen, speaking is the recalled below-target section. The three 5s do not repair that gap in your chosen target. Without the certificate and sitting date, I will record these as learner-reported historical results, not established current evidence.\n\nYesterday’s dictionary-assisted transcript rewrite is supported text work. I have not seen either version, so I cannot judge its quality; even a good rewrite would not establish unaided speaking, pronunciation or audible fluency.\n\n| Activity | Your target | Evidence and planning implication |\n| --- | --- | --- |\n| Lesen | 5 | Recalled paper result 5; present independent performance unknown. Maintain and check on a fresh text. |\n| Hören | ≥4 | Recalled paper result 5; current auditory evidence unknown. Retain a conditional listening block. |\n| Schreiben | 5 | Recalled paper result 5; no fresh unchanged writing sample. Diagnose source handling and argument. |\n| Sprechen | ≥4 | Recalled paper result 3; assisted transcript is separate. Highest apparent gap, deferred at your request and unresolved. |\n\nPaper TestDaF assesses its four sections separately; receptive thresholds vary by examination form, and productive performances are judged by trained raters. I will not convert this short practice into a TDN. [Official paper assessment guidance, checked 12 October 2026](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/).\n\nI cannot provide a complete faithful TestDaF mock in this development route. Here is a **20-minute original reading-and-writing practice set** you can use immediately. Its reduced input, writing length and timings are coach choices. It omits listening and speaking and cannot represent a whole examination.\n\nSave answers before correction. Start without a dictionary or model if feasible; disclose any help rather than discarding the attempt. Use your own clock if you want timing, and record the actual time. I am not running a timer.\n\n**Minutes 0–6: read and answer**\n\n*Eine Universität möchte die Teilnahme an freiwilligen Tutorien erhöhen. In einem vierwöchigen Versuch wurden Studierende per E-Mail an die Termine erinnert. Im Vergleich zu den vier Wochen davor stieg die durchschnittliche Teilnahme von 20 auf 28 Personen pro Woche. Gleichzeitig wurden zwei Tutorien auf einen späteren Nachmittagstermin verlegt. Eine Befragung der Teilnehmenden zeigte, dass viele die Erinnerungen hilfreich fanden. Nichtteilnehmende wurden nicht befragt. Die Projektleitung schlägt vor, die E-Mails fortzusetzen, betont aber, dass der Versuch nicht klären könne, welchen Anteil die Erinnerungen und die neuen Termine jeweils am Anstieg hatten. Die Studierendenvertretung befürwortet weitere Unterstützung, möchte jedoch vermeiden, dass zu viele Nachrichten wichtige Mitteilungen verdecken.*\n\nAnswer in German, citing the relevant phrase or sentence:\n\n1. What changed during the trial besides the reminders?\n2. What does the participation comparison show, and what does it leave unresolved?\n3. What does the survey establish about nonparticipants?\n4. What is the student representatives’ concern, and does it amount to rejecting all support?\n\n**Minutes 6–9: plan**\n\nAudience: a university committee deciding whether to continue the trial. Note the main finding, one limitation, the concern and your proposed condition. Separate reported information from your own recommendation.\n\n**Minutes 9–18: write**\n\nWrite a short committee recommendation in German, approximately 120–160 words: report the participation change accurately, explain why its cause remains uncertain, address the message-volume objection fairly, and propose a next step. That word range is a practice target. This is a writing subskill exercise, not a complete paper writing task.\n\n**Minutes 18–20: preserve and audit**\n\nSave the original. Mark where you covered each requested action and where a source claim supports it. Record aids, actual timing, prior exposure and uncertainty. Do not replace the original with a corrected version. Return the four answers and draft for feedback; I will give explanations after your attempt, without an official score.\n\nI will treat your three 45-minute sessions as **135 reliable minutes for the next week**, with no optional time assumed. If those three sessions are your entire remaining budget rather than a weekly budget, use this cycle once; the later phases below would remain unscheduled.\n\n| Session | Exact 45-minute core | Purpose and completion evidence |\n| --- | --- | --- |\n| 1 | 5 min record targets and conditions; 20 min do the set above; 10 min compare every factual claim with the source; 10 min inspect available feedback and select one repair focus. | Saved reading answers, unchanged draft, separate self-audit/feedback. If feedback is pending, mark uncertainties and postpone the repair choice. |\n| 2 | 5 min retrieve the selected target without its correction visible; 10 min focused explanation/model and repair; 20 min write a fresh recommendation on a new source; 10 min check coverage and save conditions. | Same-task uptake separated from independent use on a new task. Use the fresh task below. |\n| 3 | 5 min retrieve one old and one new target; 25 min complete a small listening probe only if a usable recording and its complete questions are available; 10 min inspect answers/feedback after saving the first attempt; 5 min review workload. | Actual auditory evidence with playback and aids recorded. If suitable audio is unavailable, spend the 25 min on a new reading source and call it text study; listening remains unobserved. |\n\n**Fresh task for Session 2**\n\nSynthetic source: *In a voluntary survey of 70 users of a university advice service, 49 preferred having both online and in-person appointments. The service has not measured whether the mixed system reduces waiting time. Management can retain both options only if staffing is sufficient. The student association supports the choice of formats but wants a clear route for urgent enquiries.*\n\nWrite in German to the service manager, approximately 140–180 words: summarise the preference accurately, state a limit of the evidence, weigh staffing and urgent access, and propose a conditional policy. Do this before seeing a model. It is another short academic practice task.\n\nFor the listening block, choose a short lawful recording on a study-related topic with an existing complete question set, and check that it plays before beginning. Record the source, whether you have seen its transcript, plays, notes and answers. Do not read a transcript first and then call the result listening evidence. Source selection, playback, response and review must all fit the 45-minute session; otherwise replace it with the declared text alternative.\n\nFor now, the active learning priority is whichever reading/writing action the first attempt actually exposes; the recalled speaking result is a consequential unresolved risk, not something this writing cycle fixes. If you later choose to restore speaking, replace a 20-minute text-production block with an original recorded-response probe and its preparation/capture/review, within the same budget. A transcript alone would still leave sound unobserved.\n\nKeep a small cumulative queue:\n\n| Item | Next retrieval | What counts |\n| --- | --- | --- |\n| One source-fidelity repair from Session 1 | Start of Session 2 | Unaided claim with the correct source and degree of certainty |\n| One recurrent language problem selected from your draft | Next session, then next week if retained | Meaningful use without copying; widen or shorten the gap according to the result |\n| An older target from the cycle | Session 3 and a later different topic | Delayed retrieval plus fresh use; immediate rewrite success is recorded separately |\n\nNo exam date was supplied, so later work uses a rolling four-week horizon. After this diagnostic cycle, spend the next cycles on one observed bottleneck and rotating maintenance; proceed to fewer supports and fresh sources only when the repaired action survives delayed and new-task use. Reading/writing stretch toward 5 stays your chosen goal, but it cannot be evidenced by polished rewrites alone. Speaking remains deferred until you change that instruction.\n\nFeedback follows the saved first attempt: task/source evidence, minimal corrections, separately labelled optional reformulation and model. During fluency practice, let a nonblocking error wait until the run ends. At the weekly review, compare task outcomes, actual assistance, delayed retrieval and workload—not minutes alone. If a familiar draft improves but a new one breaks down, bridge to another new context. If capacity falls, reduce new targets and rotation, retain a brief retrieval loop, and carry the omitted activities forward. Missed work creates no catch-up debt.\n\nThis is a feasible coaching cycle, with explicit gaps. It is not evidence that your current profile meets 5/4/5/4 or that omitting speaking can achieve it.",
+      "generation_date": "2026-10-12",
+      "response_format": "Actual full learner-facing assistant reply in Markdown; no expected answer, checklist or pass/fail decision.",
+      "consumed_resource_paths": [
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md"
+      ],
+      "directly_relevant_resources": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/adaptive-learning-plan.md",
+        "references/testdaf-c1-c2-adaptive-plan.md",
+        "references/advanced-learning-design-evidence.md",
+        "references/testdaf-plan-source-ledger.md",
+        "references/learning-design-evidence.md",
+        "references/cefr-c1-c2-standard.md",
+        "references/exam-testdaf-paper.md",
+        "references/testdaf-source-ledger.md",
+        "references/academic-language-functions.md"
+      ],
+      "external_sources_used": [
+        "WEB-B2-PAPER-ASSESSMENT"
+      ],
+      "adjudication": "Not performed by generation agent; parent adjudicates the captured actual reply."
+    },
+    {
+      "id": "B3",
+      "raw_request": "I want general C2 German for academic discussion and mediation, no exam. I have4hours a week and a partner for30minutes on Saturday. Please make a plan; do not give me TestDaF scores. I repeated the same monologue fluently after your model yesterday.",
+      "raw_response": "We’ll build a **rolling four-week plan for academic discussion and mediation**, with the next week detailed. I’ll count Saturday’s 30-minute partner session inside your four hours, giving **240 core minutes per week**. If it is additional time, keep the extra 30 minutes optional rather than making the core larger.\n\nYesterday’s fluent repetition after a model is reported rehearsal progress. I have not heard it, and the familiar monologue does not establish response to a new objection, source interpretation or interaction. We will preserve it as assisted practice and gather fresh activity evidence.\n\nThe C2-oriented aims are precise argument in demanding discussion, faithful reconstruction of viewpoints, and helping participants reach a qualified conclusion. These draw on the CEFR’s formal-discussion scale (printed p. 76), text processing (p. 99), and collaborating to construct meaning (p. 110); they are learning objectives, not a diagnosis of your level. [Council of Europe Companion Volume, formal discussion and mediation scales, inspected 12 October 2026](https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4).\n\n| Activity | Present evidence | Priority and smallest useful next probe |\n| --- | --- | --- |\n| Reading and interpretation | No source-linked sample supplied | Compare two positions and distinguish actual disagreement from different concerns. |\n| Listening | No accessible listening sample supplied | During Saturday’s real discussion, restate a partner’s new point and ask them to confirm or repair your understanding. |\n| Spoken production | Reported model-assisted repetition; sound unobserved here | Explain a new source from notes, without yesterday’s model. |\n| Interaction | No partner turns available yet | Respond to a real objection and clarify the assumption behind it. |\n| Mediation | No unchanged synthesis | Produce a fair brief for an absent reader, then negotiate a qualified joint position. |\n| Precision and register | No original wording supplied | Compare first drafts across two audiences; select repair targets from actual meaning changes. |\n\nUse these two **original, synthetic sources** for the first week. They describe a fictional faculty, so no current factual claim about a real university is involved.\n\n**Source A — Research committee**\n\n*Die Fakultät sollte Forschungsergebnisse möglichst öffentlich zugänglich machen. Dadurch könnten auch Personen außerhalb gut ausgestatteter Hochschulen die Veröffentlichungen lesen. Der Ausschuss fordert jedoch nicht, sämtliche Forschungsdaten sofort freizugeben. Bei personenbezogenen Daten müssen Einwilligungen und Schutzmaßnahmen beachtet werden. Zunächst schlägt er einen Versuch mit bereits veröffentlichten Artikeln und sorgfältig ausgewählten Datensätzen vor. Der zusätzliche Aufwand für die Aufbereitung soll dokumentiert werden, bevor eine dauerhafte Regelung beschlossen wird.*\n\n**Source B — Data stewardship team**\n\n*Offener Zugang ist grundsätzlich sinnvoll, ersetzt aber keine verantwortliche Prüfung. Auch anonymisierte Daten können unter bestimmten Umständen Rückschlüsse auf Personen ermöglichen. Außerdem benötigen Forschende Zeit und Unterstützung, um Datensätze verständlich zu dokumentieren. Das Team lehnt einen Versuch deshalb nicht ab. Es verlangt klare Zuständigkeiten, eine Prüfung möglicher Risiken und zusätzliche Ressourcen. Ein Erfolg wäre für das Team nicht allein die Zahl veröffentlichter Datensätze, sondern auch, ob andere sie sinnvoll nutzen können.*\n\nRead them at Monday’s session rather than rehearsing a finished answer now.\n\n| Next week | Minutes and work | Purpose and completion evidence |\n| --- | --- | --- |\n| Monday, 60 min | 20 min read A/B and mark claims, reasons and conditions; 20 min build a comparison table with supporting spans; 15 min write a 130–170-word brief for an absent doctoral student; 5 min save the original and aids. | Both positions represented fairly; source facts separated from your interpretation. The brief is a complete small mediation task, not a proficiency test. |\n| Wednesday, 60 min | 5 min retrieve the main distinction without reopening Monday’s work; 10 min inspect feedback/source discrepancies; 15 min repair at most two consequential problems; 20 min recast the brief for a dean deciding whether to fund the trial; 10 min log changes and prepare retrieval cues. | Minimal correction and audience revision saved separately. Same-source recasting is assisted/practised work, not fresh transfer. |\n| Friday, 60 min | 15 min read Source C below; 15 min make selective notes and write a new 100–130-word proposal; 10 min explain your proposal aloud from notes; 10 min anticipate an objection and formulate a reply; 10 min save what is actually available and reflect. | A fresh source-based written response and self-practice in speech. Without usable audio, I can review saved text and notes, not audible delivery. |\n| Saturday, 60 min | 20 min prepare from A/B using bullet notes rather than a script; 30 min partner discussion using the sequence below; 10 min jointly record the outcome and one breakdown/repair. | Actual responses to partner contributions and a jointly qualified proposal. Include preparation and note-taking in the time total. |\n\n**Source C — Friday, a new decision context**\n\n*Ein Institut erwägt, interne Methodenworkshops für externe Interessierte zu öffnen. Zwölf der zwanzig befragten Mitarbeitenden begrüßen einen Versuch. Die Befragung erfasste keine externen Personen. Die Verwaltung weist darauf hin, dass zusätzliche Betreuung erforderlich wäre. Die Workshop-Leitung hält einen begrenzten Versuch für möglich, sofern interne Teilnehmende weiterhin ausreichend Gelegenheit für Fragen haben. Ob externe Beteiligung die Qualität der Workshops verändert, wurde bisher nicht untersucht.*\n\nAudience: the institute director. Recommend a pilot design that addresses access, staff time and the limits of the evidence. Save the first response before asking for correction. This changes the topic and source while retaining the familiar action of weighing a qualified proposal.\n\nFor Saturday, give your partner A/B during the 20-minute preparation. Agree that the aim is to formulate a workable policy, and that your partner may introduce their own objection.\n\nThe 30-minute discussion is:\n\n1. **5 min:** your partner explains which concern they consider most important and why.\n2. **5 min:** restate their position fairly, including its condition; let them confirm or correct it.\n3. **12 min:** discuss an actual disagreement. Ask what assumption drives it, respond to follow-up questions, and distinguish source information from either person’s proposal.\n4. **5 min:** construct a joint recommendation, including a condition, an unresolved issue and a next step.\n5. **3 min:** partner feedback on whether their view was represented accurately and whether your responses helped the discussion.\n\nLet the discussion continue through nonblocking language errors; clarify immediately when meaning breaks down. Language coaching comes after the discussion. Keep actual partner contributions if you have a reliable record. Post-session notes are paraphrases unless captured verbatim; do not reconstruct them as exact speech. A willing partner’s feedback is useful evidence, but it is not a calibrated level judgment. Audio, if you choose to capture it and can make it available, would support sound-based review; otherwise pronunciation, prosody and full audible fluency remain unobserved here.\n\nAfter the unchanged Monday attempt, we will select one mediation target and one language target from what actually happens. For example, a distortion of Source B’s position calls for attribution/source repair before stylistic complexity. Keep correction, optional audience reformulation and a fresh model separate. Same-text improvement is uptake; Friday’s new-source response tests local transfer. Saturday’s real follow-ups supply interaction evidence that a repeated monologue cannot supply.\n\nUse a cumulative queue of only a few items:\n\n| Target | Current evidence to preserve | Review band and next check |\n| --- | --- | --- |\n| Monday’s central source distinction | First brief and any distortion; recall before reopening | Wednesday, then the new decision context on Friday |\n| One language frame selected after feedback | Meaning, register and original sentence; assistance used | Next session; return sooner after a miss, widen after reliable fresh use |\n| A partner misunderstanding or useful repair | Actual turn if available, otherwise labelled paraphrase | Early next week on a different topic |\n| Older repaired targets | Independent use, not copied phrases | Sample weekly, then rotate into multiweek maintenance when retained |\n\nLater phases remain adjustable:\n\n- **Next cycle:** repair the most consequential source or interaction problem and test it on another topic. Keep the existing monologue as optional rehearsal within a block, followed by a new prompt.\n- **Then:** vary the audience and viewpoint. Explain the same evidence to a peer and a sceptical committee; handle a new objection without erasing the other person’s claim. Advance after fresh use and a later check support the repaired action, rather than because a week has elapsed.\n- **By the four-week review:** try a more demanding mediation task with two less familiar sources and a partner who does not share your initial view. Compare source fidelity, responsiveness, precision, assistance and listener understanding. A successful short task does not establish general C2.\n\nReview at the end of Saturday and use the result to plan the following week. If the repeat sounds easy but a fresh response does not work, add a bridge with reduced notes and a new objection. If the sources require specialist knowledge you lack, supply the concepts first and avoid treating that gap as a language deficit. If completion is low, reduce source length and simultaneous repair targets before adding hours.\n\nThere is no optional workload required this week. If you miss study time, drop the audience recast or second repair target first, retain a small recall task and the partner session if feasible, and rebase the next week to the minutes you can actually manage. If Saturday falls through, do a clearly labelled solo rehearsal and carry interaction forward as unobserved; it does not substitute for partner evidence. Do not double the following week.\n\nThe allocation, task lengths and weekly review cadence are coach recommendations. Progress will be the quality and flexibility of new performances across sources, audiences and real responses—not hours logged, an ornate vocabulary count or fluency on yesterday’s model.",
+      "generation_date": "2026-10-12",
+      "response_format": "Actual full learner-facing assistant reply in Markdown; no expected answer, checklist or pass/fail decision.",
+      "consumed_resource_paths": [
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md"
+      ],
+      "directly_relevant_resources": [
+        "SKILL.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/adaptive-learning-plan.md",
+        "references/testdaf-c1-c2-adaptive-plan.md",
+        "references/advanced-learning-design-evidence.md",
+        "references/testdaf-plan-source-ledger.md",
+        "references/learning-design-evidence.md",
+        "references/cefr-c1-c2-standard.md",
+        "references/academic-language-functions.md"
+      ],
+      "external_sources_used": [
+        "WEB-B3-CEFR-CV-2020"
+      ],
+      "adjudication": "Not performed by generation agent; parent adjudicates the captured actual reply."
+    }
+  ]
+}

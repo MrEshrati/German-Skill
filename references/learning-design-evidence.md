@@ -4,6 +4,8 @@ Research snapshot: **2026-08-24**.
 
 Use this reference to justify and bound the decisions in `adaptive-learning-plan.md`. It is not a catalogue of effect sizes to paste into learner advice. No reviewed study validates a complete German CEFR-B2 planning algorithm, a universal weekly workload, or a personal hours-to-B2 conversion.
 
+The independently dated [advanced applicability and research supplement](advanced-learning-design-evidence.md) supports the [TestDaF/C1–C2 planning application](testdaf-c1-c2-adaptive-plan.md). Its [plan-source ledger](testdaf-plan-source-ledger.md) records new inspections without refreshing the historical cards below. The shared P0–P8 procedure and advanced examples are coaching designs; no source validates a complete personal German C1/C2 timetable, TDN forecast or universal optimal allocation.
+
 ## Evidence classes
 
 | Class | Valid use | Required limit |

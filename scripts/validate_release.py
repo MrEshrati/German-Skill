@@ -148,6 +148,27 @@ SPEAKING_TASKS = {
     **{f"P{n}": "Paper" for n in range(1, 8)},
 }
 SPEAKING_CONTROLLING_SOURCES = {"SPEAK-D-01", "SPEAK-D-02", "SPEAK-P-01", "SPEAK-P-02"}
+PLAN_LEDGER = "references/testdaf-plan-source-ledger.md"
+PLAN_APPLICATION = "references/testdaf-c1-c2-adaptive-plan.md"
+PLAN_EXAMPLES = "references/testdaf-c1-c2-plan-examples.md"
+PLAN_FILES = (
+    PLAN_APPLICATION,
+    "references/advanced-learning-design-evidence.md",
+    PLAN_LEDGER,
+    PLAN_EXAMPLES,
+    "references/adaptive-learning-plan.md",
+    "references/learning-design-evidence.md",
+)
+PLAN_TRACK_HEADERS = ("ID", "Goal", "Evidence basis", "Planning scope")
+PLAN_TRACKS = {"ADMISSION-4", "STRETCH-5", "GENERAL-C2"}
+PLAN_SECTION_HEADERS = ("Section", "Workflow", "Original practice", "Condition")
+PLAN_SECTION_ROUTES = {
+    "Lesen": ("references/reading-strategy-cards.md", "references/academic-reading-practice.md"),
+    "Hören": ("references/listening-media-contract.md", "references/academic-listening-practice.md"),
+    "Schreiben": ("references/writing-evaluation-protocol.md", "references/academic-writing-practice.md"),
+    "Sprechen": ("references/testdaf-speaking-control.md", "references/academic-speaking-practice.md"),
+}
+PLAN_BUDGET_HEADERS = ("Block", "Minutes", "Status", "Purpose / evidence", "Completion / follow-up")
 
 UPGRADE_FILES = (
     "references/testdaf-c1-c2-upgrade-roadmap.md",
@@ -160,6 +181,7 @@ UPGRADE_FILES = (
     *LISTENING_FILES,
     *WRITING_FILES,
     *SPEAKING_FILES,
+    *PLAN_FILES,
 )
 LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
 RELEASE_STREAMS = (
@@ -1263,6 +1285,178 @@ def _validate_speaking_coverage(texts: dict[str, str], source_ids: set[str], iss
         issues.append(Issue("INVALID_SPEAKING_GRAPHIC", asset, str(exc)))
 
 
+def _validate_plan_sources(texts: dict[str, str], as_of: dt.date, issues: list[Issue]) -> set[str]:
+    """Planning owns its review; fixed research acquires no provider expiry."""
+    text = _active_markdown(texts.get(PLAN_LEDGER, ""))
+    if not text.strip():
+        issues.append(Issue("EMPTY_PLAN_LEDGER", PLAN_LEDGER, "planning source evidence is empty"))
+        return set()
+    value = _first_match(r"^Plan review:\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text,
+                         "MISSING_PLAN_SNAPSHOT", PLAN_LEDGER, issues)
+    snapshot = _parse_date(value, "INVALID_PLAN_SNAPSHOT", PLAN_LEDGER, issues) if value else None
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("PLAN_SNAPSHOT_FROM_FUTURE", PLAN_LEDGER, str(snapshot)))
+    table = _section_table(text, "## Active source ledger", PLAN_LEDGER, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", PLAN_LEDGER, "expected exactly 11 source columns"))
+    if not table or len(table) < 2:
+        issues.append(Issue("EMPTY_PLAN_LEDGER", PLAN_LEDGER, "planning source records are missing"))
+    rows = table[1:] if table else []
+    source_ids = _validate_source_ledger(rows, PLAN_LEDGER, snapshot, as_of, issues, {}, staged=True)
+    for row in rows:
+        if len(row) != len(SOURCE_HEADERS):
+            continue
+        if not row[0].startswith("PLAN-R-"):
+            issues.append(Issue("INVALID_PLAN_SOURCE_ID", PLAN_LEDGER, row[0]))
+        if row[-1] and not re.match(r"^(?:Active|Superseded|Unresolved|Partial)\b", row[-1], re.IGNORECASE):
+            issues.append(Issue("INVALID_PLAN_SOURCE_STATUS", PLAN_LEDGER, f"{row[0]}: {row[-1]}"))
+    return source_ids
+
+
+def _plan_numbered_sections(
+    text: str, path: str, expected: tuple[str, ...], kind: str, issues: list[Issue],
+) -> dict[str, str]:
+    """Require active numbered sections, without matching their natural-language titles."""
+    pattern = rf"^## ({expected[0][0]}\d+)(?=\s|$)[^\n]*(?:\n|\Z)(.*?)(?=^## |\Z)"
+    matches = list(re.finditer(pattern, text, re.MULTILINE | re.DOTALL))
+    actual = [match[1] for match in matches]
+    if actual != list(expected):
+        issues.append(Issue(f"PLAN_{kind}_SEQUENCE", path, f"expected {list(expected)}; found {actual}"))
+    sections: dict[str, str] = {}
+    for match in matches:
+        sections.setdefault(match[1], match[2])
+        if not re.sub(r"^#{1,6}\s+.*$", "", match[2], flags=re.MULTILINE).strip():
+            issues.append(Issue(f"EMPTY_PLAN_{kind}", path, match[1]))
+    return sections
+
+
+def _plan_budget_marker(text: str, case: str, label: str, issues: list[Issue]) -> int | None:
+    values = re.findall(rf"\b{re.escape(label)}:\s*\*\*(\d+) minutes/week\*\*", text)
+    if len(values) != 1:
+        issues.append(Issue("PLAN_BUDGET_MARKER", PLAN_EXAMPLES,
+                            f"{case}: {label} requires exactly one minute record"))
+        return None
+    value = int(values[0])
+    if value == 0 and label != "Optional total":
+        issues.append(Issue("INVALID_PLAN_CAPACITY", PLAN_EXAMPLES, f"{case}: {label} must be positive"))
+    return value
+
+
+def _plan_markdown_tables(text: str) -> list[list[list[str]]]:
+    """Keep separate tables separate, including the evidence and budget tables in a case."""
+    tables: list[list[list[str]]] = []
+    current: list[list[str]] = []
+    for line in [*text.splitlines(), ""]:
+        if line.strip().startswith("|"):
+            current.append(_row_cells(line))
+        elif current:
+            tables.append(current)
+            current = []
+    return tables
+
+
+def _validate_plan_budget(case: str, text: str, issues: list[Issue]) -> None:
+    capacity = _plan_budget_marker(text, case, "Reliable capacity", issues)
+    declared = {status: _plan_budget_marker(text, case, label, issues)
+                for status, label in (("core", "Core total"), ("optional", "Optional total"))}
+    if case == "E5":
+        previous = _plan_budget_marker(text, case, "Previous capacity", issues)
+        if previous is not None and capacity is not None and capacity >= previous:
+            issues.append(Issue("PLAN_RECOVERY_CAPACITY", PLAN_EXAMPLES,
+                                f"{case}: current capacity {capacity} is not below previous {previous}"))
+    tables = [table for table in _plan_markdown_tables(text)
+              if table[0][0] == "Block" or {"Minutes", "Status"}.issubset(table[0])]
+    if not tables:
+        issues.append(Issue("MISSING_PLAN_BUDGET_TABLE", PLAN_EXAMPLES, case))
+        return
+    if len(tables) != 1:
+        issues.append(Issue("DUPLICATE_PLAN_BUDGET_TABLE", PLAN_EXAMPLES, case))
+    table = tables[0]
+    if tuple(table[0]) != PLAN_BUDGET_HEADERS:
+        issues.append(Issue("PLAN_BUDGET_SCHEMA", PLAN_EXAMPLES, case))
+        return
+    if len(table) < 3:
+        issues.append(Issue("EMPTY_PLAN_BUDGET", PLAN_EXAMPLES, case))
+        return
+    if not _is_separator(table[1]):
+        issues.append(Issue("MALFORMED_TABLE", PLAN_EXAMPLES, f"{case}: missing budget separator"))
+    totals = {"core": 0, "optional": 0}
+    seen: set[str] = set()
+    for row in table[2:]:
+        if len(row) != len(PLAN_BUDGET_HEADERS):
+            issues.append(Issue("PLAN_BUDGET_COLUMNS", PLAN_EXAMPLES, f"{case}: {row}"))
+            continue
+        block, minutes, status, purpose, follow_up = row
+        identifier = " ".join(block.split()).casefold()
+        if identifier in seen:
+            issues.append(Issue("DUPLICATE_PLAN_BLOCK", PLAN_EXAMPLES, f"{case}: {block}"))
+        seen.add(identifier)
+        if not all((block, purpose, follow_up)):
+            issues.append(Issue("EMPTY_PLAN_BLOCK_FIELD", PLAN_EXAMPLES, f"{case}: {block}"))
+        if not re.fullmatch(r"[0-9]+", minutes) or int(minutes) <= 0:
+            issues.append(Issue("INVALID_PLAN_BLOCK_MINUTES", PLAN_EXAMPLES, f"{case}: {block}: {minutes}"))
+            continue
+        if status not in totals:
+            issues.append(Issue("INVALID_PLAN_BLOCK_STATUS", PLAN_EXAMPLES, f"{case}: {block}: {status}"))
+            continue
+        totals[status] += int(minutes)
+    for status, total in totals.items():
+        if declared[status] is not None and total != declared[status]:
+            issues.append(Issue("PLAN_BUDGET_TOTAL_MISMATCH", PLAN_EXAMPLES,
+                                f"{case}: {status} rows total {total}; declared {declared[status]}"))
+    if capacity is not None and (totals["core"] > capacity or
+                                 (declared["core"] is not None and declared["core"] > capacity)):
+        issues.append(Issue("PLAN_CORE_OVER_CAPACITY", PLAN_EXAMPLES, f"{case}: reliable floor {capacity}"))
+
+
+def _validate_plan_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
+    """Check dependency shape and example arithmetic, not coaching efficacy or readiness."""
+    active = {resource: _active_markdown(texts.get(resource, "")) for resource in PLAN_FILES}
+    for resource, content in active.items():
+        if not re.sub(r"^#{1,6}\s+.*$", "", content, flags=re.MULTILINE).strip():
+            issues.append(Issue("EMPTY_PLAN_RESOURCE", resource, "active planning content is missing"))
+        # Applicability tables and source cards also use bare IDs. Resolve those,
+        # as well as grouped bracket citations, without treating a track ID as a source.
+        for match in SOURCE_ID_RE.finditer(content):
+            cited = match[0]
+            if content[match.end():].startswith("-*"):
+                continue  # A namespace description such as PLAN-R-* is not a source record.
+            if cited.startswith(("PLAN-", "LD-", "READ-R-", "LIST-R-", "WRITE-R-", "SPEAK-R-")) and cited not in source_ids:
+                issues.append(Issue("UNRESOLVED_PLAN_CITATION", resource, cited))
+    application = active[PLAN_APPLICATION]
+    _plan_numbered_sections(application, PLAN_APPLICATION,
+                            tuple(f"P{n}" for n in range(9)), "STATE", issues)
+    for heading, headers, allowed, kind in (
+        ("### Advanced planning tracks", PLAN_TRACK_HEADERS, PLAN_TRACKS, "TRACK"),
+        ("### Section evidence routes", PLAN_SECTION_HEADERS, set(PLAN_SECTION_ROUTES), "SECTION"),
+    ):
+        table = _section_table(application, heading, PLAN_APPLICATION, issues)
+        if table and tuple(table[0]) != headers:
+            issues.append(Issue(f"PLAN_{kind}_SCHEMA", PLAN_APPLICATION, heading))
+        seen: set[str] = set()
+        for row in table[1:]:
+            if len(row) != len(headers):
+                issues.append(Issue(f"PLAN_{kind}_COLUMNS", PLAN_APPLICATION, str(row)))
+                continue
+            name = row[0]
+            if name in seen:
+                issues.append(Issue(f"DUPLICATE_PLAN_{kind}", PLAN_APPLICATION, name))
+            seen.add(name)
+            if name not in allowed:
+                issues.append(Issue(f"UNKNOWN_PLAN_{kind}", PLAN_APPLICATION, name))
+            if not all(row):
+                issues.append(Issue(f"EMPTY_PLAN_{kind}_FIELD", PLAN_APPLICATION, name))
+            if kind == "SECTION" and name in PLAN_SECTION_ROUTES and tuple(row[1:3]) != PLAN_SECTION_ROUTES[name]:
+                issues.append(Issue("PLAN_SECTION_ROUTE_MISMATCH", PLAN_APPLICATION, name))
+        for missing in allowed - seen:
+            issues.append(Issue(f"MISSING_PLAN_{kind}", PLAN_APPLICATION, missing))
+    examples = _plan_numbered_sections(active[PLAN_EXAMPLES], PLAN_EXAMPLES,
+                                       tuple(f"E{n}" for n in range(1, 6)), "EXAMPLE", issues)
+    for case, content in examples.items():
+        if case in {f"E{n}" for n in range(1, 6)}:
+            _validate_plan_budget(case, content, issues)
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -1297,6 +1491,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.update(WRITING_FILES)
     if any((root / path).is_file() for path in SPEAKING_FILES[:6]):
         required.update(SPEAKING_FILES)
+    if any((root / path).is_file() for path in PLAN_FILES[:4]):
+        required.update(PLAN_FILES)
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
@@ -1349,6 +1545,12 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
             issues.append(Issue("DUPLICATE_SOURCE_ID", SPEAKING_LEDGER, duplicate))
         source_ids.update(speaking_ids)
         _validate_speaking_coverage(texts, source_ids, issues)
+    if PLAN_LEDGER in texts:
+        plan_ids = _validate_plan_sources(texts, as_of, issues)
+        for duplicate in source_ids & plan_ids:
+            issues.append(Issue("DUPLICATE_SOURCE_ID", PLAN_LEDGER, duplicate))
+        source_ids.update(plan_ids)
+        _validate_plan_coverage(texts, source_ids, issues)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)
