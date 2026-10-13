@@ -1,18 +1,18 @@
 # Coach German
 
-Current version: **2.0.0-dev.8** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.0.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-10-13**
 
-Release state: **Development**. This is an integration date, not a blanket source refresh. Last stable release: **1.0.0**.
+Release state: **Candidate — unreleased**. Final publication requires all four streams in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). The integration date does not refresh historical sources. Last published stable release: **1.0.0**.
 
-Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; the full TestDaF coaching workflows are being implemented in stages.
+Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
 The [capability table](references/scope-routing.md) is the authority for current scope. Separate TestDaF reading, conditional listening, formative writing/speaking and dedicated [adaptive plans](references/testdaf-c1-c2-adaptive-plan.md), dated whole-exam profiles and a university-language verification workflow are available. Original listening/speaking recordings remain unproduced/unheard; text alternatives support declared text study or rehearsal. The [result checker](scripts/check_testdaf_results.py), [conditional integrated mock protocol](references/testdaf-mock-protocol.md) and advanced [readiness evidence review](references/readiness-decision-protocol.md) are available. Actual full delivery requires complete reviewed materials/media/capture; no current runnable complete original bundle, official-equivalent productive TDN grading or future pass forecast is claimed. Existing ÖSD, Goethe and telc B2 workflows remain supported when selected. Mutable facts require current official verification before consequential use.
 
 ## C1–C2 and TestDaF upgrade progress
 
-The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduced the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Step 4 extends advanced grammar, lexical precision, and academic language functions. Stable 2.0.0 remains a later milestone.
+The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduced the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Step 4 extends advanced grammar, lexical precision, and academic language functions. Step 11 is preparing the unreleased 2.0.0 candidate.
 
 Step 1 research remains in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These support factual guidance; a researched profile alone does not activate an exam workflow.
 
@@ -72,6 +72,8 @@ The stable 1.0.0 baseline integrated Work Packages 0–10. Its B2 protocols, pro
 - Study hours, teaching-unit estimates, app streaks, flashcard scores, and calendar completion do not establish a personal B2 date or guaranteed result.
 - The skill uses public sample material or original practice material. It does not reproduce confidential, leaked, or substantial copyrighted exam content.
 - General academic C1/C2 objectives, original practice and provisional activity feedback are available. TestDaF result comparison, conditional mock orchestration and evidence/gap readiness are implemented as listed in the capability table. Full delivery requires reviewed materials/media/capture; official-equivalent productive grading and pass forecasts remain unavailable. B2 simulation/scoring retains its documented variants; other certificate exams need separate implemented profiles.
+
+Step 11 prepares the stable package, trims repeated entrypoint instructions, rechecks controlling official sources and preserves historical research. The [TestDaF review](references/release-source-review-2.0.0-testdaf.md), [B2 review](references/release-source-review-2.0.0-b2.md) and [independent static audit](references/release-independent-review-2.0.0.json) are separate from fresh frozen-candidate behavior and final publication. See the [release evidence](references/release-evidence-2.0.0.md) for actual pending/completed gates.
 
 ## Install
 
@@ -229,6 +231,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.0.0 | 2026-10-13 | Candidate | Prepared TestDaF/C1–C2 package with preserved B2/research, current source review and strict release gates; unreleased until actual evidence is complete |
 | 2.0.0-dev.8 | 2026-10-13 | Development | Independent TestDaF recorded-result checker, partial/combined provenance, conditional integrated mock orchestration, evidence/gap readiness and bounded calibration review, dated university comparison; 236 tests and scoped checks passed; no productive TDN grading or pass forecast |
 | 2.0.0-dev.7 | 2026-10-12 | Development | Dedicated adaptive TestDaF/C1–C2 plans, four separate section records and mandatory/elective target distinctions, feasible schedules and recovery, five examples and bounded planning research; 182 tests, repository/package validation, independent review, six bounded behavioral cases and preservation checks passed; no result checker, complete faithful mock or readiness activation |
 | 2.0.0-dev.6 | 2026-10-11 | Development | All digital/paper speaking types, fourteen original task/cue/source specifications, guarded recorded-response practice and formative feedback, separate C2 interaction and audio/text boundaries, independent speaking review and structural coverage checks; 153 final tests, repository/package validation, six bounded behavioral cases and preservation checks passed on Oct-12; recordings unproduced; no productive TDN grading, mocks or readiness activation |

@@ -98,7 +98,9 @@ The default admission-language target is **at least TDN 4 in every section**, wi
 
 Paper results are generally available in the participant portal approximately **six weeks** after the test. Results are reported by section; the certificate is indefinitely valid, although a university may require recent evidence. Current BVB describes downloading/printing the certificate or supplying its PDF to a university/uni-assist. `[TD-P-05: results / validity; TD-P-19 BVB 7.2]`
 
-All four sections must be taken in the same sitting; sections cannot be individually booked or retaken. The entire exam can be repeated as often as needed. Paper results from separate sittings cannot be combined into the new digital combined certificate. The results FAQ's 2026 combination exception explicitly concerns **digital** exams. `[TD-P-03 §§4, 7; TD-P-06: individual sections / retakes; TD-P-05: combining results]`
+Ordinary bookings and retakes comprise all four sections in the same sitting; ordinary section-only booking is unavailable. The entire exam can be repeated as often as needed. Paper results from separate sittings cannot be combined into the new digital combined certificate. The results FAQ's 2026 combination exception explicitly concerns **digital** exams. `[TD-P-03 §§4, 7; TD-P-06: individual sections / retakes; TD-P-05: combining results]`
+
+The technical-defect exception is separate: BVB 7.3 provides a partial certificate when an affected section cannot be assessed and a right to repeat that section at a subsequent examination date. An omitted result is unknown, not zero; follow the [result contract](testdaf-result-interpretation.md) and confirm the issuer/centre procedure and receiving institution's evidence requirements. This qualification was rechecked on 2026-10-13; it does not make ordinary booking modular. `[TD-P-19 BVB 7.3]`
 
 A paid result review must be requested through the participant portal within four weeks of result notification. Current FAQ/BVB procedure takes precedence for contact/action over a dated model booklet or older contact address; confirm current fees when needed. `[TD-P-05: result review; TD-P-19 BVB 7.4; TD-P-03 §10]`
 

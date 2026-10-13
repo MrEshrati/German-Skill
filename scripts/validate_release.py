@@ -816,9 +816,23 @@ def _source_tables(text: str, path: str, issues: list[Issue]) -> list[list[str]]
 def _validate_testdaf_profiles(
     texts: dict[str, str], source_ids: set[str], issues: list[Issue],
 ) -> None:
+    ledger_path = "references/testdaf-source-ledger.md"
+    statuses = {row[0]: row[-1].strip().casefold()
+                for row in _source_tables(texts.get(ledger_path, ""), ledger_path, [])}
+    # Retiring core structure/evaluation support cannot leave its profile active.
+    # Historical staged verification labels remain valid; unresolved media and
+    # alternate-access records are intentionally not controlling sources here.
+    controls = {
+        "references/exam-testdaf-digital.md": ("TD-D-01", "TD-D-02"),
+        "references/exam-testdaf-paper.md": ("TD-P-01", "TD-P-02"),
+    }
     for path, (provider, headings) in TESTDAF_PROFILES.items():
         if path not in texts:
             continue
+        for source_id in controls[path]:
+            if statuses.get(source_id, "").startswith(("unresolved", "superseded")):
+                issues.append(Issue("INACTIVE_TESTDAF_CONTROL_SOURCE", ledger_path,
+                                    f"{source_id}: retire or replace the dependent profile claims"))
         text = texts[path]
         for heading in headings:
             if not _heading_block(text, heading):

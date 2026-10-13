@@ -435,10 +435,12 @@ class ReleaseValidationTests(unittest.TestCase):
 
     def test_2_x_stable_needs_its_own_complete_release_evidence(self):
         self._set_current_version("2.0.0")
+        (self.repo / "references/release-evidence-2.0.0.md").unlink(missing_ok=True)
         self._assert_has_issue("MISSING_FILE", "references/release-evidence-2.0.0.md")
 
     def test_stable_candidate_has_no_evidence_escape(self):
         self._set_current_version("2.0.0", state="Candidate")
+        (self.repo / "references/release-evidence-2.0.0.md").unlink(missing_ok=True)
         self._assert_has_issue("MISSING_FILE", "references/release-evidence-2.0.0.md")
 
     def test_complete_stable_evidence_passes_for_later_majors(self):
@@ -518,6 +520,20 @@ class ReleaseValidationTests(unittest.TestCase):
         self._set_current_version("2.0.0-dev.1")
         self._set_source_field("TD-D-01", "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), TD_LEDGER)
         self._assert_only_issue("STALE_PROVIDER_SOURCE", TD_LEDGER)
+
+    def test_testdaf_control_sources_cannot_be_retired_while_profile_remains(self):
+        original = self._read(TD_LEDGER)
+        for source_id in ("TD-D-01", "TD-D-02", "TD-P-01", "TD-P-02"):
+            for status in ("Unresolved", "Superseded by replacement pending profile migration"):
+                with self.subTest(source=source_id, status=status):
+                    self._write(TD_LEDGER, original)
+                    self._set_source_field(source_id, "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), TD_LEDGER)
+                    self._set_source_field(source_id, "Status", status, TD_LEDGER)
+                    self._assert_only_issue("INACTIVE_TESTDAF_CONTROL_SOURCE", TD_LEDGER)
+
+    def test_testdaf_unresolved_noncontrolling_media_keeps_its_access_limit(self):
+        self._set_source_field("TD-P-A01", "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), TD_LEDGER)
+        self.assertEqual(self._issues(), [])
 
     def test_provider_freshness_includes_exact_92_day_boundary(self):
         self._set_current_version("2.0.0-dev.1")

@@ -1,8 +1,8 @@
 # Scope and request routing
 
-## Current development scope
+## Supported scope
 
-The renamed `coach-german` skill is moving toward stable 2.0.0 under the [upgrade roadmap](testdaf-c1-c2-upgrade-roadmap.md). Its capability table below controls eligibility; a source profile or a desired target never enables an unfinished workflow.
+The `coach-german` skill follows the [upgrade roadmap](testdaf-c1-c2-upgrade-roadmap.md). Its capability table below controls eligibility; a source profile or a desired target never enables an unfinished workflow.
 
 TestDaF is the primary exam pathway. Default to **≥TDN 4 in each of Lesen, Hören, Schreiben, and Sprechen**, with optional TDN 5 section goals. Preserve explicit or established user choices, including ÖSD, Goethe, telc B2, or broader C2 learning. Do not force a learner pursuing general C2 development into an exam.
 
@@ -76,7 +76,7 @@ Use the highest useful **eligible** scope: supported provider work, provider-awa
 - A C2 essay without a prompt gets text-visible language/discourse feedback through the advanced writing extension; task fulfilment, absent-source fidelity and whole-level claims stay unavailable. Optional level-target rewriting remains assisted teaching.
 - Transcript-only advanced speech gets provenance-aware content/language feedback through the speaking route; sound criteria remain unobserved. Normalised or uncertain ASR limits exact quotations/error counts and does not prove spontaneous oral control.
 - An unspecified TestDaF format permits general academic practice; clarify format before comparing timings, navigation or recording procedures.
-- A full TestDaF simulation request gets a brief development boundary and useful original practice. Reading tasks use the selected card with static-response substitutions disclosed. Listening and speaking use actual accessible inputs under their media/control contracts, or declared text study and recording specifications when audio is absent. Neutral speaking ends and locks evidence before teaching. Never invent playback, exact platform behaviour, official points or a full-mock label.
+- A full TestDaF simulation request uses the complete-form preflight or offers useful declared partial/adapted practice. Reading tasks use the selected card with static-response substitutions disclosed. Listening and speaking use actual accessible inputs under their media/control contracts, or declared text study when audio is absent. Neutral speaking ends and locks evidence before teaching. Never invent playback, exact platform behaviour, official points or a full-mock label.
 - An established TestDaF 5/5/5/3 profile misses the default four-section target; a stronger total cannot repair the deficient section. Institutional comparisons still require the actual requirement.
 - An official combined digital certificate needs its own provider-issued provenance and verified institutional acceptance; do not manufacture a certificate from best practice or mixed-format results.
 - A complete B2 writing task uses the selected legacy protocol/card; missing required tasks withhold the module outcome. telc writing alone remains a contribution rather than a standalone pass.

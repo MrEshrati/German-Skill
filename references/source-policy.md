@@ -153,13 +153,15 @@ Development milestones use explicit prerelease metadata and the capability table
 
 Because test results cannot already exist inside the commit they attest, one final evidence-only attestation commit may follow the frozen candidate. It may change only the named release-evidence record, must identify the tested candidate and the attestation commit's one-file diff, and must not change runtime instructions, routes, source claims, scoring, validators, tests, version metadata, or acceptance expectations. Re-run the deterministic repository and official package validators on the attested HEAD. Any other post-freeze change invalidates the affected gate and requires a new candidate plus proportionate retesting.
 
+An unreleased stable Candidate may contain a pending evidence record while its gates are being executed. The ordinary validator must reject that state: only expected issues in that evidence file may be described as **core preflight clear; release unready**, never as a release PASS. After actual checks, a Candidate-to-Complete metadata promotion requires a new frozen candidate and the affected gates to rerun. Preserve both commit identities and the exact metadata diff; recheck any changed runtime resources consumed by behavioural evaluators. The final ordinary, unfiltered repository gate and package gate must pass on the attested HEAD. No pending placeholder is replaced by an invented result.
+
 The deterministic validator reports reproducible repository invariants; the recorded live review proves only that named official sources were reachable and supported the stated claims on the retrieval date; forward tests sample behavior but do not prove universal reliability. Keep those three evidence streams separate.
 
 ### Version-independent evidence contract
 
 SemVer prerelease/build identifiers are supported. Prereleases use `Release state: Development`; stable releases use `Candidate` or `Complete`. Every version retains applicable source/resource/freshness and historical B2 checks. The [profile registry](version-ledger.md) records exactly one snapshot/status per supported provider; only the three B2 snapshots govern the B2 calculator. TestDaF records use their separate ledger. This architecture does not infer source freshness from the current major version.
 
-For stable 2.x and later, both Candidate and Complete states require `references/release-evidence-{VERSION}.md`, with:
+For stable 2.x and later, passing the ordinary release-readiness validator in either Candidate or Complete state requires `references/release-evidence-{VERSION}.md`, with:
 
 - A `Release identity` table (`Field | Value`) containing exact `Version`, exact integration `Source snapshot`, `Frozen candidate commit` as a complete lowercase 40- or 64-character Git object ID, and `Evidence status` equal to `Complete`.
 - A `Gate results` table (`Stream | Result | Evidence`) with exactly four distinct streams: `Live-source review`, `Deterministic checks`, `Skill-package validation`, and `Independent behavioural tests`. Each result is `PASS` and points to a substantive record; empty or pending/not-run placeholders fail.

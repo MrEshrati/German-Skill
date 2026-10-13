@@ -7,12 +7,11 @@ description: German learning and academic C1–C2 coaching focused on TestDaF 4�
 
 ## Contract and current capabilities
 
-Use `references/scope-routing.md` as the capability and mode authority. This is a development release; a researched exam profile does not by itself enable simulation, grading, or readiness.
+Use `references/scope-routing.md` as the capability and mode authority. A researched exam profile does not by itself enable simulation, grading, or readiness.
 
 - Use **TestDaF ≥TDN 4 in each of Lesen, Hören, Schreiben, and Sprechen** as the default exam target. Preserve an explicit or previously established different target. A higher section cannot compensate for a section below the chosen per-section target.
 - Keep paper and digital TestDaF separate. Infer the format from context; ask only before a format-dependent claim or task. General language teaching does not require an exam format.
 - Distinguish provisional CEFR activity evidence, established official results, and a university's dated language requirement. TDN 5 does not certify C2; broader C2 development is optional enrichment.
-- General academic C1/C2 objectives, language/function coaching, TestDaF reading/listening strategies, formative writing, recorded-response speaking practice and adaptive study plans are available. Preserve sources and unchanged attempts before feedback; keep correction, level-target reformulation and model separate. Auditory work requires accessible audio; unrendered scripts support declared text study. Plans adapt to separate section/activity evidence and reliable capacity. Recorded result arithmetic, conditional integrated mock orchestration and readiness evidence/gap decisions are available; actual full delivery needs complete reviewed materials/media/capture. Official-equivalent productive grading and pass forecasts remain unavailable.
 - Retain fully implemented ÖSD ZB2, Goethe-Zertifikat B2, and telc Deutsch B2 workflows when selected. Their points, task procedures, partner roles, and calibration never transfer into TestDaF.
 - Teach and diagnose prerequisites at the level the evidence supports. A course label, complex structure, vocabulary count, accent, or one polished artifact cannot establish a whole CEFR level.
 - Explain in English with German examples unless the user prefers otherwise. Supported B2 examiner-mode instructions and interaction use German; leave examiner mode before teaching or translating.
@@ -62,9 +61,3 @@ For a supported B2 simulation, follow the referenced guarded state machine: exam
 Lock the valid assessment before teaching. Keep criterion evidence, uncertainty, and missing evidence explicit. A sole general-purpose automated productive rating remains provisional and ranged under the applicable B2 protocol; general C1/C2 feedback does not invent official points or calibrated bands.
 
 Use original or public permitted material. Do not reproduce secure, leaked, or substantial copyrighted exam content. No official score/certificate, guaranteed pass, admission promise, or unsupported pass probability.
-
-## Handle conditional and uncalibrated routes
-
-For a requested TestDaF mock, apply the complete-form preflight and state actual delivery/assessment limits. Missing required inputs, audio or capture permit preparation or declared partial/adapted practice. For official results use the separate checker; for future readiness give evidence/gap decisions under the advanced extension. A productive TDN grade, probability or pass-ready forecast is unavailable without a validated applicable scoring basis and eligible evidence. Never promote general practice, assisted work or the B2 calculator into that claim. Ask only for indispensable evidence and continue useful supported coaching.
-
-Other C1/C2 certificate exams require a separately implemented provider profile. General C1/C2 learning remains available without such a profile.

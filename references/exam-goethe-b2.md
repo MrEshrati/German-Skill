@@ -2,6 +2,8 @@
 
 **Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-08-26
 
+Current-release check: the [Oct-13 B2 source review](release-source-review-2.0.0-b2.md) reconfirms the inspected rules and records current canonical landing/material URLs. Historical source dates and calculator snapshot remain unchanged.
+
 **Profile:** Goethe-Zertifikat B2 for adults or young learners
 
 **Controlling rule:** the 2025 Exam Guidelines and B2 Terms and Conditions govern administration and results; the August 2025 public model sets supply current task and rubric detail.
@@ -90,14 +92,14 @@ Passed modules may be repeated without a numerical limit, subject to centre capa
 
 Sources were originally retrieved 2026-08-19; the public receptive models, writing evidence, and B2 Terms and Conditions were rechecked 2026-08-22; speaking task, rubric, examiner, and public-video evidence was rechecked 2026-08-23; the complete active official set was rechecked 2026-08-26. No numeric or procedural rule changed in the 2026-08-26 review, and no newer controlling B2 rule, model, conversion, or rubric was located.
 
-- **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/prf/gzb2.html), current page.
+- **G-LAND:** Goethe-Institut, [Goethe-Zertifikat B2](https://www.goethe.de/ins/de/de/prf/gzb2.cfm), current page.
 - **G-PO:** Goethe-Institut, [Prüfungsordnung / Exam Guidelines](https://www.goethe.de/pro/relaunch/prf/de/Pruefungsordnung.pdf), version 2025-09-01; printed pp. 3–4, 9–10, 13–15, 20–21.
 - **G-DFB:** Goethe-Institut, [Durchführungsbestimmungen Goethe-Zertifikat B2](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf), version 2025-09-01; printed pp. 3–17; German controls.
 - **G-MODEL-A:** Goethe-Institut, [Modellsatz Erwachsene](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), second edition 2025-08; pp. 6–50.
 - **G-MODEL-Y:** Goethe-Institut, [Modellsatz Jugendliche](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), second edition 2025-08; pp. 6–50.
 - **G-RESULTS:** Goethe-Institut, [Informationen zu den Prüfungsergebnissen B2](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
 - **G-PRACTICE:** Goethe-Institut, [Prüfungstraining B2](https://www.goethe.de/de/spr/prf/ueb/pb2.html), current public-model entry point.
-- **G-SPEAK-VIDEO:** Goethe-Institut, [official B2 practice-material page](https://www.goethe.de/ins/de/de/prf/prf/gzb2/ue9.html), current page; embedded 16:13 adult pair demonstration without public criterion scores.
+- **G-SPEAK-VIDEO:** Goethe-Institut, [official B2 practice-material page](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html), current page; embedded 16:13 adult pair demonstration without public criterion scores.
 - **G-BFU:** Goethe-Institut, [legacy accessible writing portal](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and [legacy help](https://bfu.goethe.de/b2_mod_2MX6/hilfe.php), ©2018; superseded for conflicting length and delivery wording.
 
 Conflict decisions: the 2025 rules and model PDFs control over the obsolete pre-modular B2 handbook and conflicting delivery/length wording on the accessible ©2018 practice portal. Legacy form codes printed inside the current model PDFs are document identifiers, not evidence that an older model supersedes the current second-edition publication. `[G-BFU]`

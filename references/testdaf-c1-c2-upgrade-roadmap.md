@@ -48,8 +48,8 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | 7 | Implement TestDaF writing and C1–C2 writing feedback | Complete, 2026-10-10; pushed as af9fd67; development version 2.0.0-dev.5; bounded checks in the step-7 verification record |
 | 8 | Implement TestDaF speaking and C1–C2 oral coaching | Complete, 2026-10-12; pushed as 87abb72; development version 2.0.0-dev.6; source review 2026-10-11 retained |
 | 9 | Build adaptive TestDaF and C1–C2 learning plans | Complete, 2026-10-12; pushed as 07d78c2; 2.0.0-dev.7 |
-| 10 | Implement result checks, integrated mocks, and four-section readiness | Complete and checked, 2026-10-13; 2.0.0-dev.8; this record precedes commit/push; source reviews remain Oct-12 |
-| 11 | Independently validate and release version 2.0.0 | Pending |
+| 10 | Implement result checks, integrated mocks, and four-section readiness | Complete, 2026-10-13; pushed as 8bcd4f4; 2.0.0-dev.8; source reviews remain Oct-12 |
+| 11 | Independently validate and release version 2.0.0 | Candidate preparation in progress, 2026-10-13; publication requires actual final gates |
 
 ### Step 0 — Roadmap and baseline
 
@@ -222,6 +222,8 @@ Cover both formats across reading, listening, writing, and recorded speaking; ad
 **Acceptance:** Source review, deterministic tests, structural package validation, and independent behavioural checks each pass. All applicable gates cover 2.x. Current capability claims match implemented routes; research provenance and old release evidence remain intact. Ratings remain provisional unless they interpret established official results. Publish 2.0.0 only after every required gate is satisfied; qualified human calibration remains necessary before stronger examiner-equivalence claims.
 
 **Commit:** `release: publish German coach 2.0.0 for TestDaF and C1-C2`
+
+**Candidate preparation — 2026-10-13:** Current official controlling-source reviews, preserved research, trimmed routing and a narrow retired-core-source guard are prepared. The [release record](release-evidence-2.0.0.md) distinguishes pending strict preflight, both frozen candidates, actual raw behavior and final gates. No publication or PASS is inferred from prepared metadata.
 
 ## Commit, push, and version procedure
 
