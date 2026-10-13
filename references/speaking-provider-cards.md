@@ -1,8 +1,8 @@
 # Speaking provider cards
 
-**Snapshot:** 2026-08-26
+**Current controlling-text snapshot:** 2026-10-13; historical baseline: 2026-08-26
 
-The complete active official provider set was rechecked on 2026-08-26. No speaking task, point grid, gate, examiner-process, interruption boundary, or public-sample calibration claim changed.
+The historical provider review was completed on 2026-08-26. The Oct-13 release review reopened controlling text; the late ÖSD current-link comparison selects Version 4.0. Its task functions, descriptors, numeric bands and starred-zero gates match Version 3.0. Public audiovisual performances were not newly heard or calibrated. See [dated review](release-source-review-2.0.0-b2.md).
 
 ## Use and isolation rule
 
@@ -21,11 +21,11 @@ Do not transfer:
 
 Every point estimate is provisional. The provider's authorised examiners and result process control official outcomes.
 
-For TestDaF, use the separately dated [digital](testdaf-speaking-digital.md) or [paper](testdaf-speaking-paper.md) card, independent [speaking ledger](testdaf-speaking-source-ledger.md) and [recorded-response control](testdaf-speaking-control.md). Task strategies and formative feedback are available; this route does not import the B2 point grids or paired roles. Its original prompt recordings remain Specification only, with declared text alternatives. The following B2 body and Aug-26 snapshot remain intact.
+For TestDaF, use the separately dated [digital](testdaf-speaking-digital.md) or [paper](testdaf-speaking-paper.md) card, independent [speaking ledger](testdaf-speaking-source-ledger.md) and [recorded-response control](testdaf-speaking-control.md). Task strategies and formative feedback are available; this route does not import the B2 point grids or paired roles. Its original prompt recordings remain Specification only, with declared text alternatives. The following B2 route retains its historical research, with the separately recorded current ÖSD rubric transition above.
 
 ## ÖSD Zertifikat B2
 
-**Snapshot:** 2026-08-25
+**Historical task-card baseline:** 2026-08-25; current controlling rubric reviewed 2026-10-13.
 
 **Scope:** general adult ZB2; youth topics must remain age-adapted and separate; excludes `/ Österreich` and `/ Pflege und medizinische Berufe`.
 
@@ -43,7 +43,7 @@ Detailed rules give approximately 15 minutes solo and 20 minutes paired; the cur
 
 Two authorised examiners conduct and rate the module. One moderates and the interlocutor supplies the solo partner or Task 2 follow-ups. Follow-ups should be short, clear, non-leading questions that elicit language rather than factual knowledge. Examiners take notes unobtrusively, rate independently, then seek consensus; the recording can be reviewed. Current general rules control unresolved rating disagreement. Candidates in a pair are rated individually, not comparatively. `[OSD-EXEC-2023; OSD-REG-2026; OSD-SPEAK-CHECKLIST-2023]`
 
-### Exact Version 3.0 grid
+### Exact current Version 4.0 grid
 
 | Criterion | Scope | Permitted points | Maximum |
 | --- | --- | --- | ---: |
@@ -54,7 +54,7 @@ Two authorised examiners conduct and rate the module. One moderates and the inte
 | Intelligibility, pronunciation, intonation, fluency | Global across all tasks | 7-6 / 5-4 / 3-2 / 1-0* | 7 |
 | Formal accuracy | Global across all tasks | 7-6 / 5-4 / 3-2 / 1-0* | 7 |
 
-The task criteria contribute 9 and the three global criteria 21, for 30 maximum. The derived shares are 30% and 70%; ÖSD does not publish those percentages as separate weights. Within the global bands, use only integer values printed by the 0-7 scale; never invent half-points. `[OSD-SPEAK-2024; OSD-SPEAK-INDIVIDUAL-2024]`
+The task criteria contribute 9 and the three global criteria 21, for 30 maximum. The derived shares are 30% and 70%; ÖSD does not publish those percentages as separate weights. Within the global bands, use only integer values printed by the 0-7 scale; never invent half-points. `[OSD-SPEAK-2026]`
 
 Global band meaning:
 
@@ -88,7 +88,7 @@ oral_pass =
 - 18-22: passed
 - 0-17 or any starred global zero: failed
 
-A zero in one task criterion is not an automatic oral failure. A zero in any global criterion fails even when the arithmetic total is 18 or more. `[OSD-SPEAK-2024; OSD-RESULT-2026]`
+A zero in one task criterion is not an automatic oral failure. A zero in any global criterion fails even when the arithmetic total is 18 or more. `[OSD-SPEAK-2026; OSD-RESULT-2026]`
 
 ### Administrative interruption boundary
 
@@ -116,6 +116,7 @@ They demonstrate flow, roles, and delivery. No public completed Version 3.0 scor
 
 - **OSD-B2-ALIGN:** [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current landing page.
 - **OSD-EXEC-2023:** [*Durchführungsbestimmungen ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01, especially pp. 8-12.
+- **OSD-SPEAK-2026:** [current *Auswertungsbogen Sprechen*, Version 4.0](https://osd.at/wp-content/uploads/2026/10/ZB2-AW_m_Ver.4.0_WEB_11_09_26.pdf), PDF p. 1; retrieved 2026-10-13; no printed effective date.
 - **OSD-SPEAK-2024:** [*Auswertungsbogen Sprechen*, Version 3.0](https://www.osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24.
 - **OSD-SPEAK-INDIVIDUAL-2024:** [*Einzelbewertung Sprechen*, Version 3.0](https://www.osd.at/wp-content/uploads/2024/08/ZB2_Einzelbewertung_m_Ver.3.0_13_08_24.pdf), 2024-08-13.
 - **OSD-SPEAK-CHECKLIST-2023:** [*Checkliste - Mündliche Prüfung Papierversion*](https://www.osd.at/wp-content/uploads/2024/01/checkliste-muendlich.pdf), November 2023.
@@ -125,7 +126,7 @@ They demonstrate flow, roles, and delivery. No public completed Version 3.0 scor
 - **OSD-SPEAK-VIDEOS:** [pair-performance example](https://www.youtube.com/watch?v=nFQljN4Oeio), [digital oral-format demonstration](https://www.youtube.com/watch?v=AnBadVsFSu4), and [digital solo example](https://www.youtube.com/watch?v=3H8VMowHb-o), current landing-page links; format and role evidence only, without completed Version 3.0 score forms.
 - **OSD-SPEAK-TRIAL-2025:** [public trial-rating form](https://www.osd.at/wp-content/uploads/2025/02/EQ_ZB2_Name_Vorname_m_27_02_25.pdf), 2025-02-27; blank calibration exercise, not a key.
 
-The Version 3.0 rubric controls over Version 2.0; the October 2023 execution rules control over the 2019 edition; the August 2026 general rules control general administration. The later final Version 3.0 web rubric controls any wording difference with the August individual sheet.
+The currently linked Version 4.0 rubric controls; Version 3.0 remains historical and superseded Version 2.0; the October 2023 execution rules control over the 2019 edition; the August 2026 general rules control general administration. The current final Version 4.0 sheet controls over the historical August individual sheet. Version 3.0 public examples do not become scored Version 4.0 anchors; no current public completed score sheet was established.
 
 ## Goethe-Zertifikat B2
 

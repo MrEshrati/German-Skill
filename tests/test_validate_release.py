@@ -532,6 +532,7 @@ class ReleaseValidationTests(unittest.TestCase):
                     self._assert_only_issue("INACTIVE_TESTDAF_CONTROL_SOURCE", TD_LEDGER)
 
     def test_testdaf_unresolved_noncontrolling_media_keeps_its_access_limit(self):
+        self._set_source_field("TD-P-A01", "Status", "Unresolved; audio access unavailable", TD_LEDGER)
         self._set_source_field("TD-P-A01", "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), TD_LEDGER)
         self.assertEqual(self._issues(), [])
 
@@ -565,7 +566,8 @@ class ReleaseValidationTests(unittest.TestCase):
 
     def test_legacy_scorer_still_must_match_its_own_profiles(self):
         self._set_current_version("2.0.0-dev.1")
-        self._replace_once("scripts/score_b2.py", 'SNAPSHOT_DATE = "2026-08-26"',
+        current = re.search(r'^SNAPSHOT_DATE = "([^"]+)"', self._read("scripts/score_b2.py"), re.MULTILINE).group(1)
+        self._replace_once("scripts/score_b2.py", f'SNAPSHOT_DATE = "{current}"',
                            'SNAPSHOT_DATE = "2026-10-07"')
         self._assert_has_issue("SCORER_SNAPSHOT_MISMATCH", "scripts/score_b2.py")
 

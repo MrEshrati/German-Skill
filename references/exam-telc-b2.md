@@ -1,6 +1,8 @@
 # telc Deutsch B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-08-26
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-10-13 (controlling text); historical full recheck: 2026-08-26
+
+Current-release check: the [Oct-13 B2 source review](release-source-review-2.0.0-b2.md) reconfirms inspected controlling text. The calculator date advances with this profile; historical research and retrieval dates remain unchanged.
 
 **Profile:** general-language, single-level telc Deutsch B2
 

@@ -1,13 +1,13 @@
 {
   "version": "2.0.0",
-  "phase": "Unreleased Candidate preparation",
+  "phase": "Reconciled unreleased Candidate; final publication gated",
   "date": "2026-10-13",
   "parent_commit": "8bcd4f4ee967e4ad71b96e6e2a686d00879b7342",
   "normalization": "SHA256 decodedUTF8 withoutBOM, CRLF/loneCR normalizedLF",
   "scope": "All package/research files except this manifest and the evidence-only attestation file. Raw evaluation workspaces ignored; publication still gated.",
   "files": {
     ".gitignore": "953565507548172d0510e6efb06a6ea94931ef5de51af444a4729b284639ab40",
-    "README.md": "707a3cdb262175252467ff4160a76c9d33308a18c8eef0f2b6edc18958648ad9",
+    "README.md": "574356cbdeb2a0660c9fe327b926da5ea505cf2f7de8d36f02b58544b6f66674",
     "SKILL.md": "ac5d22edcffee9800de97afcc05a41744affc5da9a51cfabff83eccf83ae014e",
     "VERSION": "c28fcca53637bc88e124af1725df13cb98c69dedefd62fb3cdbe1cdb6b760624",
     "assets/testdaf-reading-d7.svg": "7d8c5d34b1c662536009ffa3aef410568b684d5322ca181672f3237ee28f4ffc",
@@ -67,9 +67,9 @@
     "references/development-unkeyed-listening-2.0.0-dev.4.json": "c547d0bfab58878e5ec712c79965ce223ead2fb441b53d7fec9a68cab22b7da6",
     "references/development-unkeyed-reading-2.0.0-dev.3.json": "3abc9a6df7cda6f5346547480f0caf94531ef1386fb5a7b5c51318426fc69242",
     "references/error-taxonomy.md": "086c873a8bc822a95f946a95b11155bd2716c83c49fdbd20d69e69d3750af4e4",
-    "references/exam-goethe-b2.md": "c249afc936728b21c5efddbf6e24bbac48fffef448c95b0af7330b0d32cdd606",
-    "references/exam-osd-zb2.md": "d9f16d6ca749bb9ed57e22bd3d2ede6ee2ae6ecbde3f9c562feb3972d29873a8",
-    "references/exam-telc-b2.md": "9410882a73b460f1c514086a7463c3db388bc169456a171070091d62b6055acd",
+    "references/exam-goethe-b2.md": "d938b24017642ab1700931e4a8b84b87c9e456b9d599323277304c67e7655ebc",
+    "references/exam-osd-zb2.md": "b746e841310dc9ad2cdb256e30a7a16564fbbdb6f091965b18836f8f012b3724",
+    "references/exam-telc-b2.md": "6cfa100d6a89ae6eb866beba8fb51bd191bb94891fc3cf078bf4e762dbfd5070",
     "references/exam-testdaf-digital.md": "8b4c7dc50ec1ea870426528426a72ffd12d92062729cc1230f36485b49b98c34",
     "references/exam-testdaf-paper.md": "2be58c5a1c972b88fbc8c1c61ca2639500d094bbc0be24fc5acb6162f3ebb9a3",
     "references/language-system-map.md": "ff121294a2b46eace97f9681d68a495a330ff872a353d1a264f35b74addc7f02",
@@ -80,18 +80,18 @@
     "references/original-listening-stimuli.md": "592670148730d325266144ac1817091452e6542af04806009f214d9feb50fd1e",
     "references/original-speaking-stimuli.md": "35486f9903ec531cdd5f341e250ab5e394a1de4b8bb464e5381282f2288500a0",
     "references/readiness-decision-protocol.md": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
-    "references/reading-strategy-cards.md": "b8c24a9d6d87afdb2381e721ab4af43010e005f28b0e773e5dd70c8cd62f1193",
+    "references/reading-strategy-cards.md": "3cb13cd667529c65ac5abf73c02cab9ca8d4575b7a82c8c50d156ab727011dc1",
     "references/receptive-diagnostics.md": "ed7269b1365bc4f5ecc1a53570511de00909cab1da84c71816351c1f3d617b10",
     "references/release-evidence-1.0.0.md": "319926867849869d4012f8fad6ae21496dcacceaeadfbf209aed083ddeb9cef4",
     "references/release-independent-review-2.0.0.json": "5338f649093d6115626e984e4f9794e3fdc1fd0f37458b295a3373bf4cd1f57e",
-    "references/release-source-review-2.0.0-b2.md": "f49a996c9d52cde3bc86bb561c60e9c3ea38626d2466663d7bbdb03500712324",
+    "references/release-source-review-2.0.0-b2.md": "0a8de0bd0a89d2fe756abf70d0e2c9fafab8048c66ff1aa793201507f2574265",
     "references/release-source-review-2.0.0-testdaf.md": "01406c6c9e140773bfbc98efc0b81348f3d977b2d6fef9177dd160adfbd0151d",
     "references/research-preservation-map.md": "2474512cc2d941ac986818556c0867bbdc669dc356a8a3e29611dfaad3273393",
     "references/research-roadmap.md": "cbb8c21126fcb76196612d05c23523db8a111f64122eeec0f1cea5a001b0db26",
     "references/scope-routing.md": "6e9a7d0607e06e09ecadcb47cce6f3b5144307f21f5074cfcbc04d52fa06105f",
     "references/source-policy.md": "9ced8fefff0b6c4ba6b496e38b35ea1551b3ef02aafe4ca4abf3d8f0303fc356",
     "references/speaking-exam-protocol.md": "e6aa4128d612af03362d91f20f664ddc78772ff1bfa564dab7c1219b089c1118",
-    "references/speaking-provider-cards.md": "dacade0ffe52670a3a249abf04ad0c895f1fb53eec0770b9b6e6c2f5aacee03b",
+    "references/speaking-provider-cards.md": "b9f27182fae28456a4759ed9ccd57d8e2c6b208c0ccfb589886050b7601fb575",
     "references/testdaf-c1-c2-adaptive-plan.md": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
     "references/testdaf-c1-c2-plan-examples.md": "8e27b4b20bd4ff0b8c6d82fd110e06189bd26634649000d6e401e275b942050b",
     "references/testdaf-c1-c2-upgrade-roadmap.md": "2bdd86b2f945dad04cf0eb47a3369c43642c99258855c7ad4a8cb3d30ac5d13f",
@@ -117,15 +117,15 @@
     "references/testdaf-writing-paper.md": "4c29a692bebec1985a24185ad699fe95c0921ceeb23984e77d5d3d86afdd2b87",
     "references/testdaf-writing-source-ledger.md": "a01a8c2be7dadaa0faada73f401a6badbf8401012c5d80aef2eae8209115ba83",
     "references/university-language-requirements.md": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5",
-    "references/version-ledger.md": "3fc47fe004f4a8dd75e23afcfa1832779a897f0bcfcc02bbb1ab133278c3dc53",
+    "references/version-ledger.md": "a264da854449a29ea56d1950196e034fe2135482e0382c5068f42930a67742cd",
     "references/writing-evaluation-protocol.md": "4d532be1bbb00191b7ae1e167071b46f2ccfa67fa6d12d0e774732b42876585f",
     "references/writing-provider-cards.md": "8a8872fae3fa2a56991dd97ed4fd1f5f2155b189ff28a59826d132f1e926ff98",
     "scripts/check_testdaf_results.py": "b6f9989215e27e38bbb817aa09185342179405672afc4d3a9d77141340bef26c",
-    "scripts/score_b2.py": "d0bcb7bb2361501153b656d15fe836914a338b6a17b909218d589efb2ad8b733",
+    "scripts/score_b2.py": "94b2d881fc2bf19839caf0fe47a0005b887036fae4ed9a9795273760d980b869",
     "scripts/validate_release.py": "b2ebd1f353ee6334dd7038dc932f9d1da4df3bcc74edc9044c1563023fa653e8",
     "tests/test_check_testdaf_results.py": "2b99c45ccd62bd43c6d8dfdce74d4b715a9320ce56f11f3125353d7df684b68f",
     "tests/test_score_b2.py": "a4fc922391966d1b20bc451b05d8f70865c5b109365b6b33f975e0f44e7bcf77",
-    "tests/test_validate_release.py": "9eb86894466200e309ee6f3d8d3dffd8f6d5894ddc3d8039f9aeba3ce0b7705f"
+    "tests/test_validate_release.py": "49e29c667f221679058e3cd83b2ea82f7beae80bbd1191c174fa708ce7190e38"
   },
   "preservation": {
     "parent_files": 116,
@@ -187,7 +187,6 @@
       "references/development-unkeyed-listening-2.0.0-dev.4.json",
       "references/development-unkeyed-reading-2.0.0-dev.3.json",
       "references/error-taxonomy.md",
-      "references/exam-telc-b2.md",
       "references/exam-testdaf-digital.md",
       "references/language-system-map.md",
       "references/learning-design-evidence.md",
@@ -197,13 +196,11 @@
       "references/original-listening-stimuli.md",
       "references/original-speaking-stimuli.md",
       "references/readiness-decision-protocol.md",
-      "references/reading-strategy-cards.md",
       "references/receptive-diagnostics.md",
       "references/release-evidence-1.0.0.md",
       "references/research-preservation-map.md",
       "references/research-roadmap.md",
       "references/speaking-exam-protocol.md",
-      "references/speaking-provider-cards.md",
       "references/testdaf-c1-c2-adaptive-plan.md",
       "references/testdaf-c1-c2-plan-examples.md",
       "references/testdaf-listening-digital.md",
@@ -231,38 +228,47 @@
       "references/writing-evaluation-protocol.md",
       "references/writing-provider-cards.md",
       "scripts/check_testdaf_results.py",
-      "scripts/score_b2.py",
       "tests/test_check_testdaf_results.py",
       "tests/test_score_b2.py"
     ],
-    "protected_count": 104,
+    "protected_count": 100,
     "changed_tracked": [
       "README.md",
       "SKILL.md",
       "VERSION",
       "references/exam-goethe-b2.md",
       "references/exam-osd-zb2.md",
+      "references/exam-telc-b2.md",
       "references/exam-testdaf-paper.md",
+      "references/reading-strategy-cards.md",
       "references/scope-routing.md",
       "references/source-policy.md",
+      "references/speaking-provider-cards.md",
       "references/testdaf-c1-c2-upgrade-roadmap.md",
       "references/version-ledger.md",
+      "scripts/score_b2.py",
       "scripts/validate_release.py",
       "tests/test_validate_release.py"
     ],
     "new_files": [
       ".gitignore",
+      "references/release-candidate-2.0.0.json",
       "references/release-evidence-2.0.0.md",
       "references/release-independent-review-2.0.0.json",
       "references/release-source-review-2.0.0-b2.md",
-      "references/release-source-review-2.0.0-testdaf.md",
-      "references/release-candidate-2.0.0.json"
+      "references/release-source-review-2.0.0-testdaf.md"
     ],
-    "main_source_rows": 120,
-    "all_source_ids_and_retrieval_dates_identical_in_order": true,
+    "main_source_rows": 121,
+    "all_source_ids_and_retrieval_dates_identical_in_order": false,
     "source_row_changes": {
-      "OSD-WRITE-2024": "Corrected PDF1–2 locator, explicitly retaining erroneous historical2–3 locator; ID/date/claims retained."
-    }
+      "OSD-WRITE-2024": "Corrected PDF1–2 locator, explicitly retaining erroneous historical2–3 locator; ID/date/claims retained.",
+      "OSD-SPEAK-2024": "Status superseded by new OSD-SPEAK-2026; original Version3 source identity/date retained.",
+      "OSD-SPEAK-INDIVIDUAL-2024": "Scope/status explicitly historical Version3 workflow support subordinate to current final V4; identity/date retained."
+    },
+    "historical_120_source_ids_dates_relative_order_preserved": true,
+    "new_source_rows": [
+      "OSD-SPEAK-2026: current Version4, retrieved2026-10-13; no numerical/descriptive scoring change."
+    ]
   },
   "preflight": {
     "core_issues": 0,
@@ -300,5 +306,20 @@
     "references/release-source-review-2.0.0-testdaf.md",
     "references/release-source-review-2.0.0-b2.md"
   ],
-  "publication": "No PASS for unexecuted final deterministic/behavioral gates; final metadata promotion must refreeze and affected gates rerun."
+  "publication": "No PASS for unexecuted final deterministic/behavioral gates; final metadata promotion must refreeze and affected gates rerun.",
+  "candidate1": "3638343b8ce2ff85845ee92bef5ce6afdcd2c717",
+  "late_repairs": [
+    "Empty reading submission placeholders before unchanged attempt, after observed P01 leak.",
+    "Positive unresolved-media unit fixture explicitly sets its intended status.",
+    "Current ÖSD Version4 source transition; all three B2 controlling-text/scorer snapshots Oct13; formulas unchanged."
+  ],
+  "auxiliary_unit_history": {
+    "candidate1_synthetic_fixture": {
+      "tests": 238,
+      "seconds": 257.28,
+      "failures": 1,
+      "reason": "Positive unresolved-media fixture omitted intended status; not a runtime regression."
+    },
+    "interrupted_run": "No durable final outcome; not counted."
+  }
 }

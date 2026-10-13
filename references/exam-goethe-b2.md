@@ -1,8 +1,8 @@
 # Goethe-Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-08-26
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-10-13 (controlling text); historical full recheck: 2026-08-26
 
-Current-release check: the [Oct-13 B2 source review](release-source-review-2.0.0-b2.md) reconfirms the inspected rules and records current canonical landing/material URLs. Historical source dates and calculator snapshot remain unchanged.
+Current-release check: the [Oct-13 B2 source review](release-source-review-2.0.0-b2.md) reconfirms the inspected rules and records current canonical landing/material URLs. The controlling-text snapshot and B2 calculator date advance to Oct 13; historical source/retrieval dates and scoring arithmetic remain unchanged.
 
 **Profile:** Goethe-Zertifikat B2 for adults or young learners
 

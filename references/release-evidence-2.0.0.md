@@ -15,7 +15,7 @@ This is an unreleased Candidate. Pending gates deliberately fail the ordinary re
 
 | Stream | Result | Evidence |
 | --- | --- | --- |
-| Live-source review | PASS | Oct-13 named reviews: 65 TestDaF/advanced records plus33 B2 records; source conflicts/media limits retained. Current model/locator/canonical links reconciled without scoring-rule changes |
+| Live-source review | PASS | Oct-13 named reviews: 65 TestDaF/advanced records plus33 initial B2 records and late complete V3/V4 comparisons; current links/locators reconciled, old identities/dates retained, scoring unchanged |
 | Deterministic checks | Pending | Ordinary final gate pending; preflight cannot substitute |
 | Skill-package validation | PASS | Official quick_validate.py returned Skill is valid! on the prepared unchanged SKILL; frozen/attested gate will rerun |
 | Independent behavioural tests | Pending | Fresh raw responses on the frozen candidate pending |
@@ -23,6 +23,8 @@ This is an unreleased Candidate. Pending gates deliberately fail the ordinary re
 ## Candidate and attestation procedure
 
 Freeze reconciled 2.0.0 Candidate metadata first. Record actual strict preflight issues rather than a false PASS. Keep the prepared runtime unchanged during fresh forward tests. After their root review, promote metadata to Complete, disclose the exact diff, freeze a final candidate, and rerun affected gates and any behavior exposed to changed resources. Only this evidence record may change in the final attestation. Verify the one-file diff, ordinary unfiltered gate and package validator on attested HEAD before publication.
+
+The first frozen candidate is `3638343b8ce2ff85845ee92bef5ce6afdcd2c717`. Root read all 19 complete fixed responses: 18 bounded passes and P01 failure because the response-format example revealed two actual answers. Preserve every original raw response. Repairs add empty placeholders, close an inherited stale reading-capability note and reconcile the late current ÖSD Version-4 link. A synthetic isolated 238-test run failed one positive media fixture, which omitted its intended Unresolved status; that fixture is corrected. The repaired isolated focused run passed 26 tests in 4.821 seconds. Neither synthetic fixture is actual release evidence. All required fresh affected behavioral retests and ordinary final root checks remain pending.
 
 ## Scope and migration
 
