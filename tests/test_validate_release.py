@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 12)
+AS_OF = dt.date(2026, 10, 13)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -36,6 +36,13 @@ SPEAKING_INDEX = "references/speaking-provider-cards.md"
 PLAN_LEDGER = "references/testdaf-plan-source-ledger.md"
 PLAN_APPLICATION = "references/testdaf-c1-c2-adaptive-plan.md"
 PLAN_EXAMPLES = "references/testdaf-c1-c2-plan-examples.md"
+RESULT_LEDGER = "references/testdaf-result-source-ledger.md"
+MOCK_LEDGER = "references/testdaf-mock-source-ledger.md"
+READINESS_LEDGER = "references/testdaf-readiness-source-ledger.md"
+MOCK_PROTOCOL = "references/testdaf-mock-protocol.md"
+READINESS_PROTOCOL = "references/readiness-decision-protocol.md"
+READINESS_EVIDENCE = "references/assessment-calibration-evidence.md"
+COMPARISON = "references/testdaf-requirement-comparison.md"
 
 
 class ReleaseValidationTests(unittest.TestCase):
@@ -209,6 +216,28 @@ class ReleaseValidationTests(unittest.TestCase):
             lines.append(self._render_row([stream, "PASS", "Dated raw records retained in this synthetic test fixture"]))
         self._write(path, "\n".join(lines) + "\n")
         return path
+
+    def _change_decision_block(self, relative, prefix, transform):
+        text = self._read(relative)
+        block = validate_release._decision_block(text, prefix, relative, [])
+        self.assertTrue(block, f"fixture drift: missing {prefix}")
+        self.assertEqual(text.count(block), 1, f"fixture drift: duplicate {prefix}")
+        self._write(relative, text.replace(block, transform(block), 1))
+
+    def _decision_table_row(self, relative, prefix):
+        lines = self._read(relative).splitlines()
+        heading = next((line for line in lines if line.startswith(prefix)
+                        and (len(line) == len(prefix) or line[len(prefix)].isspace())), None)
+        self.assertIsNotNone(heading, f"fixture drift: missing {prefix}")
+        return self._first_table_data_row(relative, heading)
+
+    def _set_decision_review(self, relative, date):
+        label = validate_release.DECISION_LEDGERS[relative][0]
+        text = re.sub(rf"^{label} review:.*$", f"{label} review: **{date.isoformat()}**",
+                      self._read(relative), count=1, flags=re.MULTILINE)
+        text = re.sub(r"\bby\s*\*\*\d{4}-\d{2}-\d{2}\*\*",
+                      f"by **{(date + dt.timedelta(days=92)).isoformat()}**", text, count=1)
+        self._write(relative, text)
 
     def _assert_has_issue(self, code, path):
         issues = self._issues()
@@ -1531,6 +1560,508 @@ class ReleaseValidationTests(unittest.TestCase):
         self._assert_only_issue("STALE_PROVIDER_SOURCE", PLAN_LEDGER)
         self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=92)).isoformat(), PLAN_LEDGER)
         self.assertEqual(self._issues(), [])
+
+    def test_step10_decision_resources_must_exist_and_be_active(self):
+        for path in validate_release.DECISION_FILES:
+            original = self._read(path)
+            with self.subTest(resource=path, mutation="missing"):
+                (self.repo / path).unlink()
+                self._assert_has_issue("MISSING_FILE", path)
+                self._write(path, original)
+            for content in ("", "<!--\n" + original, "~~~\n" + original + "\n~~~\n"):
+                with self.subTest(resource=path, mutation=content[:10]):
+                    self._write(path, content)
+                    self._assert_has_issue("EMPTY_DECISION_RESOURCE", path)
+                    self._write(path, original)
+
+    def test_step10_decision_ledgers_need_active_records(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            for content in ("", "<!--\n" + original, "~~~\n" + original + "\n~~~\n",
+                            "\n".join(line for line in original.splitlines()
+                                      if not line.startswith(("| RESULT-", "| MOCK-", "| READY-")))):
+                with self.subTest(ledger=path, content=content[:10]):
+                    self._write(path, content)
+                    self._assert_has_issue("EMPTY_DECISION_LEDGER", path)
+                    self._write(path, original)
+
+    def test_step10_decision_ledger_schema_and_columns_are_exact(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            lines, index = self._first_table_data_row(path, "## Active source ledger")
+            for mutation, code in (("header", "SOURCE_LEDGER_SCHEMA"),
+                                   ("short", "SOURCE_LEDGER_COLUMNS"),
+                                   ("long", "SOURCE_LEDGER_COLUMNS"), ("separator", "MALFORMED_TABLE")):
+                with self.subTest(ledger=path, mutation=mutation):
+                    changed = lines[:]
+                    row_index = index - 2 if mutation == "header" else index
+                    cells = validate_release._row_cells(changed[row_index])
+                    if mutation == "header":
+                        cells[-1] = "Source state"
+                    elif mutation == "short":
+                        cells.pop()
+                    elif mutation == "long":
+                        cells.append("extra")
+                    else:
+                        row_index, cells = index - 1, ["broken"] * 11
+                    changed[row_index] = self._render_row(cells)
+                    self._write_lines(path, changed)
+                    self._assert_has_issue(code, path)
+                    self._write(path, original)
+
+    def test_step10_decision_review_is_present_unique_and_valid(self):
+        for path, (label, _, _) in validate_release.DECISION_LEDGERS.items():
+            original = self._read(path)
+            line = next(line for line in original.splitlines() if line.startswith(f"{label} review:"))
+            for replacement, code in ((line.replace(f"{label} review:", "Historical review:"), "MISSING_DECISION_SNAPSHOT"),
+                                      (f"{label} review: **2026-02-30**", "INVALID_DECISION_SNAPSHOT"),
+                                      (line + "\n" + line, "DECISION_SNAPSHOT_COUNT")):
+                with self.subTest(ledger=path, replacement=replacement):
+                    self._write(path, original.replace(line, replacement, 1))
+                    self._assert_has_issue(code, path)
+                    self._write(path, original)
+
+    def test_step10_decision_review_cannot_be_future(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            with self.subTest(ledger=path):
+                self._set_decision_review(path, AS_OF + dt.timedelta(days=1))
+                self._assert_only_issue("DECISION_SNAPSHOT_FROM_FUTURE", path)
+                self._write(path, original)
+
+    def test_step10_decision_source_dates_use_their_own_review(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            lines, index = self._first_table_data_row(path, "## Active source ledger")
+            source = validate_release._row_cells(lines[index])[0]
+            with self.subTest(ledger=path):
+                self._set_source_field(source, "Retrieved", (AS_OF + dt.timedelta(days=1)).isoformat(), path)
+                self._assert_has_issue("SOURCE_AFTER_SNAPSHOT", path)
+                self._assert_has_issue("SOURCE_FROM_FUTURE", path)
+                self._write(path, original)
+                # An integration date cannot authorize later access than this ledger's review.
+                self._set_source_field(source, "Retrieved", AS_OF.isoformat(), path)
+                self._assert_only_issue("SOURCE_AFTER_SNAPSHOT", path)
+                self._write(path, original)
+
+    def test_step10_decision_reviews_are_independent_of_profiles_and_integration(self):
+        # Keep the integration snapshot after existing main-ledger research,
+        # while the three decision reviews retain their later independent dates.
+        self._set_current_version("2.0.0-dev.8", snapshot="2026-10-11")
+        self.assertEqual(self._issues(), [])
+        for path in validate_release.DECISION_LEDGERS:
+            with self.subTest(ledger=path):
+                self._set_decision_review(path, AS_OF)
+                self.assertEqual(self._issues(), [])
+        for path in (READING_LEDGER, LISTENING_LEDGER, WRITING_LEDGER, SPEAKING_LEDGER, PLAN_LEDGER, TD_LEDGER):
+            self.assertEqual(self._read(path), (ROOT / path).read_text(encoding="utf-8"))
+
+    def test_step10_decision_source_fields_and_status_are_valid(self):
+        mutations = (("ID", "OTHER-R-SOURCE", "INVALID_DECISION_SOURCE_ID"),
+                     ("ID", "not-a-source", "INVALID_SOURCE_ID"),
+                     ("Retrieved", "2026-02-30", "INVALID_RETRIEVAL_DATE"),
+                     ("Status", "Verified somehow", "INVALID_DECISION_SOURCE_STATUS"),
+                     ("Status", "", "EMPTY_SOURCE_FIELD"),
+                     ("Claims supported", "", "EMPTY_SOURCE_FIELD"),
+                     ("Printed location", "", "EMPTY_SOURCE_FIELD"),
+                     ("Direct URL", "http://example.invalid", "INVALID_SOURCE_URL"),
+                     ("Landing URL", "", "INVALID_SOURCE_URL"))
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            lines, index = self._first_table_data_row(path, "## Active source ledger")
+            source = validate_release._row_cells(lines[index])[0]
+            for field, value, code in mutations:
+                with self.subTest(ledger=path, field=field, value=value):
+                    self._set_source_field(source, field, value, path)
+                    self._assert_has_issue(code, path)
+                    self._write(path, original)
+
+    def test_step10_decision_controlling_sources_must_remain_active(self):
+        for path, (_, _, sources) in validate_release.DECISION_LEDGERS.items():
+            original = self._read(path)
+            for source in sources:
+                for status in ("Superseded; retained", "Unresolved; access absent", "Partial; index only", "Activeish", ""):
+                    with self.subTest(ledger=path, source=source, status=status):
+                        self._set_source_field(source, "Status", status, path)
+                        self._assert_has_issue("INACTIVE_DECISION_CONTROL_SOURCE", path)
+                        self._write(path, original)
+                with self.subTest(ledger=path, source=source, status="missing"):
+                    self._write(path, "\n".join(line for line in original.splitlines()
+                                               if not line.startswith(f"| {source} |")) + "\n")
+                    self._assert_has_issue("INACTIVE_DECISION_CONTROL_SOURCE", path)
+                    self._write(path, original)
+
+    def test_step10_decision_source_ids_cannot_duplicate_earlier_ledgers(self):
+        previous = ("OSD-REG-2026", "TD-D-01", "ADV-CV-2020", "READ-D-01", "LIST-D-01",
+                    "WRITE-D-01", "SPEAK-D-01", self._plan_source())
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            lines, index = self._first_table_data_row(path, "## Active source ledger")
+            source = validate_release._row_cells(lines[index])[0]
+            for duplicate in (*previous, "RESULT-C-01", "MOCK-C-01"):
+                if duplicate == source or (path == RESULT_LEDGER and duplicate == "MOCK-C-01"):
+                    continue  # This mutation's duplicate is reported on the later ledger.
+                with self.subTest(ledger=path, duplicate=duplicate):
+                    self._set_source_field(source, "ID", duplicate, path)
+                    self._assert_has_issue("DUPLICATE_SOURCE_ID", path)
+                    self._write(path, original)
+
+    def test_step10_decision_source_ids_cannot_duplicate_their_ledger(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            lines, index = self._first_table_data_row(path, "## Active source ledger")
+            with self.subTest(ledger=path):
+                lines.insert(index, lines[index])
+                self._write_lines(path, lines)
+                self._assert_only_issue("DUPLICATE_SOURCE_ID", path)
+                self._write(path, original)
+
+    def test_step10_decision_review_deadline_is_unique_valid_and_within_92_days(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            match = re.search(r"\bby\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", original)
+            self.assertIsNotNone(match)
+            for replacement, code in (("", "DECISION_REVIEW_DEADLINE"),
+                                      (match[0] + " and " + match[0], "DECISION_REVIEW_DEADLINE"),
+                                      ("by **2027-02-30**", "INVALID_DECISION_REVIEW_DATE"),
+                                      ("by **2027-01-13**", "DECISION_REVIEW_DEADLINE"),
+                                      ("by **2026-10-12**", "DECISION_REVIEW_DEADLINE")):
+                with self.subTest(ledger=path, replacement=replacement):
+                    self._write(path, original.replace(match[0], replacement, 1))
+                    self._assert_only_issue(code, path)
+                    self._write(path, original)
+            self._write(path, original.replace(match[0], "by **2027-01-11**", 1))
+            self.assertEqual(self._issues(), [])
+            self._write(path, original)
+
+    def test_step10_comparison_review_cannot_be_duplicated(self):
+        path = "references/testdaf-requirement-comparison.md"
+        self._append(path, "\nReviewed **2026-10-14**.\n")
+        self._assert_only_issue("COMPARISON_REVIEW_COUNT", path)
+
+    def test_step10_provider_namespaces_preserve_freshness_with_issuer_aliases(self):
+        for path, source in ((RESULT_LEDGER, "RESULT-D-01"), (MOCK_LEDGER, "MOCK-D-01"),
+                             (READINESS_LEDGER, "READY-D-01")):
+            original = self._read(path)
+            with self.subTest(ledger=path):
+                self._set_source_field(source, "Issuer", "g a s t / primary provider", path)
+                self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), path)
+                self._assert_only_issue("STALE_PROVIDER_SOURCE", path)
+                self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=92)).isoformat(), path)
+                self.assertEqual(self._issues(), [])
+                self._write(path, original)
+
+    def test_step10_decision_provider_freshness_has_92_day_boundary(self):
+        for path in validate_release.DECISION_LEDGERS:
+            original = self._read(path)
+            lines, index = self._first_table_data_row(path, "## Active source ledger")
+            source = validate_release._row_cells(lines[index])[0]
+            with self.subTest(ledger=path):
+                self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=93)).isoformat(), path)
+                self._assert_only_issue("STALE_PROVIDER_SOURCE", path)
+                self._set_source_field(source, "Retrieved", (AS_OF - dt.timedelta(days=92)).isoformat(), path)
+                self.assertEqual(self._issues(), [])
+                self._write(path, original)
+
+    def test_step10_decision_fixed_research_universities_and_unresolved_access_have_no_provider_expiry(self):
+        for path, source in ((RESULT_LEDGER, "RESULT-A-HD-01"), (RESULT_LEDGER, "RESULT-X-01"),
+                             (READINESS_LEDGER, "READY-R-KECKER-ECKES-2021"),
+                             (READINESS_LEDGER, "READY-R-JIN-ECKES-2022")):
+            with self.subTest(ledger=path, source=source):
+                self._set_source_field(source, "Retrieved", "2020-01-01", path)
+                self.assertEqual(self._issues(), [])
+        self._set_source_field("READY-R-KECKER-ECKES-2021", "Evidence type", "Official provider research article", READINESS_LEDGER)
+        self.assertEqual(self._issues(), [])
+
+    def test_step10_decision_citations_must_resolve_in_union(self):
+        for path in ("references/testdaf-result-interpretation.md", MOCK_PROTOCOL, READINESS_PROTOCOL,
+                     READINESS_EVIDENCE, COMPARISON, RESULT_LEDGER, MOCK_LEDGER, READINESS_LEDGER):
+            original = self._read(path)
+            for prefix in ("RESULT", "MOCK", "READY", "TD", "CAL", "READ", "LIST", "WRITE", "SPEAK"):
+                with self.subTest(resource=path, namespace=prefix):
+                    self._append(path, f"\nUnresolved claim [{prefix}-UNKNOWN p. 4].\n")
+                    self._assert_has_issue("UNRESOLVED_DECISION_CITATION", path)
+                    self._write(path, original)
+
+    def test_step10_decision_source_union_reaches_change_log(self):
+        lines, index = self._first_table_data_row(LEDGER, "## Claim change log")
+        cells = validate_release._row_cells(lines[index])
+        cells[2] = "RESULT-D-01, MOCK-C-01, READY-R-JIN-ECKES-2022"
+        lines[index] = self._render_row(cells)
+        self._write_lines(LEDGER, lines)
+        self.assertEqual(self._issues(), [])
+
+    def test_step10_control_ids_namespace_descriptions_inactive_citations_and_code_are_allowed(self):
+        self._append(READINESS_PROTOCOL, "\nControls: TD-R0 TD-R1 TD-R2 TD-R3 TD-R4 TD-R5 TD-R6 TD-R7.\n"
+                     "Source namespaces: RESULT-D-* MOCK-P-* READY-R-* TD-C-* CAL-COE-* READ-D-* LIST-D-* WRITE-D-* SPEAK-D-*.\n"
+                     "<!-- [READY-UNKNOWN] -->\n~~~\n[RESULT-UNKNOWN]\n~~~\n")
+        for path in ("scripts/check_testdaf_results.py", "tests/test_check_testdaf_results.py"):
+            self._append(path, '\nSYNTHETIC_SOURCE = "RESULT-UNKNOWN"\n')
+        self.assertEqual(self._issues(), [])
+
+    def test_step10_mock_task_inventories_are_complete_unique_and_nonempty(self):
+        original = self._read(MOCK_PROTOCOL)
+        for fmt, count in (("Digital", 23), ("Paper", 14)):
+            expected = validate_release.MOCK_INVENTORIES[fmt]
+            self.assertEqual(len(expected), count)
+            lines, index = self._decision_table_row(MOCK_PROTOCOL, f"### {fmt} required inventory")
+            for row_index in range(index, index + count):
+                with self.subTest(format=fmt, omitted_task=validate_release._row_cells(lines[row_index])[0]):
+                    changed = lines[:]
+                    del changed[row_index]
+                    self._write_lines(MOCK_PROTOCOL, changed)
+                    self._assert_has_issue("MISSING_MOCK_TASK", MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+            for mutation, code in (("missing", "MISSING_MOCK_TASK"), ("duplicate", "DUPLICATE_MOCK_TASK"),
+                                   ("unknown", "UNKNOWN_MOCK_TASK"), ("empty", "EMPTY_MOCK_TASK_FIELD"),
+                                   ("cross_format", "UNKNOWN_MOCK_TASK")):
+                with self.subTest(format=fmt, mutation=mutation):
+                    changed = lines[:]
+                    cells = validate_release._row_cells(changed[index])
+                    if mutation == "missing":
+                        del changed[index]
+                    elif mutation == "duplicate":
+                        changed.insert(index, changed[index])
+                    else:
+                        cells[1 if mutation == "empty" else 0] = ("" if mutation == "empty" else
+                            cells[0].replace("-D", "-P") if mutation == "cross_format" and fmt == "Digital" else
+                            cells[0].replace("-P", "-D") if mutation == "cross_format" else "Lesen-X1")
+                        changed[index] = self._render_row(cells)
+                    self._write_lines(MOCK_PROTOCOL, changed)
+                    self._assert_has_issue(code, MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+
+    def test_step10_mock_contract_table_schema_columns_and_separators_are_enforced(self):
+        original = self._read(MOCK_PROTOCOL)
+        contracts = (("### Digital required inventory", "MOCK_TASK"), ("### Paper required inventory", "MOCK_TASK"),
+                     ("## M3–M8", "MOCK_STATE"), ("## Four-section outcome contract", "MOCK_REPORT"))
+        for prefix, kind in contracts:
+            lines, index = self._decision_table_row(MOCK_PROTOCOL, prefix)
+            for mutation, code in (("header", f"{kind}_SCHEMA"), ("short", f"{kind}_COLUMNS"),
+                                   ("long", f"{kind}_COLUMNS"), ("separator", "MALFORMED_TABLE")):
+                with self.subTest(contract=prefix, mutation=mutation):
+                    changed = lines[:]
+                    row_index = index - 2 if mutation == "header" else index
+                    cells = validate_release._row_cells(changed[row_index])
+                    if mutation == "header":
+                        cells[-1] = "Changed schema"
+                    elif mutation == "short":
+                        cells.pop()
+                    elif mutation == "long":
+                        cells.append("extra")
+                    else:
+                        row_index, cells = index - 1, ["broken"] * len(cells)
+                    changed[row_index] = self._render_row(cells)
+                    self._write_lines(MOCK_PROTOCOL, changed)
+                    self._assert_has_issue(code, MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+
+    def test_step10_mock_inventory_tables_cannot_be_split_or_duplicated(self):
+        original = self._read(MOCK_PROTOCOL)
+        for fmt in ("Digital", "Paper"):
+            for mutation in ("split", "duplicate"):
+                with self.subTest(format=fmt, mutation=mutation):
+                    def transform(block):
+                        lines = block.splitlines()
+                        start = next(index for index, line in enumerate(lines) if line.startswith("|"))
+                        end = start
+                        while end < len(lines) and lines[end].startswith("|"):
+                            end += 1
+                        if mutation == "split":
+                            lines[start + 3:start + 3] = ["", "Hidden second inventory:", "", *lines[start:start + 2]]
+                        else:
+                            lines[end:end] = ["", *lines[start:end]]
+                        return "\n".join(lines) + "\n"
+                    self._change_decision_block(MOCK_PROTOCOL, f"### {fmt} required inventory", transform)
+                    self._assert_has_issue("DECISION_TABLE_COUNT", MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+
+    def test_step10_mock_requires_all_eight_format_specific_section_routes(self):
+        original = self._read(MOCK_PROTOCOL)
+        for fmt in ("Digital", "Paper"):
+            for section in ("reading", "listening", "writing", "speaking"):
+                with self.subTest(format=fmt, section=section):
+                    route = f"testdaf-{section}-{fmt.lower()}.md"
+                    other = f"testdaf-{section}-{'paper' if fmt == 'Digital' else 'digital'}.md"
+                    self._change_decision_block(MOCK_PROTOCOL, f"### {fmt} required inventory",
+                                                lambda block: block.replace(f"]({route})", f"]({other})"))
+                    self._assert_only_issue("MISSING_MOCK_SECTION_ROUTE", MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+
+    def test_step10_mock_setup_states_are_ordered_unique_and_active(self):
+        original = self._read(MOCK_PROTOCOL)
+        for state in ("M0", "M1", "M2"):
+            prefix = f"## {state}"
+            for mutation, code in (("missing", "MOCK_SETUP_SEQUENCE"), ("duplicate", "MOCK_SETUP_SEQUENCE"),
+                                   ("empty", "EMPTY_MOCK_SETUP"), ("comment", "MOCK_SETUP_SEQUENCE"),
+                                   ("fence", "MOCK_SETUP_SEQUENCE")):
+                with self.subTest(state=state, mutation=mutation):
+                    def transform(block):
+                        if mutation == "missing":
+                            return block.replace(prefix, "## X0", 1)
+                        if mutation == "duplicate":
+                            return block + "\n" + block
+                        if mutation == "empty":
+                            return block.splitlines()[0] + "\n\n"
+                        return "<!--\n" + block + "-->\n" if mutation == "comment" else "~~~\n" + block + "~~~\n"
+                    self._change_decision_block(MOCK_PROTOCOL, prefix, transform)
+                    self._assert_has_issue(code, MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+        # Swap complete blocks, rather than relying on natural-language titles.
+        first = validate_release._decision_block(original, "## M0", MOCK_PROTOCOL, [])
+        second = validate_release._decision_block(original, "## M1", MOCK_PROTOCOL, [])
+        self._write(MOCK_PROTOCOL, original.replace(first, "SWAP_MARKER\n", 1).replace(second, first, 1).replace("SWAP_MARKER\n", second, 1))
+        self._assert_has_issue("MOCK_SETUP_SEQUENCE", MOCK_PROTOCOL)
+        self._write(MOCK_PROTOCOL, original)
+        self._append(MOCK_PROTOCOL, "\n## M9 — Unsupported setup state\n\nExtra state content.\n")
+        self._assert_has_issue("MOCK_SETUP_SEQUENCE", MOCK_PROTOCOL)
+
+    def test_step10_mock_global_states_and_all_report_sections_are_required(self):
+        original = self._read(MOCK_PROTOCOL)
+        for prefix, kind in (("## M3–M8", "MOCK_STATE"), ("## Four-section outcome contract", "MOCK_REPORT")):
+            lines, index = self._decision_table_row(MOCK_PROTOCOL, prefix)
+            end = index
+            while end < len(lines) and lines[end].startswith("|"):
+                end += 1
+            for row_index in range(index, end):
+                with self.subTest(contract=prefix, row=row_index):
+                    changed = lines[:]
+                    del changed[row_index]
+                    self._write_lines(MOCK_PROTOCOL, changed)
+                    self._assert_has_issue(f"MISSING_{kind}", MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+            for mutation, code in (("duplicate", f"DUPLICATE_{kind}"), ("unknown", f"UNKNOWN_{kind}"),
+                                   ("empty", f"EMPTY_{kind}_FIELD")):
+                with self.subTest(contract=prefix, mutation=mutation):
+                    changed = lines[:]
+                    cells = validate_release._row_cells(changed[index])
+                    if mutation == "duplicate":
+                        changed.insert(index, changed[index])
+                    else:
+                        cells[1 if mutation == "empty" else 0] = "" if mutation == "empty" else "UNKNOWN"
+                        changed[index] = self._render_row(cells)
+                    self._write_lines(MOCK_PROTOCOL, changed)
+                    self._assert_has_issue(code, MOCK_PROTOCOL)
+                    self._write(MOCK_PROTOCOL, original)
+
+    def test_step10_readiness_states_are_ordered_unique_and_active(self):
+        original = self._read(READINESS_PROTOCOL)
+        for number in range(8):
+            prefix = f"### TD-R{number}"
+            for mutation, code in (("missing", "READINESS_STATE_SEQUENCE"), ("duplicate", "READINESS_STATE_SEQUENCE"),
+                                   ("empty", "EMPTY_READINESS_STATE"), ("comment", "READINESS_STATE_SEQUENCE"),
+                                   ("fence", "READINESS_STATE_SEQUENCE")):
+                with self.subTest(state=prefix, mutation=mutation):
+                    def transform(block):
+                        if mutation == "missing":
+                            return block.replace(prefix, "### X0", 1)
+                        if mutation == "duplicate":
+                            return block + "\n" + block
+                        if mutation == "empty":
+                            return block.splitlines()[0] + "\n\n"
+                        return "<!--\n" + block + "-->\n" if mutation == "comment" else "~~~\n" + block + "~~~\n"
+                    self._change_decision_block(READINESS_PROTOCOL, prefix, transform)
+                    self._assert_has_issue(code, READINESS_PROTOCOL)
+                    self._write(READINESS_PROTOCOL, original)
+        first = validate_release._decision_block(original, "### TD-R0", READINESS_PROTOCOL, [])
+        second = validate_release._decision_block(original, "### TD-R1", READINESS_PROTOCOL, [])
+        self._write(READINESS_PROTOCOL, original.replace(first, "SWAP_MARKER\n", 1).replace(second, first, 1).replace("SWAP_MARKER\n", second, 1))
+        self._assert_has_issue("READINESS_STATE_SEQUENCE", READINESS_PROTOCOL)
+
+    def test_step10_readiness_eligibility_and_report_records_are_complete(self):
+        original = self._read(READINESS_PROTOCOL)
+        for prefix, kind in (("### TestDaF evidence eligibility", "READINESS_ELIGIBILITY"),
+                             ("### Four-section readiness report", "READINESS_REPORT")):
+            lines, index = self._decision_table_row(READINESS_PROTOCOL, prefix)
+            end = index
+            while end < len(lines) and lines[end].startswith("|"):
+                end += 1
+            for row_index in range(index, end):
+                with self.subTest(contract=prefix, row=row_index):
+                    changed = lines[:]
+                    del changed[row_index]
+                    self._write_lines(READINESS_PROTOCOL, changed)
+                    self._assert_has_issue(f"MISSING_{kind}", READINESS_PROTOCOL)
+                    self._write(READINESS_PROTOCOL, original)
+            for mutation, code in (("duplicate", f"DUPLICATE_{kind}"), ("unknown", f"UNKNOWN_{kind}")):
+                with self.subTest(contract=prefix, mutation=mutation):
+                    changed = lines[:]
+                    if mutation == "duplicate":
+                        changed.insert(index, changed[index])
+                    else:
+                        cells = validate_release._row_cells(changed[index]); cells[0] = "Overall"
+                        changed[index] = self._render_row(cells)
+                    self._write_lines(READINESS_PROTOCOL, changed)
+                    self._assert_has_issue(code, READINESS_PROTOCOL)
+                    self._write(READINESS_PROTOCOL, original)
+
+    def test_step10_readiness_contract_schema_columns_and_fields_are_enforced(self):
+        original = self._read(READINESS_PROTOCOL)
+        for prefix, kind in (("### TestDaF evidence eligibility", "READINESS_ELIGIBILITY"),
+                             ("### Four-section readiness report", "READINESS_REPORT")):
+            lines, index = self._decision_table_row(READINESS_PROTOCOL, prefix)
+            for mutation, code in (("header", f"{kind}_SCHEMA"), ("short", f"{kind}_COLUMNS"),
+                                   ("long", f"{kind}_COLUMNS"), ("separator", "MALFORMED_TABLE")):
+                with self.subTest(contract=prefix, mutation=mutation):
+                    changed = lines[:]
+                    row_index = index - 2 if mutation == "header" else index
+                    cells = validate_release._row_cells(changed[row_index])
+                    if mutation == "header":
+                        cells[-1] = "Changed schema"
+                    elif mutation == "short":
+                        cells.pop()
+                    elif mutation == "long":
+                        cells.append("extra")
+                    else:
+                        row_index, cells = index - 1, ["broken"] * len(cells)
+                    changed[row_index] = self._render_row(cells)
+                    self._write_lines(READINESS_PROTOCOL, changed)
+                    self._assert_has_issue(code, READINESS_PROTOCOL)
+                    self._write(READINESS_PROTOCOL, original)
+            for column in range(len(validate_release._row_cells(lines[index]))):
+                with self.subTest(contract=prefix, empty_column=column):
+                    changed = lines[:]
+                    cells = validate_release._row_cells(changed[index]); cells[column] = ""
+                    changed[index] = self._render_row(cells)
+                    self._write_lines(READINESS_PROTOCOL, changed)
+                    self._assert_has_issue(f"EMPTY_{kind}_FIELD", READINESS_PROTOCOL)
+                    self._write(READINESS_PROTOCOL, original)
+
+    def test_step10_decision_section_headings_are_unique(self):
+        for path, prefix in ((RESULT_LEDGER, "## Active source ledger"), (MOCK_LEDGER, "## Active source ledger"),
+                             (READINESS_LEDGER, "## Active source ledger"), (MOCK_PROTOCOL, "### Digital required inventory"),
+                             (MOCK_PROTOCOL, "### Paper required inventory"), (MOCK_PROTOCOL, "## M3–M8"),
+                             (READINESS_PROTOCOL, "## TestDaF and advanced readiness extension")):
+            original = self._read(path)
+            with self.subTest(resource=path, section=prefix):
+                self._change_decision_block(path, prefix, lambda block: block + "\n" + block)
+                self._assert_has_issue("DECISION_SECTION_COUNT", path)
+                self._write(path, original)
+
+    def test_step10_advanced_calibration_supplement_must_be_active(self):
+        original = self._read(READINESS_EVIDENCE)
+        prefix = "## TestDaF and advanced calibration review"
+        for mutation in ("missing", "empty", "comment", "fence"):
+            with self.subTest(mutation=mutation):
+                def transform(block):
+                    if mutation == "missing":
+                        return block.replace(prefix, "## Historical supplement", 1)
+                    if mutation == "empty":
+                        return block.splitlines()[0] + "\n\n"
+                    return "<!--\n" + block + "-->\n" if mutation == "comment" else "~~~\n" + block + "~~~\n"
+                self._change_decision_block(READINESS_EVIDENCE, prefix, transform)
+                self._assert_has_issue("EMPTY_ADVANCED_CALIBRATION", READINESS_EVIDENCE)
+                self._write(READINESS_EVIDENCE, original)
+
+    def test_step10_comparison_has_independent_valid_review_date(self):
+        original = self._read(COMPARISON)
+        for replacement, code in (("Historical review", "MISSING_COMPARISON_REVIEW"),
+                                  ("Reviewed **2026-02-30**", "INVALID_COMPARISON_REVIEW"),
+                                  (f"Reviewed **{(AS_OF + dt.timedelta(days=1)).isoformat()}**", "COMPARISON_REVIEW_FROM_FUTURE")):
+            with self.subTest(replacement=replacement):
+                self._write(COMPARISON, re.sub(r"^Reviewed.*$", replacement, original, count=1, flags=re.MULTILINE))
+                self._assert_only_issue(code, COMPARISON)
+                self._write(COMPARISON, original)
 
     def test_stable_companion_volume_has_no_invented_quarterly_expiry(self):
         self._set_current_version("2.0.0-dev.1")

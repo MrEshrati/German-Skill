@@ -9,6 +9,8 @@ Use this file with `readiness-decision-protocol.md` when a rating, confidence st
 
 The evidence does not validate a general-purpose automated rater as a replacement for authorised ÖSD, Goethe, or telc raters. It does not supply an empirical pass probability, a universal agreement target, a common scale across providers, or a formal CEFR standardisation study.
 
+The independently dated [TestDaF/advanced supplement](#testdaf-and-advanced-calibration-review--2026-10-12) at the end applies these principles to current four-section evidence reviews and adds a separate [readiness source ledger](testdaf-readiness-source-ledger.md). The historical snapshot, research cards, public inventory and WP8 telc audit below retain their dates and scope. Their point ranges and one-run agreement findings do not establish TestDaF productive grading or C1/C2 certification.
+
 ## Evidence-supported conclusions
 
 1. **One rating is provisional.** A sole general-purpose automated productive-skill rating must use an ordered range unless task/rubric-specific calibration evidence or a blind qualified independent review supports an exact value.
@@ -213,3 +215,58 @@ The audit demonstrates why an adjacent-agreement headline is inadequate: 24/27 r
 - A consented local bank requires full prompts, unchanged responses, conditions, complete audio where applicable, and two blind qualified human ratings. Label consensus `local reference`, never official.
 - Synthetic boundary scorecards validate arithmetic and gates only. They do not validate language judgments.
 - Current public speaking evidence remains insufficient for official-key criterion agreement. State that limit instead of inventing a benchmark result.
+
+## TestDaF and advanced calibration review — 2026-10-12
+
+Use this supplement with the TestDaF extension in [readiness-decision-protocol.md](readiness-decision-protocol.md). Source IDs and actual access resolve in [testdaf-readiness-source-ledger.md](testdaf-readiness-source-ledger.md). This review adds a current applicability audit and bounded primary evidence; it did not rate new learner performances, run a benchmark experiment, hear media, validate the coach or refresh the earlier source snapshots.
+
+### Current assessment-system boundary
+
+**READY-D-01 / READY-P-01.** Current digital and paper evaluation pages distinguish trained productive assessment from receptive item evaluation and describe qualitative writing/speaking considerations. Digital reported points are transformed results; paper receptive cutoffs vary by form. The inspected pages do not provide an applicable public productive scoring grid/weights or a reusable complete rated-response bank. Broad descriptors and the digital reported-result mapping cannot be used as a coach's raw-to-TDN conversion. [Digital evaluation](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/), [paper evaluation](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/).
+
+**READY-C-01 / READY-C-02.** Issuer qualification involves training, trial ratings, monitoring and certification for the named section. A participation certificate, generic teaching experience or a second automated answer does not establish that qualification. Local review must record actual reviewer role/training, date, exact rubric, frozen input and independence. This coach has not undergone that process; a useful human qualitative review cannot silently become an official outcome or calibrated TDN engine. [Rater qualification](https://www.testdaf.de/de/lehrkraefte/freiberufliche-taetigkeit/beurteilerinnen-autorinnen-sprecherinnen-fuer-testdaf/beurteilung-von-testdaf-leistungen/), [qualification process](https://www.testdaf.de/de/lehrkraefte/freiberufliche-taetigkeit/beurteilerinnen-autorinnen-sprecherinnen-fuer-testdaf/beurteilung-von-testdaf-leistungen/standard-titel/).
+
+### READY-R-KECKER-ECKES-2021 — reported benchmarks do not supply public calibration
+
+The full issuer article describes 32 experts, trained and then working in receptive/productive groups. Training used four writing and three speaking performances from a 246-person demo trial; standard-setting used ten writing and twelve speaking performances from the initial 129-person October-2020 administration. The report describes broad agreement and recommends repetition with a larger, more stable evidence base. It does not expose the actual complete performances, individual locked ratings or current operational conversion needed for a coach audit. The report is the same source already registered as TD-C-02 and in writing/speaking ledgers, not an additional independent experiment. Expert feedback/training and revealed references are part of its design; they cannot be relabelled an unseen coach evaluation. [Issuer article](https://www.testdaf.de/de/forschung/forschung-bei-gast/standard-setting-zum-digitalen-testdaf/).
+
+### READY-R-JIN-ECKES-2022 — inspect severity and category compression separately
+
+Full article text was inspected. Two methodological simulations and a reanalysis concern severity and overuse of middle categories. The empirical sample retains 1,323 of 1,359 April-2002 TestDaF writers, with two of 29 raters per text and three criteria; age/proficiency distributions, aids and timing are not established here. Names/handwriting could reveal gender in that historical administration. Eleven raters showed model-detected differential severity and/or centrality. This reuses CAL-ECKES-2005 writing data; it is not contemporary digital evidence, an intervention, or an independent replication. The model comparison is not population ground truth; within-rater variation was unmodelled. Inspect signed disagreement and compression without importing a bias adjustment or TDN conversion. [Issuer-hosted primary article](https://www.gast.de/fileadmin/gast.de/GAST/4_PDF/2-Forschung-Entwicklung/Publikationen/Jin_Eckes_EPM_2022_82_4_757-781.pdf).
+
+### Public TestDaF anchor inventory and actual access
+
+Link to official materials; do not bundle secure items, copyrighted learner responses/media or substantial provider comments. The inventory distinguishes the fresh index review from earlier artifact access.
+
+| Asset | Actual evidence | Valid use | Decisive limit |
+| --- | --- | --- | --- |
+| Digital demo index (READY-D-02) | Freshly inspected task, key/transcript and separate media links | Public task/source discovery and declared format familiarisation | Linked bundle/media not newly inspected here; index is not a scored productive-response bank |
+| Paper model index (READY-P-02) | Freshly inspected two-model inventory: receptive solutions and productive prompts/cues/tutorials | Preparation discovery; known tasks remain familiar after exposure | Linked artifacts/media not newly inspected here; inventory alone supplies no keyed complete rated speech/text |
+| Writing public artifacts previously inspected (WRITE-D-03; WRITE-P-06; WRITE-P-07; WRITE-P-08; WRITE-P-09) | Earlier text access to tasks, content hints and partial illustrative passages; dates/access in writing ledger | Formative task understanding and bounded language/source illustration | No published reusable full productive score anchors in those inspected materials; plot-verification limits persist |
+| Speaking public artifacts previously inspected (speaking ledger) | Earlier demo/task text and selected digital visual phase inspection; source audio remains unheard | Task/phase familiarisation with explicitly recorded medium | No complete current rated-recording bank was obtained; text cannot validate sound or audible fluency |
+| Reported issuer standard-setting samples (READY-R-KECKER-ECKES-2021) | Article describes samples and procedure | Understanding an issuer's validation argument | Complete individual performances, locked judgments and calibration context unavailable to this coach |
+| Original skill exercises, demonstrations and generated models | Original uncalibrated materials and intended keys/specifications | Formative diagnosis, controlled repair and declared transfer probes | No empirical difficulty/equating, official TDN labels or representative cut-adjacent sampling; specification is not actual heard media |
+
+The fresh review did not enter an authenticated portal, execute a live platform, play official media or obtain rated anchor responses. No current official-key productive agreement result is claimed. Unkeyed agreement measures consistency; keyed local comparison measures agreement with its declared reference. Neither alone establishes score accuracy, fairness or readiness.
+
+### Applicability of preserved evidence families
+
+This is an applicability review, not a new inspection or new result for the old publications. Keep every original card and its limits intact.
+
+| Preserved family | Useful advanced/TestDaF application | Limit carried forward |
+| --- | --- | --- |
+| CAL-COE-2009 | Construct specification, familiarisation, benchmark transparency and a stated linking argument | An activity-profile interpretation is not formal standardisation or C2 certification |
+| CAL-ECKES-2005 | Criterion/task severity, disagreement and cut-crossing review | Historical TestDaF format/data; READY-R-JIN-ECKES-2022 overlaps its writing sample; no new independent calibration |
+| CAL-INNAMI-KOIZUMI-2016 | Sample different unseen prompts and occasions, as well as raters | Heterogeneous datasets; no optimal TestDaF sample size or readiness cutoff |
+| CAL-WIND-PETERSON-2018 | Inspect diagnostic disagreement by task, criterion and evidence condition | A methodological review supplies no provider conversion or probability |
+| CAL-FIROOZI-2024 | Keep automated German-text classification distinct from operational scoring | Historical MERLIN/CEFR labels, normalised texts and different automation; no TestDaF/C2 grading validation |
+| CAL-CHEN-2026; CAL-YAMASHITA-2024; CAL-PACK-2024 | Record full rater configuration, all runs and severity/cut disagreement | English writing, varied models/scales; no current German TestDaF threshold accuracy or model transfer |
+| CAL-DEJONG-2025 | Check usable sound, interaction opportunity, fairness and human oversight | Cross-tool design review; transcript agreement does not validate oral delivery or C2 interaction |
+| CAL-HAO-2025 and learning-design transfer evidence | Preserve exposure; distinguish repair/repetition, retention and new-task performance | Mixed preparation populations and sparse transfer; no fixed contamination penalty or individual success prediction |
+| WP8 telc nine-text audit | Example of retained blind-lock chronology, criterion confusion and signed/gate disagreement | One tiny historical prompt pair, procedural rather than sealed blindness, unknown stable runtime ID and no provider pass-accuracy study; no TestDaF transfer |
+
+### Advanced calibration design and present decision limits
+
+For a future qualified local audit, predeclare the exact format/task/construct, rubric/version, score use, relevant thresholds and rater configuration. Obtain complete consented unchanged responses and all input/audio/conditions; stratify by task, source integration and cut-adjacent performance rather than selecting only polished success. Separate human and automated judgments, blind to each other, intended answers, outcomes and models; lock all runs before reveal. Use R4's qualification and adjudication rules, retain dissent and report signed severity, category compression, criterion/assessability disagreement and threshold decisions with denominators. A local reference is not provider authorisation. Different prompts/occasions address task sampling; two raters of one familiar task do not establish future stability.
+
+Until a validated applicable scoring basis and sufficient eligible evidence exist, use qualitative four-section findings, explicit confidence limits and reassessment decisions. Never invent a productive TDN value/range, numerical margin or probability to satisfy a request. Complete mock administration is a delivery claim; consistent task performance is a scoped practice finding; an established official certificate can meet a declared historical target. These three facts remain separate. General C1/C2 development uses the construct's activity-specific profile with actual modalities/turns, not a claimed C2 certificate or converted TestDaF grade.

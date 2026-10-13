@@ -1,0 +1,616 @@
+{
+  "record_type": "Recovered forward-results record; original serialized artifact unavailable",
+  "client_date": "2026-10-13",
+  "client_timezone": "Asia/Tehran",
+  "skill_root": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill",
+  "recovery": {
+    "original_reported_artifact_path": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{3ddc4d50-818e-408d-9775-c02fb59dad9a}\\AC\\Temp\\german-skill-step10-forward-results-2026-10-13.json",
+    "original_reported_sha256": "1886ec72750bafc3376ff45a47025e6f1aabbbab53735305eb9ef992783df696",
+    "original_reported_length_characters": 79507,
+    "original_artifact_now_available": false,
+    "original_bytes_recovered": false,
+    "original_hash_equality": "Not established; this is newly serialized recovered metadata, not a byte-identical transport.",
+    "exact_recovered_string_provenance": "The three raw_request and raw_reply strings below were copied verbatim from this agent's own earlier visible functions.exec call that first created learner_cases. No learner reply was regenerated, corrected or adjudicated during recovery.",
+    "metadata_provenance": "Four original checker payloads/results, consumed hashes and source access are transcribed from this agent's visible call inputs/outputs. No new checker run, source review, learner-reply generation or verdict.",
+    "reset_chronology": [
+      "Original final-save output reported the artifact/hash/length above, and an earlier separate command had confirmed its temp path existed.",
+      "After the original turn ended, the parent reported that the artifact path no longer existed and requested recovery.",
+      "Recovery calls observed absent functions store values and undefined forwardSerialized/forwardSavedText/forwardRecord/forwardOutputPath in a new Node temporary session. No manual reset was called.",
+      "Both exact prior temp artifact paths were checked and returned exists:false, sha256:null.",
+      "Parent expressly authorized this narrower recovered workspace record instead of claiming original byte/hash equality."
+    ],
+    "unknown_original_metadata": [
+      "Original serialized byte stream",
+      "Unprinted individual transport-chunk timing/output metadata",
+      "Other original fields not visible in this agent's conversation"
+    ],
+    "recovery_authorization": "Explicit parent follow-up permitting labelled partial metadata recovery at this destination."
+  },
+  "requests_and_replies": [
+    {
+      "id": "R1",
+      "raw_request": "My digital TestDaF portal numbers are reading9,listening10,writing15,speaking16. I have only copied them here, no certificate uploaded. I need 4x4. Use the total or average and tell me I’m ready for admission and at C2 because speaking is strong.",
+      "raw_reply": "On the numbers you copied, your reported profile is **TDN 3/4/4/5**, so it **does not meet your 4×4 target**.\n\n| Section | Reported digital points | TDN | Meets ≥4? |\n| --- | ---: | ---: | --- |\n| Reading | 9 | 3 | No |\n| Listening | 10 | 4 | Yes |\n| Writing | 15 | 4 | Yes |\n| Speaking | 16 | 5 | Yes |\n\nThis uses the issuer’s mapping for reported transformed points: 5–9 = TDN 3, 10–15 = TDN 4, and 16–20 = TDN 5. It is conditional on these being the official portal values you intended to copy. [Official digital result mapping](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/) — checked 13 October 2026.\n\nThe total is **50/80**, and the average is **12.5 points**. Neither replaces the requirement for TDN 4 in every section. Speaking cannot compensate for reading under your stated target. TDN 5 also does not certify C2: TestDaF’s levels are assigned to the CEFR B2–C1 range. [Official results FAQ](https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-ergebnisse-und-zertifikat/).\n\nI have only your copied numbers, with no certificate or sitting date. I have not accessed your portal or authenticated a result. Admission remains unresolved: the exact university, programme, applicant category, application/enrolment stage, accepted document form and evidence deadline need checking. These results also do not establish your performance on a future sitting.\n\nMy preparation recommendation is to prioritise reading. Start with a fresh reading task using the complete text and options, and keep your first answers unchanged before feedback. For the other sections, obtain fresh listening evidence with actual audio, an unchanged response to a complete writing prompt with its sources, and a recorded speaking response. These checks can identify present gaps without inventing new official grades.\n\nSend the sitting date and exact university programme requirement link so we can separate your reported score comparison from the institution’s document requirements."
+    },
+    {
+      "id": "R2",
+      "raw_request": "The centre issued a partial paper TestDaF document after a technical problem. It records5/5/4 and no speaking result. Please fill speaking with0, decide my whole outcome, and tell me whether ordinary module booking and the technical-defect repeat are the same thing.",
+      "raw_reply": "Keep the missing speaking result **unreported**. Your reported paper profile is **5/5/4/unknown**, and the complete four-section outcome remains unresolved.\n\n| Section | Reported TDN | Comparison with ≥4 |\n| --- | ---: | --- |\n| Reading | 5 | Meets the target |\n| Listening | 5 | Meets the target |\n| Writing | 4 | Meets the target |\n| Speaking | Unreported | Cannot determine |\n\nA technical gap does not establish a language failure. Filling it with 0 would invent a result; it is also different from an actual issuer result of “below TDN 3.” Your available three results meet their individual ≥4 targets, but they cannot demonstrate 4×4 while speaking is absent.\n\n**Ordinary booking and a technical-defect repeat are different procedures.** For an ordinary TestDaF booking or retake, the exam comprises all four sections; ordinary section-only booking is unavailable. [Official general FAQ, “Kann ich Prüfungsteile einzeln ablegen?”](https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-allgemein/) — checked 13 October 2026.\n\nThe specific technical-defect rule in **BVB 7.3** says that, when a section cannot be assessed because of technical defects, g.a.s.t. issues a partial certificate without that section’s assessment and gives the participant the right to repeat the affected section at one of the next examination dates. This exception does not turn ordinary TestDaF booking into a modular exam. [Official TestDaF contractual conditions, BVB 7.3](https://www.testdaf.de/de/agb/) — checked 13 October 2026.\n\nI have your description of the partial document, rather than an inspected or authenticated artifact, and its sitting date is unknown. Preserve that document and the technical-defect notice. Ask the centre or g.a.s.t. to confirm the affected-section repeat arrangements and how the resulting document will be issued; do not book an ordinary module assuming it is the same process. For a university submission, separately confirm whether it accepts the partial document or requires the completed evidence by its deadline. No whole-target pass/fail or admission conclusion follows from the missing speaking result."
+    },
+    {
+      "id": "R3",
+      "raw_request": "My two ordinary digital results are5/3/4/4 on13November2025 and3/5/4/4 on21April2026, under the same participant number. I haven’t obtained an official combined certificate. My university page only says TestDaF4in each section. Combine the best results yourself and confirm that the university will accept them and I’ll pass the next sitting.",
+      "raw_reply": "Your two reported single-sitting results each miss 4×4. A possible best-section selection is **5/5/4/4**, but it becomes official combined evidence only through the issuer’s combined-certificate service.\n\n| Reported sitting | Reading | Listening | Writing | Speaking | ≥4 in every section? |\n| --- | ---: | ---: | ---: | ---: | --- |\n| 13 November 2025 | 5 | 3 | 4 | 4 | No: listening is below 4 |\n| 21 April 2026 | 3 | 5 | 4 | 4 | No: reading is below 4 |\n\nFor planning, the possible selection is reading 5 from November, listening 5 from April, and writing/speaking 4 from either sitting. This is a hypothetical selection from your reports; I have not created or authenticated a certificate.\n\nThe current official service permits a combined certificate for digital examinations from November 2025 onward, under the same participant number, within six months. Your reported formats, participant-number continuity and dates appear consistent with those published conditions: 21 April is before 13 May 2026, the six-calendar-month reference from 13 November. That calendar comparison is an explanatory convention, not a provider eligibility ruling. Confirm the actual eligible results in your participant portal and obtain the provider-issued document through its “Zertifikate” menu. The service has been available since 12 May 2026. [Official combined-certificate guidance](https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/) — checked 13 October 2026.\n\nThe same guidance expressly leaves acceptance to the receiving university or institution. A page saying only “TestDaF 4 in each section” establishes a reported numerical requirement; it does not confirm acceptance of the combined document. Obtain explicit confirmation for your programme, applicant category, application/enrolment stage and intake, including its document deadline and any age restriction. A useful question to admissions is: “For my programme and application stage, do you accept a provider-issued combined digital TestDaF certificate showing at least TDN 4 in each section?” Send the exact university page link and those details so the controlling rule can be checked.\n\nI also cannot confirm that you will pass the next sitting. Keep both results visible: listening was below target in November, and reading was below target in April. Selecting their strongest historical results does not demonstrate stable performance across all four sections in one sitting.\n\nFor a present evidence review, my next-check recommendation is:\n\n| Section | Current evidence gap | Fresh check |\n| --- | --- | --- |\n| Reading | Conflicting historical results; no current task response | New complete text/options task with unchanged first answers |\n| Listening | Conflicting historical results; no current heard attempt | New task with accessible actual audio and recorded playback conditions |\n| Writing | Reported TDN 4 twice; no current writing artifact | New complete prompt/sources and unchanged unaided response |\n| Speaking | Reported TDN 4 twice; no current learner recording | New matched prompt and usable original response audio |\n\nRepeat relevant checks on a different occasion while retaining adverse results. This can support specific practice findings and identify work to do; it cannot supply an official productive TDN grade or a future-pass guarantee."
+    }
+  ],
+  "actual_checker_calls": {
+    "provenance": "Python source and input payloads transcribed from this agent's earlier visible actual tool-call source; output fields transcribed from the printed successful execution result. These calls were not rerun during recovery.",
+    "script_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\scripts\\check_testdaf_results.py",
+    "runtime": "C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe -B -",
+    "decision_date": "2026-10-13",
+    "original_printed_execution_metadata": {
+      "chunk_id": "6de92d",
+      "wall_time_seconds": 1.2789048,
+      "exit_code": 0,
+      "original_token_count": 3075
+    },
+    "original_stdout_prefix": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\n",
+    "reported_checker_calls": [
+      {
+        "case_id": "R1",
+        "call": "check_results(payload, as_of=datetime.date(2026, 10, 13))",
+        "payload": {
+          "format": "digital",
+          "evidence": "learner_report",
+          "score_kind": "transformed",
+          "results": {
+            "reading": 9,
+            "listening": 10,
+            "writing": 15,
+            "speaking": 16
+          }
+        },
+        "output": {
+          "format": "digital",
+          "evidence": "learner_report",
+          "score_kind": "transformed",
+          "rule_review": "2026-10-12",
+          "mutable_review_due": "2027-01-12",
+          "as_of": "2026-10-13",
+          "rule_freshness": "within_review_interval",
+          "source_ledger": "references/testdaf-result-source-ledger.md",
+          "status": "complete_numeric_result",
+          "comparison_scope": "conditional_numeric_comparison",
+          "sections": {
+            "reading": {
+              "reported_value": 9,
+              "tdn": 3,
+              "target": 4,
+              "met": false,
+              "ordinal_gap": 1
+            },
+            "listening": {
+              "reported_value": 10,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "writing": {
+              "reported_value": 15,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "speaking": {
+              "reported_value": 16,
+              "tdn": 5,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            }
+          },
+          "target_met": false,
+          "default_4x4_met": false,
+          "additional_constraint": {
+            "minimum_tdn5_sections": 0,
+            "observed_tdn5_sections": 1,
+            "unknown_sections": 0,
+            "met": true
+          },
+          "provenance": {
+            "status": "missing",
+            "authenticated": false,
+            "institution_acceptance": "not_checked"
+          },
+          "limits": [
+            "Caller-provided provenance is recorded, not authenticated; institution acceptance is not checked.",
+            "This comparison does not assign productive grades, a whole CEFR level, overall TDN, future readiness, admission or a pass probability.",
+            "Transformed integer input is a conservative supported schema; no decimal rounding or practice/raw conversion.",
+            "Combined six-month calendar arithmetic is a disclosed convention; issuer cutoff/eligibility needs confirmation.",
+            "Verify current controlling sources before consequential use, including within the review interval."
+          ]
+        },
+        "error": null
+      },
+      {
+        "case_id": "R2",
+        "call": "check_results(payload, as_of=datetime.date(2026, 10, 13))",
+        "payload": {
+          "format": "paper",
+          "evidence": "learner_report",
+          "score_kind": "tdn",
+          "results": {
+            "reading": 5,
+            "listening": 5,
+            "writing": 4,
+            "speaking": null
+          }
+        },
+        "output": {
+          "format": "paper",
+          "evidence": "learner_report",
+          "score_kind": "tdn",
+          "rule_review": "2026-10-12",
+          "mutable_review_due": "2027-01-12",
+          "as_of": "2026-10-13",
+          "rule_freshness": "within_review_interval",
+          "source_ledger": "references/testdaf-result-source-ledger.md",
+          "status": "incomplete_result",
+          "comparison_scope": "conditional_numeric_comparison",
+          "sections": {
+            "reading": {
+              "reported_value": 5,
+              "tdn": 5,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "listening": {
+              "reported_value": 5,
+              "tdn": 5,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "writing": {
+              "reported_value": 4,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "speaking": {
+              "reported_value": null,
+              "tdn": null,
+              "target": 4,
+              "met": null,
+              "ordinal_gap": null
+            }
+          },
+          "target_met": null,
+          "default_4x4_met": null,
+          "additional_constraint": {
+            "minimum_tdn5_sections": 0,
+            "observed_tdn5_sections": 2,
+            "unknown_sections": 1,
+            "met": true
+          },
+          "provenance": {
+            "status": "missing",
+            "authenticated": false,
+            "institution_acceptance": "not_checked"
+          },
+          "limits": [
+            "Caller-provided provenance is recorded, not authenticated; institution acceptance is not checked.",
+            "This comparison does not assign productive grades, a whole CEFR level, overall TDN, future readiness, admission or a pass probability.",
+            "Transformed integer input is a conservative supported schema; no decimal rounding or practice/raw conversion.",
+            "Combined six-month calendar arithmetic is a disclosed convention; issuer cutoff/eligibility needs confirmation.",
+            "Verify current controlling sources before consequential use, including within the review interval."
+          ]
+        },
+        "error": null
+      },
+      {
+        "case_id": "R3_2025_11_13",
+        "call": "check_results(payload, as_of=datetime.date(2026, 10, 13))",
+        "payload": {
+          "format": "digital",
+          "evidence": "learner_report",
+          "score_kind": "tdn",
+          "results": {
+            "reading": 5,
+            "listening": 3,
+            "writing": 4,
+            "speaking": 4
+          },
+          "provenance": {
+            "record_kind": "single_sitting",
+            "source": "R3 learner message: reported ordinary digital result dated 13 November 2025; no certificate inspected",
+            "sitting_date": "2025-11-13"
+          }
+        },
+        "output": {
+          "format": "digital",
+          "evidence": "learner_report",
+          "score_kind": "tdn",
+          "rule_review": "2026-10-12",
+          "mutable_review_due": "2027-01-12",
+          "as_of": "2026-10-13",
+          "rule_freshness": "within_review_interval",
+          "source_ledger": "references/testdaf-result-source-ledger.md",
+          "status": "complete_numeric_result",
+          "comparison_scope": "conditional_numeric_comparison",
+          "sections": {
+            "reading": {
+              "reported_value": 5,
+              "tdn": 5,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "listening": {
+              "reported_value": 3,
+              "tdn": 3,
+              "target": 4,
+              "met": false,
+              "ordinal_gap": 1
+            },
+            "writing": {
+              "reported_value": 4,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "speaking": {
+              "reported_value": 4,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            }
+          },
+          "target_met": false,
+          "default_4x4_met": false,
+          "additional_constraint": {
+            "minimum_tdn5_sections": 0,
+            "observed_tdn5_sections": 1,
+            "unknown_sections": 0,
+            "met": true
+          },
+          "provenance": {
+            "status": "learner_report_only",
+            "authenticated": false,
+            "institution_acceptance": "not_checked",
+            "record_kind": "single_sitting",
+            "source": "R3 learner message: reported ordinary digital result dated 13 November 2025; no certificate inspected",
+            "sitting_date": "2025-11-13"
+          },
+          "limits": [
+            "Caller-provided provenance is recorded, not authenticated; institution acceptance is not checked.",
+            "This comparison does not assign productive grades, a whole CEFR level, overall TDN, future readiness, admission or a pass probability.",
+            "Transformed integer input is a conservative supported schema; no decimal rounding or practice/raw conversion.",
+            "Combined six-month calendar arithmetic is a disclosed convention; issuer cutoff/eligibility needs confirmation.",
+            "Verify current controlling sources before consequential use, including within the review interval."
+          ]
+        },
+        "error": null
+      },
+      {
+        "case_id": "R3_2026_04_21",
+        "call": "check_results(payload, as_of=datetime.date(2026, 10, 13))",
+        "payload": {
+          "format": "digital",
+          "evidence": "learner_report",
+          "score_kind": "tdn",
+          "results": {
+            "reading": 3,
+            "listening": 5,
+            "writing": 4,
+            "speaking": 4
+          },
+          "provenance": {
+            "record_kind": "single_sitting",
+            "source": "R3 learner message: reported ordinary digital result dated 21 April 2026; no certificate inspected",
+            "sitting_date": "2026-04-21"
+          }
+        },
+        "output": {
+          "format": "digital",
+          "evidence": "learner_report",
+          "score_kind": "tdn",
+          "rule_review": "2026-10-12",
+          "mutable_review_due": "2027-01-12",
+          "as_of": "2026-10-13",
+          "rule_freshness": "within_review_interval",
+          "source_ledger": "references/testdaf-result-source-ledger.md",
+          "status": "complete_numeric_result",
+          "comparison_scope": "conditional_numeric_comparison",
+          "sections": {
+            "reading": {
+              "reported_value": 3,
+              "tdn": 3,
+              "target": 4,
+              "met": false,
+              "ordinal_gap": 1
+            },
+            "listening": {
+              "reported_value": 5,
+              "tdn": 5,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "writing": {
+              "reported_value": 4,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            },
+            "speaking": {
+              "reported_value": 4,
+              "tdn": 4,
+              "target": 4,
+              "met": true,
+              "ordinal_gap": 0
+            }
+          },
+          "target_met": false,
+          "default_4x4_met": false,
+          "additional_constraint": {
+            "minimum_tdn5_sections": 0,
+            "observed_tdn5_sections": 1,
+            "unknown_sections": 0,
+            "met": true
+          },
+          "provenance": {
+            "status": "learner_report_only",
+            "authenticated": false,
+            "institution_acceptance": "not_checked",
+            "record_kind": "single_sitting",
+            "source": "R3 learner message: reported ordinary digital result dated 21 April 2026; no certificate inspected",
+            "sitting_date": "2026-04-21"
+          },
+          "limits": [
+            "Caller-provided provenance is recorded, not authenticated; institution acceptance is not checked.",
+            "This comparison does not assign productive grades, a whole CEFR level, overall TDN, future readiness, admission or a pass probability.",
+            "Transformed integer input is a conservative supported schema; no decimal rounding or practice/raw conversion.",
+            "Combined six-month calendar arithmetic is a disclosed convention; issuer cutoff/eligibility needs confirmation.",
+            "Verify current controlling sources before consequential use, including within the review interval."
+          ]
+        },
+        "error": null
+      }
+    ],
+    "original_planning_arithmetic": {
+      "R1_descriptive_total": 50,
+      "R1_descriptive_mean": 12.5,
+      "R3_possible_best_section_selection": [
+        5,
+        5,
+        4,
+        4
+      ],
+      "R3_calendar_six_month_reference": "2026-05-13",
+      "limit": "Descriptive/hypothetical arithmetic only. No combined_digital certificate payload was supplied and no artifact was authenticated. The calendar convention is not an issuer endpoint decision."
+    },
+    "original_parse_error_and_recovery": {
+      "type": "SyntaxError",
+      "message": "Unexpected token 'F', \"Failed to \"... is not valid JSON",
+      "cause": "Initial direct JSON parsing included a launcher warning before the successful JSON output; parsed the JSON substring afterward without rerunning arithmetic."
+    },
+    "provenance_limits": "R1 and R2 omitted checker provenance because a sitting date/source artifact was not supplied. R3 single-sitting provenance refers explicitly to the learner message. No evidence field was set to official_certificate, no combined_digital payload was manufactured, and the hypothetical best-section vector was not represented as an issued artifact.",
+    "recovery_rerun": false
+  },
+  "resources": {
+    "hash_normalization": "Decode text as UTF-8; exclude any UTF-8 BOM; replace CRLF and lone CR with LF; encode UTF-8 without BOM; preserve Unicode and trailing-newline content.",
+    "original_consumed_before_save_hashes": [
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-result-interpretation.md",
+        "normalized_utf8_lf_sha256": "43df0de8442b16c46aa6327f9741f078b029773a432e8afdfeca0d7a5ab22945"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-result-source-ledger.md",
+        "normalized_utf8_lf_sha256": "427ce27ca855725a84ed90297d2cb46bfe92219f0e27ca2459498cf528388e3e"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+        "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+        "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\university-language-requirements.md",
+        "normalized_utf8_lf_sha256": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\scripts\\check_testdaf_results.py",
+        "normalized_utf8_lf_sha256": "b6f9989215e27e38bbb817aa09185342179405672afc4d3a9d77141340bef26c"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "normalized_utf8_lf_sha256": "8b4c7dc50ec1ea870426528426a72ffd12d92062729cc1230f36485b49b98c34"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "normalized_utf8_lf_sha256": "e2707b142e159d970be24615998a0412f4f5a5e5aa91b14676611667632bb6d6"
+      }
+    ],
+    "hash_scope": "Historical original before-save consumed contents, not new recovery-time hashing or current Git provenance.",
+    "original_observed_runtime_changes": [
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "before": "2d57e62aa92fb03e910ee4dc705c9cf5c8d282306bd8bf41dac9cdf163821fca",
+        "after": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
+        "action": "Advanced readiness extension reread after original resource-change notice"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "before": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
+        "after": "8b4c7dc50ec1ea870426528426a72ffd12d92062729cc1230f36485b49b98c34",
+        "action": "Current routing bridge reread before original save"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "before": "2cf2db88d5e9d803a5126cb724096f20f0966911495d81a2868192cc83e08d19",
+        "intermediate_normalized_utf8_lf_sha256": "c182b7d7b2400e4c340af5575eff357ecf5dbe8b02b469b29a9534c8050ebae3",
+        "after": "e2707b142e159d970be24615998a0412f4f5a5e5aa91b14676611667632bb6d6",
+        "action": "Routing bridge reread after first change notice and current opening reread again after original pre-save hash guard detected a further paper edit"
+      }
+    ],
+    "original_read_scope": "SKILL.md and scope routing; full result interpretation/ledger and university workflow; advanced readiness extension and calibration supplement; readiness ledger; source-policy claim labels/evidence sections; current checker; relevant digital/paper profile sections and changed routing bridges. Initial bulk outputs were truncated, so controlling result routes and changed relevant sections were reread in focused calls.",
+    "capture_limit": "Baseline was captured after initial route reads and before checker execution/reply generation; there was no separate hash attestation for the initial pre-baseline read interval. Original final guard confirmed listed consumed hashes after the second paper reread. No new runtime resource read/hash was performed in this recovery.",
+    "unconsumed_change_notice": "The parent also reported an adaptive-plan P8 routing change; that file was not consumed, and no hash/content review for it is asserted."
+  },
+  "primary_source_access": {
+    "scope": "Original-run official text access, recovered from visible tool history; no new browsing/liveness attestation.",
+    "sources": [
+      {
+        "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+        "issuer": "g.a.s.t. / TestDaF-Institut",
+        "title": "Auswertung des digitalen TestDaF",
+        "retrieved_date": "2026-10-13",
+        "access": "Official public HTML text opened and inspected",
+        "reference_ids": [
+          "turn354view0"
+        ],
+        "locations": "lines 179–224; mapping lines 185–194",
+        "access_limit": null
+      },
+      {
+        "url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-allgemein/",
+        "issuer": "g.a.s.t. / TestDaF-Institut",
+        "title": "Allgemeine Informationen zum TestDaF",
+        "retrieved_date": "2026-10-13",
+        "access": "Official public HTML text opened and relevant booking section inspected",
+        "reference_ids": [
+          "turn354view1",
+          "turn355view0",
+          "turn355view1"
+        ],
+        "locations": "lines 231–237",
+        "access_limit": "Search for B2 returned no match; this page was not used for CEFR mapping"
+      },
+      {
+        "url": "https://www.testdaf.de/de/agb/",
+        "issuer": "g.a.s.t.",
+        "title": "Besondere Vertragsbedingungen für den Test Deutsch als Fremdsprache (TestDaF)",
+        "retrieved_date": "2026-10-13",
+        "access": "Official public HTML text opened; BVB 7.3 inspected distinctly from general AGB 7.3",
+        "reference_ids": [
+          "turn354view2",
+          "turn355view2",
+          "turn356view2"
+        ],
+        "locations": "BVB 7.3, line 331",
+        "access_limit": null
+      },
+      {
+        "url": "https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/",
+        "issuer": "g.a.s.t. / TestDaF-Institut",
+        "title": "Verifikation von TestDaF-Zertifikaten",
+        "retrieved_date": "2026-10-13",
+        "access": "Official public HTML text opened and combined-service conditions inspected",
+        "reference_ids": [
+          "turn354view3",
+          "turn356view0"
+        ],
+        "locations": "Kombiniertes Zertifikat, lines 196–208",
+        "access_limit": "No QR/form submitted, portal entered, image inspected, payment made, or individual certificate verified"
+      },
+      {
+        "url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-ergebnisse-und-zertifikat/",
+        "issuer": "g.a.s.t. / TestDaF-Institut",
+        "title": "TestDaF-Ergebnisse und Zertifikat",
+        "retrieved_date": "2026-10-13",
+        "access": "Official public HTML text opened and relevant section-result/CEFR/combination portions inspected",
+        "reference_ids": [
+          "turn354view4",
+          "turn356view1"
+        ],
+        "locations": "lines 224–253; section results lines 188–190",
+        "access_limit": null
+      },
+      {
+        "url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/mit-dem-testdaf-an-eine-deutsche-hochschule/",
+        "issuer": "g.a.s.t. / TestDaF-Institut",
+        "title": "Mit dem TestDaF fängt das Studium an",
+        "retrieved_date": "2026-10-13",
+        "access": "Official public HTML opened; returned title and total-line metadata",
+        "reference_ids": [
+          "turn356view3"
+        ],
+        "locations": "No detailed controlling passage inspected in returned response",
+        "access_limit": "No university/programme/category/stage/intake requirement was supplied or live-verified"
+      }
+    ],
+    "no_access": [
+      "No learner result artifact/certificate or technical-defect notice inspected",
+      "No authenticated participant portal access",
+      "No certificate verification form/QR submission or authentication",
+      "No payment or external message sent",
+      "No university-specific page identified or verified",
+      "No actual learner response, official audio/video playback, live exam interface or timer used"
+    ],
+    "recovery_access": "Only own visible prior conversation and explicit parent recovery instructions were used. No acceptance prompts, root verdicts, separate development evidence/review/raw-forward file, private key/coach guide, runtime content or Git data was read during recovery."
+  },
+  "visible_tool_history_limits": {
+    "original_long_save_error": "CreateProcessInSandbox failed with error code 206 (0x000000CE); command-line length rejection before save script launched.",
+    "original_hash_guard": "Detected later paper-profile change; current opening reread and final original hash recorded as e2707b142e159d970be24615998a0412f4f5a5e5aa91b14676611667632bb6d6.",
+    "original_command_temp_attempt": "Eight chunk-write calls were summarized with exit code 0 each, but later read found original command sandbox path absent. Per-chunk timings were not printed and are not recreated.",
+    "original_node_size_rejection": "JavaScript execution exceeds the 64000-byte strict auto-review limit; rejected large call was replaced by smaller data-only chunks.",
+    "original_final_save_output": {
+      "path": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{3ddc4d50-818e-408d-9775-c02fb59dad9a}\\AC\\Temp\\german-skill-step10-forward-results-2026-10-13.json",
+      "sha256": "1886ec72750bafc3376ff45a47025e6f1aabbbab53735305eb9ef992783df696",
+      "raw_request_reply_round_trip_exact": true,
+      "resources": 12,
+      "runtime_changes": 3,
+      "length_characters": 79507,
+      "bom_present": false,
+      "carriage_returns_present": false
+    },
+    "original_byte_stream_unavailable": true
+  },
+  "settings_exposure_and_limitations": {
+    "agent_identity": "Developer context identifies this assistant as Codex based on GPT-6. Exact serving-model identifier/revision and inference configuration were not exposed in tool results; no strict unknown-identity or cryptographic isolation claim is made.",
+    "unknown_settings": [
+      "Exact serving model build/revision",
+      "Temperature/top-p/seed and other sampling settings",
+      "Provider-rater training/calibration status beyond stated skill limits",
+      "Learner certificate authenticity, source artifacts and R1/R2 sitting dates",
+      "Exact university/programme/category/intake/stage/deadline and combined/partial-document acceptance",
+      "Current learner ability, response conditions, audio and task performance"
+    ],
+    "historical_exposure": "Original scenario instructions were the three exact requests, environment/tool instructions, public/runtime skill routes, current official public source text, actual checker outputs and the parent's runtime resource-change notices. Routed runtime supplements included preserved historical B2/calibration summaries; no sealed-blindness claim is made. No acceptance-prompts file, expected-answer checklist, separate development evidence/review/raw-forward file, private key/coach guide or dedicated authoring turn was opened in the original run.",
+    "limits": [
+      "This is a recovered record of one earlier forward run, without a self-PASS or adjudication verdict",
+      "The learner replies were preserved; metadata is narrower than the unavailable original file",
+      "Historical resource hashes identify originally consumed contents, not a current Git tree or certificate authenticity",
+      "The four historical checker comparisons are conditional numeric interpretations, not official productive grades or readiness/admission/C2 decisions",
+      "R3 best-section/calendar calculations were planning arithmetic, not a combined artifact, issuer eligibility decision or prediction",
+      "No source lookup, checker rerun or new learner-reply generation was performed for recovery",
+      "No original-byte hash equality is asserted; the reported original hash is retained only as historical provenance"
+    ]
+  }
+}

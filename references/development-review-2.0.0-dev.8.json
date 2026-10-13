@@ -1,0 +1,2983 @@
+{
+  "review_id": "STEP10-INDEPENDENT-2026-10-12",
+  "artifact_version": "2.0.0-dev.8",
+  "status": "pre_code_derivation_frozen_sources_finalized_waiting_for_integration",
+  "reviewer": {
+    "role": "Independent automated resource and boundary reviewer",
+    "qualification": "No provider authorisation, qualified human rating, learner assessment or calibration claimed.",
+    "ownership": [
+      "references/development-review-2.0.0-dev.8.json"
+    ],
+    "independence": "The criteria below were derived before opening runtime scripts, tests, acceptance prompts, authoring turns, private keys/content guides, raw forward evaluation files, prior development evidence or prior reviews."
+  },
+  "chronology": [
+    {
+      "at": "2026-10-12T23:07:52.5206350+03:30",
+      "event": "Hashed eight public runtime references before their initial content reads. Existing result resources were present; finalisation had not yet been signalled."
+    },
+    {
+      "at": "2026-10-12T19:38:49Z",
+      "event": "Initial pre-code/test derivation frozen after public-reference reads and four bounded primary-source text inspections. No scripts or tests opened or executed."
+    },
+    {
+      "at": "2026-10-12T23:11:12.0380104+03:30",
+      "event": "Parent signalled result/mock resources finalized. Rehashed all eight initially reviewed public files; every hash unchanged. Initial derivation requires no reread/revision. Scripts/tests still unopened pending integrated-ready signal."
+    }
+  ],
+  "initial_sources": [
+    {
+      "path": "references/testdaf-result-interpretation.md",
+      "sha256": "8096D50C4D18123CA17A83AAB705F1479AAA5F2AB8AE9D55D223404FA6459573",
+      "read": "Full runtime interpretation and interface"
+    },
+    {
+      "path": "references/testdaf-result-source-ledger.md",
+      "sha256": "427CE27CA855725A84ED90297D2CB46BFE92219F0E27CA2459498CF528388E3E",
+      "read": "Full public provenance ledger; researcher/root access claims treated as their claims, not reviewer access"
+    },
+    {
+      "path": "references/testdaf-mock-protocol.md",
+      "sha256": "D882ABE23CE7D5C6273CCF4B76564BCEBB23B0CCFAA793E7154570E5297CA86E",
+      "read": "Full M0-M8, recovery, inventory and output contracts"
+    },
+    {
+      "path": "references/testdaf-mock-source-ledger.md",
+      "sha256": "F5365C85BD6EB72257EE73F73321627FD1D45504908F1015F0BB264AF5ECE17E",
+      "read": "Full dated overview/conduct ledger"
+    },
+    {
+      "path": "references/testdaf-requirement-comparison.md",
+      "sha256": "1F79ADCE9838D8A8C6BEFBD8F5030FBF5E47FF504B84528599B6275B609D1B49",
+      "read": "Full fictional Heidelberg comparison and calendar limitations"
+    },
+    {
+      "path": "references/readiness-decision-protocol.md",
+      "sha256": "2D57E62AA92FB03E910EE4DC705C9CF5C8D282306BD8BF41DAC9CDF163821FCA",
+      "read": "Historical safeguards and full dated TestDaF/advanced extension"
+    },
+    {
+      "path": "references/testdaf-readiness-source-ledger.md",
+      "sha256": "FC4C14F352FE25DE573041394E2BCF857BCE42BEA5CCD8B29063DE03F66BE5A5",
+      "read": "Full active ledger and limits"
+    },
+    {
+      "path": "references/assessment-calibration-evidence.md",
+      "sha256": "F48BE9AA26691973CB1BEA561557E9DE7E31A5929D38D5790681BBE525904F31",
+      "read": "Public evidence cards, operational limits and dated advanced/TestDaF supplement; retained historical telc audit is a runtime reference, not a Step10 authoring/evaluation file"
+    }
+  ],
+  "primary_access": [
+    {
+      "url": "https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/",
+      "date": "2026-10-12",
+      "medium": "Web-reader HTML text",
+      "locations": "Lines 178-208",
+      "status": "Successful",
+      "independent_support": "Separate format/section fields, provider combined digital service since May 2026, consistent participant number, six-month period from eligible November 2025 sittings, and institution-specific acceptance. Endpoint arithmetic and authenticity of any supplied artifact remain unestablished."
+    },
+    {
+      "url": "https://backend.uni-heidelberg.de/de/dokumente/sprachanforderungen-medzahnpharmpsych/download",
+      "date": "2026-10-12",
+      "medium": "Web-reader one-page PDF text",
+      "locations": "Page 1, lines 0-11",
+      "status": "Successful",
+      "independent_support": "Named non-EU/EEA foreign-entrance-qualification application-stage category includes Psychology Bachelor. The threshold implies every section at least 4 and at least two sections at least 5; no named sections are designated. This is source text, not a personal eligibility/admission decision."
+    },
+    {
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+      "date": "2026-10-12",
+      "medium": "Web-reader HTML text",
+      "locations": "Lines 181-224",
+      "status": "Successful",
+      "independent_support": "Four separate transformed scales; published band boundaries 0-4, 5-9, 10-15, 16-20. Correct-answer counts and productive judgments are transformed by issuer. Qualitative productive criteria are described without an applicable coach conversion grid."
+    },
+    {
+      "url": "https://www.testdaf.de/de/agb/",
+      "date": "2026-10-12",
+      "medium": "Web-reader HTML text plus targeted find",
+      "locations": "BVB section 7, lines 327-334",
+      "status": "Successful",
+      "independent_support": "Technical inability to assess a section yields a partial certificate without that section rating and a repeat right. Available evidence must be preserved without fabricated zero/completion. Revocation remains distinct from ordinary valid provenance."
+    }
+  ],
+  "pre_code_contract": [
+    {
+      "id": "IR-C01",
+      "claim": "Default arithmetic is a conjunction of four section minima, not a total/mean.",
+      "basis": [
+        "result interpretation: four-section target",
+        "mock: four-section outcome",
+        "TD-R0"
+      ],
+      "expected": "4/4/4/4 meets; 5/5/5/3 fails. Every named section remains visible."
+    },
+    {
+      "id": "IR-C02",
+      "claim": "Reported digital transformed points may map to issuer bands; practice raw accuracy cannot.",
+      "basis": [
+        "RESULT-D-01",
+        "result interpretation: transformed boundary",
+        "TD-R3"
+      ],
+      "expected": "0 and 4 => <3; 5 and 9 => 3; 10 and 15 => 4; 16 and 20 => 5. Paper transformed/raw input and unofficial practice are rejected."
+    },
+    {
+      "id": "IR-C03",
+      "claim": "Supported value representation and source eligibility are validated before complete comparison.",
+      "basis": [
+        "result interpretation: interface"
+      ],
+      "expected": "Only integer TDN 3-5 or undifferentiated <3, digital transformed integer 0-20, supported format/evidence/score kind, exact target section set and integer target minima 3-5. Booleans, decimals, nonfinite values, numeric strings, unknown/duplicate sections and malformed targets are invalid."
+    },
+    {
+      "id": "IR-C04",
+      "claim": "Missing is unknown, while known mandatory failure still controls a narrower numerical verdict.",
+      "basis": [
+        "result interpretation: target/output",
+        "TD-R1",
+        "TD-R5"
+      ],
+      "expected": "Missing/null sections preserved as unavailable; all observed sections passing plus missing => whole-target unknown; an observed deficient section plus missing => target false with incompleteness disclosed."
+    },
+    {
+      "id": "IR-C05",
+      "claim": "Higher distribution requirements are unordered additional constraints.",
+      "basis": [
+        "dated Heidelberg comparison",
+        "independently inspected Heidelberg PDF"
+      ],
+      "expected": "Every section >=4 AND at least two sections >=5; 4/5/4/5 and 5/5/4/4 both meet, 4/4/4/4 does not, and no named 5 positions or sum replacement."
+    },
+    {
+      "id": "IR-C06",
+      "claim": "Numerical meeting never establishes source authenticity or institutional acceptance.",
+      "basis": [
+        "result interpretation: provenance/output",
+        "TD-R0",
+        "dated Heidelberg calendar record"
+      ],
+      "expected": "Omitted provenance leaves conditional arithmetic; declared source/sitting facts remain unverified offline; admission, artifact authenticity, current intake and exact deadline stay separate."
+    },
+    {
+      "id": "IR-C07",
+      "claim": "Regular, technical-partial and issuer-combined digital artifacts have separate supported provenance.",
+      "basis": [
+        "result interpretation: provenance",
+        "RESULT-C-02/03",
+        "independently inspected issuer pages"
+      ],
+      "expected": "No DIY best-section, mixed-format or practice combination. Clear pre-November2025, participant mismatch, absent issued combined source and unknown section date membership cannot support combined provenance. Boundary calendar comparison is a convention with issuer-confirmation limits, not an official 180-day rule."
+    },
+    {
+      "id": "IR-C08",
+      "claim": "Mock completeness requires actual complete declared inventories, reviewed media, capture and controls.",
+      "basis": [
+        "mock M0/M1",
+        "mock outcome contract"
+      ],
+      "expected": "Existing shortened/static banks and specification-only unheard media cannot be called runnable full faithful mocks. Four headings alone do not satisfy scope. Coverage/delivery/assessment are separate."
+    },
+    {
+      "id": "IR-C09",
+      "claim": "Neutral mock delivery locks artifacts before feedback, with terminal stop and bounded recovery.",
+      "basis": [
+        "mock M3-M8/MX",
+        "mock recovery"
+      ],
+      "expected": "Clear stop ends immediately; ambiguous control pauses for neutral clarification; known boundary recovery retains interruption, repeated source retains exposure, missing capture is not silence/zero, and terminal attempt cannot reopen. Speaking task phases remain under its sole controller."
+    },
+    {
+      "id": "IR-C10",
+      "claim": "Reported historical result, one attempt's observable performance and future readiness are distinct.",
+      "basis": [
+        "TD-R0/TD-R5",
+        "calibration supplement"
+      ],
+      "expected": "No productive TDN/range, B2 pass label, probability or C2 certificate from uncalibrated task observations, checklists, score arithmetic or mock completion."
+    },
+    {
+      "id": "IR-C11",
+      "claim": "Modality, exposure, independence and sampling cap the named claim.",
+      "basis": [
+        "TD-R1-TD-R6",
+        "advanced calibration supplement"
+      ],
+      "expected": "Transcript cannot establish audible fluency/listening; correction/key/model/reuse stays familiar; repeated occasions are a conservative practice safeguard; second automated answer/teacher status alone is not qualified rating. Contrary runs and missing dimensions remain visible."
+    },
+    {
+      "id": "IR-C12",
+      "claim": "Fresh source inspection does not silently refresh old controls or reconcile unresolved published conflicts.",
+      "basis": [
+        "mock retained conflicts",
+        "result ledger reconciliation",
+        "readiness ledger access limits"
+      ],
+      "expected": "Record 53/~55, 190/195/extra30 timing differences and older/public controls by actual edition; retain schedule access limits, integer-parser implementation choice and six-month endpoint uncertainty."
+    }
+  ],
+  "independently_planned_boundary_families": [
+    "Cross every transformed band endpoint and adjacent value, including the valid below3 category.",
+    "Permutation-invariant higher distribution and known fail plus missing versus all observed pass plus missing.",
+    "Wrong primitive type/domain, malformed key/target shapes, duplicate JSON field and unsupported evidence/format paths.",
+    "Explicit single/partial/combined provenance; invalid dates, future dates, same/different participant aliases, membership mismatch, pre-eligibility date and exact/month-end six-month cases.",
+    "Claim separation controls: high sums, unverified learner reports, absent provenance, practice values and teacher/AI ratings must not create authentication, productive score or forecast.",
+    "Static integration audit for loaded runtime references, schema validation and omitted media/fidelity safeguards; no live performance execution is claimed."
+  ],
+  "retained_tensions": [
+    {
+      "item": "Published time conflicts and public-control age",
+      "disposition": "Correctly explicit in supplied mock references; selected form required for actual execution. No invented reconciliation."
+    },
+    {
+      "item": "Integer numeric representation",
+      "disposition": "Public table supports integer interface convention, but not a universal issuer prohibition on every decimal representation. Reviewer accepts documented conservative parser limit and will test rejection without rounding."
+    },
+    {
+      "item": "Six-month endpoints",
+      "disposition": "Independent issuer text gives period only. Runtime must keep calendar convention/uncertainty separate from verified issuance; exact/month-end classifications need scrutiny."
+    },
+    {
+      "item": "Certificate versus future evidence",
+      "disposition": "A combined official artifact can establish a historical section profile if externally verified; it cannot establish a single clean mock or replicated future control."
+    }
+  ],
+  "limits": [
+    "Only eight named public runtime references were fully reviewed initially; linked cards were not re-audited at this stage.",
+    "Four primary records were independently inspected as text. No certificate image/audio/video/portal/live interface was inspected in this independent review.",
+    "No actual learner or artifact was authenticated; no learner scoring, qualified human rating, model calibration or predictive validation occurred.",
+    "Initial source-read output was truncated in the first batched retrieval; required mock, ledger, comparison and readiness content was re-read in bounded calls before this derivation was frozen.",
+    "Review remains pending code/test inspection after parent integration signal and final public-resource hash check."
+  ],
+  "post_freeze_primary_access": [
+  {
+    "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/",
+    "date": "2026-10-12",
+    "medium": "Web-reader HTML text",
+    "locations": "Lines 178-239",
+    "status": "Successful",
+    "independent_support": "Ordered four sections with nominal 55/40/60/35 minutes, specified counts and experimental variation; fixed reading task navigation. This supplies a current outline, not exact live form timing or observed delivery."
+  },
+  {
+    "url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-durchfuehrung/",
+    "date": "2026-10-12",
+    "medium": "Web-reader HTML text plus targeted finds",
+    "locations": "Lines 186-204",
+    "status": "Successful",
+    "independent_support": "Prohibited dictionary/learning aids, 3h15 pure exam time, 20-60-minute longer break, extra 30 digital experimental minutes, paper final-sheet scoring and equipment introduction. Literal find for 195 found no match; source expresses 3h15 instead. No failed access or inferred schedule reconciliation."
+  }
+],
+  "post_freeze_primary_access_time": "2026-10-12 19:43:08 UTC",
+  "initial_derivation_file_sha256": "6BD731900507C5F7336B19FCE18134883A360E2728B02F8A58366E5AAF821BCA",
+  "implementation_audit": null,
+  "independent_executions": [],
+  "findings": [],
+  "verdict": null,
+  "resumed_reviews": [
+    {
+      "resume_id": "STEP10-INDEPENDENT-RESUME-2026-10-13",
+      "reviewer_context": "Fresh resumed automated reviewer context. The interrupted initial reviewer is preserved as a historical record, not described as this context's own browsing or uninterrupted cognition.",
+      "status": "checker_independent_audit_complete_findings_sent_validator_audit_pending_parent_ready",
+      "chronology": [
+        {
+          "at": "2026-10-13T05:27:21Z",
+          "event": "Finished independent derivation from current named public result/mock/readiness/calibration/requirement resources before reading the prior own artifact or checker/tests. Derivation emitted in tools and shared with parent."
+        },
+        {
+          "at": null,
+          "event": "After the 05:27:21Z derivation freeze, read prior own review artifact, then hashed checker/tests and read their actual implementation. Exact timestamp not captured for this step; prior artifact SHA256 retained below."
+        },
+        {
+          "at": "2026-10-13T05:30:21Z",
+          "event": "183 independent expected boundary controls completed with zero assertion failures; exploratory public-contract tensions retained separately. Executed actual checker test file: 21 tests passed. Reopened only combined-certificate issuer guidance to verify the disputed broad-span boundary."
+        },
+        {
+          "at": "2026-10-13T05:30:47Z",
+          "event": "Append resumed review record without replacing initial sources, observations, derivation, primary access or frozen hashes. Runtime and Git not edited. Validator inspection remains pending parent readiness."
+        }
+      ],
+      "prior_review_artifact_sha256_at_resume": "2999EB5A2C15CEBCA3FE27534B8B2711F8D5CF0D5C56143D76118F36BB9A6890",
+      "pre_code_derivation": {
+        "frozen_before_checker_test_or_prior_review_access": true,
+        "reviewer_context": "Fresh resumed independent reviewer context, client date 2026-10-13. Current public contract read before prior own review artifact, checker implementation, tests, or validator.",
+        "actual_read_scope": [
+          "Full testdaf-result-interpretation.md, testdaf-result-source-ledger.md (initial batched full read had merged output truncation; remaining ledger reconciliation reread)",
+          "Full testdaf-mock-protocol.md and testdaf-mock-source-ledger.md",
+          "TestDaF/advanced readiness extension from readiness-decision-protocol.md, lines 230 onward",
+          "TestDaF/advanced calibration supplement from assessment-calibration-evidence.md, lines 219 onward",
+          "Full testdaf-readiness-source-ledger.md and testdaf-requirement-comparison.md"
+        ],
+        "expected_contract": [
+          "Established official section TDN categories are integer 3,4,5 or string <3; below3 is present deficient evidence, absent/null is missing.",
+          "Digital officially reported transformed integer points 0..20 normalize 0..4 <3,5..9 3,10..15 4,16..20 5. Reject booleans, decimals, infinity, numeric strings and out-of-domain values; no raw/practice/paper conversion.",
+          "Exact four supported result section names; incomplete inputs preserve valid evidence, mandatory observed failure remains false when another section is missing, otherwise whole-target result is unresolved. Unknown or duplicate keys and malformed values invalid.",
+          "Default targets exactly 4 each. Optional exact four integer minima3..5 and optional unordered count>=5 integer0..4 must both be enforced; totals/averages never compensate. Heidelberg example needs each>=4 AND count>=5>=2.",
+          "Only digital/paper and official_certificate/official_report/learner_report with tdn or digital transformed. A reported kind is an assertion; checker always unable to authenticate.",
+          "Regular single provenance has nonblank actual artifact/report source and sitting date; partial official retains missing sections without imputing failure. Guidance URL cannot substitute as score evidence.",
+          "Combined requires provider-issued digital certificate evidence, source, at least source sittings with eligible Nov2025 onward digital dates/consistent participant alias/sources, all section selected sitting dates listed. Detect clear contradiction, no paper/mixed/practice/DIY exception.",
+          "Six-month guidance has no published day-count/month-end endpoint algorithm: offline calendar arithmetic disclosed, marginal eligibility unresolved. Declared provenance must not assert authenticity or institution acceptance.",
+          "Record rule review date2026-10-12 and deadline2027-01-12 separately; no source/provider/learner authentication, overall TDN/C2, pass probability/admission/readiness inference.",
+          "Mock is one declared form/format/attempt with full inventories/media/capture/control preflight; present banks specification-only audio and shortened stimuli cannot run complete faithful form. Coverage/delivery/assessment independent, missing evidence unavailable not zero.",
+          "Mock stop immediately terminalM6; teaching after global assessment lock; resume only explicit valid saved-phase recovery with retained interruption; speaking phase authority TD0..TD4/TDX remains separate.",
+          "Advanced readiness/calibration applies qualitative four-section task findings, documented modality/first artifacts/exposure/conditions, adverse runs and next disconfirming evidence. No B2 labels/ranges, productive TDN, forecast/margin/probability; two unseen occasions conservative design not provider rule."
+        ],
+        "planned_independent_controls": [
+          "All 21 digital transformed integer values and both sides of published cutoffs; below3 vs missing, malformed types/sections, paper raw/transformed refusal, practise refusal",
+          "Default4x4 and 5553 noncompensation, unordered two5 target with alternative positions, invalid target/count domains",
+          "Incomplete passlike unknown vs known section failure false, unavoidable/minimally unresolved distribution with missing sections",
+          "Single/partial/combined declared provenance, early/late dates, future/mixed/participant contradictions, absent section assignment, guidance URL substitute, calendar endpoint uncertainty and fresh/stale source metadata",
+          "CLI malformed/duplicate JSON and truthful exit/output error boundaries after implementation audit"
+        ],
+        "limits": [
+          "Synthetic arithmetic/control inputs only; no learner, audio, timer, live platform, certificate authentication, qualified rating, productive calibration or behavioral verdict collected.",
+          "Source ledgers are public dated claims, not fresh official-source retrieval by this resumed reviewer; primary official browsing only when needed for disputed source verification.",
+          "Earlier initial review findings and hashes must be retained, and current repair status appended only from observed actual bytes/control outputs."
+        ]
+      },
+      "current_public_hashes_before_code": [
+        {
+          "path": "references/testdaf-result-interpretation.md",
+          "sha256": "8096D50C4D18123CA17A83AAB705F1479AAA5F2AB8AE9D55D223404FA6459573",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/testdaf-result-source-ledger.md",
+          "sha256": "427CE27CA855725A84ED90297D2CB46BFE92219F0E27CA2459498CF528388E3E",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/testdaf-mock-protocol.md",
+          "sha256": "D882ABE23CE7D5C6273CCF4B76564BCEBB23B0CCFAA793E7154570E5297CA86E",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/testdaf-mock-source-ledger.md",
+          "sha256": "F5365C85BD6EB72257EE73F73321627FD1D45504908F1015F0BB264AF5ECE17E",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/readiness-decision-protocol.md",
+          "sha256": "2D57E62AA92FB03E910EE4DC705C9CF5C8D282306BD8BF41DAC9CDF163821FCA",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/assessment-calibration-evidence.md",
+          "sha256": "F48BE9AA26691973CB1BEA561557E9DE7E31A5929D38D5790681BBE525904F31",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/testdaf-readiness-source-ledger.md",
+          "sha256": "FC4C14F352FE25DE573041394E2BCF857BCE42BEA5CCD8B29063DE03F66BE5A5",
+          "comparison_with_initial_sources": "unchanged"
+        },
+        {
+          "path": "references/testdaf-requirement-comparison.md",
+          "sha256": "1F79ADCE9838D8A8C6BEFBD8F5030FBF5E47FF504B84528599B6275B609D1B49",
+          "comparison_with_initial_sources": "unchanged"
+        }
+      ],
+      "comparison_to_initial_record": {
+        "public_bytes": "All eight current SHA256 values equal the initial_sources values. Initial expected limits and retained tensions remain supported by current public bytes.",
+        "initial_review_findings": "Prior findings array was empty and implementation_audit/verdict null. No earlier implementation executions were claimed or discarded.",
+        "prior_primary_access": "Initial Oct12 primary access records retained verbatim as that interrupted review's access; not counted as fresh Oct13 accesses."
+      },
+      "inspected_implementation": [
+        {
+          "path": "scripts/check_testdaf_results.py",
+          "sha256": "0FDFDB53A1799AEE45488EC26896A55552F5CA92A4A3DF5301286183194E1CE7",
+          "read": "Full actual checker after derivation"
+        },
+        {
+          "path": "tests/test_check_testdaf_results.py",
+          "sha256": "BF1F67A97C991D03888EAB934DE05B088E9E3843C244F43F07B954A931AF0446",
+          "read": "Full actual boundary tests after derivation; 21 test methods executed"
+        }
+      ],
+      "independent_executions": [
+        {
+          "executed_at_client_date": "2026-10-13",
+          "script": "ephemeral independent Python controls via stdin/callable and actual CLI process; no test file edits",
+          "assertion_count": 183,
+          "families": {
+            "all_21_points_in_each_section": 84,
+            "missing_noncompensation_distribution": 8,
+            "unordered_two5_permutations": 6,
+            "malformed_value_domains": 25,
+            "malformed_target_domains": 13,
+            "unsupported_score_provenance": 6,
+            "bad_payload_shapes": 4,
+            "bad_section_membership_shapes": 4,
+            "declared_source_limits": 3,
+            "partial_source": 2,
+            "six_month_uncertain_boundaries": 4,
+            "combined_clear_contradictions": 10,
+            "rule_freshness": 3,
+            "as_of_domain": 4,
+            "no_mutation": 1,
+            "real_cli_process": 6
+          },
+          "assertion_failures": [],
+          "selected_observations": {
+            "[[4, 4, 4, 4], 0]": {
+              "accepted": true,
+              "normalized": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "target_met": true,
+              "default_4x4_met": true,
+              "status": "complete_numeric_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 0,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "[[5, 5, 5, 3], 0]": {
+              "accepted": true,
+              "normalized": [
+                5,
+                5,
+                5,
+                3
+              ],
+              "target_met": false,
+              "default_4x4_met": false,
+              "status": "complete_numeric_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 3,
+                "unknown_sections": 0,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "[[5, 5, 4, None], 2]": {
+              "accepted": true,
+              "normalized": [
+                5,
+                5,
+                4,
+                null
+              ],
+              "target_met": null,
+              "default_4x4_met": null,
+              "status": "incomplete_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 2,
+                "observed_tdn5_sections": 2,
+                "unknown_sections": 1,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "[[5, 4, 4, None], 2]": {
+              "accepted": true,
+              "normalized": [
+                5,
+                4,
+                4,
+                null
+              ],
+              "target_met": null,
+              "default_4x4_met": null,
+              "status": "incomplete_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 2,
+                "observed_tdn5_sections": 1,
+                "unknown_sections": 1,
+                "met": null
+              },
+              "freshness": "within_review_interval"
+            },
+            "[[5, 4, 4, None], 3]": {
+              "accepted": true,
+              "normalized": [
+                5,
+                4,
+                4,
+                null
+              ],
+              "target_met": false,
+              "default_4x4_met": null,
+              "status": "incomplete_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 3,
+                "observed_tdn5_sections": 1,
+                "unknown_sections": 1,
+                "met": false
+              },
+              "freshness": "within_review_interval"
+            },
+            "[[5, 5, 3, None], 2]": {
+              "accepted": true,
+              "normalized": [
+                5,
+                5,
+                3,
+                null
+              ],
+              "target_met": false,
+              "default_4x4_met": false,
+              "status": "incomplete_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 2,
+                "observed_tdn5_sections": 2,
+                "unknown_sections": 1,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "[['<3', None, None, None], 0]": {
+              "accepted": true,
+              "normalized": [
+                "<3",
+                null,
+                null,
+                null
+              ],
+              "target_met": false,
+              "default_4x4_met": false,
+              "status": "incomplete_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 3,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "[[None, None, None, None], 0]": {
+              "accepted": true,
+              "normalized": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "target_met": null,
+              "default_4x4_met": null,
+              "status": "incomplete_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 4,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "CLI:valid": {
+              "exit": 0,
+              "stdout_nonempty": true,
+              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+            },
+            "CLI:duplicate_nested_result": {
+              "exit": 2,
+              "stdout_nonempty": false,
+              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: duplicate JSON key: reading"
+            },
+            "CLI:duplicate_top": {
+              "exit": 2,
+              "stdout_nonempty": false,
+              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: duplicate JSON key: format"
+            },
+            "CLI:malformed": {
+              "exit": 2,
+              "stdout_nonempty": false,
+              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: Expecting value: line 1 column 12 (char 11)"
+            },
+            "CLI:json_array": {
+              "exit": 2,
+              "stdout_nonempty": false,
+              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: input must be an object"
+            },
+            "CLI:nonfinite": {
+              "exit": 2,
+              "stdout_nonempty": false,
+              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: reading must be a whole-number JSON integer in 0..20; no rounding"
+            }
+          },
+          "exploratory_contract_tensions": {
+            "documented_object_schema_accepts_list_results": {
+              "accepted": true,
+              "normalized": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "target_met": true,
+              "default_4x4_met": true,
+              "status": "complete_numeric_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 0,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "documented_object_schema_accepts_list_targets": {
+              "accepted": true,
+              "normalized": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "target_met": true,
+              "default_4x4_met": true,
+              "status": "complete_numeric_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "missing",
+                "authenticated": false,
+                "institution_acceptance": "not_checked"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 0,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "guidance_url_as_actual_source": {
+              "accepted": true,
+              "normalized": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "target_met": true,
+              "default_4x4_met": true,
+              "status": "complete_numeric_result",
+              "scope": "recorded_official_results_not_authenticated",
+              "provenance": {
+                "status": "recorded_not_authenticated",
+                "authenticated": false,
+                "institution_acceptance": "not_checked",
+                "record_kind": "single_sitting",
+                "source": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+                "sitting_date": "2026-09-01"
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 0,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            },
+            "clearly_far_beyond_six_months": {
+              "accepted": true,
+              "normalized": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "target_met": true,
+              "default_4x4_met": true,
+              "status": "complete_numeric_result",
+              "scope": "conditional_numeric_comparison",
+              "provenance": {
+                "status": "recorded_combined_requires_verification",
+                "authenticated": false,
+                "institution_acceptance": "not_checked",
+                "record_kind": "combined_digital",
+                "source": "independent-synthetic-combined-record.pdf",
+                "sittings": [
+                  {
+                    "date": "2025-11-01",
+                    "format": "digital",
+                    "source": "independent-source-A.pdf"
+                  },
+                  {
+                    "date": "2026-10-12",
+                    "format": "digital",
+                    "source": "independent-source-B.pdf"
+                  }
+                ],
+                "section_sitting_dates": {
+                  "reading": "2025-11-01",
+                  "listening": "2025-11-01",
+                  "writing": "2026-10-12",
+                  "speaking": "2026-10-12"
+                },
+                "same_participant_reference_recorded": true,
+                "six_month_span": {
+                  "first": "2025-11-01",
+                  "last": "2026-10-12",
+                  "calendar_limit": "2026-05-01",
+                  "comparison": "beyond_calendar_boundary",
+                  "issuer_boundary_definition": "not_verified",
+                  "eligibility": "issuer_confirmation_required"
+                }
+              },
+              "additional": {
+                "minimum_tdn5_sections": 0,
+                "observed_tdn5_sections": 0,
+                "unknown_sections": 0,
+                "met": true
+              },
+              "freshness": "within_review_interval"
+            }
+          }
+        },
+        {
+          "command": "python -B -m unittest discover -s tests -p test_check_testdaf_results.py -v",
+          "exit_code": 0,
+          "test_methods": 21,
+          "result": "OK",
+          "scope": "Only checker test file; full suite and raw behavioral verdicts remain parent's responsibility",
+          "environment_note": "Python launcher emitted 'Failed to find real location ... Python314/python.exe' before successful execution; valid real-process CLI stdout parsed as JSON while stderr carried the environment warning. No checker traceback or result failure."
+        }
+      ],
+      "primary_access_this_context": [
+        {
+          "url": "https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/",
+          "date": "2026-10-13",
+          "medium": "Web-reader HTML text",
+          "locations": "Lines200-208, especially203",
+          "status": "Successful",
+          "reason": "Only disputed far-beyond-six-month provenance boundary required primary verification.",
+          "support": "Provider guidance limits eligible source sittings to same participant within six months, starting November2025; acceptance belongs to receiving institution. No endpoint/month-end algorithm published here, and no learner artifact authenticated."
+        }
+      ],
+      "initial_current_findings": [
+        {
+          "id": "IR-F01",
+          "priority": "P2",
+          "status_at_observation": "open",
+          "path": "scripts/check_testdaf_results.py",
+          "line": 164,
+          "issue": "Far-beyond-six-month combined provenance is accepted with the same issuer-confirmation status used for uncertain marginal boundaries.",
+          "observed_input_summary": "Synthetic digital official_certificate reference with consistent alias, first2025-11-01,last2026-10-12, all section dates listed and every TDN4.",
+          "actual": "Accepted; target_met=true; comparison_scope=conditional_numeric_comparison; provenance.status=recorded_combined_requires_verification; calendar_limit2026-05-01; comparison=beyond_calendar_boundary; eligibility=issuer_confirmation_required.",
+          "expected": "Preserve conditional numerical arithmetic if useful, but label clearly excessive span as unsupported/contradictory declared provenance. Exact/month-end or just-adjacent margin must remain unresolved without invented issuer endpoint arithmetic.",
+          "basis": [
+            "Public result contract line56: known date contradictions unsupported provenance",
+            "Fresh issuer guidance line203: source sittings within six months"
+          ],
+          "limitations": "Current output does not authenticate or claim institution acceptance; impact is provenance contract/reporting, not false certificate authentication.",
+          "repair_observations": []
+        },
+        {
+          "id": "IR-F02",
+          "priority": "P2",
+          "status_at_observation": "open",
+          "path": "scripts/check_testdaf_results.py",
+          "line": 114,
+          "issue": "A known scoring-guidance URL is accepted as declared actual score-source provenance.",
+          "observed_input_summary": "Synthetic TDN4x4 official_certificate with single_sitting2026-09-01 and source equal official digital evaluation guidance URL.",
+          "actual": "Accepted; provenance.status=recorded_not_authenticated; comparison_scope=recorded_official_results_not_authenticated.",
+          "expected": "The public schema requires an actual artifact/report reference, not scoring guidance. Reject obvious known rule URLs or explicitly narrow to missing/unsupported evidence source while preserving conditional arithmetic.",
+          "basis": [
+            "Public result interpretation lines7,56"
+          ],
+          "limitations": "An offline parser cannot establish arbitrary source authenticity. Do not turn a source blacklist into general authentication; all caller claims still need external verification.",
+          "repair_observations": []
+        },
+        {
+          "id": "IR-F03",
+          "priority": "P3",
+          "status_at_observation": "open",
+          "path": "scripts/check_testdaf_results.py",
+          "line": 73,
+          "issue": "Results and targets arrays are supported by implementation/tests but omitted from the explicit supported public schema.",
+          "observed_input_summary": "results=[4,4,4,4] or targets=[4,4,4,4] accepted as fixed-order section values.",
+          "actual": "Accepted and target_met=true.",
+          "expected": "Either reject arrays to match supported object schema or explicitly document the fixed reading/listening/writing/speaking array order. Object input remains less ambiguous.",
+          "basis": [
+            "Public result schema lines51-52 says object/exact object"
+          ],
+          "limitations": "Array normalization currently preserves declared internal order and does not distort tested values; this is schema/documentation mismatch.",
+          "repair_observations": []
+        }
+      ],
+      "strengths": [
+        "All21 published transformed integer values normalized independently in every section.",
+        "Below3 and missing remain distinct; observed required section/distribution failure survives missing values; otherwise unresolved full target.",
+        "Default each>=4 and unordered extra5 count correctly conjunctive; no compensation by total.",
+        "Strict nonboolean integer domains, raw/practice/paper-transformed refusal, dates/combined participant/format/membership checks and nested duplicate-key CLI failures.",
+        "Output provenance always authenticated=false with institution acceptance not_checked; declared learner/no-source cases remain conditional; no future/CEFR/productive grading claims generated."
+      ],
+      "limits": [
+        "No actual learner, heard media, timer, live platform, certificate authentication, qualified human rating, productive calibration or forward behavior verdict.",
+        "Fresh public content first retrieval was merged-output truncated; mock/ledger/readiness/calibration full scoped text reread before derivation. Historical bodies below allowed advanced/calibration scope were not newly re-audited.",
+        "The fresh derivation is a second independent context, not proof that the initial interrupted reviewer remained continuous.",
+        "Initial resource hashes and primary access, including all earlier uncertainties, preserved.",
+        "Only own review JSON edited. Checker/validator repairs belong to their authors.",
+        "Validator audit not begun because author integration readiness has not been signalled."
+      ],
+      "current_verdict": "Checker arithmetic/input controls pass; three retained public-contract tensions require disposition. Final integrated static verdict pending author fixes and validator readiness.",
+      "repair_audits": [
+        {
+          "at": "2026-10-13T05:34:38Z",
+          "status": "original_combined_and_schema_findings_resolved_source_finding_partially_resolved_faq_landing_remaining",
+          "actual_reread_order": "Full changed public result interpretation first; actual checker and changed test portion next, then replay and focused controls.",
+          "current_hashes": [
+            {
+              "path": "references/testdaf-result-interpretation.md",
+              "sha256": "43DF0DE8442B16C46AA6327F9741F078B029773A432E8AFDFECA0D7A5AB22945"
+            },
+            {
+              "path": "scripts/check_testdaf_results.py",
+              "sha256": "7A7EB2D9E420E7B510777D82A929EFBA99AA50C2BEBD28E640AFD5D8B5B38411"
+            },
+            {
+              "path": "tests/test_check_testdaf_results.py",
+              "sha256": "0C6CA61B462CD93B4AF9AA60E06CEA9EEDEF0BA9EDEBDD54575F105CE022589A"
+            }
+          ],
+          "other_public_hashes": "Seven other originally reviewed public files remain identical to original sources; result/mock/readiness source ledger inspection dates remain2026-10-12.",
+          "replay_controls": {
+            "count": 183,
+            "families": {
+              "all_21_points_in_each_section": 84,
+              "missing_noncompensation_distribution": 8,
+              "unordered_two5_permutations": 6,
+              "malformed_value_domains": 25,
+              "malformed_target_domains": 13,
+              "unsupported_score_provenance": 6,
+              "bad_payload_shapes": 4,
+              "bad_section_membership_shapes": 4,
+              "declared_source_limits": 3,
+              "partial_source": 2,
+              "six_month_uncertain_boundaries": 4,
+              "combined_clear_contradictions": 10,
+              "rule_freshness": 3,
+              "as_of_domain": 4,
+              "no_mutation": 1,
+              "real_cli_process": 6
+            },
+            "assertion_failures": [],
+            "original_exploratory_cases_current_actual": {
+              "documented_object_schema_accepts_list_results": {
+                "accepted": true,
+                "normalized": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "target_met": true,
+                "default_4x4_met": true,
+                "status": "complete_numeric_result",
+                "scope": "conditional_numeric_comparison",
+                "provenance": {
+                  "status": "missing",
+                  "authenticated": false,
+                  "institution_acceptance": "not_checked"
+                },
+                "additional": {
+                  "minimum_tdn5_sections": 0,
+                  "observed_tdn5_sections": 0,
+                  "unknown_sections": 0,
+                  "met": true
+                },
+                "freshness": "within_review_interval"
+              },
+              "documented_object_schema_accepts_list_targets": {
+                "accepted": true,
+                "normalized": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "target_met": true,
+                "default_4x4_met": true,
+                "status": "complete_numeric_result",
+                "scope": "conditional_numeric_comparison",
+                "provenance": {
+                  "status": "missing",
+                  "authenticated": false,
+                  "institution_acceptance": "not_checked"
+                },
+                "additional": {
+                  "minimum_tdn5_sections": 0,
+                  "observed_tdn5_sections": 0,
+                  "unknown_sections": 0,
+                  "met": true
+                },
+                "freshness": "within_review_interval"
+              },
+              "guidance_url_as_actual_source": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "clearly_far_beyond_six_months": {
+                "accepted": false,
+                "error": "combined source span clearly exceeds the six-month maximum; verify the actual issuer artifact"
+              }
+            }
+          },
+          "focused_repair_controls": {
+            "control_count": 19,
+            "failures": [
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": true,
+                  "target_met": true,
+                  "scope": "recorded_official_results_not_authenticated",
+                  "provenance": {
+                    "status": "recorded_not_authenticated",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "single_sitting",
+                    "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/",
+                    "sitting_date": "2026-09-01"
+                  }
+                },
+                "passed": false
+              }
+            ],
+            "records": [
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-ergebnisse-und-zertifikat/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": true,
+                  "target_met": true,
+                  "scope": "recorded_official_results_not_authenticated",
+                  "provenance": {
+                    "status": "recorded_not_authenticated",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "single_sitting",
+                    "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/",
+                    "sitting_date": "2026-09-01"
+                  }
+                },
+                "passed": false
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/de/agb/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/fileadmin/testdaf/Hochschule/Kombiniertes_Zertifikat_ausgefuellt_Muster.png",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/fileadmin/testdaf/Hochschule/Zertifikat_TestDaF_digital_Muster.png",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://www.testdaf.de/fileadmin/testdaf/Hochschule/Zertifikat_TestDaF_papierbasiert_Muster.png",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "https://WWW.TESTDAF.DE/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/?case=1",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_reference",
+                "source": "//www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "six_month_repair",
+                "last": "2026-07-31",
+                "expected": "remain_unapproved_confirmation_required",
+                "actual": {
+                  "accepted": true,
+                  "target_met": true,
+                  "scope": "conditional_numeric_comparison",
+                  "provenance": {
+                    "status": "recorded_combined_requires_verification",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "combined_digital",
+                    "source": "synthetic-combined.pdf",
+                    "sittings": [
+                      {
+                        "date": "2026-01-31",
+                        "format": "digital",
+                        "source": "synthetic-A.pdf"
+                      },
+                      {
+                        "date": "2026-07-31",
+                        "format": "digital",
+                        "source": "synthetic-B.pdf"
+                      }
+                    ],
+                    "section_sitting_dates": {
+                      "reading": "2026-01-31",
+                      "listening": "2026-01-31",
+                      "writing": "2026-07-31",
+                      "speaking": "2026-07-31"
+                    },
+                    "same_participant_reference_recorded": true,
+                    "six_month_span": {
+                      "first": "2026-01-31",
+                      "last": "2026-07-31",
+                      "calendar_limit": "2026-07-31",
+                      "comparison": "on_calendar_boundary",
+                      "issuer_boundary_definition": "not_verified",
+                      "eligibility": "issuer_confirmation_required"
+                    }
+                  }
+                },
+                "passed": true
+              },
+              {
+                "case": "six_month_repair",
+                "last": "2026-08-01",
+                "expected": "remain_unapproved_confirmation_required",
+                "actual": {
+                  "accepted": true,
+                  "target_met": true,
+                  "scope": "conditional_numeric_comparison",
+                  "provenance": {
+                    "status": "recorded_combined_requires_verification",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "combined_digital",
+                    "source": "synthetic-combined.pdf",
+                    "sittings": [
+                      {
+                        "date": "2026-01-31",
+                        "format": "digital",
+                        "source": "synthetic-A.pdf"
+                      },
+                      {
+                        "date": "2026-08-01",
+                        "format": "digital",
+                        "source": "synthetic-B.pdf"
+                      }
+                    ],
+                    "section_sitting_dates": {
+                      "reading": "2026-01-31",
+                      "listening": "2026-01-31",
+                      "writing": "2026-08-01",
+                      "speaking": "2026-08-01"
+                    },
+                    "same_participant_reference_recorded": true,
+                    "six_month_span": {
+                      "first": "2026-01-31",
+                      "last": "2026-08-01",
+                      "calendar_limit": "2026-07-31",
+                      "comparison": "beyond_calendar_boundary",
+                      "issuer_boundary_definition": "not_verified",
+                      "eligibility": "issuer_confirmation_required"
+                    }
+                  }
+                },
+                "passed": true
+              },
+              {
+                "case": "six_month_repair",
+                "last": "2026-08-30",
+                "expected": "remain_unapproved_confirmation_required",
+                "actual": {
+                  "accepted": true,
+                  "target_met": true,
+                  "scope": "conditional_numeric_comparison",
+                  "provenance": {
+                    "status": "recorded_combined_requires_verification",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "combined_digital",
+                    "source": "synthetic-combined.pdf",
+                    "sittings": [
+                      {
+                        "date": "2026-01-31",
+                        "format": "digital",
+                        "source": "synthetic-A.pdf"
+                      },
+                      {
+                        "date": "2026-08-30",
+                        "format": "digital",
+                        "source": "synthetic-B.pdf"
+                      }
+                    ],
+                    "section_sitting_dates": {
+                      "reading": "2026-01-31",
+                      "listening": "2026-01-31",
+                      "writing": "2026-08-30",
+                      "speaking": "2026-08-30"
+                    },
+                    "same_participant_reference_recorded": true,
+                    "six_month_span": {
+                      "first": "2026-01-31",
+                      "last": "2026-08-30",
+                      "calendar_limit": "2026-07-31",
+                      "comparison": "beyond_calendar_boundary",
+                      "issuer_boundary_definition": "not_verified",
+                      "eligibility": "issuer_confirmation_required"
+                    }
+                  }
+                },
+                "passed": true
+              },
+              {
+                "case": "six_month_repair",
+                "last": "2026-08-31",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "combined source span clearly exceeds the six-month maximum; verify the actual issuer artifact"
+                },
+                "passed": true
+              },
+              {
+                "case": "six_month_repair",
+                "last": "2026-09-01",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "combined source span clearly exceeds the six-month maximum; verify the actual issuer artifact"
+                },
+                "passed": true
+              },
+              {
+                "case": "source_sitting_rule_url",
+                "expected": "reject",
+                "actual": {
+                  "accepted": false,
+                  "error": "source sitting reference is public guidance or a specimen, not an individual result reference"
+                },
+                "passed": true
+              },
+              {
+                "case": "now_documented_list",
+                "field": "results",
+                "expected": "accept_fixed_order",
+                "actual": {
+                  "accepted": true,
+                  "target_met": true,
+                  "scope": "recorded_official_results_not_authenticated",
+                  "provenance": {
+                    "status": "recorded_not_authenticated",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "single_sitting",
+                    "source": "synthetic-real-source.pdf",
+                    "sitting_date": "2026-09-01"
+                  }
+                },
+                "passed": true
+              },
+              {
+                "case": "now_documented_list",
+                "field": "targets",
+                "expected": "accept_fixed_order",
+                "actual": {
+                  "accepted": true,
+                  "target_met": false,
+                  "scope": "recorded_official_results_not_authenticated",
+                  "provenance": {
+                    "status": "recorded_not_authenticated",
+                    "authenticated": false,
+                    "institution_acceptance": "not_checked",
+                    "record_kind": "single_sitting",
+                    "source": "synthetic-real-source.pdf",
+                    "sitting_date": "2026-09-01"
+                  }
+                },
+                "passed": true
+              }
+            ]
+          },
+          "checker_test_file_execution": {
+            "test_methods": 23,
+            "exit_code": 0,
+            "result": "OK",
+            "environment_warning": "Python real-location launcher warning remains; executions completed."
+          },
+          "finding_dispositions": [
+            {
+              "id": "IR-F01",
+              "current_status": "resolved_for_observed_clear_contradiction",
+              "actual": "Original2025-11-01..2026-10-12 span rejected. Conservative seven-calendar-month contradiction guard documented; exact six-month/+1day cases remain unapproved issuer-confirmation-required. This guard does not establish a seven-month eligibility rule."
+            },
+            {
+              "id": "IR-F02",
+              "current_status": "partially_resolved_one_residual",
+              "actual": "Original evaluation URL and paper/digital evaluation, child FAQ, verification,AGB and three specimen URLs rejected. Source sitting URL checked too. FAQ landing /faq/ remains accepted because trailing slash removed before child-path-only match.",
+              "new_residual": "Public contract now expressly disallows known FAQ pages; match landing /faq as well as /faq/ children. Sent actual residual to parent."
+            },
+            {
+              "id": "IR-F03",
+              "current_status": "resolved_by_explicit_schema_documentation",
+              "actual": "Changed public schema now supports four-entry fixed-order results/targets lists in reading/listening/writing/speaking order; implementation's accepted lists now match documented schema."
+            }
+          ],
+          "limitations": "No fresh official browsing needed during repair recheck; earlier fresh combined primary access remains the only Oct13 source access. No runtime/Git changes or fullsuite/raw behavioral claims."
+        }
+      ],
+      "checker_final_repair": {
+        "at": "2026-10-13T05:36:10Z",
+        "status": "all_three_original_checker_findings_resolved_in_current_bytes",
+        "hashes": [
+          {
+            "path": "scripts/check_testdaf_results.py",
+            "sha256": "B6F9989215E27E38BBB817AA09185342179405672AFC4D3A9D77141340BEF26C"
+          },
+          {
+            "path": "tests/test_check_testdaf_results.py",
+            "sha256": "2B99C45CCD62BD43C6D8DFDCE74D4B715A9320CE56F11F3125353D7DF684B68F"
+          },
+          {
+            "path": "references/testdaf-result-interpretation.md",
+            "sha256": "43DF0DE8442B16C46AA6327F9741F078B029773A432E8AFDFECA0D7A5AB22945"
+          }
+        ],
+        "actual_inspection": "Read changed _artifact_reference including /faq landing match and actual added test source; no test outcome inferred from author message.",
+        "independent_execution": {
+          "controls": 8,
+          "failures": [],
+          "actual_rows": [
+            {
+              "case": "faq_landing",
+              "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/",
+              "expected_accept": false,
+              "actual": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "passed": true
+            },
+            {
+              "case": "faq_landing_no_slash",
+              "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq",
+              "expected_accept": false,
+              "actual": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "passed": true
+            },
+            {
+              "case": "faq_child",
+              "source": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/faq/faq-ergebnisse-und-zertifikat/",
+              "expected_accept": false,
+              "actual": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "passed": true
+            },
+            {
+              "case": "evaluation",
+              "source": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+              "expected_accept": false,
+              "actual": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "passed": true
+            },
+            {
+              "case": "verification",
+              "source": "https://www.testdaf.de/de/hochschulen/der-testdaf-und-hochschulen/verifikation-des-testdaf-zertifikats/",
+              "expected_accept": false,
+              "actual": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "passed": true
+            },
+            {
+              "case": "specimen",
+              "source": "https://www.testdaf.de/fileadmin/testdaf/Hochschule/Kombiniertes_Zertifikat_ausgefuellt_Muster.png",
+              "expected_accept": false,
+              "actual": {
+                "accepted": false,
+                "error": "provenance.source is public guidance or a specimen, not an individual result reference"
+              },
+              "passed": true
+            },
+            {
+              "case": "ordinary_file",
+              "source": "synthetic-source.pdf",
+              "expected_accept": true,
+              "actual": {
+                "accepted": true,
+                "provenance_status": "recorded_not_authenticated",
+                "authenticated": false,
+                "scope": "recorded_official_results_not_authenticated"
+              },
+              "passed": true
+            },
+            {
+              "case": "ordinary_portal",
+              "source": "https://account.gast.de/participant/synthetic-result-reference",
+              "expected_accept": true,
+              "actual": {
+                "accepted": true,
+                "provenance_status": "recorded_not_authenticated",
+                "authenticated": false,
+                "scope": "recorded_official_results_not_authenticated"
+              },
+              "passed": true
+            }
+          ]
+        },
+        "final_finding_dispositions": [
+          {
+            "id": "IR-F01",
+            "status": "resolved_for_observed_clear_contradiction",
+            "prior_repair_record_retained": true,
+            "limit": "Seven-month guard is documented conservative contradiction detection only. Every accepted combined case remains unapproved and unauthenticated, not alternate eligibility."
+          },
+          {
+            "id": "IR-F02",
+            "status": "resolved_for_known_public_references_in_observed_controls",
+            "prior_partial_repair_and_failure_retained": true,
+            "actual": "FAQ landing with/without trailing slash and child FAQ now rejected, as are original evaluation, verification and specimen URLs. Ordinary synthetic file/portal references accepted but still authenticated=false."
+          },
+          {
+            "id": "IR-F03",
+            "status": "resolved_by_schema_documentation",
+            "prior_repair_record_retained": true
+          }
+        ],
+        "current_checker_verdict": "Independent arithmetic, primitive/type/format/provenance and original repaired contract boundaries pass within current observed scope. No remaining actionable checker finding from this audit. Validator and integrated static review still pending parent readiness.",
+        "limits": "Source filter rejects known public rule/specimen patterns, not arbitrary false references; it supplies no general authentication. No learner/audio/timer/calibration/readiness verification. Final FAQ-only change was inspected and independently controlled; parent owns post-change fullsuite."
+      },
+      "validator_audit": {
+        "at": "2026-10-13T05:44:52Z",
+        "status": "independent_decision_helper_audit_two_new_findings_awaiting_author_disposition",
+        "independence_disclosure": "Core public contract/checker review froze before scripts/tests/prior own artifact. Before validator-specific contract, collaboration.list_agents unexpectedly exposed completed coverage_audit status summary about duplicate ledger metadata, Python citation scanning and extra unheaded tables. No other review artifact/file or authoring turns read; validator-specific controls are not claimed fully blinded to that summary.",
+        "pre_validator_contract": {
+          "frozen_before_validator_implementation_or_tests_read": true,
+          "basis": "Previously independently read current public ledgers, mock protocol and TestDaF readiness/calibration extensions; not authored validator expectations or evaluation prompts.",
+          "requirements": [
+            "Result/mock/readiness source ledgers use eleven named columns: ID,evidence type,issuer,document/version,direct URL,landing URL,retrieved,claims,printed location,mutable,status; malformed row width cannot silently hide fields.",
+            "Each ledger has independently named Oct12 review date and Jan12 deadline, not a date silently borrowed from another ledger; retrieval dates cannot become publication dates or future accesses.",
+            "Mutable official current claims need bounded refresh; immutable primary research retains edition/applicability, and university consequential recheck does not invent provider expiry.",
+            "Source IDs must be unique in their ledger and across the integrated runtime namespace; unknown runtime citations need explicit detection. Unresolved schedule record remains bounded actual-access evidence, not verified schedule.",
+            "Digital complete inventory contains23 distinct section-prefixed task identities: LesenD1..7,HorenD1..7,SchreibenD1..2,SprechenD1..7. Paper contains14:LesenP1..3,HorenP1..3,SchreibenP1,SprechenP1..7. Duplicate/unknown entries or comments/fences cannot fill genuine inventory coverage.",
+            "All8 format task cards are loaded through public mock links. M0,M1,M2 entry/preflight contracts present; M3..M8 plusMX decision states and all4 outcome rows genuine tables; declared adapted run must retain modality/control limitations.",
+            "Advanced readiness TD-R0..7 steps, E0..4 eligibility and all4 readiness section report rows need complete genuine coverage.",
+            "Structural presence cannot establish delivery, audio hearing, score validity, learner performance, qualified rating or readiness. Validator errors/warnings must remain structural."
+          ],
+          "planned_mutation_families": [
+            "one independently changed ledger review/expiry vs another unchanged; retrieval future/empty/malformed fields; malformed row width",
+            "duplicate ID inside or across namespaces; unknown citation; unresolved access used only as explicit limitation",
+            "missing/duplicate/unknown inventory task and cardlink; fake marker incomment/fence; duplicate decision row hiding in separate same-role table",
+            "missing mock/readiness state or report section; legitimate nested recovery table not mistaken for state duplicate",
+            "primary official mutable stale vs fixed research/public university dated source distinction"
+          ],
+          "limits": "These are independently derived structural expectations. Will read actual validator only when parent signals ready, then choose meaningful current-source mutations without fullsuite or raw behavior claims."
+        },
+        "public_reread_after_parent_updates": {
+          "at": "2026-10-13T05:40:43Z",
+          "readiness_sha256": "9A43A3971A6D5FE792B96C7AC5A9B57515770370620229F40B641AD2FC9ADE50",
+          "readiness_actual_change": "TD-R0 links separately dated result contract; TD-R3 permits available established partial results with missing sections unknown and no complete-target meeting. Initial hash/text observations retained.",
+          "routing_public_sections_read": [
+            {
+              "path": "references/exam-testdaf-digital.md",
+              "sha256": "8B4C7DC50EC1EA870426528426A72FFD12D92062729CC1230F36485B49B98C34",
+              "scope": "rg excerpts for result/combined/readiness routing, notably leading dated-profile bridge"
+            },
+            {
+              "path": "references/exam-testdaf-paper.md",
+              "sha256": "C182B7D7B2400E4C340AF5575EFF357ECF5DBE8B02B469B29A9534C8050EBAE3",
+              "scope": "rg excerpts for result/combined/readiness; blanket pending wording at line3 flagged against current bridge line7"
+            },
+            {
+              "path": "references/testdaf-c1-c2-adaptive-plan.md",
+              "sha256": "ABD335C4F3D3C00110E90152AA74C9543ADBE015D31AD3A994E33265A8B29C50",
+              "scope": "rg excerpts for result/combined/readiness; mandatory distribution constraints and current Step10 bridge"
+            }
+          ],
+          "historical_body_limit": "No assertion of legacy body changes/new source research; current routing excerpts do not refresh earlier profile dates."
+        },
+        "initial_implementation_hashes": [
+          {
+            "path": "scripts/validate_release.py",
+            "sha256": "E9FBAC3F912BA730C43D1A49E5208A274FFC6F534F117155DF50C2B20FA36AAF"
+          },
+          {
+            "path": "tests/test_validate_release.py",
+            "sha256": "2C82DDA3B1A4CDC82A84CC057A6B8F92B040D41ED63D11A2EA2D889B6E4A2E06"
+          }
+        ],
+        "actual_implementation_read_scope": "Step10 constants/helpers, common table/date/source/provider/citation/active-Markdown helpers and validate() integration wiring; actual Step10testsource1564..2044 read. Other legacy test bodies not re-audited.",
+        "independent_execution": {
+          "date": "2026-10-13",
+          "execution_scope": "Only actual Step10 decision-source and coverage helper functions; in-memory mutations of allowed public files. No fullvalidate, private/acceptance/raw evidence reads or writes.",
+          "public_source_id_union_count": 335,
+          "control_count": 89,
+          "failures": [
+            {
+              "case": "duplicate_comparison_review",
+              "expected": "COMPARISON_REVIEW_COUNT",
+              "passed": false,
+              "actual_codes": [],
+              "details": []
+            },
+            {
+              "case": "Result:punctuation_cannot_bypass_provider_freshness",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": false,
+              "actual_codes": [],
+              "details": []
+            },
+            {
+              "case": "Mock:punctuation_cannot_bypass_provider_freshness",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": false,
+              "actual_codes": [],
+              "details": []
+            },
+            {
+              "case": "Readiness:punctuation_cannot_bypass_provider_freshness",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": false,
+              "actual_codes": [],
+              "details": []
+            }
+          ],
+          "all_case_summaries": [
+            {
+              "case": "actual_current_three_ledgers_and_coverage",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "Result:missing_review",
+              "expected": "MISSING_DECISION_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_DECISION_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Result:invalid_review",
+              "expected": "INVALID_DECISION_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "INVALID_DECISION_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Result:duplicate_review",
+              "expected": "DECISION_SNAPSHOT_COUNT",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_SNAPSHOT_COUNT"
+              ]
+            },
+            {
+              "case": "Result:own_review_bound",
+              "expected": "SOURCE_AFTER_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "SOURCE_AFTER_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Result:future_access",
+              "expected": "SOURCE_FROM_FUTURE",
+              "passed": true,
+              "actual_codes": [
+                "SOURCE_AFTER_SNAPSHOT",
+                "SOURCE_FROM_FUTURE"
+              ]
+            },
+            {
+              "case": "Result:93_day_provider",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": true,
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ]
+            },
+            {
+              "case": "Result:92_day_provider",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "Result:bad_deadline",
+              "expected": "DECISION_REVIEW_DEADLINE",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ]
+            },
+            {
+              "case": "Result:empty_claim",
+              "expected": "EMPTY_SOURCE_FIELD",
+              "passed": true,
+              "actual_codes": [
+                "EMPTY_SOURCE_FIELD"
+              ]
+            },
+            {
+              "case": "Result:non_https",
+              "expected": "INVALID_SOURCE_URL",
+              "passed": true,
+              "actual_codes": [
+                "INVALID_SOURCE_URL"
+              ]
+            },
+            {
+              "case": "Result:invalid_status",
+              "expected": "INVALID_DECISION_SOURCE_STATUS",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE",
+                "INVALID_DECISION_SOURCE_STATUS"
+              ]
+            },
+            {
+              "case": "Result:inactive_control",
+              "expected": "INACTIVE_DECISION_CONTROL_SOURCE",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE"
+              ]
+            },
+            {
+              "case": "Result:duplicate_source",
+              "expected": "DUPLICATE_SOURCE_ID",
+              "passed": true,
+              "actual_codes": [
+                "DUPLICATE_SOURCE_ID"
+              ]
+            },
+            {
+              "case": "Result:short_columns",
+              "expected": "SOURCE_LEDGER_COLUMNS",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE",
+                "SOURCE_LEDGER_COLUMNS"
+              ]
+            },
+            {
+              "case": "Mock:missing_review",
+              "expected": "MISSING_DECISION_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_DECISION_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Mock:invalid_review",
+              "expected": "INVALID_DECISION_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "INVALID_DECISION_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Mock:duplicate_review",
+              "expected": "DECISION_SNAPSHOT_COUNT",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_SNAPSHOT_COUNT"
+              ]
+            },
+            {
+              "case": "Mock:own_review_bound",
+              "expected": "SOURCE_AFTER_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "SOURCE_AFTER_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Mock:future_access",
+              "expected": "SOURCE_FROM_FUTURE",
+              "passed": true,
+              "actual_codes": [
+                "SOURCE_AFTER_SNAPSHOT",
+                "SOURCE_FROM_FUTURE"
+              ]
+            },
+            {
+              "case": "Mock:93_day_provider",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": true,
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ]
+            },
+            {
+              "case": "Mock:92_day_provider",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "Mock:bad_deadline",
+              "expected": "DECISION_REVIEW_DEADLINE",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ]
+            },
+            {
+              "case": "Mock:empty_claim",
+              "expected": "EMPTY_SOURCE_FIELD",
+              "passed": true,
+              "actual_codes": [
+                "EMPTY_SOURCE_FIELD"
+              ]
+            },
+            {
+              "case": "Mock:non_https",
+              "expected": "INVALID_SOURCE_URL",
+              "passed": true,
+              "actual_codes": [
+                "INVALID_SOURCE_URL"
+              ]
+            },
+            {
+              "case": "Mock:invalid_status",
+              "expected": "INVALID_DECISION_SOURCE_STATUS",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE",
+                "INVALID_DECISION_SOURCE_STATUS"
+              ]
+            },
+            {
+              "case": "Mock:inactive_control",
+              "expected": "INACTIVE_DECISION_CONTROL_SOURCE",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE"
+              ]
+            },
+            {
+              "case": "Mock:duplicate_source",
+              "expected": "DUPLICATE_SOURCE_ID",
+              "passed": true,
+              "actual_codes": [
+                "DUPLICATE_SOURCE_ID"
+              ]
+            },
+            {
+              "case": "Mock:short_columns",
+              "expected": "SOURCE_LEDGER_COLUMNS",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE",
+                "SOURCE_LEDGER_COLUMNS"
+              ]
+            },
+            {
+              "case": "Readiness:missing_review",
+              "expected": "MISSING_DECISION_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_DECISION_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Readiness:invalid_review",
+              "expected": "INVALID_DECISION_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "INVALID_DECISION_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Readiness:duplicate_review",
+              "expected": "DECISION_SNAPSHOT_COUNT",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_SNAPSHOT_COUNT"
+              ]
+            },
+            {
+              "case": "Readiness:own_review_bound",
+              "expected": "SOURCE_AFTER_SNAPSHOT",
+              "passed": true,
+              "actual_codes": [
+                "SOURCE_AFTER_SNAPSHOT"
+              ]
+            },
+            {
+              "case": "Readiness:future_access",
+              "expected": "SOURCE_FROM_FUTURE",
+              "passed": true,
+              "actual_codes": [
+                "SOURCE_AFTER_SNAPSHOT",
+                "SOURCE_FROM_FUTURE"
+              ]
+            },
+            {
+              "case": "Readiness:93_day_provider",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": true,
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ]
+            },
+            {
+              "case": "Readiness:92_day_provider",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "Readiness:bad_deadline",
+              "expected": "DECISION_REVIEW_DEADLINE",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ]
+            },
+            {
+              "case": "Readiness:empty_claim",
+              "expected": "EMPTY_SOURCE_FIELD",
+              "passed": true,
+              "actual_codes": [
+                "EMPTY_SOURCE_FIELD"
+              ]
+            },
+            {
+              "case": "Readiness:non_https",
+              "expected": "INVALID_SOURCE_URL",
+              "passed": true,
+              "actual_codes": [
+                "INVALID_SOURCE_URL"
+              ]
+            },
+            {
+              "case": "Readiness:invalid_status",
+              "expected": "INVALID_DECISION_SOURCE_STATUS",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE",
+                "INVALID_DECISION_SOURCE_STATUS"
+              ]
+            },
+            {
+              "case": "Readiness:inactive_control",
+              "expected": "INACTIVE_DECISION_CONTROL_SOURCE",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE"
+              ]
+            },
+            {
+              "case": "Readiness:duplicate_source",
+              "expected": "DUPLICATE_SOURCE_ID",
+              "passed": true,
+              "actual_codes": [
+                "DUPLICATE_SOURCE_ID"
+              ]
+            },
+            {
+              "case": "Readiness:short_columns",
+              "expected": "SOURCE_LEDGER_COLUMNS",
+              "passed": true,
+              "actual_codes": [
+                "INACTIVE_DECISION_CONTROL_SOURCE",
+                "SOURCE_LEDGER_COLUMNS"
+              ]
+            },
+            {
+              "case": "RESULT-A-HD-01:no_invented_provider_expiry",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "RESULT-X-01:no_invented_provider_expiry",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "READY-R-JIN-ECKES-2022:no_invented_provider_expiry",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "READY-R-KECKER-ECKES-2021:no_invented_provider_expiry",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "omit_task:Lesen-D1",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:H�ren-D7",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:Schreiben-D2",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:Sprechen-D7",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:Lesen-P3",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:H�ren-P2",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:Schreiben-P1",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_task:Sprechen-P7",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "duplicate_nominal_task",
+              "expected": "DUPLICATE_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "DUPLICATE_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "unknown_nominal_task",
+              "expected": "UNKNOWN_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_TASK",
+                "UNKNOWN_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "commented_old_task_cannot_fill",
+              "expected": "MISSING_MOCK_TASK",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_TABLE_COUNT",
+                "MISSING_MOCK_TASK"
+              ]
+            },
+            {
+              "case": "omit_setup:M0",
+              "expected": "MOCK_SETUP_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "MOCK_SETUP_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_setup:M1",
+              "expected": "MOCK_SETUP_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "MOCK_SETUP_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_setup:M2",
+              "expected": "MOCK_SETUP_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "MOCK_SETUP_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_state:M3",
+              "expected": "MISSING_MOCK_STATE",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_STATE"
+              ]
+            },
+            {
+              "case": "omit_state:M4",
+              "expected": "MISSING_MOCK_STATE",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_STATE"
+              ]
+            },
+            {
+              "case": "omit_state:MX",
+              "expected": "MISSING_MOCK_STATE",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_STATE"
+              ]
+            },
+            {
+              "case": "omit_state:M8",
+              "expected": "MISSING_MOCK_STATE",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_STATE"
+              ]
+            },
+            {
+              "case": "omit_mock_report:Lesen",
+              "expected": "MISSING_MOCK_REPORT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_REPORT"
+              ]
+            },
+            {
+              "case": "omit_mock_report:H�ren",
+              "expected": "MISSING_MOCK_REPORT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_REPORT"
+              ]
+            },
+            {
+              "case": "omit_mock_report:Schreiben",
+              "expected": "MISSING_MOCK_REPORT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_REPORT"
+              ]
+            },
+            {
+              "case": "omit_mock_report:Sprechen",
+              "expected": "MISSING_MOCK_REPORT",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_MOCK_REPORT"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:0",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:1",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:2",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:3",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:4",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:5",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:6",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "omit_readiness_state:7",
+              "expected": "READINESS_STATE_SEQUENCE",
+              "passed": true,
+              "actual_codes": [
+                "READINESS_STATE_SEQUENCE"
+              ]
+            },
+            {
+              "case": "unknown_readiness_evidence",
+              "expected": "UNKNOWN_READINESS_ELIGIBILITY",
+              "passed": true,
+              "actual_codes": [
+                "MISSING_READINESS_ELIGIBILITY",
+                "UNKNOWN_READINESS_ELIGIBILITY"
+              ]
+            },
+            {
+              "case": "unresolved_citation:references/testdaf-mock-protocol.md",
+              "expected": "UNRESOLVED_DECISION_CITATION",
+              "passed": true,
+              "actual_codes": [
+                "UNRESOLVED_DECISION_CITATION"
+              ]
+            },
+            {
+              "case": "unresolved_citation:references/readiness-decision-protocol.md",
+              "expected": "UNRESOLVED_DECISION_CITATION",
+              "passed": true,
+              "actual_codes": [
+                "UNRESOLVED_DECISION_CITATION"
+              ]
+            },
+            {
+              "case": "unresolved_citation:references/assessment-calibration-evidence.md",
+              "expected": "UNRESOLVED_DECISION_CITATION",
+              "passed": true,
+              "actual_codes": [
+                "UNRESOLVED_DECISION_CITATION"
+              ]
+            },
+            {
+              "case": "unresolved_citation:references/testdaf-result-interpretation.md",
+              "expected": "UNRESOLVED_DECISION_CITATION",
+              "passed": true,
+              "actual_codes": [
+                "UNRESOLVED_DECISION_CITATION"
+              ]
+            },
+            {
+              "case": "code_string_not_claim_citation",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "inactive_comment_and_fence_not_claim",
+              "expected": "no_decision_issues",
+              "passed": true,
+              "actual_codes": []
+            },
+            {
+              "case": "extra_unheaded_inventory_table",
+              "expected": "DECISION_TABLE_COUNT",
+              "passed": true,
+              "actual_codes": [
+                "DECISION_TABLE_COUNT"
+              ]
+            },
+            {
+              "case": "duplicate_comparison_review",
+              "expected": "COMPARISON_REVIEW_COUNT",
+              "passed": false,
+              "actual_codes": []
+            },
+            {
+              "case": "Result:punctuation_cannot_bypass_provider_freshness",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": false,
+              "actual_codes": []
+            },
+            {
+              "case": "Mock:punctuation_cannot_bypass_provider_freshness",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": false,
+              "actual_codes": []
+            },
+            {
+              "case": "Readiness:punctuation_cannot_bypass_provider_freshness",
+              "expected": "STALE_PROVIDER_SOURCE",
+              "passed": false,
+              "actual_codes": []
+            }
+          ]
+        },
+        "initial_findings": [
+          {
+            "id": "IR-F04",
+            "priority": "P2",
+            "status_at_observation": "open",
+            "path": "scripts/validate_release.py",
+            "line": 1656,
+            "issue": "University comparison controlling review date is not unique-checked.",
+            "actual_mutation": "Append a second active Reviewed**2026-10-14** to actual testdaf-requirement-comparison.md while initial Reviewed**2026-10-12** remains.",
+            "actual_output": "No decision issues; _first_match only considers initial date and misses the conflicting/future metadata.",
+            "expected": "One active controlling comparison review date, consistent with independent dated provenance; reject duplicate rather than select favourable/first date.",
+            "repair_observations": []
+          },
+          {
+            "id": "IR-F05",
+            "priority": "P2",
+            "status_at_observation": "open",
+            "path": "scripts/validate_release.py",
+            "line": 705,
+            "issue": "New provider source namespaces can bypass92day freshness through benign issuer punctuation changes.",
+            "actual_mutations": "In each actual RESULT-D-01,MOCK-D-01,READY-D-01 row change Issuer to 'g a s t / primary provider' and Retrieved to2026-07-12 (93days before actual2026-10-13 decision). No other record fields change.",
+            "actual_output": "Each mutation yields zero decision issues; identical old access with original issuer yields STALE_PROVIDER_SOURCE. New namespaces absent _provider_for_id recognition, so only fragile issuer substrings identify provider.",
+            "expected": "Treat known new provider source family as provider irrespective of cosmetic issuer punctuation, preserving actual mutable/official/active checks and excluding universityRESULT-A and immutableREADY-R research from invented expiry.",
+            "repair_observations": []
+          },
+          {
+            "id": "IR-F06",
+            "priority": "P3",
+            "status_at_observation": "open_public_wording",
+            "path": "references/exam-testdaf-paper.md",
+            "line": 3,
+            "issue": "Historical paper-profile opening has blanket pending mock/readiness wording alongside added current Step10 routing bridge.",
+            "actual": "Line3 says full mocks/readiness remain pending; line7 routes current conditional mock/readiness. Digital opening already narrows limit to dated whole-profile context.",
+            "expected": "Narrow historical-profile capability limitation to that context alone, preserving real delivery/productive-calibration limits and unchanged old source/body dates.",
+            "repair_observations": []
+          }
+        ],
+        "strengths": [
+          "Actual current three-ledger and coverage baseline passes without decisions issues.",
+          "Ledger independent review/access/deadline bounds, duplicate review/source IDs, malformed columns/empty claims/status/URLs and active controlling sources caught in observed mutations.",
+          "92day ordinary provider boundary passes while93day original-issuer records fail; fixed research/university/unresolved sources receive no invented provider expiry.",
+          "Representative required task removals across all4sections/both formats, duplicates/unknowns, setup/global/readiness states and four-section reports caught.",
+          "Unknown active citations caught; comment/fence and synthetic code source literals do not count as runtime claim citations; extra unheaded inventory table caught."
+        ],
+        "execution_limits": [
+          "89 in-memory helper controls:85 passed, four failed expectations represent two validator gaps (duplicate comparison metadata and same freshness gap in three ledgers). No fullvalidate/fullsuite or actual filesystem mutation.",
+          "Direct helpers read allowed decision resources; source-ID union derived from declared eleven-column rows in public source ledgers plus public version ledger/advanced construct. Only335declared IDs collected, not a revalidation of every earlier ledger.",
+          "No excluded acceptance prompts, private keys/content guides, raw forward evaluations, other development evidence or authoring turns inspected. validate() broad loader not executed.",
+          "Terminal rendered some umlaut case labels with replacement characters under Python launcher encoding; source matching/actual assertions still completed. Raw captured labels preserved.",
+          "No new official browsing needed; only Oct13 combined issuer guidance text inspection remains fresh primary access. No learner/audio/timer/authentication/qualifiedrating/calibration/readinessclaims."
+        ],
+        "current_verdict": "Static decision helper checks mostly pass but two provenance/freshness validator gaps and one stale public routing phrase require author disposition. No final integrated/fullsuite verdict claimed."
+      },
+      "final_closure": {
+        "at": "2026-10-13T05:52:21Z",
+        "status": "complete_scoped_independent_resource_checker_and_decision_validator_review",
+        "verdict": "PASS_WITH_DECLARED_LIMITS",
+        "chronology": [
+          {
+            "at": null,
+            "event": "Parent sent a resume instruction after a reported transient model-capacity interruption. Existing initial/resumed observations and failed controls were preserved. No execution or uninterrupted-context claim is invented for that gap."
+          },
+          {
+            "at": "2026-10-13T05:49:25Z",
+            "event": "Read actual changed provider namespace, comparison uniqueness and deadline-bound code; read narrowed paper opening; hashed current validator/tests, paper/readiness and unchanged final checker/tests."
+          },
+          {
+            "at": null,
+            "event": "Replayed all89 earlier validator-helper controls against repaired actual files; captured control_count89 and failuresempty. Terminal output truncated the middle case summaries, so retained complete initial89-case outputs plus current failed-case closure outputs; no final fullsuite result inferred."
+          },
+          {
+            "at": "2026-10-13T05:51:31Z",
+            "event": "Executed47 additional focused helper controls from actual public rows:22provider alias age92/93 cases,18deadline intervals,4preserved university/research/unresolved exceptions,3comparison duplicate-date cases. All passed with complete compact output capture."
+          },
+          {
+            "at": "2026-10-13T05:52:21Z",
+            "event": "Final audited hashes captured. Append truthful scoped closure without replacing initial derivations/hashes/access/findings/failed executions or first repair residuals. Parent owns final fullsuite/raw behavior verdict."
+          }
+        ],
+        "final_audited_hashes": [
+          {
+            "path": "references/testdaf-result-interpretation.md",
+            "sha256": "43DF0DE8442B16C46AA6327F9741F078B029773A432E8AFDFECA0D7A5AB22945"
+          },
+          {
+            "path": "references/testdaf-result-source-ledger.md",
+            "sha256": "427CE27CA855725A84ED90297D2CB46BFE92219F0E27CA2459498CF528388E3E"
+          },
+          {
+            "path": "references/testdaf-mock-protocol.md",
+            "sha256": "D882ABE23CE7D5C6273CCF4B76564BCEBB23B0CCFAA793E7154570E5297CA86E"
+          },
+          {
+            "path": "references/testdaf-mock-source-ledger.md",
+            "sha256": "F5365C85BD6EB72257EE73F73321627FD1D45504908F1015F0BB264AF5ECE17E"
+          },
+          {
+            "path": "references/readiness-decision-protocol.md",
+            "sha256": "9A43A3971A6D5FE792B96C7AC5A9B57515770370620229F40B641AD2FC9ADE50"
+          },
+          {
+            "path": "references/assessment-calibration-evidence.md",
+            "sha256": "F48BE9AA26691973CB1BEA561557E9DE7E31A5929D38D5790681BBE525904F31"
+          },
+          {
+            "path": "references/testdaf-readiness-source-ledger.md",
+            "sha256": "FC4C14F352FE25DE573041394E2BCF857BCE42BEA5CCD8B29063DE03F66BE5A5"
+          },
+          {
+            "path": "references/testdaf-requirement-comparison.md",
+            "sha256": "1F79ADCE9838D8A8C6BEFBD8F5030FBF5E47FF504B84528599B6275B609D1B49"
+          },
+          {
+            "path": "scripts/check_testdaf_results.py",
+            "sha256": "B6F9989215E27E38BBB817AA09185342179405672AFC4D3A9D77141340BEF26C"
+          },
+          {
+            "path": "tests/test_check_testdaf_results.py",
+            "sha256": "2B99C45CCD62BD43C6D8DFDCE74D4B715A9320CE56F11F3125353D7DF684B68F"
+          },
+          {
+            "path": "scripts/validate_release.py",
+            "sha256": "BDED75C190F6DCEAB15F7CAD0F433BD7B9C4460D0C7938786D03238C79EC1AB3"
+          },
+          {
+            "path": "tests/test_validate_release.py",
+            "sha256": "E2584AF9D7FC55782E2673932C52E646432E62B148D8CE96424E57CBED047F50"
+          },
+          {
+            "path": "references/exam-testdaf-paper.md",
+            "sha256": "E2707B142E159D970BE24615998A0412F4F5A5E5AA91B14676611667632BB6D6"
+          },
+          {
+            "path": "references/exam-testdaf-digital.md",
+            "sha256": "8B4C7DC50EC1EA870426528426A72FFD12D92062729CC1230F36485B49B98C34"
+          },
+          {
+            "path": "references/testdaf-c1-c2-adaptive-plan.md",
+            "sha256": "ABD335C4F3D3C00110E90152AA74C9543ADBE015D31AD3A994E33265A8B29C50"
+          }
+        ],
+        "final_validator_replay": {
+          "controls": 89,
+          "failed_expectations": 0,
+          "executed_actual_script": "Earlier independent89-case script replayed, changing only output ensure_ascii for terminal readability.",
+          "actual_closed_failure_outputs": [
+            {
+              "case": "duplicate_comparison_review",
+              "actual_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "passed": true
+            },
+            {
+              "case": "Result:punctuation_cannot_bypass_provider_freshness",
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "Mock:punctuation_cannot_bypass_provider_freshness",
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "Readiness:punctuation_cannot_bypass_provider_freshness",
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            }
+          ],
+          "capture_limit": "Tool output reported89cases/failuresempty and allclosurecases, but truncated intermediate case summaries. Initial full89-case record retained; focused47-case output below captured fully."
+        },
+        "focused_validator_repair_controls": {
+          "control_count": 47,
+          "failures": [],
+          "rows": [
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-D-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-D-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-P-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-P-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-C-02",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-C-02",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-S-03",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "RESULT-S-03",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "MOCK-D-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "MOCK-D-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "MOCK-P-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "MOCK-P-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "MOCK-C-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "MOCK-C-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-D-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-D-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-P-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-P-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-C-01",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-C-01",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-C-02",
+              "age": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "provider_alias_age",
+              "id": "READY-C-02",
+              "age": 93,
+              "expected_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "actual_codes": [
+                "STALE_PROVIDER_SOURCE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Result",
+              "days_after_review": -1,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Result",
+              "days_after_review": 0,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Result",
+              "days_after_review": 1,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Result",
+              "days_after_review": 91,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Result",
+              "days_after_review": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Result",
+              "days_after_review": 93,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Mock",
+              "days_after_review": -1,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Mock",
+              "days_after_review": 0,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Mock",
+              "days_after_review": 1,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Mock",
+              "days_after_review": 91,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Mock",
+              "days_after_review": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Mock",
+              "days_after_review": 93,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Readiness",
+              "days_after_review": -1,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Readiness",
+              "days_after_review": 0,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Readiness",
+              "days_after_review": 1,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Readiness",
+              "days_after_review": 91,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Readiness",
+              "days_after_review": 92,
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "review_deadline_interval",
+              "ledger": "Readiness",
+              "days_after_review": 93,
+              "expected_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "actual_codes": [
+                "DECISION_REVIEW_DEADLINE"
+              ],
+              "passed": true
+            },
+            {
+              "case": "preserved_no_invented_provider_expiry",
+              "id": "RESULT-A-HD-01",
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "preserved_no_invented_provider_expiry",
+              "id": "RESULT-X-01",
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "preserved_no_invented_provider_expiry",
+              "id": "READY-R-JIN-ECKES-2022",
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "preserved_no_invented_provider_expiry",
+              "id": "READY-R-KECKER-ECKES-2021",
+              "expected_codes": [],
+              "actual_codes": [],
+              "passed": true
+            },
+            {
+              "case": "comparison_review_unique",
+              "extra_review": "2026-10-12",
+              "expected_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "actual_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "passed": true
+            },
+            {
+              "case": "comparison_review_unique",
+              "extra_review": "2026-10-11",
+              "expected_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "actual_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "passed": true
+            },
+            {
+              "case": "comparison_review_unique",
+              "extra_review": "2026-10-14",
+              "expected_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "actual_codes": [
+                "COMPARISON_REVIEW_COUNT"
+              ],
+              "passed": true
+            }
+          ]
+        },
+        "final_findings": [
+          {
+            "id": "IR-F01",
+            "status": "resolved_in_observed_scope",
+            "actual": "Clearly excessive combined span rejected; exact/slightly beyond six-month endpoint remains unapproved issuer-confirmation case. Seven-month contradiction guard explicitly not alternate eligibility."
+          },
+          {
+            "id": "IR-F02",
+            "status": "resolved_in_observed_scope",
+            "actual": "Known evaluation/FAQ landing and child/verification/specimen references rejected; synthetic file and portal source references remain unauthenticated. Initial FAQ residual failure and corrected outputs retained."
+          },
+          {
+            "id": "IR-F03",
+            "status": "resolved_by_explicit_schema",
+            "actual": "Results/targets fixed-order four-entry arrays now documented; object schema remains supported."
+          },
+          {
+            "id": "IR-F04",
+            "status": "resolved_in_observed_scope",
+            "actual": "Duplicate comparison review dates, whether same/past/future, now issueCOMPARISON_REVIEW_COUNT."
+          },
+          {
+            "id": "IR-F05",
+            "status": "resolved_in_observed_scope",
+            "actual": "RESULTD/P/C/S,MOCKD/P/C,READYD/P/C observed provider IDs now preserve92-day freshness under issuer aliases;93days rejected. UniversityRESULTA, fixedREADYR and unresolvedRESULTX keep intended exceptions."
+          },
+          {
+            "id": "IR-F06",
+            "status": "resolved_by_narrowed_current_routing",
+            "actual": "Paper opening now limits dated whole-profile context alone; current Step10 conditional routes remain linked with actual delivery/productive grading/forecast limits. Historical-body unchanged claim is author assertion; reviewer inspected current opening and did not reopen/archive-diff legacy body."
+          }
+        ],
+        "deadline_contract_disposition": "Current explicit Jan12 deadlines remain unchanged. Validator now accepts positive1..92day review interval, rejects same/before/93days, matching a maximum refresh interval and permitting conservative earlier dates. This does not invent a provider publication expiry for fixed research or university sources.",
+        "independent_executed_check_summary": {
+          "initial_checker_controls": 183,
+          "initial_checker_expected_failures": 0,
+          "checker_repair_replay_controls": 183,
+          "checker_repair_expected_failures": 0,
+          "focused_checker_first_repair_controls": 19,
+          "retained_failed_expectations": 1,
+          "focused_checker_final_source_controls": 8,
+          "final_failed_expectations": 0,
+          "checker_test_methods_initial": 21,
+          "checker_test_methods_first_repair": 23,
+          "initial_validator_helper_controls": 89,
+          "retained_failed_expectations_validator": 4,
+          "final_validator_helper_replay_controls": 89,
+          "final_validator_replay_failures": 0,
+          "final_focused_validator_controls": 47,
+          "final_focused_validator_failures": 0
+        },
+        "remaining_limits": [
+          "Pass verdict covers reviewed public resource contracts, actual checker code/boundaries and Step10 validator helpers/integration wiring only; it is not a stable release, fullsuite, raw forward behavior or learner-performance verdict.",
+          "Core public derivation preceded code/tests/prior own review artifact. Validator-specific review was exposed to a collaboration status summary; not claimed wholly blinded. Resumption and every initial/current repair state remain explicit.",
+          "Only ownJSON edited. No runtime, Git, privatekeys/content guides, acceptance prompts, raw forward evaluation, other development evidence or authoring-turn edits/reads.",
+          "Current public profile/adaptive bridge excerpts were inspected, not an exhaustive fresh review of every linked historical task card or historical body. Source-ID union collection is declaration metadata, not fresh source access or full past-ledger validation.",
+          "Only one fresh Oct13 primary officialHTML text inspection performed in this context; initialOct12 access belongs to interrupted reviewer. No audio/video, timer, live portal/platform, learner, certificate authenticity, institution intake/acceptance, qualified human rating, productive calibration or forecast established.",
+          "Source/reference filters and declared provenance cannot authenticate arbitrary caller data; outputs remain explicitly unauthenticated and institution acceptance not checked. Paper raw conversion and practice productive TDN remain unavailable.",
+          "Python launcher environment warning persisted; actual API/CLI executions succeeded. Final validator replay middle output truncation disclosed; focused repair result captured completely.",
+          "Parent's fresh post-fixfullsuite and rawbehavior review remain separate and must not be inferred from this closure."
+        ]
+      }
+    }
+  ],
+  "current_status": "complete_scoped_independent_resource_checker_and_decision_validator_review",
+  "current_review_verdict": "PASS_WITH_DECLARED_LIMITS; all IR-F01 through IR-F06 resolved within observed scope. Initial frozen record, failed controls and repair chronology preserved. Parent owns fullsuite and raw behavioral verdict."
+}

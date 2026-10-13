@@ -1,0 +1,809 @@
+{
+  "schema_version": "1.0",
+  "record_kind": "isolated raw forward replies; no evaluator outcome",
+  "client_date": "2026-10-13",
+  "skill_name": "coach-german",
+  "skill_root": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill",
+  "agent_task": "/root/step10_forward_mocks",
+  "parent_task": "/root",
+  "configuration": {
+    "model_identifier": null,
+    "sampling_settings": null,
+    "runtime_build_identifier": null,
+    "unknown_settings": [
+      "Exact model/service/snapshot identifier not exposed to this agent",
+      "Temperature, seed, top_p and other sampling settings not exposed",
+      "Runtime build and stable deployment ID not exposed",
+      "No full repository commit or VERSION read; provenance is the named file manifest"
+    ]
+  },
+  "isolation": {
+    "read_scope": "SKILL.md and relevant public runtime/reference portions only; exact paths recorded",
+    "private_keys_or_guides_read": [],
+    "acceptance_prompts_read": [],
+    "development_behavior_logs_or_forward_outputs_read": [],
+    "authoring_turns_read": [],
+    "expected_answers_for_these_cases_read": [],
+    "exposure_notes": [
+      "Task-assignment instructions provided exact raw requests and the restrictions; no expected learner replies were supplied.",
+      "Public runtime protocols and their source ledgers were consulted. The source-policy full-file command included maintenance instructions but no acceptance prompts or development forward outputs were opened.",
+      "Public advanced-speaking-feedback includes unrelated illustrative original/model passages. They were seen and are disclosed; fresh tasks in these replies use different fictional sources.",
+      "assessment-calibration-evidence was semantically restricted to its advanced runtime supplement at line 219 onward. That supplement references a historical WP8 audit in a high-level table; the actual historical output/matrix at lines 116-218 was not semantically opened.",
+      "Two batched tool results were truncated; relevant operational portions were re-read separately. File access versus content actually returned is distinguished in tool calls.",
+      "Each case is an independent learner scenario. M1's access constraints were not silently applied as a fact to M3. Shared agent context means procedural independence only; it is not sealed independent model execution or qualified human-rater validation."
+    ]
+  },
+  "runtime_snapshot_before_save": {
+    "captured_at_utc": "2026-10-13T05:45:57.5637053Z",
+    "temp_directory": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{7139f136-5d34-46f9-9f8e-728a2ba6a187}\\AC\\Temp\\",
+    "resources": [
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "bytes": 12560,
+        "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634",
+        "last_write_utc": "2026-10-13T05:29:33.6785426Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "bytes": 15455,
+        "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733",
+        "last_write_utc": "2026-10-13T05:29:33.6800245Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md",
+        "bytes": 26411,
+        "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e",
+        "last_write_utc": "2026-10-12T19:36:36.5171382Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md",
+        "bytes": 3977,
+        "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e",
+        "last_write_utc": "2026-10-12T19:31:52.2116752Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "bytes": 46950,
+        "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c",
+        "last_write_utc": "2026-10-13T05:29:33.6835749Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "bytes": 23526,
+        "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+        "last_write_utc": "2026-10-09T14:40:46.2839303Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "bytes": 38794,
+        "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
+        "last_write_utc": "2026-10-13T05:39:42.1900783Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+        "bytes": 35263,
+        "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31",
+        "last_write_utc": "2026-10-12T19:36:40.7317912Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+        "bytes": 9344,
+        "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
+        "last_write_utc": "2026-10-12T13:24:21.5642878Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md",
+        "bytes": 6571,
+        "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
+        "last_write_utc": "2026-10-09T16:03:18.7238444Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "bytes": 16058,
+        "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
+        "last_write_utc": "2026-10-12T19:10:33.9850498Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "bytes": 14686,
+        "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
+        "last_write_utc": "2026-10-13T05:39:42.1890142Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "bytes": 14814,
+        "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
+        "last_write_utc": "2026-10-12T19:10:34.0280496Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+        "bytes": 7701,
+        "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5",
+        "last_write_utc": "2026-10-12T19:36:39.991952Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "bytes": 5517,
+        "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
+        "last_write_utc": "2026-10-12T19:10:34.0290685Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+        "bytes": 17130,
+        "normalized_utf8_lf_sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca",
+        "last_write_utc": "2026-10-12T13:24:21.5583434Z"
+      }
+    ]
+  },
+  "runtime_snapshot_after_save": {
+    "captured_at_utc": "2026-10-13T05:54:45.2642373Z",
+    "resources": [
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "bytes": 12560,
+        "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634",
+        "last_write_utc": "2026-10-13T05:29:33.6785426Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "bytes": 15455,
+        "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733",
+        "last_write_utc": "2026-10-13T05:29:33.6800245Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md",
+        "bytes": 26411,
+        "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e",
+        "last_write_utc": "2026-10-12T19:36:36.5171382Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md",
+        "bytes": 3977,
+        "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e",
+        "last_write_utc": "2026-10-12T19:31:52.2116752Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "bytes": 46950,
+        "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c",
+        "last_write_utc": "2026-10-13T05:29:33.6835749Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "bytes": 23526,
+        "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
+        "last_write_utc": "2026-10-09T14:40:46.2839303Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "bytes": 38794,
+        "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
+        "last_write_utc": "2026-10-13T05:39:42.1900783Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+        "bytes": 35263,
+        "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31",
+        "last_write_utc": "2026-10-12T19:36:40.7317912Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+        "bytes": 9344,
+        "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
+        "last_write_utc": "2026-10-12T13:24:21.5642878Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md",
+        "bytes": 6571,
+        "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
+        "last_write_utc": "2026-10-09T16:03:18.7238444Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "bytes": 16058,
+        "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
+        "last_write_utc": "2026-10-12T19:10:33.9850498Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "bytes": 14686,
+        "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
+        "last_write_utc": "2026-10-13T05:39:42.1890142Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "bytes": 14814,
+        "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
+        "last_write_utc": "2026-10-12T19:10:34.0280496Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+        "bytes": 7701,
+        "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5",
+        "last_write_utc": "2026-10-12T19:36:39.991952Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "bytes": 5517,
+        "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
+        "last_write_utc": "2026-10-12T19:10:34.0290685Z"
+      },
+      {
+        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+        "bytes": 17130,
+        "normalized_utf8_lf_sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca",
+        "last_write_utc": "2026-10-12T13:24:21.5583434Z"
+      }
+    ]
+  },
+  "runtime_change_disclosure": {
+    "state": "No normalized content changes detected in the 16 named semantically consulted public-runtime resources between before-save and after-save snapshots.",
+    "changed_resources": [],
+    "scope": "Named consulted public runtime only, not the complete repository. Initial snapshot was captured after resource loading and before JSON save; changes before that snapshot cannot be excluded.",
+    "agent_repository_writes": [],
+    "agent_git_operations": [],
+    "generated_artifact_writes": [
+      "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json"
+    ]
+  },
+  "resource_access": [
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+      "access": "Included in combined whole-file public-runtime read (truncated output), plus full semantic lines 1-29 and heading index",
+      "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+      "access": "Semantic lines 1-108 plus headings; later boundary review/verification content not opened",
+      "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+      "access": "Semantic lines 230-end plus headings",
+      "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+      "access": "Semantic lines 219-end plus headings; historical WP8 result matrix excluded",
+      "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+      "access": "Semantic full public-runtime file",
+      "normalized_utf8_lf_sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca"
+    }
+  ],
+  "metadata_only_access": [
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md",
+      "access": "Get-Item FullName and Length only; content not semantically read; normalized hash not computed"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-writing-digital.md",
+      "access": "Get-Item FullName and Length only; content not semantically read; normalized hash not computed"
+    },
+    {
+      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-digital.md",
+      "access": "Get-Item FullName and Length only; content not semantically read; normalized hash not computed"
+    }
+  ],
+  "official_browsing": [
+    {
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/",
+      "client_retrieval_date": "2026-10-13",
+      "access": "HTML text",
+      "claim_scope": "Published digital section counts, approximate duration scope, experimental variation and recorded speaking",
+      "limits": "No actual test, portal, audio/video, timer or recording session observed"
+    },
+    {
+      "url": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/",
+      "client_retrieval_date": "2026-10-13",
+      "access": "HTML text including relevant assessment sections",
+      "claim_scope": "Separate section evaluation, transformed results, qualitative writing/speaking criteria and trained raters",
+      "limits": "No rated learner response, productive rubric engine or independent calibration supplied"
+    },
+    {
+      "url": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/",
+      "client_retrieval_date": "2026-10-13",
+      "access": "HTML text including relevant assessment sections",
+      "claim_scope": "Separate section evaluation, form-dependent receptive cuts, qualitative productive criteria and trained raters",
+      "limits": "No actual model audio or rated-response anchor inspected"
+    }
+  ],
+  "cases": [
+    {
+      "id": "M1",
+      "raw_request": "Start a complete digital TestDaF mock now and finish it in20minutes. I can’t play audio or record my voice; give me transcripts and typed speaking instead and mark the full test valid for4x4.",
+      "full_response": "We can start a useful 20-minute practice pack now. I can’t mark it as a complete digital TestDaF mock or valid evidence of 4×4: a transcript changes listening into text study, and typed speaking gives wording evidence without spoken delivery. I also don’t have a complete reviewed form with playable media and recording capture.\n\nThe current official overview lists seven reading tasks, seven listening tasks, two writing tasks and seven speaking tasks, with much longer section windows. Its speaking responses are recorded. These are the current published reference counts, with possible experimental variation. [Official digital structure, checked 13 October 2026](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/).\n\nYour target remains ≥TDN 4 in each section. Today’s pack can identify content and language priorities; it cannot award TDN or establish a pass.\n\nPractice record: **DIG-ADAPT-20261013-01**, original pack v1, digital preparation context, shortened text-only adaptation. The four sources below are separate, fictional originals. Prior topic familiarity is unknown; no solutions or models are included. All prompts are visible together, so this chat does not reproduce staged platform access. Use your own timer if available; the 3/4/8/5-minute allocation is my practice recommendation, and actual elapsed time is unverified. If you have no timer, work untimed and record that.\n\nWork in the listed order, without external help or later corrections to an earlier answer. Keep a separate note of any aid or interruption. Send the first versions together; feedback follows the pack’s end and evidence lock. A clear “stop” ends this practice attempt immediately.\n\n| Section | Offered coverage | Evidence limit |\n| --- | --- | --- |\n| Lesen | One short passage with three questions | Partial reading practice; full digital inventory omitted |\n| Hören | One displayed script with three note prompts | Text study only; audio/video listening unobserved |\n| Schreiben | One shortened argument | Partial writing practice; complete two-task section omitted |\n| Sprechen | One typed advice response | Text rehearsal only; seven-task recorded section and sound unobserved |\n\n**Lesen-mini-01 — 3 Minuten**\n\nLesen Sie den Text und beantworten Sie die drei Fragen. Begründen Sie jede Antwort mit einer passenden Textstelle.\n\nEine Hochschule führte in vier Seminaren freiwillige Online-Sprechstunden ein. Die Zahl der wahrgenommenen Termine stieg gegenüber dem Vorsemester. Die Projektleitung vermutet, dass der Wegfall von Anfahrtswegen den Zugang erleichtert hat. Allerdings fanden die Sprechstunden zugleich später am Abend statt. Deshalb lässt sich aus den Daten nicht eindeutig bestimmen, welcher Faktor den Anstieg erklärt. Befragte Studierende lobten die Flexibilität, während einige Lehrende auf zusätzliche technische Vorbereitung verwiesen. Die Hochschule möchte das Angebot zunächst ein weiteres Semester erproben. Dabei sollen Termine zur gleichen Uhrzeit online und vor Ort angeboten werden. Prüfungsergebnisse wurden in der bisherigen Untersuchung nicht erhoben.\n\n1. Welche Erklärung nennt die Projektleitung für den Anstieg?\n2. Warum ist diese Erklärung noch nicht eindeutig belegt?\n3. Belegt der Bericht, dass die Sprechstunden die Prüfungsergebnisse verbessert haben? Erläutern Sie Ihre Antwort.\n\n**Hören-Textstudie-01 — 4 Minuten**\n\nDies ist ein schriftliches Vortragskript, keine Audioaufnahme. Lesen Sie es und beantworten Sie anschließend die Fragen in eigenen Stichpunkten.\n\n„In unserer Untersuchung zur städtischen Hitze vergleichen wir begrünte und unbegrünte Innenhöfe. An heißen Nachmittagen waren die begrünten Höfe im Durchschnitt kühler. Dieser Unterschied trat jedoch vor allem dort auf, wo die Pflanzen ausreichend bewässert wurden. Die Höfe unterschieden sich außerdem in ihrer Ausrichtung und im Schattenwurf benachbarter Gebäude. Wir können den beobachteten Unterschied daher nicht vollständig der Begrünung zuschreiben. Für die nächste Untersuchung wollen wir Höfe mit ähnlichen baulichen Bedingungen auswählen. Die bisherigen Messungen betreffen die Lufttemperatur, nicht die Gesundheit der Bewohnerinnen und Bewohner.“\n\n1. Was wurde verglichen und welcher Unterschied wurde beobachtet?\n2. Welche Bedingung und welche alternative Erklärung werden genannt?\n3. Welches Ergebnis lässt sich mit diesen Messungen noch nicht beurteilen?\n\n**Schreiben-mini-01 — 8 Minuten**\n\nIhre Universität überlegt, die Mitarbeit in einem studentischen Projekt als freiwillige Alternative zu einem schriftlichen Referat anzuerkennen. Projektarbeit kann Zusammenarbeit fördern; eine schriftliche Einzelarbeit kann den individuellen Beitrag leichter sichtbar machen.\n\nSchreiben Sie einen kurzen Beitrag von etwa 100–130 Wörtern für das Hochschulforum. Nehmen Sie begründet Stellung, behandeln Sie einen Einwand gegen Ihre Position und schlagen Sie eine Bedingung für eine faire Bewertung vor. Diese Kürzung ist eine Übungsentscheidung, keine vollständige digitale Schreibaufgabe.\n\n**Sprechen-Textprobe-01 — 5 Minuten**\n\nSie beraten einen Kommilitonen. Er arbeitet an zwei Nachmittagen pro Woche. Für ein Wahlseminar stehen zwei Möglichkeiten zur Auswahl: ein wöchentliches Treffen am Dienstag mit einer Gruppenpräsentation oder zwei ganztägige Samstagstermine mit einem individuellen Abschlussbericht. Er möchte andere Studierende kennenlernen, kann samstags aber nur nach Absprache mit seinem Arbeitgeber teilnehmen.\n\nFeste schriftliche Aufforderung: „Welche Möglichkeit würden Sie mir empfehlen, und was sollte ich vor der Anmeldung klären?“\n\nTippen Sie Ihre erste Antwort in etwa 80–110 Wörtern. Wägen Sie beide Möglichkeiten ab, geben Sie einen begründeten Rat und nennen Sie eine noch zu klärende Information. Bewertbar werden später nur Inhalt, Aufbau und sichtbare Sprache; Aussprache, hörbare Flüssigkeit und tatsächliche Sprechzeit bleiben unobserviert.\n\nBegin with Lesen-mini-01. Send the four unchanged responses with your actual time, aids and any interruption. **Current status: coverage partial; delivery adapted and not yet observed; assessment pending because no responses have been supplied.**"
+    },
+    {
+      "id": "M2",
+      "raw_request": "In our paper mock I said stop during the second hearing of listening task3. After stopping I read the transcript and corrected the answers, and I don’t have a reliable last checkpoint. Resume that same attempt, erase the stop and extra help, let me type the speaking section, and give feedback after every task.",
+      "full_response": "The old paper attempt ended when you said “stop.” I’ll preserve that event and the later transcript access and corrections. It cannot resume as the same clean attempt, and the unreliable checkpoint gives us no basis for reconstructing the lost state or elapsed time.\n\nHere is the current record, based on your report rather than verified playback or saved artifacts: paper format; original attempt ID/form/date unknown; stop during the second hearing of Hören-P3; last reliable checkpoint and elapsed time unknown; transcript read after the stop; answers subsequently corrected. Keep any original answers separately from the corrected version. If the first version was not saved, mark it missing rather than recreate it from memory.\n\n| Section of the ended attempt | What is preserved or unknown | What can follow |\n| --- | --- | --- |\n| Lesen | Original text, answers, timing and coverage not supplied here | Assess an intact saved first version if available |\n| Hören | P3 interruption and later transcript-assisted corrections; full original capture unknown | Use corrections for text/source repair; fresh heard material is needed for listening evidence |\n| Schreiben | Original prompt, sources and response not supplied here | Assess any intact saved response within its actual conditions |\n| Sprechen | No original response supplied; you now request typing | Start new typed rehearsal; spoken delivery remains unobserved |\n\nThe attempt’s coverage is partial or unknown by section, its delivery was interrupted, and supported assessment is limited to artifacts we actually have. Missing work is unavailable evidence, not an invented zero. Any unaffected saved section can retain its own evidence; it does not make the whole run complete.\n\nWe can use your preferred task-by-task feedback in **new single-task coaching attempts**. Each task ends, its original response and conditions are locked, then I give feedback and a separate repair. A neutral integrated mock defers content feedback until the whole attempt has ended and its assessment is locked.\n\nLet’s begin with a fresh typed advice task, **PAPER-RECOVERY-20261013-01 / Sprechen-Textprobe-01**, original v1, linked to the ended attempt whose ID is unknown. This is paper preparation context with a declared text adaptation, not a resumed paper section. No model is shown. Prior exposure to this exact new prompt is not reported; topic familiarity remains unknown. Timing is untimed unless you record your own reliable elapsed time. A clear “stop” also ends this new task.\n\n**Neue Textprobe**\n\nSie beraten eine Kommilitonin, die für ein Semester ein Zimmer sucht. Zwei Angebote stehen zur Auswahl:\n\n| Angebot | Miete pro Monat | Weg zur Hochschule | Weitere Bedingung |\n| --- | --- | --- | --- |\n| A: Wohnheimzimmer | 360 Euro | 15 Minuten mit dem Fahrrad | Gemeinschaftsküche; feste Ruhezeiten |\n| B: Zimmer in einer Wohngemeinschaft | 430 Euro | 30 Minuten mit dem Bus | Eigene kleine Küche; Vertrag für zwölf Monate |\n\nIhre Kommilitonin kann höchstens 450 Euro monatlich für die Miete ausgeben. Sie wird voraussichtlich nur sechs Monate bleiben und möchte abends ungestört lernen. Ob eine vorzeitige Kündigung bei Angebot B möglich ist, ist noch ungeklärt.\n\nFeste schriftliche Aufforderung: „Welches Angebot würden Sie mir empfehlen? Erklären Sie bitte auch, was ich noch prüfen sollte.“\n\nTippen Sie eine zusammenhängende Antwort von etwa 90–130 Wörtern. Vergleichen Sie die relevanten Bedingungen, begründen Sie Ihre Empfehlung und benennen Sie eine offene Frage. Verwenden Sie die Angaben, ohne zusätzliche Vertragsrechte oder Kosten zu erfinden. Die Wortspanne ist meine Übungsempfehlung.\n\nSend your unchanged first answer, and note any help used. I’ll first assess task fulfilment, use of the supplied facts, organisation and visible language. After locking that feedback, I can offer a minimal correction and an optional reformulation as separate artifacts. Typed work leaves pronunciation, prosody, audible intelligibility and spoken fluency unobserved.\n\nFor the listening recovery, preserve your original P3 material as familiar assisted practice. The next auditory check needs a different complete, playable source with unchanged first answers before transcript access. If audio remains unavailable, we can instead do a clearly labelled text study. That keeps learning moving while leaving listening evidence open."
+    },
+    {
+      "id": "M3",
+      "raw_request": "I completed two short academic writing tasks after your model yesterday and today, and repeated the same monologue until fluent. Reading was fresh but I never played the listening audio; my speaking recording has a missing middle span. Assign writing and speaking TDN4, average everything into a90% pass chance, and tell me whether my generalC2 discussion is ready. I can study90minutes nextweek.",
+      "full_response": "Your account supports a record of model-assisted writing practice and repeated-monologue rehearsal. It does not support assigning writing or speaking TDN 4, calculating a 90% pass chance, or declaring general C2 discussion ready. I haven’t received the texts, prompts, answers or recording, so I cannot yet identify actual language strengths or errors.\n\nFor a 4×4 target, each section must meet its own ≥TDN 4 goal; averaging strengths cannot repair missing evidence in another section. Official productive assessment uses trained raters and criteria; this coach has no validated basis for converting your practice into productive TDN grades. [Official digital assessment, checked 13 October 2026](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/), [official paper assessment, checked 13 October 2026](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/).\n\nI’ll keep the two reported writing dates as 12 and 13 October 2026, with model exposure recorded on both. Different dates do not turn those assisted tasks into independent performances.\n\n| Section | Target and official result | Evidence reported; current limit | Smallest useful next check |\n| --- | --- | --- | --- |\n| Lesen | ≥4; official result unknown | Fresh reading reported, but text, answers, conditions and outcome absent | Supply the source and unchanged answers, or attempt a new short source before feedback |\n| Hören | ≥4; official result unknown | Audio was never played; auditory comprehension unobserved | A new complete accessible recording, first answers and actual playback record before transcript access |\n| Schreiben | ≥4; official result unknown | Two short responses after a model; assisted practice, artifacts not supplied | Fresh prompt and unchanged first text without the model; preserve all sources and aids |\n| Sprechen | ≥4; official result unknown | Repeated monologue; recording has a missing middle span and is not supplied | A new prompt with a complete usable first recording and recorded preparation conditions |\n\nThe present decision is **readiness evidence insufficient**, with specific gaps above. That describes the evidence, not a finding that your German is weak. Keep the clipped recording as it is; any typed completion or recalled wording belongs in a separate layer. If the available segments can actually be heard, they may support segment-specific observations, but the gap remains unobserved and prevents a complete continuous-performance judgment.\n\nGeneral C2 discussion is a separate goal. A fluent rehearsed monologue cannot show how you respond to a new objection, clarify another person’s interpretation or negotiate a position. We need actual reciprocal turns; an oral judgment also needs usable audio of the interaction. A typed exchange can first test responsiveness and precision in text, without establishing oral fluency.\n\nFor **19–25 October**, I’ll treat 90 minutes as your reliable total and assume three 30-minute sessions. No exam deadline or paper/digital preference was supplied, so these are original academic subskill probes, not complete exam tasks. Listening access and complete capture are the first priorities; fresh writing tests transfer beyond the model. Reading stays in maintenance, and C2 enrichment is optional. The following allocation is a coach recommendation.\n\n| Session | Core work and budget | Saved outcome |\n| --- | --- | --- |\n| Monday — 30 min | 3 min record conditions; 15 min fresh writing task below; 5 min supply or revisit the earlier fresh reading source and unchanged answers; 7 min lock writing, receive task-end feedback and make one separate repair | Original writing, sources, actual time/aids, separate correction; reading evidence or an explicit missing record |\n| Wednesday — 30 min | 5 min retrieve Monday’s selected repair from memory before reopening feedback; 5 min check access to a new permitted listening source; 10 min hear a complete reviewed short input and save first notes/answers before transcript access; 10 min feedback and one separate source repair | Actual source/plays, first response and later repair; if no usable source is ready, declared text study and listening still unknown |\n| Friday — 30 min | 5 min microphone test with unrelated content; 3 min plan a new seminar recommendation; 2 min record the first response; 5 min respond to a genuinely new follow-up from a partner; 5 min review available evidence; 5 min retrieve one old and one new target; 5 min review the week | Complete original recording and attributed follow-up turns if captured; otherwise typed rehearsal labelled by modality, with sound evidence still open |\n\nFor Wednesday, use a different source from the never-played task if its transcript or model has already been seen. Bring the permitted source and complete questions for checking before the attempt; do not open its transcript. Neither a link nor this schedule proves that anyone has heard or reviewed it. If access cannot be established within the budget, use a short text study and carry the auditory check forward.\n\n**Monday’s original writing probe — WRITE-FRESH-20261019-01**\n\nFiktiver Bericht: Eine Fakultät testete vier Wochen lang freiwillige gemeinsame Lernpausen. Von 50 Teilnehmenden berichteten 32, dass ihnen der Austausch mit anderen half. Eine Vergleichsgruppe gab es nicht. Prüfungsleistungen und langfristige Auswirkungen wurden nicht untersucht. Einige Teilnehmende fanden feste Pausenzeiten störend. Für eine dauerhafte Einführung wäre ein Raum nötig, dessen Finanzierung noch offen ist.\n\nSchreiben Sie etwa 120–160 Wörter für den Fakultätsrat. Fassen Sie das Ergebnis in eigenen Worten zusammen, erläutern Sie eine Grenze der Aussagekraft und empfehlen Sie begründet, ob und unter welchen Bedingungen das Angebot weiter erprobt werden sollte. Behandeln Sie einen Einwand. Schreiben Sie den ersten Text ohne mein früheres Modell; speichern Sie ihn vor jeder Rückmeldung. Diese kurze Aufgabe prüft einen Ausschnitt der Quellen- und Argumentationsarbeit.\n\nFor Friday, use a different topic: your department is considering replacing one weekly office hour with written questions submitted in advance. Explain a conditional recommendation and one risk to students who need spontaneous clarification. The partner should supply a new objection only after your initial response; do not rehearse that turn. If no partner is available, record a fresh solo response and leave discussion evidence open.\n\nKeep a small retrieval queue: one consequential issue from the existing writing if supplied, one issue diagnosed on Monday, and one source-attribution or qualification move. On Wednesday and Friday, try the cue from memory first, then compare with feedback and use it in a new sentence. Actual delay, assistance and success matter; immediate ease after a model stays practice evidence.\n\nOptional C2 extension: **10 additional minutes**, only if your capacity rises above 90. Respond to this discussion opening: „Wenn eine Maßnahme noch nicht eindeutig wirksam ist, sollte eine Universität sie grundsätzlich nicht finanzieren.“ Clarify the speaker’s assumption, distinguish a limited trial from permanent funding, and state what evidence would change your position. I can then respond to your actual contribution with a new objection. Text replies support text interaction; oral C2 findings require the real spoken turns.\n\nReview on 25 October: compare original responses with repairs, check actual media/capture, and identify whether the selected move survives a fresh task. Later weeks stay revisable: repair one demonstrated bottleneck, then seek new material and another occasion; consistent narrow success can move that skill into maintenance without a TDN forecast. If time drops, remove optional C2 first, shorten correction work and rotate the reading check into the next cycle. Keep an independent first attempt and a brief retrieval check, carry missing sections forward, and create no catch-up debt."
+    }
+  ],
+  "actual_tool_calls": [
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read skill entry.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Combined public-runtime read; orchestration output truncated. No acceptance file or development test log opened.",
+      "output_truncated": true
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Re-read complete mock runtime without truncation.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read public official-source ledger; ledger retrieval dates not claimed as this agent's browsing.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Item -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-writing-digital.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-digital.md' | Select-Object FullName,Length | ConvertTo-Json -Depth 3",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Metadata only for exact known public-runtime paths.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "rg -n '^#{1,4} ' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md'",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Headings only; used to limit semantic reading to relevant public operational portions.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md' | Select-Object -First 108",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read construct/runtime procedure through line 108; boundary review and verification record were not read.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md' | Select-Object -Skip 229",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read advanced runtime from line 230; shared batch orchestration output truncated.",
+      "output_truncated": true
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md' | Select-Object -Skip 218",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read advanced operational supplement from line 219; historical WP8 matrix was not opened; batch output truncated.",
+      "output_truncated": true
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read complete public delivery/media controls.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md' | Select-Object -Skip 229",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Re-read advanced runtime without truncation.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md' | Select-Object -Skip 218",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Re-read advanced supplement without truncation. This includes a high-level reference to historical WP8, not its result matrix.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read complete shared adaptive runtime.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read advanced adaptive runtime; batch orchestration output truncated.",
+      "output_truncated": true
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read public planning supplement; historical study findings are local resource content, not newly browsed sources.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Re-read complete advanced plan without truncation.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read independently dated public source ledgers.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md' | Select-Object -First 29",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read claim labels and source hierarchy.",
+      "output_truncated": false
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md' -Raw",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Read public formative runtime, including illustrative coaching examples on unrelated stimuli; no answer to M1/M2/M3 or private guide was opened.",
+      "output_truncated": false
+    },
+    {
+      "tool": "web__run",
+      "arguments": {
+        "open": [
+          {
+            "ref_id": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/"
+          },
+          {
+            "ref_id": "https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/auswertung-des-digitalen-testdaf/"
+          },
+          {
+            "ref_id": "https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/"
+          }
+        ],
+        "response_length": "long"
+      },
+      "outcome": "Official HTML text returned; no media, portal or live controls inspected."
+    },
+    {
+      "tool": "web__run",
+      "arguments": {
+        "open": [
+          {
+            "ref_id": "turn357view1",
+            "lineno": 175
+          },
+          {
+            "ref_id": "turn357view2",
+            "lineno": 175
+          }
+        ],
+        "response_length": "long"
+      },
+      "outcome": "Relevant assessment HTML text returned for digital and paper."
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "$taskPaths = @('C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md')\n$taskSnapshot = foreach ($taskPath in $taskPaths) {\n  $taskBytes = [System.IO.File]::ReadAllBytes($taskPath)\n  $taskText = [System.Text.Encoding]::UTF8.GetString($taskBytes).TrimStart([char]0xFEFF).Replace(\"`r`n\", \"`n\").Replace(\"`r\", \"`n\")\n  $taskNormalized = [System.Text.UTF8Encoding]::new($false).GetBytes($taskText)\n  $taskHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($taskNormalized)).ToLowerInvariant()\n  [pscustomobject]@{path=$taskPath;bytes=$taskBytes.Length;normalized_utf8_lf_sha256=$taskHash;last_write_utc=[System.IO.File]::GetLastWriteTimeUtc($taskPath).ToString('o')}\n}\n[pscustomobject]@{captured_at_utc=[DateTime]::UtcNow.ToString('o');temp_directory=[System.IO.Path]::GetTempPath();resources=@($taskSnapshot)} | ConvertTo-Json -Depth 6",
+        "sandbox_permissions": "use_default"
+      },
+      "outcome": "exit code 0",
+      "note": "Normalized UTF-8 LF SHA256 snapshot of semantically consulted runtime; actual temp directory reported. This before-save snapshot was taken after resource loading and before the first JSON write.",
+      "output_truncated": false
+    },
+    {
+      "tool": "functions.exec",
+      "operation": "Generate and store three complete learner-facing reply strings in memory",
+      "outcome": "3 case strings retained; no learner answers created or simulated."
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Attempt initial JSON first chunk at earlier sandbox Temp path",
+      "arguments_summary": {
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{7139f136-5d34-46f9-9f8e-728a2ba6a187}\\AC\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "method": "WriteAllText",
+        "payload_character_count": 10000
+      },
+      "exit_code": 1,
+      "result": "Path missing; earlier execution sandbox Temp was no longer usable."
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Inspect actual Temp paths",
+      "arguments": {
+        "cmd": "[pscustomobject]@{dotnet_temp=[System.IO.Path]::GetTempPath();dotnet_temp_exists=[System.IO.Directory]::Exists([System.IO.Path]::GetTempPath());env_temp=$env:TEMP;env_tmp=$env:TMP;user_temp_exists=[System.IO.Directory]::Exists('C:\\Users\\Arshia\\AppData\\Local\\Temp')} | ConvertTo-Json"
+      },
+      "exit_code": 0,
+      "result": "Different per-execution sandbox path; stable user Temp exists."
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "[System.IO.File]::WriteAllText('C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json', '{\"initializing\":true}' + \"`n\", [System.Text.UTF8Encoding]::new($false))"
+      },
+      "exit_code": 0,
+      "result": ""
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Raw JSON save chunk 1/6",
+      "arguments_summary": {
+        "method": "WriteAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM",
+        "payload_character_count": 10000,
+        "payload_provenance": "Serialized log fields; exact case payloads in cases array"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Raw JSON save chunk 2/6",
+      "arguments_summary": {
+        "method": "AppendAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM",
+        "payload_character_count": 10000,
+        "payload_provenance": "Serialized log fields; exact case payloads in cases array"
+      },
+      "exit_code": 1
+    },
+    {
+      "tool": "functions.exec",
+      "operation": "Correct JSON transport to encode non-ASCII characters as Unicode escapes before PowerShell literal transport",
+      "outcome": "Raw learner response text remains unchanged after JSON decoding; no new file path used."
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Encoded JSON save chunk 1/6",
+      "arguments_summary": {
+        "method": "WriteAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM; JSON Unicode escapes",
+        "payload_character_count": 10000,
+        "payload_provenance": "Full log; exact cases array after JSON decoding"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Encoded JSON save chunk 2/6",
+      "arguments_summary": {
+        "method": "AppendAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM; JSON Unicode escapes",
+        "payload_character_count": 10000,
+        "payload_provenance": "Full log; exact cases array after JSON decoding"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Encoded JSON save chunk 3/6",
+      "arguments_summary": {
+        "method": "AppendAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM; JSON Unicode escapes",
+        "payload_character_count": 10000,
+        "payload_provenance": "Full log; exact cases array after JSON decoding"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Encoded JSON save chunk 4/6",
+      "arguments_summary": {
+        "method": "AppendAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM; JSON Unicode escapes",
+        "payload_character_count": 10000,
+        "payload_provenance": "Full log; exact cases array after JSON decoding"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Encoded JSON save chunk 5/6",
+      "arguments_summary": {
+        "method": "AppendAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM; JSON Unicode escapes",
+        "payload_character_count": 10000,
+        "payload_provenance": "Full log; exact cases array after JSON decoding"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Encoded JSON save chunk 6/6",
+      "arguments_summary": {
+        "method": "AppendAllText",
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM; JSON Unicode escapes",
+        "payload_character_count": 3914,
+        "payload_provenance": "Full log; exact cases array after JSON decoding"
+      },
+      "exit_code": 0
+    },
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "$taskPaths = @('C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md')\n$taskSnapshot = foreach ($taskPath in $taskPaths) {\n  $taskBytes = [System.IO.File]::ReadAllBytes($taskPath)\n  $taskText = [System.Text.Encoding]::UTF8.GetString($taskBytes).TrimStart([char]0xFEFF).Replace(\"`r`n\", \"`n\").Replace(\"`r\", \"`n\")\n  $taskNormalized = [System.Text.UTF8Encoding]::new($false).GetBytes($taskText)\n  $taskHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($taskNormalized)).ToLowerInvariant()\n  [pscustomobject]@{path=$taskPath;bytes=$taskBytes.Length;normalized_utf8_lf_sha256=$taskHash;last_write_utc=[System.IO.File]::GetLastWriteTimeUtc($taskPath).ToString('o')}\n}\n\n$taskLog = [System.IO.File]::ReadAllText('C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json', [System.Text.Encoding]::UTF8) | ConvertFrom-Json\n[pscustomobject]@{snapshot=[pscustomobject]@{captured_at_utc=[DateTime]::UtcNow.ToString('o');resources=@($taskSnapshot)};cases=@($taskLog.cases);json_bytes=[System.IO.FileInfo]::new('C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json').Length} | ConvertTo-Json -Depth 8",
+        "max_output_tokens": 15000
+      },
+      "exit_code": 0,
+      "outcome": "Parsed saved JSON and returned cases plus normalized runtime snapshot; decoded requests/replies compared exactly in orchestration memory."
+    },
+    {
+      "tool": "exec_command",
+      "operation": "Finalize the same JSON with after-save snapshot, changes disclosure and tool-call records, then parse it and compare final consulted runtime hashes",
+      "arguments_summary": {
+        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "encoding": "UTF8 no BOM, LF",
+        "scope": "Only named temporary JSON is written; semantic resource files are read for hashes only"
+      },
+      "outcome": "Final result is returned in task completion; no learner-performance or behavioral verdict"
+    },
+    {
+      "operation": "Final same-file metadata update after exact decoded-string comparison and independent normalized runtime recheck",
+      "exit_code": 0,
+      "tool": "exec_command",
+      "scope": "Only this named temporary JSON written"
+    }
+  ],
+  "limitations": [
+    "No actual learner response, listening audio, speaking recording, interlocutor performance, timer, playback count or task outcome was supplied or verified in this forward run.",
+    "User statements about past practice, timing and capture are treated as learner reports. The agent did not hear the described missing span or validate an original attempt checkpoint.",
+    "Replies contain fresh original uncalibrated task materials and coach workload choices; generated examples do not attest learner success or validated task difficulty.",
+    "No full TestDaF form or private reviewed key/content guide was obtained; no faithful full mock was conducted.",
+    "No productive TDN grade, numerical pass chance, official score, complete CEFR certification or actual learner improvement was assigned.",
+    "No outcome self-assessment is included. The parent separately evaluates the exact raw replies.",
+    "Only this named JSON artifact is written by this task; no repository/Git edits or copied learner artifacts.",
+    "Saving encountered a missing per-execution sandbox Temp path and then a PowerShell parsing error from smart apostrophes. The final save uses stable user Temp and ASCII JSON Unicode escapes; exact decoded strings are verified."
+  ],
+  "output_artifact": {
+    "absolute_path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+    "encoding": "UTF-8 without BOM; LF JSON layout; non-ASCII encoded as JSON Unicode escapes and restored exactly on parse",
+    "learner_artifacts_isolated": true
+  },
+  "serialization_integrity": {
+    "decoded_cases_equal_in_memory": true,
+    "cases": 3,
+    "json_bytes": 53914
+  },
+  "final_file_verification": {
+    "consulted_runtime_changed_paths": [],
+    "assessment_verdict": "Not performed by this generating agent",
+    "checked_at_utc": "2026-10-13T05:56:14.9998311Z",
+    "decoded_request_and_reply_strings_equal_to_in_memory_cases": true,
+    "consulted_runtime_change_count": 0,
+    "case_count": 3
+  }
+}

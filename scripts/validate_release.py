@@ -170,6 +170,49 @@ PLAN_SECTION_ROUTES = {
 }
 PLAN_BUDGET_HEADERS = ("Block", "Minutes", "Status", "Purpose / evidence", "Completion / follow-up")
 
+RESULT_LEDGER = "references/testdaf-result-source-ledger.md"
+MOCK_LEDGER = "references/testdaf-mock-source-ledger.md"
+READINESS_LEDGER = "references/testdaf-readiness-source-ledger.md"
+MOCK_PROTOCOL = "references/testdaf-mock-protocol.md"
+READINESS_PROTOCOL = "references/readiness-decision-protocol.md"
+READINESS_EVIDENCE = "references/assessment-calibration-evidence.md"
+DECISION_FILES = (
+    "references/testdaf-result-interpretation.md", RESULT_LEDGER,
+    MOCK_PROTOCOL, MOCK_LEDGER, READINESS_LEDGER,
+    "references/testdaf-requirement-comparison.md",
+    "scripts/check_testdaf_results.py", "tests/test_check_testdaf_results.py",
+    READINESS_PROTOCOL, READINESS_EVIDENCE,
+)
+DECISION_LEDGERS = {
+    RESULT_LEDGER: ("Result", "RESULT-", {"RESULT-D-01", "RESULT-P-01", "RESULT-C-01", "RESULT-C-02", "RESULT-C-03"}),
+    MOCK_LEDGER: ("Mock", "MOCK-", {"MOCK-D-01", "MOCK-P-01", "MOCK-C-01"}),
+    READINESS_LEDGER: ("Readiness", "READY-", {"READY-D-01", "READY-P-01"}),
+}
+MOCK_INVENTORIES = {
+    "Digital": {f"{section}-D{number}" for section, count in
+                (("Lesen", 7), ("Hören", 7), ("Schreiben", 2), ("Sprechen", 7))
+                for number in range(1, count + 1)},
+    "Paper": {f"{section}-P{number}" for section, count in
+              (("Lesen", 3), ("Hören", 3), ("Schreiben", 1), ("Sprechen", 7))
+              for number in range(1, count + 1)},
+}
+MOCK_INVENTORY_HEADERS = {
+    "Digital": ("Task", "Required complete input/response inventory", "Cited demo timing or exposure condition"),
+    "Paper": ("Task", "Required complete input/response inventory", "Selected public-model condition"),
+}
+MOCK_STATE_HEADERS = ("State", "Action", "Exit")
+MOCK_STATES = {"M3", "M4", "M5", "MX", "M6", "M7", "M8"}
+MOCK_REPORT_HEADERS = (
+    "Section", "Coverage and original artifact", "Conditions / exposure / assistance",
+    "Supported assessment", "Unobserved evidence and next check",
+)
+READINESS_ELIGIBILITY_HEADERS = ("State", "TestDaF/advanced application", "Permitted use")
+READINESS_REPORT_HEADERS = (
+    "Section", "Target", "Official result / provenance", "Fresh task evidence / conditions",
+    "Eligibility / confidence", "Gap and next test",
+)
+DECISION_SECTIONS = {"Lesen", "Hören", "Schreiben", "Sprechen"}
+
 UPGRADE_FILES = (
     "references/testdaf-c1-c2-upgrade-roadmap.md",
     "references/research-preservation-map.md",
@@ -182,6 +225,7 @@ UPGRADE_FILES = (
     *WRITING_FILES,
     *SPEAKING_FILES,
     *PLAN_FILES,
+    *DECISION_FILES,
 )
 LEGACY_EVIDENCE = "references/release-evidence-1.0.0.md"
 RELEASE_STREAMS = (
@@ -705,6 +749,9 @@ def _provider_for_id(source_id: str) -> str | None:
     if source_id.startswith(("TD-P-", "READ-P-", "LIST-P-", "WRITE-P-", "SPEAK-P-")):
         return "testdaf-paper"
     if source_id.startswith(("TD-C-", "TD-A-")):
+        return "testdaf"
+    if source_id.startswith(("RESULT-D-", "RESULT-P-", "RESULT-C-", "RESULT-S-", "RESULT-X-",
+                             "MOCK-", "READY-D-", "READY-P-", "READY-C-")):
         return "testdaf"
     return None
 
@@ -1457,6 +1504,171 @@ def _validate_plan_coverage(texts: dict[str, str], source_ids: set[str], issues:
             _validate_plan_budget(case, content, issues)
 
 
+def _decision_block(text: str, prefix: str, path: str, issues: list[Issue]) -> str:
+    """Select one active heading subtree, including nested tables only."""
+    matches = list(re.finditer(rf"^{re.escape(prefix)}(?=\s|$)[^\n]*$", text, re.MULTILINE))
+    if len(matches) != 1:
+        issues.append(Issue("DECISION_SECTION_COUNT", path, f"{prefix}: found {len(matches)}"))
+    if not matches:
+        return ""
+    match = matches[0]
+    level = len(prefix.split(" ", 1)[0])
+    following = re.search(rf"^#{{1,{level}}}\s", text[match.end():], re.MULTILINE)
+    end = match.end() + following.start() if following else len(text)
+    return text[match.start():end]
+
+
+def _decision_table(
+    text: str, path: str, prefix: str, headers: tuple[str, ...], expected: set[str],
+    kind: str, issues: list[Issue], *, state_ids: bool = False,
+) -> None:
+    block = _decision_block(text, prefix, path, issues)
+    heading = block.splitlines()[0] if block else prefix
+    body = block[len(heading):]
+    # Nested recovery/application sections own their tables. At this heading's
+    # level there must be one complete contract, not a hidden second inventory.
+    nested = re.search(r"^#{1,6}\s", body, re.MULTILINE)
+    body = body[:nested.start()] if nested else body
+    tables = _plan_markdown_tables(body)
+    if len(tables) != 1:
+        issues.append(Issue("DECISION_TABLE_COUNT", path, f"{prefix}: found {len(tables)}"))
+    table_lines = ["| " + " | ".join(cell.replace("|", r"\|") for cell in row) + " |"
+                   for row in tables[0]] if tables else []
+    table = _section_table(heading + "\n" + "\n".join(table_lines), heading, path, issues)
+    if table and tuple(table[0]) != headers:
+        issues.append(Issue(f"{kind}_SCHEMA", path, prefix))
+    seen: set[str] = set()
+    for row in table[1:]:
+        if len(row) != len(headers):
+            issues.append(Issue(f"{kind}_COLUMNS", path, str(row)))
+            continue
+        identity = row[0].strip("`")
+        if state_ids:
+            identity = identity.split(maxsplit=1)[0] if identity else ""
+        if identity in seen:
+            issues.append(Issue(f"DUPLICATE_{kind}", path, identity))
+        seen.add(identity)
+        if identity not in expected:
+            issues.append(Issue(f"UNKNOWN_{kind}", path, identity))
+        if not all(row):
+            issues.append(Issue(f"EMPTY_{kind}_FIELD", path, identity))
+    for missing in expected - seen:
+        issues.append(Issue(f"MISSING_{kind}", path, missing))
+
+
+def _validate_decision_sources(
+    texts: dict[str, str], path: str, as_of: dt.date, issues: list[Issue],
+) -> set[str]:
+    """Keep each new decision ledger's review, access and status independent."""
+    label, namespace, controlling = DECISION_LEDGERS[path]
+    text = _active_markdown(texts.get(path, ""))
+    review_pattern = rf"^{label} review:\s*\*\*(\d{{4}}-\d{{2}}-\d{{2}})\*\*"
+    values = re.findall(review_pattern, text, re.MULTILINE)
+    if len(values) > 1:
+        issues.append(Issue("DECISION_SNAPSHOT_COUNT", path, f"expected one {label.lower()} review date"))
+    value = _first_match(review_pattern, text, "MISSING_DECISION_SNAPSHOT", path, issues)
+    snapshot = _parse_date(value, "INVALID_DECISION_SNAPSHOT", path, issues) if value else None
+    if snapshot and snapshot > as_of:
+        issues.append(Issue("DECISION_SNAPSHOT_FROM_FUTURE", path, str(snapshot)))
+    ledger = _decision_block(text, "## Active source ledger", path, issues)
+    table = _section_table(ledger, "## Active source ledger", path, issues)
+    if table and tuple(table[0]) != SOURCE_HEADERS:
+        issues.append(Issue("SOURCE_LEDGER_SCHEMA", path, "expected exactly 11 source columns"))
+    if not table or len(table) < 2:
+        issues.append(Issue("EMPTY_DECISION_LEDGER", path, "source records are missing"))
+    rows = table[1:] if table else []
+    source_ids = _validate_source_ledger(rows, path, snapshot, as_of, issues, {}, staged=True)
+    records = {row[0]: row for row in rows if len(row) == len(SOURCE_HEADERS)}
+    for row in records.values():
+        if not row[0].startswith(namespace):
+            issues.append(Issue("INVALID_DECISION_SOURCE_ID", path, row[0]))
+        if row[-1] and not re.match(r"^(?:Active|Superseded|Unresolved|Partial)\b", row[-1], re.IGNORECASE):
+            issues.append(Issue("INVALID_DECISION_SOURCE_STATUS", path, f"{row[0]}: {row[-1]}"))
+    for source in controlling:
+        if source not in records or not re.match(r"^Active\b", records[source][-1], re.IGNORECASE):
+            issues.append(Issue("INACTIVE_DECISION_CONTROL_SOURCE", path, source))
+    # These ledgers contain mutable provider rules. The cycle belongs to those
+    # rules; universities require consequential reinspection and fixed research
+    # receives no new provider expiry from this structural check.
+    deadlines = re.findall(r"\bby\s*\*\*(\d{4}-\d{2}-\d{2})\*\*", text)
+    if len(deadlines) != 1:
+        issues.append(Issue("DECISION_REVIEW_DEADLINE", path, "expected one mutable-source review date"))
+    elif snapshot:
+        deadline = _parse_date(deadlines[0], "INVALID_DECISION_REVIEW_DATE", path, issues)
+        if deadline and not snapshot < deadline <= snapshot + dt.timedelta(days=92):
+            issues.append(Issue("DECISION_REVIEW_DEADLINE", path, "provider review must be after review and within 92 days"))
+    return source_ids
+
+
+def _validate_decision_coverage(
+    texts: dict[str, str], source_ids: set[str], as_of: dt.date, issues: list[Issue],
+) -> None:
+    """Check active coverage, provenance and dependency shape, not rating efficacy."""
+    active = {path: _active_markdown(texts.get(path, "")) for path in DECISION_FILES}
+    for path, content in active.items():
+        if not re.sub(r"^#{1,6}\s+.*$", "", content, flags=re.MULTILINE).strip():
+            issues.append(Issue("EMPTY_DECISION_RESOURCE", path, "active content is missing"))
+        if not path.endswith(".md"):
+            continue  # Synthetic source-ID strings in code are not claim citations.
+        for match in SOURCE_ID_RE.finditer(content):
+            cited = match[0]
+            if content[match.end():].startswith("-*"):
+                continue
+            if re.fullmatch(r"TD-R\d+", cited):
+                continue  # Readiness control IDs are not external source records.
+            if cited.startswith(("RESULT-", "MOCK-", "READY-", "TD-", "CAL-", "READ-", "LIST-", "WRITE-", "SPEAK-")) and cited not in source_ids:
+                issues.append(Issue("UNRESOLVED_DECISION_CITATION", path, cited))
+    mock = active[MOCK_PROTOCOL]
+    for fmt, expected in MOCK_INVENTORIES.items():
+        prefix = f"### {fmt} required inventory"
+        _decision_table(mock, MOCK_PROTOCOL, prefix, MOCK_INVENTORY_HEADERS[fmt], expected,
+                        "MOCK_TASK", issues)
+        block = _decision_block(mock, prefix, MOCK_PROTOCOL, issues)
+        for section in ("reading", "listening", "writing", "speaking"):
+            route = f"testdaf-{section}-{fmt.lower()}.md"
+            if route not in LOCAL_LINK_RE.findall(block):
+                issues.append(Issue("MISSING_MOCK_SECTION_ROUTE", MOCK_PROTOCOL, f"{fmt}: {route}"))
+    controls = list(re.finditer(r"^## (M\d+|MX)(?=\s|$)[^\n]*\n(.*?)(?=^## |\Z)",
+                                mock, re.MULTILINE | re.DOTALL))
+    if [match[1] for match in controls] != ["M0", "M1", "M2"]:
+        issues.append(Issue("MOCK_SETUP_SEQUENCE", MOCK_PROTOCOL, "expected M0, M1, M2 once in order"))
+    for match in controls:
+        if not re.sub(r"^#{1,6}\s+.*$", "", match[2], flags=re.MULTILINE).strip():
+            issues.append(Issue("EMPTY_MOCK_SETUP", MOCK_PROTOCOL, match[1]))
+    _decision_table(mock, MOCK_PROTOCOL, "## M3–M8", MOCK_STATE_HEADERS, MOCK_STATES,
+                    "MOCK_STATE", issues, state_ids=True)
+    _decision_table(mock, MOCK_PROTOCOL, "## Four-section outcome contract", MOCK_REPORT_HEADERS,
+                    DECISION_SECTIONS, "MOCK_REPORT", issues)
+    readiness = _decision_block(active[READINESS_PROTOCOL], "## TestDaF and advanced readiness extension",
+                                READINESS_PROTOCOL, issues)
+    states = list(re.finditer(r"^### (TD-R\d+)(?=\s|$)[^\n]*\n(.*?)(?=^#{1,3} |\Z)",
+                              readiness, re.MULTILINE | re.DOTALL))
+    if [match[1] for match in states] != [f"TD-R{number}" for number in range(8)]:
+        issues.append(Issue("READINESS_STATE_SEQUENCE", READINESS_PROTOCOL, "expected TD-R0–TD-R7 once in order"))
+    for match in states:
+        if not re.sub(r"^#{1,6}\s+.*$", "", match[2], flags=re.MULTILINE).strip():
+            issues.append(Issue("EMPTY_READINESS_STATE", READINESS_PROTOCOL, match[1]))
+    _decision_table(readiness, READINESS_PROTOCOL, "### TestDaF evidence eligibility",
+                    READINESS_ELIGIBILITY_HEADERS, {f"E{number}" for number in range(5)},
+                    "READINESS_ELIGIBILITY", issues)
+    _decision_table(readiness, READINESS_PROTOCOL, "### Four-section readiness report",
+                    READINESS_REPORT_HEADERS, DECISION_SECTIONS, "READINESS_REPORT", issues)
+    supplement = _decision_block(active[READINESS_EVIDENCE], "## TestDaF and advanced calibration review",
+                                 READINESS_EVIDENCE, issues)
+    if not re.sub(r"^#{1,6}\s+.*$", "", supplement, flags=re.MULTILINE).strip():
+        issues.append(Issue("EMPTY_ADVANCED_CALIBRATION", READINESS_EVIDENCE, "active supplement missing"))
+    comparison = active["references/testdaf-requirement-comparison.md"]
+    pattern = r"^Reviewed\s*\*\*(\d{4}-\d{2}-\d{2})\*\*"
+    if len(re.findall(pattern, comparison, re.MULTILINE)) > 1:
+        issues.append(Issue("COMPARISON_REVIEW_COUNT", "references/testdaf-requirement-comparison.md",
+                            "expected exactly one controlling review date"))
+    value = _first_match(pattern, comparison,
+                         "MISSING_COMPARISON_REVIEW", "references/testdaf-requirement-comparison.md", issues)
+    reviewed = _parse_date(value, "INVALID_COMPARISON_REVIEW", "references/testdaf-requirement-comparison.md", issues) if value else None
+    if reviewed and reviewed > as_of:
+        issues.append(Issue("COMPARISON_REVIEW_FROM_FUTURE", "references/testdaf-requirement-comparison.md", str(reviewed)))
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -1493,6 +1705,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.update(SPEAKING_FILES)
     if any((root / path).is_file() for path in PLAN_FILES[:4]):
         required.update(PLAN_FILES)
+    if any((root / path).is_file() for path in DECISION_FILES[:8]):
+        required.update(DECISION_FILES)
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
@@ -1551,6 +1765,13 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
             issues.append(Issue("DUPLICATE_SOURCE_ID", PLAN_LEDGER, duplicate))
         source_ids.update(plan_ids)
         _validate_plan_coverage(texts, source_ids, issues)
+    if any(path in texts for path in DECISION_LEDGERS):
+        for path in DECISION_LEDGERS:
+            decision_ids = _validate_decision_sources(texts, path, as_of, issues)
+            for duplicate in source_ids & decision_ids:
+                issues.append(Issue("DUPLICATE_SOURCE_ID", path, duplicate))
+            source_ids.update(decision_ids)
+        _validate_decision_coverage(texts, source_ids, as_of, issues)
     _validate_change_log(texts["references/version-ledger.md"], source_ids, issues)
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)
