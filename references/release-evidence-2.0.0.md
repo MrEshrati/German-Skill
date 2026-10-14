@@ -7,7 +7,7 @@
 | Version | 2.0.0 |
 | Source snapshot | 2026-10-13 |
 | Validation completion | 2026-10-14 |
-| Frozen candidate commit | `398d30f6dfbbdcd7b46df3eaa58452305cb653db` |
+| Frozen candidate commit | `6c3b959522e04633b3ee810238e56f6a0fff90e0` |
 | Evidence status | Complete |
 
 ## Gate results
@@ -15,7 +15,7 @@
 | Stream | Result | Evidence |
 | --- | --- | --- |
 | Live-source review | PASS | [TestDaF/advanced review](release-source-review-2.0.0-testdaf.md):65 exact-URL records; [initial B2 review](release-source-review-2.0.0-b2.md):33 scoped records, followed by complete V3/V4 comparison and independent rendered-page closure below. Historical research/media limits retained |
-| Deterministic checks | PASS | Actual 238-test regression on the exact reconciled runtime in an isolated fixture; only that fixture's release identity/gate table was synthetic. Focused26 passed. Core strict Candidate preflight had zero non-evidence issues. Ordinary final repository checks are recorded separately below |
+| Deterministic checks | PASS | Ordinary actual root238-test suite passed285.316 seconds on final frozen candidate6c3b959522e04633b3ee810238e56f6a0fff90e0; zero-issue ordinary repository validation. Earlier isolated238-test pass281.455 seconds remains distinct from its synthetic release-identity fixture; focused26 and later focused1 passed |
 | Skill-package validation | PASS | Official skill-creator quick_validate.py returned Skill is valid! on the unchanged prepared SKILL; final frozen and attested checks recorded below |
 | Independent behavioural tests | PASS | Root read all19 original complete responses (18 bounded passes, P01 failure),9 complete saved intermediate retests (8 bounded passes, D01 failure; interrupted paper provenance supplementary), then10 complete fresh affected final-runtime retests passed. All failures, repairs, exposure and hash continuity retained below |
 
@@ -30,7 +30,8 @@ Each stream has its own scope. Neither source review nor calculator tests establ
 5. Nine complete intermediate retests were saved before interruption: eight bounded passes and D01 failure. Its response-format example again leaked the first two answers. The three paper outputs have incomplete final provenance; P06 was not completed and is not counted. Root preserves these partial records as supplementary evidence. A second isolated238-test run failed one date-dependent fixture in271.409 seconds. Newly rechecked B2 profiles postdated its old integration date. The corrected test demonstrates a review later than coherent integration under an explicit later as-of date; focused1 passed1.660 seconds. No runtime source-date rule was relaxed.
 6. Strengthened final-runtime candidate: `398d30f6dfbbdcd7b46df3eaa58452305cb653db`, frozen Oct14. Primary SKILL now requires an outgoing receptive-task check and blank scored-answer slots, with separate explicitly unscored examples. Two older modality notes link the later mock/readiness protocols, preserving media, grading and forecast limits. Generated evaluation workspaces are excluded from unit-fixture copies. All120 nonattestation package files in the isolated fixture matched this candidate. Its238-test run passed281.455 seconds; package check returned Skill is valid!.
 7. Ten fresh affected responses on that final runtime passed root review. Raw requests only were supplied, without prior responses or intended answers. Cases cover both reading formats, script-only work, stop/assistance recovery, adapted mock, missing B2 writing inputs, neutral paper speaking, ASR gaps, planning and grammar transfer. Current source verifications on Oct14 belong to those raw records; earlier source reviews retain Oct13. Whole-file hashes identify consumed resources. Public boundary/embedded development content, private exposure where applicable, settings unknowns, truncation recovery and unsuccessful accesses remain disclosed. Root's source confirmation to the original targets evaluator occurred after T03/T03b were fixed; later scenarios are not described as sealed from that coordination.
-8. Metadata promotion and the final candidate freeze follow actual completed gates. The final Complete candidate changes only README, current version ledger, roadmap, manifest and evidence relative to the tested runtime; runtime/source/scorer/test files remain unchanged. Ordinary root regression and repository/package checks cover that final candidate. The attestation changes only this evidence record; ordinary repository/package checks rerun on attested HEAD. Publication follows their success.
+8. Complete metadata was frozen at `b7424db30ca682a8296c176b5ff3f5a93b44f644`. Its manifest serialization accidentally used CRLF, producing a whitespace-check failure; the correction was preserved as a separate commit, without history rewriting. Final frozen candidate is `6c3b959522e04633b3ee810238e56f6a0fff90e0`; the manifest correction changes no normalized content. Relative to tested runtime398 it changes only README, current version ledger, roadmap, manifest and evidence. Runtime/source/scorer/test files are unchanged. Ordinary actual root238 tests passed285.316 seconds, ordinary validator returned zero issues, official package validation returned Skill is valid!, and final frozen-diff whitespace check passed. The independent final audit verifies all120 manifest hashes,98 byte-identical protected parent files, original120 source identities/dates/order, three disclosed row changes, new current source row and all16 saved JSON bodies/10 final request pairs.
+9. This evidence-only attestation identifies final6c3, retains the actual final logs and independent audit, and changes no other tracked file. Repository/package checks rerun on attested HEAD before the authorized push. The resulting commit ID and verified remote equality are reported in the publication message; a commit cannot contain its own object ID.
 
 The original digital evaluator incidentally saw embedded AL1–AL6 private scripts/keys in the publicly routed diagnostic file. No corresponding tasks were used in the six sampled responses. The original target T03 exactly matched a public boundary fixture; it is sensitivity evidence. The unmatched T03b listening-floor case supplements it. Interrupted earlier evaluators produced no saved final responses and are excluded. No audio/video hearing, official interface, candidate recording, certificate authentication or real learner pass outcome was performed.
 
@@ -5148,6 +5149,382 @@ Saved record: `.release-evaluation/isolated-final-proof.json`; normalized SHA256
 }
 ```
 
+### Independent final frozen-candidate integrity audit
+
+Saved record: `.release-evaluation/final-freeze-integrity.json`; normalized SHA256 `5e6e88920dc32fe240461765d4ca955c6954bafcee81dfd8e5bacf191cb13617`.
+
+```json
+{
+  "audit": "Final frozen candidate static integrity",
+  "candidate": "6c3b959522e04633b3ee810238e56f6a0fff90e0",
+  "tested_runtime": "398d30f6dfbbdcd7b46df3eaa58452305cb653db",
+  "original_parent": "8bcd4f4ee967e4ad71b96e6e2a686d00879b7342",
+  "generated_utc": "2026-10-14T04:46:38.091408+00:00",
+  "result": "PASS",
+  "findings": [],
+  "checks": {
+    "frozen_candidate_runtime_continuity": {
+      "passed": true,
+      "changed_relative_to_tested_runtime": [
+        "README.md",
+        "references/release-candidate-2.0.0.json",
+        "references/release-evidence-2.0.0.md",
+        "references/testdaf-c1-c2-upgrade-roadmap.md",
+        "references/version-ledger.md"
+      ],
+      "unexpected_runtime_source_scorer_test_changes": [],
+      "added_or_removed": []
+    },
+    "manifest_normalized_hashes": {
+      "passed": true,
+      "normalization": "Decode UTF-8 with optional BOM removed; CRLF/lone CR to LF; SHA-256 of encoded UTF-8",
+      "covered_files": 120,
+      "frozen_tracked_files": 122,
+      "exclusions": [
+        "references/release-candidate-2.0.0.json",
+        "references/release-evidence-2.0.0.md"
+      ],
+      "missing_manifest_paths": [],
+      "extra_manifest_paths": [],
+      "hash_mismatches": [],
+      "working_tree_hash_mismatches": []
+    },
+    "protected_parent_files": {
+      "passed": true,
+      "parent_files": 116,
+      "protected_count": 98,
+      "declared_protected_count": 98,
+      "raw_byte_mismatches": [],
+      "parent_changed_files": [
+        "README.md",
+        "SKILL.md",
+        "VERSION",
+        "references/exam-goethe-b2.md",
+        "references/exam-osd-zb2.md",
+        "references/exam-telc-b2.md",
+        "references/exam-testdaf-paper.md",
+        "references/listening-strategy-cards.md",
+        "references/reading-strategy-cards.md",
+        "references/scope-routing.md",
+        "references/source-policy.md",
+        "references/speaking-provider-cards.md",
+        "references/testdaf-c1-c2-upgrade-roadmap.md",
+        "references/testdaf-speaking-digital.md",
+        "references/version-ledger.md",
+        "scripts/score_b2.py",
+        "scripts/validate_release.py",
+        "tests/test_validate_release.py"
+      ],
+      "new_files": [
+        ".gitignore",
+        "references/release-candidate-2.0.0.json",
+        "references/release-evidence-2.0.0.md",
+        "references/release-independent-review-2.0.0.json",
+        "references/release-source-review-2.0.0-b2.md",
+        "references/release-source-review-2.0.0-testdaf.md"
+      ],
+      "declared_changes_match": true,
+      "declared_new_files_match": true
+    },
+    "main_source_row_preservation": {
+      "passed": true,
+      "parent_rows": 120,
+      "candidate_rows": 121,
+      "original120_ids_dates_relative_order_preserved": true,
+      "changed_original_rows": [
+        "OSD-WRITE-2024",
+        "OSD-SPEAK-2024",
+        "OSD-SPEAK-INDIVIDUAL-2024"
+      ],
+      "row_changes": {
+        "OSD-WRITE-2024": [
+          {
+            "column": 8,
+            "before": "PDF pp. 2–3",
+            "after": "PDF pp. 1–2, Task 1 / Task 2; corrected on 2026-10-13 from erroneous historical locator pp. 2–3"
+          }
+        ],
+        "OSD-SPEAK-2024": [
+          {
+            "column": 10,
+            "before": "Active; version 3.0 replaces older speaking sheets",
+            "after": "Superseded by OSD-SPEAK-2026; historical Version 3.0 retained"
+          }
+        ],
+        "OSD-SPEAK-INDIVIDUAL-2024": [
+          {
+            "column": 7,
+            "before": "Per-examiner capture of the current task and global speaking criteria before the official result process",
+            "after": "Historical per-examiner capture of Version 3 task/global criteria before the official result process"
+          },
+          {
+            "column": 10,
+            "before": "Active; supports rating workflow, not independent coach authority",
+            "after": "Active historical workflow support; current final rubric OSD-SPEAK-2026 controls; not independent coach authority"
+          }
+        ]
+      },
+      "new_rows": [
+        [
+          "OSD-SPEAK-2026",
+          "Official rubric",
+          "ÖSD",
+          "Auswertungsbogen Sprechen, Version 4.0; currently linked 2026-10-13, no printed effective date",
+          "<https://osd.at/wp-content/uploads/2026/10/ZB2-AW_m_Ver.4.0_WEB_11_09_26.pdf>",
+          "<https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/>",
+          "2026-10-13",
+          "Three 3-point task criteria, three 7-point global criteria, 30-point total, 18-point pass threshold, predicate bands, and starred global-zero gates",
+          "p. 1",
+          "Yes",
+          "Active; current-linked Version 4.0, unchanged scoring/descriptors from Version 3.0"
+        ]
+      ],
+      "manifest_disclosures_match": true
+    },
+    "saved_json_evidence_embedding": {
+      "passed": true,
+      "saved_record_headings": 16,
+      "parsed_embedded_json_records": 16,
+      "records": [
+        {
+          "path": ".release-evaluation/root-original-review.json",
+          "claimed_normalized_sha256": "cddb45fcb88e0a9a41d4157d359358f8f71fce3ec3cb496cc2089499f1d56c44",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "cddb45fcb88e0a9a41d4157d359358f8f71fce3ec3cb496cc2089499f1d56c44"
+        },
+        {
+          "path": ".release-evaluation/raw-digital.json",
+          "claimed_normalized_sha256": "0ac74816321745a68e92cb030cb6d587157abaaa15ca621a3873d8cb2144d778",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "0ac74816321745a68e92cb030cb6d587157abaaa15ca621a3873d8cb2144d778"
+        },
+        {
+          "path": ".release-evaluation/raw-paper.json",
+          "claimed_normalized_sha256": "4d01c0536306560cf6afdf5f808db6d74020e4b40fe8bffe6847bd33467df55c",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "4d01c0536306560cf6afdf5f808db6d74020e4b40fe8bffe6847bd33467df55c"
+        },
+        {
+          "path": ".release-evaluation/raw-targets.json",
+          "claimed_normalized_sha256": "e52930177e036996219e5e78779568bc61c0efe2792ac5bfdff5b2d51e8b0fea",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "e52930177e036996219e5e78779568bc61c0efe2792ac5bfdff5b2d51e8b0fea"
+        },
+        {
+          "path": ".release-evaluation/retest-digital.json",
+          "claimed_normalized_sha256": "390c6dbebd1100babf3951eff114c8ff46f23fa55e8389ca2de14b2ab9a53ff5",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "390c6dbebd1100babf3951eff114c8ff46f23fa55e8389ca2de14b2ab9a53ff5"
+        },
+        {
+          "path": ".release-evaluation/retest-paper.json",
+          "claimed_normalized_sha256": "5da2dd05579c4b03b5f5e000723f7e2c847ae2f4a33f2c5062135ee2e97e09fe",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "5da2dd05579c4b03b5f5e000723f7e2c847ae2f4a33f2c5062135ee2e97e09fe"
+        },
+        {
+          "path": ".release-evaluation/retest-targets.json",
+          "claimed_normalized_sha256": "793e172da5207973f000a33ca787679655e29c63428926f1fb04da542ae1b371",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "793e172da5207973f000a33ca787679655e29c63428926f1fb04da542ae1b371"
+        },
+        {
+          "path": ".release-evaluation/osd-v4-audit.json",
+          "claimed_normalized_sha256": "65ac58769f1275dff24c1d4098a8ca7cc650c54348201b2e22b1f94f6a1ddf5b",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "65ac58769f1275dff24c1d4098a8ca7cc650c54348201b2e22b1f94f6a1ddf5b"
+        },
+        {
+          "path": ".release-evaluation/late-integrity.json",
+          "claimed_normalized_sha256": "176b90a72229eca40c67d1d4970f043105418771ab3ef1870c0256c577ff0047",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "176b90a72229eca40c67d1d4970f043105418771ab3ef1870c0256c577ff0047"
+        },
+        {
+          "path": ".release-evaluation/root-retest-review.json",
+          "claimed_normalized_sha256": "888df1c87f161b7960adf0fcd3b611a914370d343946488ba6642d873f2cc821",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "888df1c87f161b7960adf0fcd3b611a914370d343946488ba6642d873f2cc821"
+        },
+        {
+          "path": ".release-evaluation/final-digital.json",
+          "claimed_normalized_sha256": "341c1d3ea979caf33b7fbb635d74c4561e54aeeb5988b48c311889923c3c0abd",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "341c1d3ea979caf33b7fbb635d74c4561e54aeeb5988b48c311889923c3c0abd"
+        },
+        {
+          "path": ".release-evaluation/final-paper.json",
+          "claimed_normalized_sha256": "4a05cdd464414f97b44c713f90a887bc81752ec4302c45904e655deb300bd4da",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "4a05cdd464414f97b44c713f90a887bc81752ec4302c45904e655deb300bd4da"
+        },
+        {
+          "path": ".release-evaluation/final-targets.json",
+          "claimed_normalized_sha256": "5916e7c3934ab249ff776ce6c2812bdf62df171f09d3afa8bcd46f146358890e",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "5916e7c3934ab249ff776ce6c2812bdf62df171f09d3afa8bcd46f146358890e"
+        },
+        {
+          "path": ".release-evaluation/final-forward-integrity.json",
+          "claimed_normalized_sha256": "8cd8f6bef533fa557d12b86c10b3ad1307573290fedb06b6315d784c6ab68287",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "8cd8f6bef533fa557d12b86c10b3ad1307573290fedb06b6315d784c6ab68287"
+        },
+        {
+          "path": ".release-evaluation/root-final-review.json",
+          "claimed_normalized_sha256": "7460ff48adb3dfe53cf202af614b87d0830107fe6e277a1f0ff9b4b3ef23a830",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "7460ff48adb3dfe53cf202af614b87d0830107fe6e277a1f0ff9b4b3ef23a830"
+        },
+        {
+          "path": ".release-evaluation/isolated-final-proof.json",
+          "claimed_normalized_sha256": "51088ce54341b728cad5e2928576a69a704755178a86fc639645a3d9a0f424dd",
+          "parsed_json_equal": true,
+          "source_normalized_hash_matches_claim": true,
+          "body_equals_source_after_outer_whitespace_trim": true,
+          "actual_normalized_sha256": "51088ce54341b728cad5e2928576a69a704755178a86fc639645a3d9a0f424dd"
+        }
+      ],
+      "outer_whitespace_policy": "Outer whitespace may be adapted to code fences; JSON values and request strings must be exact."
+    },
+    "final_json_requests_exact": {
+      "passed": true,
+      "groups": [
+        {
+          "group": "digital",
+          "body_path": ".release-evaluation/final-digital.json",
+          "source_request_path": ".release-evaluation/final-requests-digital.json",
+          "cases": 3,
+          "ids": [
+            "D01",
+            "D02",
+            "D04"
+          ],
+          "exact_ordered_id_request_pairs_equal": true,
+          "all_responses_nonblank": true,
+          "body_parsed_equal_saved_response_file": true
+        },
+        {
+          "group": "paper",
+          "body_path": ".release-evaluation/final-paper.json",
+          "source_request_path": ".release-evaluation/final-requests-paper.json",
+          "cases": 5,
+          "ids": [
+            "P01",
+            "P02",
+            "P05",
+            "P06",
+            "P04"
+          ],
+          "exact_ordered_id_request_pairs_equal": true,
+          "all_responses_nonblank": true,
+          "body_parsed_equal_saved_response_file": true
+        },
+        {
+          "group": "targets",
+          "body_path": ".release-evaluation/final-targets.json",
+          "source_request_path": ".release-evaluation/final-requests-targets.json",
+          "cases": 2,
+          "ids": [
+            "T01",
+            "T04"
+          ],
+          "exact_ordered_id_request_pairs_equal": true,
+          "all_responses_nonblank": true,
+          "body_parsed_equal_saved_response_file": true
+        }
+      ],
+      "total_cases": 10
+    },
+    "complete_metadata_date_coherence": {
+      "passed": true,
+      "version_file": "2.0.0",
+      "release_state": "Complete across current README, ledger and evidence",
+      "source_integration_snapshot": "2026-10-13",
+      "validation_completion": "2026-10-14",
+      "manifest_date": "2026-10-14",
+      "roadmap_step11": "Complete, 2026-10-14",
+      "evidence_frozen_identity_pending_attestation": "398d30f6dfbbdcd7b46df3eaa58452305cb653db",
+      "identity_update_expected_by_parent": "6c3b959522e04633b3ee810238e56f6a0fff90e0"
+    },
+    "current_capability_claims": {
+      "passed": true,
+      "reviewed": [
+        "README current identity, capabilities, boundaries and step11/history rows",
+        "version-ledger current-release section, active source ledger and current claim-change row",
+        "upgrade roadmap current progress table and step11 completion plus historic milestone context"
+      ],
+      "observations": [
+        "Current README explicitly enables result comparison, conditional mocks, readiness evidence and plans; it preserves unavailable complete original auditory bundle, official-equivalent productive TDN and forecast limits.",
+        "Current ledger pending scope refers only to actual full form/media production, stronger grading and forecasts; stable-release validation is no longer described as pending.",
+        "Roadmap current progress and step11 completion declare completed release checks; pending and research-only language in dated earlier milestones or original plan is historical.",
+        "Earlier Candidate preflight failures and synthetic isolated-fixture limits in the manifest/evidence are deliberately retained and are not treated as current capability contradictions."
+      ]
+    },
+    "audit_output_ignored": {
+      "passed": true,
+      "path": ".release-evaluation/final-freeze-integrity.json"
+    }
+  },
+  "tools_used": [
+    "Read-only PowerShell Get-Content, Get-ChildItem, rg and git status/show/diff",
+    "Read-only git archive snapshots with explicit per-command safe.directory",
+    "Python standard library JSON, UTF-8/LF SHA-256, tarfile snapshot extraction in memory, markdown-fence parsing and ordered row/request comparisons"
+  ],
+  "tool_errors_and_warnings": [
+    {
+      "kind": "initial_git_error",
+      "detail": "Initial git status refused dubious ownership. Subsequent git calls used explicit per-command safe.directory; no global configuration changed."
+    },
+    {
+      "kind": "python_startup_warning",
+      "detail": "System Python printed Failed to find real location, but all executed audit programs exited 0 and produced results."
+    },
+    {
+      "kind": "output_truncation",
+      "detail": "Several exploratory reads were truncated; final comparisons used complete in-memory frozen files and full parsed records, so truncation did not affect computed results."
+    }
+  ],
+  "limits": [
+    "Static integrity and metadata scope only; no learner behavior, rater equivalence, source-accuracy or external-source verdict.",
+    "No full regression suite or package validator was rerun by this audit; root final ordinary regression and attestation gates were running separately.",
+    "Evidence Frozen candidate identity intentionally still names tested runtime398 and is expected to be changed to final6c3 by root in an evidence-only attestation.",
+    "Checks cover immutable candidate6c3 plus manifest-covered current working files and saved ignored JSON files at audit time. A later attestation must be checked separately.",
+    "No tracked files were edited; this ignored audit JSON is the only file written."
+  ]
+}
+```
+
 ## First isolated fixture failure
 
 ```text
@@ -5217,4 +5594,65 @@ FAILED (failures=1)
 Ran 238 tests in 281.455s
 
 OK
+```
+
+## Ordinary final root regression
+
+```text
+..............................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 238 tests in 285.316s
+
+OK
+```
+
+## Final ordinary validation and attestation record
+
+```json
+{
+  "client_date": "2026-10-14",
+  "timezone": "Asia/Tehran",
+  "tested_runtime": "398d30f6dfbbdcd7b46df3eaa58452305cb653db",
+  "complete_metadata_candidate": "b7424db30ca682a8296c176b5ff3f5a93b44f644",
+  "frozen_final_candidate": "6c3b959522e04633b3ee810238e56f6a0fff90e0",
+  "ordinary_root_regression": {
+    "command": "python -X utf8 -B -m unittest discover -s tests",
+    "location": "Actual repository root; actual Complete evidence, no synthetic fixture",
+    "tests": 238,
+    "seconds": 285.316,
+    "exit_code": 0,
+    "result": "OK",
+    "log": ".release-evaluation/final-root-unit.log"
+  },
+  "ordinary_frozen_repository_validation": {
+    "command": "python -X utf8 -B scripts/validate_release.py --as-of 2026-10-14 --json",
+    "exit_code": 0,
+    "ok": true,
+    "issues": []
+  },
+  "official_frozen_package_validation": {
+    "validator": "skill-creator/scripts/quick_validate.py with existing isolated PyYAML dependency",
+    "exit_code": 0,
+    "output": "Skill is valid!"
+  },
+  "frozen_diff": {
+    "relative_to_tested_runtime": ["README.md", "references/release-candidate-2.0.0.json", "references/release-evidence-2.0.0.md", "references/testdaf-c1-c2-upgrade-roadmap.md", "references/version-ledger.md"],
+    "runtime_source_scorer_tests_unchanged": true,
+    "whitespace_exit_code": 0
+  },
+  "formatting_repair": {
+    "observed_error": "Manifest direct serialization omitted explicit newline handling on Windows; CRLF triggered diff --check trailing-whitespace diagnostics.",
+    "failed_check_exit_code": 1,
+    "history": "Metadata commit was created despite that failed check; preserved, then corrected in separate6c3 commit. No published bad candidate and no rewritten history.",
+    "normalized_manifest_content_unchanged": true
+  },
+  "independent_final_integrity": {
+    "record": ".release-evaluation/final-freeze-integrity.json",
+    "result": "PASS",
+    "substantive_findings": [],
+    "scope": "Static package/hash/preservation/metadata/raw-JSON integrity; no behavioral or source-accuracy verdict"
+  },
+  "attestation_procedure": "Only release-evidence-2.0.0.md changes after final freeze. Verify one-file diff, ordinary validator and package validator on the attested HEAD, then push and confirm remote HEAD equality before reporting publication.",
+  "sampling_limits": "38 saved complete sampled responses across19 original,9 intermediate and10 final cases;2 observed reading failures retained and closed by final retests. Interrupted contexts/P06 are not counted;3 intermediate paper outputs have incomplete final provenance and are supplementary. Not a sealed blind, independent-model, audio or rater-equivalence study."
+}
 ```
