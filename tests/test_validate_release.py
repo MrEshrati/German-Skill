@@ -54,7 +54,7 @@ class ReleaseValidationTests(unittest.TestCase):
             ROOT,
             self.repo,
             ignore=shutil.ignore_patterns(
-                ".git", "__pycache__", "*.pyc", ".pytest_cache"
+                ".git", ".release-evaluation", "__pycache__", "*.pyc", ".pytest_cache"
             ),
         )
 
@@ -1663,14 +1663,15 @@ class ReleaseValidationTests(unittest.TestCase):
                 self._write(path, original)
 
     def test_step10_decision_reviews_are_independent_of_profiles_and_integration(self):
-        # Keep the integration snapshot after existing main-ledger research,
-        # while the three decision reviews retain their later independent dates.
-        self._set_current_version("2.0.0-dev.8", snapshot="2026-10-11")
+        # Keep integration coherent with current provider sources, then move
+        # the independent decision review beyond it in a dated test fixture.
+        self._set_current_version("2.0.0-dev.8", snapshot=AS_OF.isoformat())
         self.assertEqual(self._issues(), [])
+        review_day = AS_OF + dt.timedelta(days=1)
         for path in validate_release.DECISION_LEDGERS:
             with self.subTest(ledger=path):
-                self._set_decision_review(path, AS_OF)
-                self.assertEqual(self._issues(), [])
+                self._set_decision_review(path, review_day)
+                self.assertEqual(validate_release.validate(self.repo, as_of=review_day), [])
         for path in (READING_LEDGER, LISTENING_LEDGER, WRITING_LEDGER, SPEAKING_LEDGER, PLAN_LEDGER, TD_LEDGER):
             self.assertEqual(self._read(path), (ROOT / path).read_text(encoding="utf-8"))
 

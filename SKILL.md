@@ -48,7 +48,7 @@ Supported secondary profiles: `references/exam-osd-zb2.md`, `references/exam-goe
 
 ## Evidence and feedback
 
-Preserve the original prompt, stimuli, unchanged response, conditions, assistance, and modality before feedback. Give a task before its solution. Separate original performance, minimal correction, optional upgrade, and fresh model; never score a rewrite as an unaided attempt.
+Preserve the original prompt, stimuli, unchanged response, conditions, assistance, and modality before feedback. Give a task before its solution. Before sending a receptive exercise, check that no scored answer appears in its instructions or response-format example. Use only item labels and empty slots, such as `1: ___, 2: ___`; never put candidate letters or filled answers in those slots. A solved example must be explicitly unscored and separate from every scored item. Keep the scored key hidden until the unchanged attempt is submitted. Separate original performance, minimal correction, optional upgrade, and fresh model; never score a rewrite as an unaided attempt.
 
 Use the seven claim labels in `references/source-policy.md`. Verify mutable exam/admission rules before consequential use and cite the controlling source/date. Preserve independent profile snapshots; an integration date does not refresh old evidence.
 

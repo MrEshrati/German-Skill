@@ -1,14 +1,14 @@
 {
   "version": "2.0.0",
   "phase": "Reconciled unreleased Candidate; final publication gated",
-  "date": "2026-10-13",
+  "date": "2026-10-14",
   "parent_commit": "8bcd4f4ee967e4ad71b96e6e2a686d00879b7342",
   "normalization": "SHA256 decodedUTF8 withoutBOM, CRLF/loneCR normalizedLF",
   "scope": "All package/research files except this manifest and the evidence-only attestation file. Raw evaluation workspaces ignored; publication still gated.",
   "files": {
     ".gitignore": "953565507548172d0510e6efb06a6ea94931ef5de51af444a4729b284639ab40",
     "README.md": "574356cbdeb2a0660c9fe327b926da5ea505cf2f7de8d36f02b58544b6f66674",
-    "SKILL.md": "ac5d22edcffee9800de97afcc05a41744affc5da9a51cfabff83eccf83ae014e",
+    "SKILL.md": "5ae6d235fb934ce54ffaeb17b9351764c30ad4647de415826a597419bbea0afa",
     "VERSION": "c28fcca53637bc88e124af1725df13cb98c69dedefd62fb3cdbe1cdb6b760624",
     "assets/testdaf-reading-d7.svg": "7d8c5d34b1c662536009ffa3aef410568b684d5322ca181672f3237ee28f4ffc",
     "assets/testdaf-speaking-learning-spaces.svg": "83723a7df7fc2c553f8fc1bffd7e2f11b8b2c203610be23a27450a35429dd27d",
@@ -76,7 +76,7 @@
     "references/learning-design-evidence.md": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
     "references/lexical-entry-contract.md": "60b224b15907c69448f96a82dad4389d1922087457cb93367d62924303d8ebfd",
     "references/listening-media-contract.md": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
-    "references/listening-strategy-cards.md": "04c8e023007e44fcbe9ddf94707dccbe10e86d447c321d8ac099fb09a32eff64",
+    "references/listening-strategy-cards.md": "7b46d091c5f97b60f54c9aa3ea55a9ed89ed022cafb12e7e9f26e0abfbc45aef",
     "references/original-listening-stimuli.md": "592670148730d325266144ac1817091452e6542af04806009f214d9feb50fd1e",
     "references/original-speaking-stimuli.md": "35486f9903ec531cdd5f341e250ab5e394a1de4b8bb464e5381282f2288500a0",
     "references/readiness-decision-protocol.md": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
@@ -110,7 +110,7 @@
     "references/testdaf-result-source-ledger.md": "427ce27ca855725a84ed90297d2cb46bfe92219f0e27ca2459498cf528388e3e",
     "references/testdaf-source-ledger.md": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
     "references/testdaf-speaking-control.md": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
-    "references/testdaf-speaking-digital.md": "ee77f6a00e1731061f0e3de5cf88396eed666a8dd588f2a5dccf2d5d7e7433b2",
+    "references/testdaf-speaking-digital.md": "1c19758df1a1d06ab6916b3ef55d182bb8907ba5911adb8f5b2c859bec4aaf7f",
     "references/testdaf-speaking-paper.md": "a9b1992a821d0fec3478e8926157b0341137e988ad28542e5782e63f826d5019",
     "references/testdaf-speaking-source-ledger.md": "02004e0b2ac150fe7223fa09e442962f37e258e50de6eb63f0a104fd8475c23d",
     "references/testdaf-writing-digital.md": "57cbbb0220bc4ad035457b5682fb7a3ace9ebe05b00a5fd096b0ba9ae55b43cd",
@@ -125,7 +125,7 @@
     "scripts/validate_release.py": "b2ebd1f353ee6334dd7038dc932f9d1da4df3bcc74edc9044c1563023fa653e8",
     "tests/test_check_testdaf_results.py": "2b99c45ccd62bd43c6d8dfdce74d4b715a9320ce56f11f3125353d7df684b68f",
     "tests/test_score_b2.py": "a4fc922391966d1b20bc451b05d8f70865c5b109365b6b33f975e0f44e7bcf77",
-    "tests/test_validate_release.py": "49e29c667f221679058e3cd83b2ea82f7beae80bbd1191c174fa708ce7190e38"
+    "tests/test_validate_release.py": "ada8d0d6037608a3eadf37456198abb96216a42333eb91294455562dae1e851b"
   },
   "preservation": {
     "parent_files": 116,
@@ -192,7 +192,6 @@
       "references/learning-design-evidence.md",
       "references/lexical-entry-contract.md",
       "references/listening-media-contract.md",
-      "references/listening-strategy-cards.md",
       "references/original-listening-stimuli.md",
       "references/original-speaking-stimuli.md",
       "references/readiness-decision-protocol.md",
@@ -218,7 +217,6 @@
       "references/testdaf-result-source-ledger.md",
       "references/testdaf-source-ledger.md",
       "references/testdaf-speaking-control.md",
-      "references/testdaf-speaking-digital.md",
       "references/testdaf-speaking-paper.md",
       "references/testdaf-speaking-source-ledger.md",
       "references/testdaf-writing-digital.md",
@@ -231,7 +229,7 @@
       "tests/test_check_testdaf_results.py",
       "tests/test_score_b2.py"
     ],
-    "protected_count": 100,
+    "protected_count": 98,
     "changed_tracked": [
       "README.md",
       "SKILL.md",
@@ -240,11 +238,13 @@
       "references/exam-osd-zb2.md",
       "references/exam-telc-b2.md",
       "references/exam-testdaf-paper.md",
+      "references/listening-strategy-cards.md",
       "references/reading-strategy-cards.md",
       "references/scope-routing.md",
       "references/source-policy.md",
       "references/speaking-provider-cards.md",
       "references/testdaf-c1-c2-upgrade-roadmap.md",
+      "references/testdaf-speaking-digital.md",
       "references/version-ledger.md",
       "scripts/score_b2.py",
       "scripts/validate_release.py",
@@ -311,7 +311,10 @@
   "late_repairs": [
     "Empty reading submission placeholders before unchanged attempt, after observed P01 leak.",
     "Positive unresolved-media unit fixture explicitly sets its intended status.",
-    "Current ÖSD Version4 source transition; all three B2 controlling-text/scorer snapshots Oct13; formulas unchanged."
+    "Current ÖSD Version4 source transition; all three B2 controlling-text/scorer snapshots Oct13; formulas unchanged.",
+    "Primary SKILL receptive-delivery check with empty answer slots after second observed leak in digital D01.",
+    "Two older modality-card capability notes link later conditional mock/readiness protocols without refreshing source dates.",
+    "Decision-review independence test uses coherent current integration plus later dated fixture; generated evaluation workspace excluded from unit fixture copying."
   ],
   "auxiliary_unit_history": {
     "candidate1_synthetic_fixture": {
@@ -320,6 +323,13 @@
       "failures": 1,
       "reason": "Positive unresolved-media fixture omitted intended status; not a runtime regression."
     },
-    "interrupted_run": "No durable final outcome; not counted."
-  }
+    "interrupted_run": "No durable final outcome; not counted.",
+    "candidate2_synthetic_fixture": {
+      "tests": 238,
+      "seconds": 271.409,
+      "failures": 1,
+      "reason": "Independent decision-review fixture predated newly checked B2 profiles. Repaired to compare a later review against coherent integration, using an explicit later as-of date; focused1 passed1.660s."
+    }
+  },
+  "candidate2": "ad4b41f56fc5f3601b2da8176aa1849be82729af"
 }

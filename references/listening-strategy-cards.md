@@ -151,7 +151,7 @@ These links were first checked 2026-08-22 and rechecked 2026-08-26 as part of th
 
 ## TestDaF listening route — 2026-10-09
 
-Listening-specific strategies, recording specifications and bounded diagnosis are now available. Select the [digital card](testdaf-listening-digital.md) or [paper card](testdaf-listening-paper.md) when mechanics matter. The independent [listening ledger](testdaf-listening-source-ledger.md) owns this review; whole-exam and reading snapshots remain unchanged. Full simulations/mocks, TDN assignment and readiness remain pending.
+Listening-specific strategies, recording specifications and bounded diagnosis are available. Select the [digital card](testdaf-listening-digital.md) or [paper card](testdaf-listening-paper.md) when mechanics matter. The independent [listening ledger](testdaf-listening-source-ledger.md) owns this review; whole-exam and reading snapshots remain unchanged. The later [mock protocol](testdaf-mock-protocol.md) and [readiness protocol](readiness-decision-protocol.md) govern conditional execution and evidence/gap decisions. These cards do not supply a complete auditory form or turn practice counts into TDN.
 
 Load the [media contract](listening-media-contract.md) before an auditory attempt. Confirm complete accessible audio/video and its actual version, questions/visibility, plays, notes/aids, timing and prior exposure. Preserve initial answers before replay, transcript or feedback. The assistant may evaluate text-visible meaning without hearing, but must keep acoustic access and delivery unresolved. No format decision is needed for general source/argument or note-selection teaching; exact playback/transfer claims need the selected format.
 
