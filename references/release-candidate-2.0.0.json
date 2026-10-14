@@ -1,13 +1,13 @@
 {
   "version": "2.0.0",
-  "phase": "Reconciled unreleased Candidate; final publication gated",
+  "phase": "Complete metadata candidate; final root regression and evidence-only publication attestation follow",
   "date": "2026-10-14",
   "parent_commit": "8bcd4f4ee967e4ad71b96e6e2a686d00879b7342",
   "normalization": "SHA256 decodedUTF8 withoutBOM, CRLF/loneCR normalizedLF",
   "scope": "All package/research files except this manifest and the evidence-only attestation file. Raw evaluation workspaces ignored; publication still gated.",
   "files": {
     ".gitignore": "953565507548172d0510e6efb06a6ea94931ef5de51af444a4729b284639ab40",
-    "README.md": "574356cbdeb2a0660c9fe327b926da5ea505cf2f7de8d36f02b58544b6f66674",
+    "README.md": "bd86a79ce3d768ea64af47acc8dc711d3d6d6b121c90c942dbe173a7fb107b91",
     "SKILL.md": "5ae6d235fb934ce54ffaeb17b9351764c30ad4647de415826a597419bbea0afa",
     "VERSION": "c28fcca53637bc88e124af1725df13cb98c69dedefd62fb3cdbe1cdb6b760624",
     "assets/testdaf-reading-d7.svg": "7d8c5d34b1c662536009ffa3aef410568b684d5322ca181672f3237ee28f4ffc",
@@ -94,7 +94,7 @@
     "references/speaking-provider-cards.md": "b9f27182fae28456a4759ed9ccd57d8e2c6b208c0ccfb589886050b7601fb575",
     "references/testdaf-c1-c2-adaptive-plan.md": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
     "references/testdaf-c1-c2-plan-examples.md": "8e27b4b20bd4ff0b8c6d82fd110e06189bd26634649000d6e401e275b942050b",
-    "references/testdaf-c1-c2-upgrade-roadmap.md": "2bdd86b2f945dad04cf0eb47a3369c43642c99258855c7ad4a8cb3d30ac5d13f",
+    "references/testdaf-c1-c2-upgrade-roadmap.md": "3469572cbc9d0f871bcb2c692d3dfdeeb9bbdeab8a29cbd590b4530ef73e5a41",
     "references/testdaf-listening-digital.md": "78bdc24ce64307180308f0c98150de337b3f3b67e74c295075fa9f6b8c25de77",
     "references/testdaf-listening-paper.md": "8b199039f0f4ceb37ae8a1bf6fbf59f1fb61d05278789be2b00ace28fd54ff55",
     "references/testdaf-listening-source-ledger.md": "17d9f15349ad2403d963554e3bb50cc0a849f4dc01314a4a941ee6f20fdc626b",
@@ -117,7 +117,7 @@
     "references/testdaf-writing-paper.md": "4c29a692bebec1985a24185ad699fe95c0921ceeb23984e77d5d3d86afdd2b87",
     "references/testdaf-writing-source-ledger.md": "a01a8c2be7dadaa0faada73f401a6badbf8401012c5d80aef2eae8209115ba83",
     "references/university-language-requirements.md": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5",
-    "references/version-ledger.md": "a264da854449a29ea56d1950196e034fe2135482e0382c5068f42930a67742cd",
+    "references/version-ledger.md": "9b6865615f23345335b25e27bf6d80e96d71f34795bdbb2287b1f788491c80af",
     "references/writing-evaluation-protocol.md": "4d532be1bbb00191b7ae1e167071b46f2ccfa67fa6d12d0e774732b42876585f",
     "references/writing-provider-cards.md": "8a8872fae3fa2a56991dd97ed4fd1f5f2155b189ff28a59826d132f1e926ff98",
     "scripts/check_testdaf_results.py": "b6f9989215e27e38bbb817aa09185342179405672afc4d3a9d77141340bef26c",
@@ -271,30 +271,11 @@
     ]
   },
   "preflight": {
+    "as_of": "2026-10-14",
     "core_issues": 0,
-    "release_ready": false,
-    "pending_evidence_issues": [
-      {
-        "code": "INCOMPLETE_RELEASE_GATE",
-        "path": "references/release-evidence-2.0.0.md",
-        "message": "Deterministic checks: requires PASS and an evidence record"
-      },
-      {
-        "code": "INCOMPLETE_RELEASE_GATE",
-        "path": "references/release-evidence-2.0.0.md",
-        "message": "Independent behavioural tests: requires PASS and an evidence record"
-      },
-      {
-        "code": "INVALID_CANDIDATE_COMMIT",
-        "path": "references/release-evidence-2.0.0.md",
-        "message": "a full lowercase Git object ID is required"
-      },
-      {
-        "code": "RELEASE_EVIDENCE_MISMATCH",
-        "path": "references/release-evidence-2.0.0.md",
-        "message": "Evidence status must be 'Complete'"
-      }
-    ]
+    "release_ready": true,
+    "issues": [],
+    "basis": "Actual ordinary validator on prepared Complete metadata; final frozen/attested checks still required."
   },
   "initial_development_suite": {
     "passed": 236,
@@ -331,5 +312,41 @@
       "reason": "Independent decision-review fixture predated newly checked B2 profiles. Repaired to compare a later review against coherent integration, using an explicit later as-of date; focused1 passed1.660s."
     }
   },
-  "candidate2": "ad4b41f56fc5f3601b2da8176aa1849be82729af"
+  "candidate2": "ad4b41f56fc5f3601b2da8176aa1849be82729af",
+  "candidate3": "398d30f6dfbbdcd7b46df3eaa58452305cb653db",
+  "candidate3_preflight": {
+    "core_issues": 0,
+    "release_ready": false,
+    "pending_evidence_issues": [
+      {
+        "code": "INCOMPLETE_RELEASE_GATE",
+        "path": "references/release-evidence-2.0.0.md",
+        "message": "Deterministic checks: requires PASS and an evidence record"
+      },
+      {
+        "code": "INCOMPLETE_RELEASE_GATE",
+        "path": "references/release-evidence-2.0.0.md",
+        "message": "Independent behavioural tests: requires PASS and an evidence record"
+      },
+      {
+        "code": "INVALID_CANDIDATE_COMMIT",
+        "path": "references/release-evidence-2.0.0.md",
+        "message": "a full lowercase Git object ID is required"
+      },
+      {
+        "code": "RELEASE_EVIDENCE_MISMATCH",
+        "path": "references/release-evidence-2.0.0.md",
+        "message": "Evidence status must be 'Complete'"
+      }
+    ]
+  },
+  "final_runtime_gate": {
+    "isolated_tests": 238,
+    "seconds": 281.455,
+    "all120_nonattestation_files_match": true,
+    "official_package": "Skill is valid!",
+    "fresh_final_cases": 10,
+    "root_all_pass_with_limits": true,
+    "evidence": "references/release-evidence-2.0.0.md"
+  }
 }

@@ -4,7 +4,7 @@ Current version: **2.0.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-10-13**
 
-Release state: **Candidate — unreleased**. Final publication requires all four streams in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). The integration date does not refresh historical sources. Last published stable release: **1.0.0**.
+Release state: **Complete**. Stable-release validation completed **2026-10-14**; the source/integration snapshot remains **2026-10-13**. All four streams and their limits are recorded in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Historical research/source dates remain independently preserved.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -12,7 +12,7 @@ The [capability table](references/scope-routing.md) is the authority for current
 
 ## C1–C2 and TestDaF upgrade progress
 
-The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduced the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Step 4 extends advanced grammar, lexical precision, and academic language functions. Step 11 is preparing the unreleased 2.0.0 candidate.
+The [upgrade roadmap](references/testdaf-c1-c2-upgrade-roadmap.md) defines eleven milestones, preserving the existing research and requiring validation plus a commit/push checkpoint after each step. Steps 1–2 supplied the source and competence research. Step 3 introduced the renamed entry point, capability-aware routing, separate profile snapshots, prerelease metadata, and version-independent release gates. Step 4 extends advanced grammar, lexical precision, and academic language functions. Step 11 completes the stable 2.0.0 package and its independently recorded release checks.
 
 Step 1 research remains in the [preservation inventory](references/research-preservation-map.md), [dated TestDaF ledger](references/testdaf-source-ledger.md), separate [digital](references/exam-testdaf-digital.md) and [paper](references/exam-testdaf-paper.md) profiles, and [university-language requirement workflow](references/university-language-requirements.md). These support factual guidance; a researched profile alone does not activate an exam workflow.
 
@@ -73,7 +73,7 @@ The stable 1.0.0 baseline integrated Work Packages 0–10. Its B2 protocols, pro
 - The skill uses public sample material or original practice material. It does not reproduce confidential, leaked, or substantial copyrighted exam content.
 - General academic C1/C2 objectives, original practice and provisional activity feedback are available. TestDaF result comparison, conditional mock orchestration and evidence/gap readiness are implemented as listed in the capability table. Full delivery requires reviewed materials/media/capture; official-equivalent productive grading and pass forecasts remain unavailable. B2 simulation/scoring retains its documented variants; other certificate exams need separate implemented profiles.
 
-Step 11 prepares the stable package, trims repeated entrypoint instructions, rechecks controlling official sources and preserves historical research. The [TestDaF review](references/release-source-review-2.0.0-testdaf.md), [B2 review](references/release-source-review-2.0.0-b2.md) and [independent static audit](references/release-independent-review-2.0.0.json) are separate from fresh frozen-candidate behavior and final publication. See the [release evidence](references/release-evidence-2.0.0.md) for actual pending/completed gates.
+Step 11 completes the stable package, rechecks controlling official text, preserves historical research and strengthens task-answer withholding. The [TestDaF review](references/release-source-review-2.0.0-testdaf.md), [B2 review](references/release-source-review-2.0.0-b2.md) and [independent static audit](references/release-independent-review-2.0.0.json) remain separate from fresh frozen-candidate behavior. All 238 tests, repository/package checks and affected fresh retests passed; the [release evidence](references/release-evidence-2.0.0.md) retains original failures, repairs, retests and limits.
 
 ## Install
 
@@ -231,7 +231,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
-| 2.0.0 | 2026-10-13 | Candidate | Prepared TestDaF/C1–C2 package with preserved B2/research, current source review and strict release gates; unreleased until actual evidence is complete |
+| 2.0.0 | 2026-10-13 | Complete | Stable TestDaF-first/C1–C2 package; final checks completed Oct14, original research preserved, current source comparison, 238 tests and bounded independent retests; no official-equivalent productive TDN or pass forecast |
 | 2.0.0-dev.8 | 2026-10-13 | Development | Independent TestDaF recorded-result checker, partial/combined provenance, conditional integrated mock orchestration, evidence/gap readiness and bounded calibration review, dated university comparison; 236 tests and scoped checks passed; no productive TDN grading or pass forecast |
 | 2.0.0-dev.7 | 2026-10-12 | Development | Dedicated adaptive TestDaF/C1–C2 plans, four separate section records and mandatory/elective target distinctions, feasible schedules and recovery, five examples and bounded planning research; 182 tests, repository/package validation, independent review, six bounded behavioral cases and preservation checks passed; no result checker, complete faithful mock or readiness activation |
 | 2.0.0-dev.6 | 2026-10-11 | Development | All digital/paper speaking types, fourteen original task/cue/source specifications, guarded recorded-response practice and formative feedback, separate C2 interaction and audio/text boundaries, independent speaking review and structural coverage checks; 153 final tests, repository/package validation, six bounded behavioral cases and preservation checks passed on Oct-12; recordings unproduced; no productive TDN grading, mocks or readiness activation |

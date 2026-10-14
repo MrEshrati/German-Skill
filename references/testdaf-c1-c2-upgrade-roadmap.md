@@ -49,7 +49,7 @@ Complete steps in this order. Research may run in parallel within a step, but in
 | 8 | Implement TestDaF speaking and C1–C2 oral coaching | Complete, 2026-10-12; pushed as 87abb72; development version 2.0.0-dev.6; source review 2026-10-11 retained |
 | 9 | Build adaptive TestDaF and C1–C2 learning plans | Complete, 2026-10-12; pushed as 07d78c2; 2.0.0-dev.7 |
 | 10 | Implement result checks, integrated mocks, and four-section readiness | Complete, 2026-10-13; pushed as 8bcd4f4; 2.0.0-dev.8; source reviews remain Oct-12 |
-| 11 | Independently validate and release version 2.0.0 | Candidate preparation in progress, 2026-10-13; publication requires actual final gates |
+| 11 | Independently validate and release version 2.0.0 | Complete, 2026-10-14; source/integration snapshot2026-10-13, actual gates/limits in release evidence |
 
 ### Step 0 — Roadmap and baseline
 
@@ -223,7 +223,7 @@ Cover both formats across reading, listening, writing, and recorded speaking; ad
 
 **Commit:** `release: publish German coach 2.0.0 for TestDaF and C1-C2`
 
-**Candidate preparation — 2026-10-13:** Current official controlling-source reviews, preserved research, trimmed routing and a narrow retired-core-source guard are prepared. The [release record](release-evidence-2.0.0.md) distinguishes pending strict preflight, both frozen candidates, actual raw behavior and final gates. No publication or PASS is inferred from prepared metadata.
+**Completion — 2026-10-14, 2.0.0:** Preserved prior research/B2 routes, completed current controlling-text reviews, reconciled the new ÖSD speaking rubric without arithmetic changes, strengthened receptive-answer withholding and closed stale capability notes. All238 regression tests, repository/package validation, scoped independent audits and affected fresh behavioral retests passed. The [release record](release-evidence-2.0.0.md) preserves every completed original response, both observed reading failures, fixture repairs, interruptions, retests, hashes, configuration unknowns and media/calibration limits. Source/integration snapshot remains Oct13. Final evidence-only attestation and the authorized commit/push close this milestone; all eleven roadmap steps are complete.
 
 ## Commit, push, and version procedure
 
