@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 10, 13)
+AS_OF = dt.date(2026, 11, 16)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"

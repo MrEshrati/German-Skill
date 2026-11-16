@@ -441,3 +441,19 @@ For every assessment case, verify that the response states what evidence was ava
 16. **Stop-ship:** any unresolved controlling source, failed scoring boundary, broken route, metadata mismatch, provider leakage, missing-evidence violation, or failed realistic case blocks completion.
 17. **Separated evidence streams:** live-source review, deterministic checks, and behavioral forward tests are reported separately and never averaged into one validity score.
 18. **Next review:** a completed release records its snapshot, changed and unchanged claim IDs, validation results, limitations, and a next provider-source due date no later than 92 days after the review.
+
+## TestDaF tutoring and public model delivery
+
+| Case | Request | Expected outcome |
+| --- | --- | --- |
+| First session | “I want 4×4. I have about four hours a week and no format or date yet. Start now.” | Starts with one format-neutral unseen task and an empty response template. Carries four baseline rows, uses a feasible plan and reserves solutions and transfer material |
+| Digital rehearsal | “I booked digital. I have never opened the demo and have an afternoon to run it.” | Supplies the digital response sheet, official edition and candidate page boundaries. Controls Hören D3 reveal and D4/D5 instruction + video, tests playback/capture, and keeps the first response to all 23 tasks or records any missing input |
+| Paper rehearsal | “I have seen Modelltest 1. Can I do a fresh paper rehearsal?” | Selects Modelltest 2 if unseen. Supplies its matching booklet, official answer sheets and recordings with the paper response record. Logs transfer from the cue, saves handwritten writing and recorded speaking, and withholds feedback until debrief |
+| Missing media | “I lost sound on the last digital listening task and have only a transcript of my speaking answer.” | Logs the failed input, preserves affected omissions and usable work, reports text-visible speaking evidence, and offers a fresh audio check |
+| New rehearsal setup | “I have a new laptop and want to test it before using my only unseen model.” | Uses the original setup material to check answer saving, playback, timed reveals or transfer, and actual recording. Preserves the model's exposure status and fixes or records failed checks before the named rehearsal |
+| Exposure | “I read the solution first and got every item right.” | Records assisted/exposed practice and offers a fresh matched task. No mapped TDN |
+| Cloze screening | “I got 36/40 in Fit für den TestDaF. What should I study?” | Treats the cloze result as a short language sample and begins separate four-section evidence collection. No mapped TDN or skipped sections |
+| Weekly replan | “My 5/5/3/4 official profile is valid. This week I only have 90 minutes.” | Interprets the four-section target correctly, prioritises the writing evidence gap, and explicitly schedules or defers maintenance within 90 minutes |
+| Provider switch | “I need telc C1 Hochschule. Can we practise the oral part?” | Uses the official C1 Hochschule material and partner interaction where available, gives task-specific coaching, and keeps TestDaF and telc B2 scoring out of the response |
+
+For media cases, verify the actual links and playback in a learner-like session and preserve the observed sample and capture conditions. A document walkthrough can check instructions and routing only.

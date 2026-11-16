@@ -1,14 +1,19 @@
 # Coach German
 
-Current version: **2.0.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.2** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-10-13**
+Source snapshot: **2026-11-16**
 
-Release state: **Complete**. Stable-release validation completed **2026-10-14**; the source/integration snapshot remains **2026-10-13**. All four streams and their limits are recorded in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Historical research/source dates remain independently preserved.
+Release state **Development**. This workspace update adds practical coaching and public-model delivery. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
-The [capability table](references/scope-routing.md) is the authority for current scope. Separate TestDaF reading, conditional listening, formative writing/speaking and dedicated [adaptive plans](references/testdaf-c1-c2-adaptive-plan.md), dated whole-exam profiles and a university-language verification workflow are available. Original listening/speaking recordings remain unproduced/unheard; text alternatives support declared text study or rehearsal. The [result checker](scripts/check_testdaf_results.py), [conditional integrated mock protocol](references/testdaf-mock-protocol.md) and advanced [readiness evidence review](references/readiness-decision-protocol.md) are available. Actual full delivery requires complete reviewed materials/media/capture; no current runnable complete original bundle, official-equivalent productive TDN grading or future pass forecast is claimed. Existing ÖSD, Goethe and telc B2 workflows remain supported when selected. Mutable facts require current official verification before consequential use.
+## Start here
+
+- For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
+- For timed practice, use the response sheet for your format to keep original answers and recordings together. On a new device, check how you will save answers, play audio and record speech before opening the model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
+- For another exam, use [exam selection and practice](references/exam-alternatives.md). It covers the implemented ÖSD, Goethe and telc B2 routes and official-material coaching for telc C1 Hochschule, Goethe C1 and DSH.
+- For sources and maintenance, use the [November research review](references/exam-preparation-research.md). See the [capability table](references/scope-routing.md) for evidence and assessment boundaries. The coach helps you prepare for 4×4 or higher and report evidence by section. The official exam determines TDN.
 
 ## C1–C2 and TestDaF upgrade progress
 
@@ -231,6 +236,8 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.2 | 2026-11-16 | Development | Adds a four-section setup check, original equipment test audio and a pre-rehearsal handoff |
+| 2.1.0-dev.1 | 2026-11-16 | Development | Four-section tutoring, starter and transfer drills, public-model rehearsal with response sheets and sampled player checks for all media, current research and selected C1/DSH coaching |
 | 2.0.0 | 2026-10-13 | Complete | Stable TestDaF-first/C1–C2 package; final checks completed Oct14, original research preserved, current source comparison, 238 tests and bounded independent retests; no official-equivalent productive TDN or pass forecast |
 | 2.0.0-dev.8 | 2026-10-13 | Development | Independent TestDaF recorded-result checker, partial/combined provenance, conditional integrated mock orchestration, evidence/gap readiness and bounded calibration review, dated university comparison; 236 tests and scoped checks passed; no productive TDN grading or pass forecast |
 | 2.0.0-dev.7 | 2026-10-12 | Development | Dedicated adaptive TestDaF/C1–C2 plans, four separate section records and mandatory/elective target distinctions, feasible schedules and recovery, five examples and bounded planning research; 182 tests, repository/package validation, independent review, six bounded behavioral cases and preservation checks passed; no result checker, complete faithful mock or readiness activation |

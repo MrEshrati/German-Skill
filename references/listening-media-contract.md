@@ -8,7 +8,7 @@ Before an auditory-access judgement, confirm that the assistant can actually hea
 
 Record the source/version, copyright/access route, actual playable file or native media reference, source language, modality, speaker identities and correspondence with the task. Keep video and audio-only versions distinct. Note the actual delivered duration, sound quality, interruptions, plays, preview/post-input windows, notes/aids, prior exposure and answer changes. Unknown conditions remain unknown. Message latency does not establish listening time.
 
-Use public official audio through its authorised page/player when available. Do not reproduce provider recordings/transcripts in the repository. A linked source's availability and the fact that it was heard are separate records. Secure or leaked examination media is ineligible. Verify the complete source and key before giving an item-specific official rationale; retain unverified relationships instead of inventing them.
+Use public official audio through its authorised page/player when available. The [public practice guide](testdaf-public-practice.md) maps the formats, exact media labels and reveal controls. Do not reproduce provider recordings/transcripts in the repository. A linked source's availability and the fact that it was heard are separate records. Secure or leaked examination media is ineligible. Verify the complete source and key before giving an item-specific official rationale; retain unverified relationships instead of inventing them.
 
 ## Original bundle: specifications, without rendered audio
 
@@ -38,4 +38,4 @@ For paper P3, two official hearings belong to the original selected condition; p
 
 Keep note content and final entered/marked answers separate. Inspect whether notes retain actor, source, polarity, condition, unit and causal direction before increasing their quantity. A note burden can compete with later listening, but one omission does not establish that cause. Test a shorter note method on fresh matched material, record the changed support and actual outcome, and revisit it later. No universal abbreviation quota, optimum words per minute or fixed note language is prescribed.
 
-The sample timings/plays in the selected card describe their cited form. Instructions, buffering or source length cannot be silently subtracted or added to create a fictional module timer. Complete input and verified task conditions are required before calling an attempt a faithful simulation; that route remains pending in this development checkpoint.
+The sample timings and plays in the selected card describe their cited form. Record the actual instructions, buffering and source duration when they affect the attempt. Use the [public practice guide](testdaf-public-practice.md) for the named form and verify complete input and conditions before an integrated run.
