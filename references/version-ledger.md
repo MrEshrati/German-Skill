@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.2 |
+| Version | 2.1.0-dev.3 |
 | Snapshot date | 2026-11-16 |
 | Release state | Development |
 | Current research | [November source and delivery review](exam-preparation-research.md), including public models, playback-start checks for all 20 official media files, and alternative exams |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.3 | 2026-11-16 | Development | Adds original timed practice forms A/B, playable German listening and speaking cues, and learner-sheet media link validation |
 | 2.1.0-dev.2 | 2026-11-16 | Development | Four-section rehearsal setup check, original sound-test asset and technical recovery before opening reserved models |
 | 2.1.0-dev.1 | 2026-11-16 | Development | Four-section tutoring and fresh checks, public digital/paper model delivery with learner response sheets, source review and selected alternate-exam coaching |
 | 2.0.0 | 2026-10-13 | Complete | Stable TestDaF/C1–C2 package; Oct14 completion of current-source comparison, 238-test regression, repository/package gates and affected fresh retests; research/B2 preserved, failures/repairs/limits recorded |
@@ -244,6 +245,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-16 | 2.1.0-dev.3 |  | Adds two short, original four-section rounds with separate listening reveals, generated German speech and scoped feedback | The paired original material uses coaching timings and retains an uncalibrated practice interpretation. Original script-only banks and public full forms keep their existing provenance. Learner-side recording and a complete rehearsal still require an observed run |
 | 2026-11-16 | 2.1.0-dev.2 |  | Adds an original setup check and sound-test file for playback, timing, answer transfer and response capture | Coaching workflow only. Existing provider source dates and model-specific controls retain their authority. A completed setup check supports a learner-side pilot, whose result is still to be observed |
 | 2026-11-16 | 2.1.0-dev.1 | TD-D-01, TD-D-02, TD-P-01, TD-P-02, RESULT-C-02, MOCK-C-01 | Rechecked public delivery routes and controlling format/evaluation guidance, integrated four-section tutoring and additional official-material coaching | Historical source baselines retain their dates. [November research](exam-preparation-research.md) records PDF/linked-media checks and playback limits |
 | 2026-10-13 | 2.0.0 | TD-D-01, TD-D-02, TD-P-01, TD-P-02, OSD-MODEL-2026, OSD-WRITE-2024, OSD-SPEAK-2026 | Current source comparisons; trim duplicate routing; qualify technical-defect exception; guard retired core TestDaF sources; withhold receptive answers including submission examples; preserve strict release gate | Controlling numeric rules unchanged in actual reviews; locator/current-model link decisions recorded separately. Historical source IDs/dates and research limits retained; final failures, repairs, raw responses and validation recorded in release-evidence-2.0.0.md |

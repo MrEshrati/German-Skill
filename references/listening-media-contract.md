@@ -14,6 +14,8 @@ Use public official audio through its authorised page/player when available. The
 
 The [learner sheets](academic-listening-practice.md), [private intended stimuli](original-listening-stimuli.md) and [coach keys](academic-listening-keys.md) are original, fictional training. Their media state is **Specification only**. This checkpoint includes no playable recording or video of those scripts. Text-grounded keys have been authored for intended propositions; they are not verified against an actual performed recording, acoustic cue, timestamp, difficulty scale or provider score.
 
+The [short original four-section forms](testdaf-mini-rehearsal.md) have separately authored and rendered audio. Follow their own media record and confirm the actual input before auditory diagnosis.
+
 Choose the applicable mode before showing content:
 
 1. **Actual audio/video practice:** use a complete, accessible recording that has been checked against the chosen stimulus/task. Withhold the intended transcript and key before the first attempt. Follow the selected verified format's playback rule only when reproducing that condition; otherwise declare the changed practice condition. Collect the unchanged response before feedback.

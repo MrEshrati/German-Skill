@@ -531,7 +531,12 @@ def _validate_paths(root: pathlib.Path, issues: list[Issue], required_files: Ite
         if not (root / required).is_file():
             issues.append(Issue("MISSING_FILE", required, "required file is absent"))
 
-    markdown_paths = [root / "SKILL.md", root / "README.md", *(root / "references").glob("*.md")]
+    markdown_paths = [
+        root / "SKILL.md",
+        root / "README.md",
+        *(root / "references").glob("*.md"),
+        *(root / "assets").glob("*.md"),
+    ]
     for path in markdown_paths:
         if not path.is_file():
             continue

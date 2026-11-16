@@ -1,6 +1,6 @@
 # Coach German
 
-Current version: **2.1.0-dev.2** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.3** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-16**
 
@@ -11,6 +11,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 ## Start here
 
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
+- For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
 - For timed practice, use the response sheet for your format to keep original answers and recordings together. On a new device, check how you will save answers, play audio and record speech before opening the model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
 - For another exam, use [exam selection and practice](references/exam-alternatives.md). It covers the implemented ÖSD, Goethe and telc B2 routes and official-material coaching for telc C1 Hochschule, Goethe C1 and DSH.
 - For sources and maintenance, use the [November research review](references/exam-preparation-research.md). See the [capability table](references/scope-routing.md) for evidence and assessment boundaries. The coach helps you prepare for 4×4 or higher and report evidence by section. The official exam determines TDN.
@@ -236,6 +237,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.3 | 2026-11-16 | Development | Two short four-section practice forms, locally rendered listening and speaking audio, and validation for links in learner materials |
 | 2.1.0-dev.2 | 2026-11-16 | Development | Adds a four-section setup check, original equipment test audio and a pre-rehearsal handoff |
 | 2.1.0-dev.1 | 2026-11-16 | Development | Four-section tutoring, starter and transfer drills, public-model rehearsal with response sheets and sampled player checks for all media, current research and selected C1/DSH coaching |
 | 2.0.0 | 2026-10-13 | Complete | Stable TestDaF-first/C1–C2 package; final checks completed Oct14, original research preserved, current source comparison, 238 tests and bounded independent retests; no official-equivalent productive TDN or pass forecast |

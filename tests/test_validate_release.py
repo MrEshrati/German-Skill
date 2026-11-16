@@ -272,6 +272,10 @@ class ReleaseValidationTests(unittest.TestCase):
         )
         self._assert_only_issue("BROKEN_ROUTED_RESOURCE", "SKILL.md")
 
+    def test_missing_audio_from_learner_sheet_is_rejected(self):
+        (self.repo / "assets/testdaf-mini-a-hoeren.mp3").unlink()
+        self._assert_only_issue("BROKEN_LOCAL_LINK", "assets/testdaf-mini-form-a.md")
+
     def test_duplicate_source_id_is_rejected(self):
         lines, row_index = self._first_table_data_row(
             LEDGER, "## Active source ledger"

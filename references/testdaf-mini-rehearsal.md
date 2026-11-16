@@ -1,0 +1,73 @@
+# Two original four-section TestDaF practice rounds
+
+Use [Form A](../assets/testdaf-mini-form-a.md) for a first timed round and keep [Form B](../assets/testdaf-mini-form-b.md) unseen for a later check. Each has one short task in every section. These are coached practice rounds with different topics and uncalibrated difficulty. Set aside about 35–40 minutes for the tasks and immediate handoff. Use the [public-model rehearsal](testdaf-public-practice.md) for complete provider forms and exact model conditions.
+
+## Deliver and collect the attempt
+
+1. Ask which delivery mode fits the learner's booked format. Preserve typed digital responses or paper-style working and transferred answers. Use the [equipment check](testdaf-rehearsal-pilot.md) for a new device. Test playable sound and microphone capture without previewing the first source. The original media here uses synthetic German speech. The coach should verify the actual played input and record access before making sound-dependent judgements.
+2. Send only the learner's selected form. Each form links to a separate listening response sheet. Open it after the audio, or after both plays in the paper-style variant. The response method remains a shortened summary-selection exercise in either variant. Let the learner use the planned timer, keep the first answers and save the first written response at the deadline. Log any revisits or access to a transcript.
+3. For Sprechen, play the contribution once, let the learner prepare, then play the separate cue and begin capture. The same synthetic voice performs both files. Their order identifies the source and cue. Keep the original audio, or mark the attempt text rehearsal when actual response capture is unavailable. Record interruption and assistance. Apply the [recorded-response controls](testdaf-speaking-control.md) for clean stops and missing capture.
+4. Freeze the learner's first submission before using the private key below. Give two receptive counts for the actual items and qualitative writing and speaking feedback. A missing source or inaccessible original recording limits the affected evidence. It does not establish a learner omission. For the follow-up, keep chosen conditions consistent where possible and compare specific errors or skills, such as source limits or speaker attribution. Use a fresh full-model task where the decision needs longer evidence.
+
+| Section | Preserve | Compare on the next round |
+| --- | --- | --- |
+| Lesen | Five first final classifications and timing | Supported vs contradicted vs unassessed claims, sample scope |
+| Hören | The two selected statements, source link, plays, reveal timing and notes | Final recognition of the measured fact, scope and decision status |
+| Schreiben | Complete first typed or handwritten text and actual conditions | Accurate rate and count comparison, coverage, limitation and organisation |
+| Sprechen | Actual recorded response, source, cue and phase log | Attributed proposal and reasons, own position and intelligibility where the audio is accessible |
+
+## Media and verification
+
+**Produced 2026-11-16.** All five tracks were generated locally from the original text below with Piper 1.8.0 and the German Thorsten medium voice from `piper-voices` v1.0.0. The voice card identifies its training data as CC0. Exports are mono MP3. The voice model SHA-256 is `7e64762d8e5118bb578f2eea6207e1a35a8e0c30595010b666f983fc87bb7819`. [Piper project](https://github.com/OHF-Voice/piper1-gpl) · [Voice model and origin](https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0/de/de_DE/thorsten/medium)
+
+| Track | Decoded duration | SHA-256 |
+| --- | ---: | --- |
+| `testdaf-mini-a-hoeren.mp3` | 41.35 s | `c9e2b5c0d0941fdcaccc62b7f1f4badf2b9edf5a0b6600e824a2b2495047a4be` |
+| `testdaf-mini-b-hoeren.mp3` | 39.35 s | `04acfb0c1b1a625d81f7f0de4b3893c3d2932362f1c633133c49031cb8e1def5` |
+| `testdaf-mini-a-sprechen-quelle.mp3` | 27.62 s | `dae82eb840a152800d464bfbc921b851c8e8c76f41cc7cec94f8ac93ed543a9c` |
+| `testdaf-mini-b-sprechen-quelle.mp3` | 31.47 s | `812ead148f7f70f45373eb4ecad80cb762af525987378b33c82c2de61686218d` |
+| `testdaf-mini-sprechen-signal.mp3` | 8.43 s | `3952c153021e454443bbef5d0fd2f591175a5b4e29251f5ad2b6a671128ab181` |
+
+All final files decoded with leading and trailing headroom. The local German Whisper base check recovered the scoped study outcomes, proposed actions, and the cue's request for the proposal, two reasons, and the learner's own justified view. Some words and inflections were imperfect in the automated transcript. Use the intended scripts to check key claims and confirm the performed audio in the intended setup. A listener has yet to audit complete audibility, pronunciation, or pace. [Offline speech recognition reference](https://k2-fsa.github.io/sherpa/onnx/pretrained_models/whisper/export-onnx.html)
+
+## Private key and feedback guide
+
+Withhold this section and the intended audio wording before the relevant attempt. Count receptive answers within this original exercise. If the learner marks the wrong number in Hören, record both the underlying selections and response-control issue. Do not use these counts to estimate TDN.
+
+### Form A
+
+- **Lesen.** 1 belegt by the first paragraph. 2 widersprochen because 31 of all 72 is under half. 3 offen because text quality was unmeasured. 4 widersprochen because the comparison is planned for later. 5 belegt by that follow-up plan.
+- **Hören.** Mark 2 and 4. The boxes and count relate to Campus Nord only. The study did not track theft. The afternoon count and proposed further trial are supported.
+- **Schreiben.** The in-person group had more attenders (90 vs 60), while the video group had the higher attendance rate (75% vs 60%). Keep rates relative to registered people and treat attendance separately from presentation quality. Accept either justified paper-style recommendation, including a conditional trial. For digital synthesis prioritize a question-focused account and source limits rather than an independent policy recommendation.
+- **Sprechen.** The proposal is to develop shared digital flashcards. The two reasons are mutual review of explanations and reusable material for later cohorts. The speaker also values voluntary participation and a trial in one module. Check whether the learner attributes the reasons accurately, marks their own stance and explains it. Either stance is acceptable.
+
+### Form B
+
+- **Lesen.** 1 widersprochen because cleaning energy was not measured. 2 belegt because 336 of 420 is a majority. 3 widersprochen because the administration has yet to decide. 4 offen because the count did not track individual repeats. 5 belegt by the stated evaluation plan.
+- **Hören.** Mark 3 and 5. The study checked no neighbourhood bottle sales. No permanent installation has been decided. The two buildings, measured water usage and proposed third building are supported.
+- **Schreiben.** The later slot had more attenders (48 vs 36), while the morning had the higher rate (60% vs 40%). Keep both group bases explicit. Attendance supplies no later exam effect, and the reasons for attendance are still uncollected. Accept either justified paper-style recommendation. In digital synthesis look for a faithful connection between the data and the research limits.
+- **Sprechen.** The proposal is to hold monthly short talks about final projects. The two reasons are finding possible research topics and practising explanation to audiences outside one's field. The speaker wants no recordings and proposes testing two dates. Check attributed reasons versus the learner's own stance and justification.
+
+## Private intended wording for the five recordings
+
+The track names identify the associated assets. The text in each quotation is original and supplies the wording used for rendering. Give the text at the source phase only when conducting an explicit text adaptation.
+
+### testdaf-mini-a-hoeren
+
+> Im vergangenen Wintersemester hat die Hochschule probeweise zwölf abschließbare Fahrradboxen aufgestellt. Der Versuch fand nur am Campus Nord statt. Die anderen Standorte waren nicht beteiligt. Zwei studentische Hilfskräfte zählten an ausgewählten Nachmittagen, wie viele Boxen zu diesem Zeitpunkt verschlossen waren. Aus der Zählung geht nicht hervor, wie lange einzelne Fahrräder in den Boxen blieben. Die Hochschule hat keine Daten über Fahrraddiebstähle gesammelt. Deshalb ist offen, ob die Zahl der Diebstähle gesunken ist. Die Projektleitung empfiehlt einen weiteren befristeten Versuch im Sommersemester. Sie möchte dann auch morgens zählen und unterschiedliche Wochentage vergleichen. Ob die Boxen auf Dauer bleiben, ist noch offen.
+
+### testdaf-mini-b-hoeren
+
+> Im vergangenen Sommersemester stellte die Hochschule in zwei Lehrgebäuden Wasserspender auf. Für diesen befristeten Versuch erfasste das Team über die Zähler an den Geräten, wie viel Wasser dort entnommen wurde. Die Messung zeigt allerdings nicht, wie viele verschiedene Personen dort ihre Flaschen auffüllten. Angaben zum Verkauf von Einwegflaschen wurden im Viertel überhaupt nicht erhoben. Daher lässt sich aus dem Versuch nicht ableiten, ob weniger Einwegflaschen gekauft wurden. Die Projektleitung plant einen weiteren Versuch in einem dritten Lehrgebäude. Dort sollen zusätzlich unterschiedliche Semesterwochen verglichen werden. Über einen dauerhaften Einbau an allen Standorten wurde noch nicht entschieden.
+
+### testdaf-mini-a-sprechen-quelle
+
+> Ich schlage vor, digitale Lernkarten zu einigen Grundbegriffen gemeinsam zu erstellen. Dadurch könnten Studierende ihre Erklärungen gegenseitig überprüfen, und spätere Gruppen hätten einen Ausgangspunkt, statt jedes Semester von vorn anzufangen. Die Karten sollten aber freiwillig bleiben. Wer seine Lernnotizen nicht teilen möchte, darf daraus keinen Nachteil haben. Ich würde das Angebot zunächst nur in einem Modul erproben und nach der ersten Prüfungsphase Rückmeldungen einholen.
+
+### testdaf-mini-b-sprechen-quelle
+
+> Ich würde einmal im Monat kurze Vorträge zu Abschlussarbeiten anbieten. Wer gerade ein Thema sucht, könnte erfahren, welche Fragen andere untersuchen. Außerdem könnten Studierende lernen, ihr eigenes Vorhaben auch für Menschen außerhalb ihres Spezialgebiets verständlich zu erklären. Ich würde die Vorträge aber nicht aufzeichnen. Einige möchten noch keine vorläufigen Ergebnisse öffentlich zugänglich machen. Deshalb sollte der Fachbereich zunächst zwei Termine erproben und danach fragen, ob das Angebot für verschiedene Studienphasen hilfreich ist.
+
+### testdaf-mini-sprechen-signal
+
+> Nennen Sie den Vorschlag und zwei Gründe aus dem Beitrag. Sagen Sie, ob Sie dem Vorschlag zustimmen. Erklären Sie, warum.

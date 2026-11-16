@@ -58,6 +58,8 @@ Start with the [four-section equipment check](testdaf-rehearsal-pilot.md). It pr
 
 The development setup check was verified against all four section rows and its entry-point link. The bundled PCM file decodes to five seconds and contains the expected low–high–low sequence and silent intervals. The repository validator and 47 focused tests passed. Running the setup in an actual rehearsal environment remains a separate observed check.
 
+The workspace now has two [short original four-section rounds](testdaf-mini-rehearsal.md) with five local German recordings, separate listening reveals, writing data, and private feedback. The learner can practise once before opening the official demo and use the other form to check transfer. The files were decoded and compared with the intended wording through a local transcription check. The repository validator, 48 focused tests and both forms' inventory and checksum checks passed. Learner playback and response capture remain part of the first actual pilot.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.
