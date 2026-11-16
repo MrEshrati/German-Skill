@@ -1,8 +1,8 @@
 # Private original speaking cue/source specifications
 
-Media state: **Specification only**. These original German scripts have no rendered recording, measured duration, played-audio attestation or acoustic review. They specify fixed fictional interlocutor cues, not a live examiner conversation. Use [control](testdaf-speaking-control.md) and the selected digital/paper card's actual phase order. The [learner prompts](academic-speaking-practice.md) supply written situations/inputs. The [coach guide](academic-speaking-coach-guide.md) stays private before an attempt.
+Media state: **Rendered synthetic**. These original German scripts document the fictional interlocutor cues and source contributions in the [speaking audio guide](testdaf-speaking-audio.md). Use [control](testdaf-speaking-control.md) and the selected digital or paper phase order. The [learner prompts](academic-speaking-practice.md) supply written situations and inputs. Keep these scripts and the [coach guide](academic-speaking-coach-guide.md) private before an attempt.
 
-A future recording producer must verify correspondence, source proposition accuracy, fixed speaker identity, intelligibility, actual duration and cue placement; record actual generation and hearing evidence separately. Do not match an unrendered source to a demo's audio duration by assertion. D4/D6 source contributions belong at their selected source-listening phases. Original digital response cues use the card's declared coaching adaptation after the last preparation/read phase and before capture, without a further unlabelled planning interval; that placement is not a verified live-platform slot. Paper response cues follow its verified sample sequence. In text study, show the relevant source/cue only at that phase and label the substitution. No original audible fluency or pronunciation can be assessed from these scripts.
+D4/D6 source contributions belong at their selected source-listening phases. Original digital response cues follow the last preparation or reading phase and immediately precede capture as a coaching adaptation. Paper response cues follow the public sample sequence. In text study, show the relevant source or cue only at that phase and label the substitution. Use actual playback, source attribution and learner capture for auditory and sound feedback.
 
 ## D1 — Advice cue
 
@@ -12,7 +12,7 @@ A future recording producer must verify correspondence, source proposition accur
 
 ## D2 — Options cue
 
-**Fixed cue:** „Beide Jobs würden mir finanziell helfen. Welches Angebot würdest du unter meinen Bedingungen wählen, und warum?“
+**Fixed cue:** „Beide Jobs bringen mir gleich viel Geld. Welches Angebot passt besser zu meiner Situation? Warum?“
 
 **Correspondence:** Preserve equal income and the unresolved Pflichtseminar conflict; do not invent an exemption.
 
@@ -24,7 +24,7 @@ A future recording producer must verify correspondence, source proposition accur
 
 ## D4 — Graphic comparison source and cue
 
-**Source contribution, fictional student:** „Zwischen 2024 und 2026 ist die Präferenz für Online-Lernräume von 25 auf 35 Prozent gestiegen. Deshalb sollten wir alle offenen Lernbereiche schließen und durch Online-Angebote ersetzen. Die höhere Quote belegt außerdem, dass digitales Lernen zu besseren Prüfungsergebnissen führt.“
+**Source contribution, fictional student:** „Im Jahr 2024 lag die Präferenz für Online-Lernräume bei 25 Prozent. Im Jahr 2026 stieg sie auf 35 Prozent. Deshalb sollten wir alle offenen Lernbereiche schließen und durch Online-Angebote ersetzen. Die höhere Quote belegt außerdem, dass man mit digitalen Angeboten bessere Prüfungsergebnisse erzielt.“
 
 **Fixed response cue:** „Vergleichen Sie den Beitrag mit der Grafik und erläutern Sie Ihren Standpunkt zum Vorschlag.“
 
@@ -32,17 +32,17 @@ A future recording producer must verify correspondence, source proposition accur
 
 ## D5 — Presentation cue
 
-**Fixed cue:** „Bitte stellen Sie das Thema anhand der Gliederungsimpulse vor und erläutern Sie Ihren Vorschlag.“
+**Fixed cue:** „Bitte stellen Sie das Thema anhand der Punkte in Ihrer Gliederung vor. Erläutern Sie dabei Ihren Vorschlag.“
 
 **Correspondence:** The written topic/outline is complete on the learner sheet. No prepared model or follow-up argument is supplied by the coach.
 
 ## D6 — Argument source and cue
 
-**Source contribution, fictional student:** „Ich finde reservierbare Gruppenräume sinnvoll. Wer lange zur Hochschule fährt, könnte dadurch Treffen verlässlicher planen. Wenn eine Gruppe nicht kommt, sollte die Buchung nach kurzer Zeit verfallen, damit der Raum wieder frei wird. Eine vollständige Reservierungspflicht würde ich aber ablehnen: Dann könnten spontane Gruppen ausgeschlossen werden. Außerdem sollten nur notwendige Kontaktdaten gespeichert und nach dem Termin gelöscht werden. Mein Vorschlag wäre deshalb, zunächst einen Teil der Räume reservierbar zu machen und den Versuch auszuwerten. Ob diese Regel das Lernen verbessert, wissen wir bisher nicht.“
+**Source contribution, fictional student:** „Ich halte es für sinnvoll, wenn man Gruppenräume buchen kann. Wer lange zur Hochschule fährt, könnte dadurch Treffen verlässlicher planen. Wenn eine Gruppe nicht kommt, sollte die Buchung nach kurzer Zeit verfallen, damit der Raum wieder frei wird. Eine vollständige Reservierungspflicht würde ich aber ablehnen: Dann könnten spontane Gruppen ausgeschlossen werden. Speichern sollte man nur die Kontaktdaten, die man wirklich braucht. Nach dem Termin sollte man sie löschen. Mein Vorschlag wäre deshalb, zunächst einen Teil der Räume reservierbar zu machen und den Versuch auszuwerten. Ob die Regel den Studierenden beim Lernen hilft, wissen wir bisher nicht.“
 
-**Fixed response cue:** „Geben Sie die Argumente wieder und nehmen Sie anschließend selbst Stellung.“
+**Fixed response cue:** „Fassen Sie die Argumente zusammen. Nehmen Sie anschließend selbst Stellung.“
 
-**Correspondence:** Preserve the speaker's support for a partial evaluated trial, both access and privacy conditions and the explicit unknown learning effect. It is one attributed contribution, not established empirical evidence. Keep the transcript private until the source phase of declared text study; no sample-duration claim until a rendition is actually measured.
+**Correspondence:** Preserve the speaker's support for a partial evaluated trial, both access and privacy conditions and the explicit unknown learning effect. Attribute these proposals to the fictional speaker. Keep the transcript private until the source phase of declared text study. Use the measured clip duration when scheduling original practice.
 
 ## D7 — Criticism cue
 
@@ -52,7 +52,7 @@ A future recording producer must verify correspondence, source proposition accur
 
 ## P1 — Telephone cue
 
-**Fixed cue:** „Hochschulbibliothek, guten Tag. Was kann ich für Sie tun?“
+**Fixed cue:** „Guten Tag, hier ist die Bibliothek der Hochschule. Was kann ich für Sie tun?“
 
 **Correspondence:** This fixed opening elicits the learner's introduction, purpose and questions. Do not improvise answers to their questions inside the neutral attempt.
 
@@ -76,13 +76,13 @@ A future recording producer must verify correspondence, source proposition accur
 
 ## P5 — Advice between alternatives cue
 
-**Fixed cue:** „Ich kann mich zwischen dem Homeoffice und dem Labor nicht entscheiden. Was würdest du mir unter diesen Bedingungen raten?“
+**Fixed cue:** „Welchen der beiden Jobs würdest du mir empfehlen? Was sollte ich dabei beachten?“
 
 **Correspondence:** Work and travel time are distinct; the unknown shift arrangement remains open.
 
 ## P6 — Hypothesis cue
 
-**Fixed cue:** „Wie könnten Sie die unterschiedlichen Angaben erklären, und welche Folgen könnten sich für die Planung von Lernräumen ergeben?“
+**Fixed cue:** „Wie könnten Sie die Unterschiede in der Grafik erklären? Welche Folgen könnte das für die Planung von Lernräumen haben?“
 
 **Correspondence:** This cue requests hypotheses, not proof of causes; preserve independent sample and preference limits in the written data note.
 

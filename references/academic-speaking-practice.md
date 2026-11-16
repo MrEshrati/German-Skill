@@ -2,7 +2,7 @@
 
 All situations, viewpoints, texts and data below are coach-created teaching inputs, not official tasks, rated anchors or difficulty-calibrated tests. These short stimuli train communicative functions; their length and complexity do not reproduce a live form. Select a format/task using the [digital](testdaf-speaking-digital.md) or [paper](testdaf-speaking-paper.md) card and [recorded-practice control](testdaf-speaking-control.md). Exact timings belong to the selected verified card; a chosen untimed/shortened window is a declared practice adaptation. Wider C2 development is optional for the four-section admission target.
 
-The [private cue/source specifications](original-speaking-stimuli.md) have **Specification only** status: no recording has been produced or heard. Use actual reviewed cue/source audio for auditory practice, or explicitly chosen text-mode rehearsal. Provide a hearing-source transcript only at its source phase in text study; record the assistance. Do not invent playback or evaluate sound from typed answers. Keep the [coach guidance](academic-speaking-coach-guide.md) private until the unchanged original is captured.
+Use the [speaking audio guide](testdaf-speaking-audio.md) to play the fixed cue for any task and the source contribution for D4 or D6. The recordings use a synthetic German voice. For text rehearsal, show the relevant cue or source script only at its assigned phase and log the substitution. Report actual playback and use a usable learner recording for sound feedback. Keep the [coach guidance](academic-speaking-coach-guide.md) private until the unchanged original is captured.
 
 Before starting, record task/format, response modality, timing source, prior exposure, aids/notes/model access and capture. Preserve the original and every source before feedback. D4/P3/P6 share the graph below; later use is familiar-input practice, not another fully unseen transfer test. D3/D6 also share the booking theme, so topical familiarity remains explicit.
 
@@ -10,7 +10,7 @@ Before starting, record task/format, response modality, timing source, prior exp
 
 **Situation:** Eine neue Kommilitonin pendelt zur Universität. In der Vorlesung schreibt sie so viele Sätze ab, dass sie wichtige Zusammenhänge verpasst. Nach der Vorlesung hat sie zehn Minuten Zeit, bevor ihr Zug fährt.
 
-**Auftrag:** Antworten Sie der Kommilitonin. Empfehlen Sie ein praktikables Vorgehen beim Mitschreiben und begründen Sie es anhand ihrer Zeitbedingungen. Ein eigenes Beispiel darf hypothetisch sein. Die feste Gesprächsfrage kommt als Cue aus der Spezifikation; dies ist keine improvisierte Partnerdiskussion.
+**Auftrag:** Antworten Sie der Kommilitonin. Empfehlen Sie ein praktikables Vorgehen beim Mitschreiben und begründen Sie es anhand ihrer Zeitbedingungen. Ein eigenes Beispiel darf hypothetisch sein. Spielen Sie die feste Gesprächsfrage nach der Vorbereitung ab und nehmen Sie anschließend Ihre Antwort auf.
 
 ## D2 — Optionen abwägen
 
@@ -30,7 +30,7 @@ Before starting, record task/format, response modality, timing source, prior exp
 
 ## D4 — Informationen abgleichen, Stellung nehmen
 
-Betrachten Sie die folgende Originalgrafik während der ausgewählten Vorschauphase. Danach folgt der fiktive Beitrag aus der privaten Stimulus-Spezifikation als tatsächliche Aufnahme oder erklärte Textalternative.
+Betrachten Sie die folgende Originalgrafik während der ausgewählten Vorschauphase. Spielen Sie danach den fiktiven Beitrag aus der [Audioübersicht](testdaf-speaking-audio.md#digital) ab. Für eine deklarierte Textübung stellt der Coach den Beitrag in dieser Phase bereit.
 
 ![Fiktive Lernortpräferenzen](../assets/testdaf-speaking-learning-spaces.svg)
 
@@ -54,7 +54,7 @@ Betrachten Sie die folgende Originalgrafik während der ausgewählten Vorschauph
 
 ## D6 — Argumente wiedergeben, Stellung nehmen
 
-**Situation:** In einer studentischen Sitzung hören Sie einen fiktiven Beitrag zur Reservierung von Gruppenräumen. Der Beitrag liegt in der privaten Stimulus-Spezifikation und wird erst in der ausgewählten Quellenphase zugänglich.
+**Situation:** In einer studentischen Sitzung hören Sie einen fiktiven Beitrag zur Reservierung von Gruppenräumen. Spielen Sie den Beitrag aus der [Audioübersicht](testdaf-speaking-audio.md#digital) in der Quellenphase ab.
 
 **Auftrag:** Geben Sie die relevanten Argumente mit klarer Attribution wieder und erläutern Sie anschließend Ihren eigenen Standpunkt mit Begründung und einer angemessenen Einschränkung. Die Hörquelle ist kein Dialog, auf den der Coach mit neuen Argumenten reagieren darf.
 

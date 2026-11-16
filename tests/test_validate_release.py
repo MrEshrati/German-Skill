@@ -1141,7 +1141,7 @@ class ReleaseValidationTests(unittest.TestCase):
         (self.repo / path).unlink()
         self._assert_has_issue("MISSING_FILE", path)
 
-    def test_unproduced_speaking_media_cannot_be_labelled_verified(self):
+    def test_synthetic_speaking_media_cannot_be_labelled_verified(self):
         original = self._read(SPEAKING_INDEX)
         for media in ("Verified audio", "Recorded", ""):
             with self.subTest(media=media):
@@ -1151,6 +1151,14 @@ class ReleaseValidationTests(unittest.TestCase):
                 lines[index] = self._render_row(cells)
                 self._write_lines(SPEAKING_INDEX, lines)
                 self._assert_only_issue("UNVERIFIED_SPEAKING_MEDIA", SPEAKING_INDEX)
+
+    def test_rendered_speaking_media_require_the_cue_and_any_source_clip(self):
+        cue = "assets/testdaf-speaking-audio/p5-cue.mp3"
+        source = "assets/testdaf-speaking-audio/d4-source.mp3"
+        (self.repo / cue).unlink()
+        (self.repo / source).write_bytes(b"")
+        self._assert_has_issue("MISSING_SPEAKING_AUDIO", cue)
+        self._assert_has_issue("MISSING_SPEAKING_AUDIO", source)
 
     def test_empty_or_hidden_speaking_control_and_research_are_rejected(self):
         for path, code in (("references/testdaf-speaking-control.md", "EMPTY_SPEAKING_CONTROL"),

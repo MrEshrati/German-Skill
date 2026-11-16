@@ -30,6 +30,8 @@ No outside aids are permitted. The current FAQ identifies shared-room microphone
 
 Before beginning, retain the selected task, complete graph/input, fictional cue, preparation and speech conditions, exposure to examples, notes and aids, and the actual capture capability. State whether the learner has usable audio and a reliable timer. A typed rehearsal remains text evidence; chat latency does not measure preparation, speech rate or pause length.
 
+Use the [paper speaking audio guide](testdaf-speaking-audio.md#paper) to play the selected original interlocutor cue after the learner's preparation window.
+
 Present the task before functional hints or a model. In a declared neutral attempt, deliver only procedure, the unchanged task and cue, and agreed timing controls; do not become a responsive discussion partner, ask leading follow-ups or correct content during the answer. Lock the unchanged attempt before feedback. Record assistance, pauses, restarts and capture uncertainty separately.
 
 The following procedures and German phrases are **original coaching suggestions**, not official answer templates, rating anchors or compulsory constructions. Select phrases that fit the actual role; a concise accurate response can be stronger than an ornate one. The C1/C2 extensions develop precision and flexibility without adding C2 requirements to the default four-section TDN-4 target. Use a fresh topic/input with reduced support to test transfer; repeated polished versions show rehearsal.

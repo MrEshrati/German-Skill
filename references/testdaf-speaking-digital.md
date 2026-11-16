@@ -26,6 +26,8 @@ Execute the selected task's ordered phase queue. Do not put all source input bef
 
 **Original-practice cue adaptation:** The inspected materials do not establish a complete timed placement for each fictional response cue. For the supplied original D1–D7 tasks, place the fixed response cue after the last preparation/read phase and before response capture, preserving the table's source-phase order. Declare this added coaching phase and record its actual duration or unknown timing; it is not a verified live-platform slot, extra official preparation entitlement or part of a faithful full simulation. For D3, withdraw the source after the combined reading/preparation phase where feasible; the cue does not re-expose it. Do not give a further unlabelled planning interval after the cue.
 
+For original practice, the [speaking audio guide](testdaf-speaking-audio.md#digital) links the seven cues and the separate D4/D6 contributions. Use each original contribution's own measured duration.
+
 ## Conduct, access and public assessment limits
 
 The conduct FAQ describes an initial interface introduction, headset/microphone check, note paper and time display; candidates may hear others speaking in the room. It prohibits dictionaries/learning materials. [SPEAK-D-06, “Wie läuft…”, “Sind Hilfsmittel erlaubt?”] BVB §5 requires preparation using the portal introduction and says no further control instruction or candidate interruption for control questions is available. Retain this wording difference. Note paper comes from the invigilator; candidates supply a ballpoint pen and may not carry personal electronic aids. [SPEAK-D-07, §§5,6.9,6.11; SPEAK-D-08, rules 9–11]

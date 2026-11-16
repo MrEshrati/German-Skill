@@ -1291,7 +1291,8 @@ def _validate_speaking_sources(texts: dict[str, str], as_of: dt.date, issues: li
     return source_ids
 
 
-def _validate_speaking_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
+def _validate_speaking_coverage(root: pathlib.Path, texts: dict[str, str], source_ids: set[str],
+                                issues: list[Issue]) -> None:
     """Check active routes and media disclosure, not sound, delivery behaviour or TDN."""
     path = "references/speaking-provider-cards.md"
     active = {resource: _active_markdown(texts.get(resource, "")) for resource in SPEAKING_FILES}
@@ -1316,9 +1317,16 @@ def _validate_speaking_coverage(texts: dict[str, str], source_ids: set[str], iss
                     "references/academic-speaking-coach-guide.md")
         if not name or (card, learner, stimulus, guide) != expected:
             issues.append(Issue("SPEAKING_ROUTE_MISMATCH", path, task))
-        if media != "Specification only":
+        if media == "Rendered synthetic":
+            tracks = ("cue", "source") if task in {"D4", "D6"} else ("cue",)
+            for track in tracks:
+                asset = f"assets/testdaf-speaking-audio/{task.lower()}-{track}.mp3"
+                clip = root / asset
+                if not clip.is_file() or not clip.stat().st_size:
+                    issues.append(Issue("MISSING_SPEAKING_AUDIO", asset, f"{task} needs a nonempty {track} clip"))
+        elif media != "Specification only":
             issues.append(Issue("UNVERIFIED_SPEAKING_MEDIA", path,
-                                f"{task}: this bundle contains specifications, not verified recordings"))
+                                f"{task}: expected Specification only or Rendered synthetic"))
         for resource in expected:
             section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",
                                 active[resource], re.MULTILINE | re.DOTALL)
@@ -1777,7 +1785,7 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         for duplicate in source_ids & speaking_ids:
             issues.append(Issue("DUPLICATE_SOURCE_ID", SPEAKING_LEDGER, duplicate))
         source_ids.update(speaking_ids)
-        _validate_speaking_coverage(texts, source_ids, issues)
+        _validate_speaking_coverage(root, texts, source_ids, issues)
     if PLAN_LEDGER in texts:
         plan_ids = _validate_plan_sources(texts, as_of, issues)
         for duplicate in source_ids & plan_ids:

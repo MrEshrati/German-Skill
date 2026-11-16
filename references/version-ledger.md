@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.3 |
+| Version | 2.1.0-dev.4 |
 | Snapshot date | 2026-11-16 |
 | Release state | Development |
 | Current research | [November source and delivery review](exam-preparation-research.md), including public models, playback-start checks for all 20 official media files, and alternative exams |
@@ -49,7 +49,7 @@ The Oct-13 final controlling-source rechecks are recorded separately in [TestDaF
 
 ## Profile registry
 
-This registry records whole-profile eligibility and separate provider snapshots. `Research-only` profiles permit dated context but do not enable complete simulation, grading or readiness. The capability table separately enables reading and conditional listening routes, whose cards and independent ledgers each own an Oct-9 review, and writing strategies/practice/formative feedback with a separate Oct-10 review. Listening source inspection does not attest audio playback; original media remains Specification only. Writing-source and anchor inspection does not establish official-equivalent productive scoring or advanced calibration. The separate recorded-speaking route owns its Oct-11 source review, fixed-cue/control contract and audio/text safeguards. Its original cue/source recordings are unproduced and unheard; the original SVG was rendered and inspected. Actual C2 interaction requires attributable reciprocal turns rather than fictional recorded cues. The Oct-12 final validation and checked completion do not refresh source dates. Source freshness is assessed against each actual retrieval/review; the integration date cannot erase age.
+This registry records whole-profile eligibility and separate provider snapshots. `Research-only` profiles permit dated context but do not enable complete simulation, grading or readiness. The capability table separately enables reading and conditional listening routes, whose cards and independent ledgers each own an Oct-9 review, and writing strategies/practice/formative feedback with a separate Oct-10 review. Listening source inspection does not attest audio playback; original media remains Specification only. Writing-source and anchor inspection does not establish official-equivalent productive scoring or advanced calibration. The separate recorded-speaking route owns its Oct-11 source review, fixed-cue/control contract and audio/text safeguards. That review rendered and inspected the original SVG. The later [November guide](testdaf-speaking-audio.md) records production and technical checks for synthetic practice audio. Actual C2 interaction requires attributable reciprocal turns rather than fictional recorded cues. The Oct-12 final validation and checked completion do not refresh source dates. Source freshness is assessed against each actual retrieval/review; the integration date cannot erase age.
 
 | Profile | Resource | Source ledger | Snapshot | Status |
 | --- | --- | --- | --- | --- |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.4 | 2026-11-16 | Development | Bundles fourteen original speaking cues and separate D4/D6 contributions with recorded durations, a timed delivery guide and missing-audio checks |
 | 2.1.0-dev.3 | 2026-11-16 | Development | Adds original timed practice forms A/B, playable German listening and speaking cues, and learner-sheet media link validation |
 | 2.1.0-dev.2 | 2026-11-16 | Development | Four-section rehearsal setup check, original sound-test asset and technical recovery before opening reserved models |
 | 2.1.0-dev.1 | 2026-11-16 | Development | Four-section tutoring and fresh checks, public digital/paper model delivery with learner response sheets, source review and selected alternate-exam coaching |
@@ -245,6 +246,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-16 | 2.1.0-dev.4 |  | Adds [audio for every original speaking task](testdaf-speaking-audio.md), phase-specific delivery and a nonempty-clip check | Original media use one synthetic German voice. Local decoding and transcription checked the clips. Human intelligibility and learner-side playback and capture still need an observed pilot |
 | 2026-11-16 | 2.1.0-dev.3 |  | Adds two short, original four-section rounds with separate listening reveals, generated German speech and scoped feedback | The paired original material uses coaching timings and retains an uncalibrated practice interpretation. Original script-only banks and public full forms keep their existing provenance. Learner-side recording and a complete rehearsal still require an observed run |
 | 2026-11-16 | 2.1.0-dev.2 |  | Adds an original setup check and sound-test file for playback, timing, answer transfer and response capture | Coaching workflow only. Existing provider source dates and model-specific controls retain their authority. A completed setup check supports a learner-side pilot, whose result is still to be observed |
 | 2026-11-16 | 2.1.0-dev.1 | TD-D-01, TD-D-02, TD-P-01, TD-P-02, RESULT-C-02, MOCK-C-01 | Rechecked public delivery routes and controlling format/evaluation guidance, integrated four-section tutoring and additional official-material coaching | Historical source baselines retain their dates. [November research](exam-preparation-research.md) records PDF/linked-media checks and playback limits |
