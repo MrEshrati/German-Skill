@@ -1118,8 +1118,9 @@ def _validate_listening_sources(
                                    as_of, issues, {}, staged=True)
 
 
-def _validate_listening_coverage(texts: dict[str, str], source_ids: set[str], issues: list[Issue]) -> None:
-    """Check specification coverage; never certify sound or actual playback."""
+def _validate_listening_coverage(root: pathlib.Path, texts: dict[str, str], source_ids: set[str],
+                                 issues: list[Issue]) -> None:
+    """Check resource coverage and media disclosure, never acoustics or actual playback."""
     path = "references/listening-strategy-cards.md"
     table = _section_table(texts.get(path, ""), "### TestDaF listening coverage", path, issues)
     if table and tuple(table[0]) != LISTENING_COVERAGE_HEADERS:
@@ -1144,9 +1145,18 @@ def _validate_listening_coverage(texts: dict[str, str], source_ids: set[str], is
         )
         if not name or (card, learner, stimulus, key) != expected_resources:
             issues.append(Issue("LISTENING_ROUTE_MISMATCH", path, task))
-        if media != "Specification only":
+        rendered = "Rendered synthetic (audio adaptation)" if task in {"D4", "D5"} else "Rendered synthetic"
+        if media == rendered:
+            track = task.lower()
+            tracks = (track, f"{track}-voices") if task in {"D2", "D4"} else (track,)
+            for name in tracks:
+                asset = f"assets/testdaf-listening-audio/{name}.mp3"
+                clip = root / asset
+                if not clip.is_file() or not clip.stat().st_size:
+                    issues.append(Issue("MISSING_LISTENING_AUDIO", asset, f"{task} needs a nonempty {name} clip"))
+        elif media != "Specification only":
             issues.append(Issue("UNVERIFIED_LISTENING_MEDIA", path,
-                                f"{task}: this bundle contains specifications, not verified recordings"))
+                                f"{task}: expected Specification only or {rendered}"))
         for resource in expected_resources:
             active_text = re.sub(r"<!--.*?-->", "", texts.get(resource, ""), flags=re.DOTALL)
             section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",
@@ -1773,7 +1783,7 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         for duplicate in source_ids & listening_ids:
             issues.append(Issue("DUPLICATE_SOURCE_ID", LISTENING_LEDGER, duplicate))
         source_ids.update(listening_ids)
-        _validate_listening_coverage(texts, source_ids, issues)
+        _validate_listening_coverage(root, texts, source_ids, issues)
     if WRITING_LEDGER in texts:
         writing_ids = _validate_writing_sources(texts, as_of, issues)
         for duplicate in source_ids & writing_ids:

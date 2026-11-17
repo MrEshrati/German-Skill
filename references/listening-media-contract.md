@@ -10,16 +10,16 @@ Record the source/version, copyright/access route, actual playable file or nativ
 
 Use public official audio through its authorised page/player when available. The [public practice guide](testdaf-public-practice.md) maps the formats, exact media labels and reveal controls. Do not reproduce provider recordings/transcripts in the repository. A linked source's availability and the fact that it was heard are separate records. Secure or leaked examination media is ineligible. Verify the complete source and key before giving an item-specific official rationale; retain unverified relationships instead of inventing them.
 
-## Original bundle: specifications, without rendered audio
+## Original listening bundle
 
-The [learner sheets](academic-listening-practice.md), [private intended stimuli](original-listening-stimuli.md) and [coach keys](academic-listening-keys.md) are original, fictional training. Their media state is **Specification only**. This checkpoint includes no playable recording or video of those scripts. Text-grounded keys have been authored for intended propositions; they are not verified against an actual performed recording, acoustic cue, timestamp, difficulty scale or provider score.
+The [learner sheets](academic-listening-practice.md), [scripts](original-listening-stimuli.md) and [coach keys](academic-listening-keys.md) are original, fictional training. Use the [audio guide](testdaf-listening-audio.md) for files, phase order and production evidence. All ten stimuli are rendered synthetic audio. D4 and D5 replace the video stimulus with audio. Use the matched official video task through the public practice guide when the goal is visual and auditory integration.
 
 The [short original four-section forms](testdaf-mini-rehearsal.md) have separately authored and rendered audio. Follow their own media record and confirm the actual input before auditory diagnosis.
 
 Choose the applicable mode before showing content:
 
 1. **Actual audio/video practice:** use a complete, accessible recording that has been checked against the chosen stimulus/task. Withhold the intended transcript and key before the first attempt. Follow the selected verified format's playback rule only when reproducing that condition; otherwise declare the changed practice condition. Collect the unchanged response before feedback.
-2. **Recording preparation:** give a permitted human reader/producer the private script and production brief. The learner has no valid unseen attempt if they have read that script. Keep this as preparation until a recording has been produced and reviewed.
+2. **Recording preparation:** if producing a replacement, give a permitted reader or producer the private script and production brief. Record prior script exposure before any later attempt with that source.
 3. **Text-only alternative:** if audio is unavailable or inaccessible, show the intended transcript for proposition, source/stance, note-selection or response-mapping practice. Label it text study, with no claim about hearing, speech segmentation, listening speed, auditory memory or official listening performance. For D7, comparison of two written strings tests visual/text comparison only.
 
 Never simulate playback by displaying text gradually or announcing an invented elapsed time. When the desired auditory question cannot be answered, state the input limit briefly and continue with the useful text alternative or a recording specification.

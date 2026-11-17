@@ -1,10 +1,10 @@
 # Original academic listening learner sheets
 
-**Created:** 2026-10-09. **Media state: Specification only.** The repository contains intended scripts, not rendered audio/video. These fictional, shortened tasks are uncalibrated training, with typed response IDs. They do not establish an official score, level, timing or live-interface skill. Use the selected [digital](testdaf-listening-digital.md) or [paper](testdaf-listening-paper.md) card and [media contract](listening-media-contract.md).
+**Created:** 2026-10-09. Choose a recording and phase sequence from the [listening audio guide](testdaf-listening-audio.md). These fictional, shortened tasks use synthetic German audio and original response fields for formative practice. D4 and D5 are audio adaptations of video task types. Use the [digital](testdaf-listening-digital.md) or [paper](testdaf-listening-paper.md) card and [media contract](listening-media-contract.md) for evidence and format decisions.
 
-The coach privately loads the selected [intended stimulus](original-listening-stimuli.md) and [key](academic-listening-keys.md). Deliver only the required learner phase, not this whole collection. Confirm actual complete audio access before an auditory attempt; withhold the transcript/key. If no usable recording is available, give the corresponding transcript as **text-only study**. Record that exposure permanently; it cannot demonstrate hearing or later unseen listening on the same source.
+The coach privately loads the selected [script](original-listening-stimuli.md) and [key](academic-listening-keys.md). Deliver just the required learner phase. Check audio access with the learner and withhold the script and key. If the recording is inaccessible, offer the transcript as **text-only study** and record that exposure for any later practice on the same source.
 
-Default to untimed original practice. A single play, paper P3's two plays or a sample preview window becomes an actual condition only after the relevant input and controls exist; never simulate it through text or chat latency. Preserve unchanged first answers, source version, aids, notes, actual plays/timing and interruptions before feedback. Official permitted notes are distinct from a supplied model note. Extra teaching replays/transcripts create a separate supported record.
+Choose untimed or timed practice with the actual playback sequence in the audio guide. Preserve first answers, source version, aids, notes, actual plays and timing, and interruptions before feedback. Record any provided notes or hints. Save replay and transcript work separately from the original attempt.
 
 ## D1 — Übersicht ergänzen
 
@@ -37,23 +37,11 @@ Return all four entries. Do not turn one speaker's request into the other's obje
 
 ## D3 — Fehler in einer nachträglichen Zusammenfassung
 
-**Before-input learner phase:** listen to the complete D3 lecture with any declared permitted notes. The summary is **withheld until after** the input. If audio is unavailable, read the intended transcript as text study; this cannot test once-heard retention.
-
-**After-input learner phase — coach reveals only now:** select exactly **two** factually wrong sentences. Static sentence IDs substitute for clicking.
-
-| ID | Summary sentence |
-| --- | --- |
-| S1 | An der freiwilligen Befragung nahmen vierzig Personen teil. |
-| S2 | Alle Studierenden der Hochschule wurden befragt. |
-| S3 | Dreißig Befragte bevorzugten längere Öffnungszeiten. |
-| S4 | Die Untersuchung wies bessere Prüfungsnoten nach. |
-| S5 | Die Leitung schlägt einen weiteren Versuch vor. |
-
-Return the two IDs, retaining your original notes separately. Explain your evidence only after the initial selection is preserved.
+Use the [before-audio learner page](../assets/testdaf-listening-d3-start.md). The coach sends only that phase first. Open the separate response page from it after the full source ends. Text study follows the same release order and records the transcript exposure.
 
 ## D4 — Aussagen Personen zuordnen
 
-**Input specification:** D4 video discussion; A=Lena, B=Omar. A supplied audio-only or labelled transcript replacement is a declared modality adaptation, without evidence of video identity tracking. For each statement choose **A**, **B**, **both**, or **neither** independently.
+**Input:** original D4 audio adaptation of a video discussion. Play the voice introduction before the task. A is Lena (first voice) and B is Omar (second voice). For each statement choose **A**, **B**, **both**, or **neither** independently.
 
 | ID | Statement |
 | --- | --- |
@@ -68,7 +56,7 @@ Return `1=…` through `6=…`. Not rejecting an idea does not automatically mea
 
 ## D5 — Gliederungspunkte ergänzen
 
-**Input specification:** D5 video lecture on a mentoring pilot. A transcript/audio-only adaptation is disclosed. No imposed two-word maximum; preserve the requested detail without copying every sentence.
+**Input:** original D5 audio adaptation of a video lecture on a mentoring pilot. Use concise notes with the requested detail. Apply the two-word maximum only to D1.
 
 | Field | Outline prompt | Your notes |
 | --- | --- | --- |

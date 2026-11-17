@@ -64,6 +64,12 @@ The [original speaking bank](testdaf-speaking-audio.md) now has all fourteen dig
 
 The release validator, skill package check and all 240 automated tests passed. The playback links and checksums matched the 16-file inventory. A regression test detects both missing response cues and empty source recordings.
 
+## Original listening delivery, 2026-11-17
+
+The [listening audio guide](testdaf-listening-audio.md) supplies seven digital stimuli, three paper stimuli and separate D2 and D4 voice introductions. It assigns a separate post-listening page to D3, keeps the written comparison visible during D7 and preserves both P3 hearings before transfer. The official indexes still link separate instructions and video for digital D4/D5 and the corresponding paper model recordings and materials. Use the matched publisher video when visual evidence matters. [Digital examples](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/beispielaufgaben-zum-digitalen-testdaf/) · [Paper models](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/vorbereitung-auf-den-papierbasierten-testdaf/modelltests/)
+
+Local decoding and two transcription passes checked the original files. The check recovered D7's intended spoken wording and the four distinct word IDs on the written comparison sheet. Several passages were re-rendered with clearer sentence boundaries around keyed information. The repository and package validators passed, along with 81 focused tests, the recording manifest and the D3 separation check. A learner-side pilot should confirm intelligibility, speaker distinction and playback, then check whether the saved responses and exposure log support the coach's feedback.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

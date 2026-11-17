@@ -1,8 +1,8 @@
-# Private keys for original academic listening specifications
+# Private keys for original academic listening practice
 
-**Created:** 2026-10-09. Use [the learner sheets](academic-listening-practice.md), [intended stimuli](original-listening-stimuli.md) and [media contract](listening-media-contract.md). **Media state: Specification only.** These keys are grounded in intended text, without an actual recording, acoustic review, timestamps, provider scoring or difficulty calibration. Do not present them as proof that anyone heard the content. Withhold the selected key until the unchanged response is preserved.
+**Created:** 2026-10-09. Use the [learner sheets](academic-listening-practice.md), [audio guide](testdaf-listening-audio.md), [scripts](original-listening-stimuli.md) and [media contract](listening-media-contract.md). These formative keys map to the original script spans and synthetic recordings. Confirm actual playback conditions and withhold the key until the unchanged response is preserved.
 
-Compare complete requested propositions and accept understandable meaning-equivalent formulations within the stated original response rule. Preserve actor, quantity, polarity, relation, condition and source. Do not invent a spelling penalty, official partial-credit grid or accuracy-to-TDN mapping. After a real recording is produced, verify these relationships against the actual sound/video and repair any source/key mismatch transparently.
+Compare complete requested propositions and accept understandable meaning-equivalent formulations within the stated original response rule. Preserve actor, quantity, polarity, relation, condition and source. Report item and response-format observations separately from any official score. If a listener reports an ambiguous clip, log the passage and compare its sound with the script before settling the item judgement.
 
 ## D1 — Overview
 
@@ -21,7 +21,7 @@ All examples fit this drill's at-most-two-word instruction. A longer accurate ph
 | Field | Required intended meaning | Evidence / rejected distortion |
 | --- | --- | --- |
 | 1 | zusätzlicher Ruheraum | Mara [1]; not abolition of all group rooms or rebuilding every room. |
-| 2 | Gespräche auf dem offenen Flur erschweren geeignete konzentrierte Einzelarbeit | Mara [1] gives the causal reason; not that group work is inherently useless. |
+| 2 | Gespräche auf dem Flur erschweren konzentrierte Einzelarbeit | Mara [1] states the reason for a separate quiet room. |
 | 3 | längere Reservierungen für Gruppenräume | Jonas [2]; not a new quiet room as his stated request. |
 | 4 | eine Stunde ist für oft länger dauernde gemeinsame Projektarbeit zu kurz | Jonas [2] retains the comparison; not high prices or a rejection of Mara's proposal. |
 
@@ -54,7 +54,7 @@ The delayed-summary phase matters. Showing it before audio, showing a transcript
 | 5 | Lena [3] wants unchanged fees; Omar [4] explicitly agrees. Both is supported; either singleton omits the assent. |
 | 6 | Both support a trial/evaluation before permanence; Omar [4] explicitly defers a lasting rule. Neither endorses immediate permanence without evaluation. |
 
-Actual video identity and voice recognition remain unobserved in these scripts. After recording, check both identities and spoken agreement, without supplying extra speaker tags as unaided evidence.
+For original D4, record actual use of the A/B voice introduction. Keep voice tracking and the spoken stance evidence distinct. Use the publisher's video for visual identification practice.
 
 ## D5 — Outline
 
@@ -92,7 +92,7 @@ Avoid a categorical Roth-versus-Seifert opposition: Roth's precise view on provi
 | 17 | kostenpflichtig / kostenlos | Fee required versus free. |
 | 18 | Vor / Nach | Evaluation before versus after the trial. |
 
-All other word IDs match the intended spoken wording, allowing ordinary punctuation/capitalisation. Intended discrepancy count is four. Auditory discriminability and exact performed words require a real recording check; comparing these strings cannot validate sound/writing integration.
+All other word IDs match the intended spoken wording, allowing ordinary punctuation and capitalisation. Use the D7 audio while the learner has the written text in view. With a transcript, report the work as text comparison.
 
 ## P1 — Short answers
 
@@ -146,4 +146,4 @@ Equivalent concise wording is eligible. For the two-point questions, keep point-
 
 ## Fresh checks and confidence
 
-Text-grounded key confidence is high within the supplied original scripts, subject to independent intended-content review. Acoustic confidence is **unavailable**. For a fresh check, change the topic, participants, quantities, discourse order and response mapping while retaining the relevant demand. Compare actual aid/play/preview conditions. A name-only substitution or reuse of these keys is familiar practice. Delayed transfer needs a genuinely new stimulus and recorded delay; the specification alone demonstrates neither.
+Use the recorded modality, plays, preview and aids when interpreting an answer. Human intelligibility and learner-side playback are pending pilot checks. For fresh transfer, change the topic, participants, quantities, discourse order or response mapping while retaining the relevant demand. Digital D6 and paper P3 share facts, so exposure to either makes the other familiar-source practice. Record the delay for a later transfer check.

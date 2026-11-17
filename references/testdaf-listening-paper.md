@@ -2,7 +2,7 @@
 
 **Listening review:** 2026-10-09. These cards enable listening strategy, original practice preparation and bounded diagnosis in the development coach. They do not activate a full examination simulation, official TDN prediction or admission readiness. Preserve the separately dated [paper profile](exam-testdaf-paper.md), historical [listening cards](listening-strategy-cards.md), [receptive diagnostics](receptive-diagnostics.md) and [source policy](source-policy.md). Source IDs resolve in the [listening ledger](testdaf-listening-source-ledger.md).
 
-Use [original practice](academic-listening-practice.md) P1–P3 and the separate [coach keys](academic-listening-keys.md). Intended scripts in [private stimuli](original-listening-stimuli.md) are coach resources, not proof of rendered recordings. Follow the [media contract](listening-media-contract.md) before presenting an actual audio attempt. A visible script supports transcript comprehension and preparation; it does not establish unaided listening. Withhold the script and keys during an audio attempt. Preserve the original responses, actual media, exposure and assistance before feedback.
+Use [original practice](academic-listening-practice.md) P1–P3 with the [paper listening audio guide](testdaf-listening-audio.md#paper). Follow the [media contract](listening-media-contract.md) and withhold the [scripts](original-listening-stimuli.md) and [coach keys](academic-listening-keys.md) until the first attempt is saved. Preserve the original booklet choices, final transfer, media, exposure and assistance before feedback.
 
 ## Verified scope and paper handling
 

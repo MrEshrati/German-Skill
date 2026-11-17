@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.4** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.5** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-11-16**
+Source snapshot: **2026-11-17**
 
-Release state **Development**. This workspace update adds practical coaching and public-model delivery. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds original Hören recordings and links the relevant digital and paper practice phases. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -12,6 +12,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
 - For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
+- For Hören, choose an original digital or paper task, its recording, and optional timed instructions. D4 and D5 include an audio adaptation and a route to the official video tasks. [Listening audio guide](references/testdaf-listening-audio.md)
 - To practise a specific Sprechen task, choose any of the seven digital or seven paper types. The audio guide includes response cues, both digital source contributions and phase timing. [Speaking audio guide](references/testdaf-speaking-audio.md)
 - For timed practice, use the response sheet for your format to keep original answers and recordings together. On a new device, check how you will save answers, play audio and record speech before opening the model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
 - For another exam, use [exam selection and practice](references/exam-alternatives.md). It covers the implemented ÖSD, Goethe and telc B2 routes and official-material coaching for telc C1 Hochschule, Goethe C1 and DSH.
@@ -29,7 +30,7 @@ Step 4 adds [academic language functions](references/academic-language-functions
 
 Step 5 implements every documented reading type in separate [digital](references/testdaf-reading-digital.md) and [paper](references/testdaf-reading-paper.md) cards. The [reading route](references/reading-strategy-cards.md) links original exercises, withheld evidence keys and advanced diagnostics. Its [reading ledger](references/testdaf-reading-source-ledger.md) keeps Oct-9 sources separate from whole-exam snapshots. Static exercises are uncalibrated training; their accuracy does not become a TDN result.
 
-Step 6 adds all seven digital and three paper listening types, lecture/discussion strategies, selective notes, source/stance diagnosis and ten original task specifications through the [listening route](references/listening-strategy-cards.md). The [media contract](references/listening-media-contract.md) requires usable audio before any auditory-access judgement and keeps private scripts and keys withheld during an unseen attempt. Original media state is **Specification only**: transcripts support text study, and actual recordings need production and review. The independently dated [listening ledger](references/testdaf-listening-source-ledger.md) distinguishes inspected text sources from two unresolved official-audio access attempts. No official audio was heard in this review. All 108 deterministic tests, repository validation, official package validation, six sampled cases from two fresh evaluator contexts and the preservation audit passed; [step-6 evidence](references/development-evidence-2.0.0-dev.4.md) records repairs, raw results and limits. The milestone was pushed as `edeade1`.
+Step 6 adds all seven digital and three paper listening types, lecture/discussion strategies, selective notes, source/stance diagnosis and ten original task specifications through the [listening route](references/listening-strategy-cards.md). The [media contract](references/listening-media-contract.md) requires usable audio before any auditory-access judgement and keeps private scripts and keys withheld during an unseen attempt. The October checkpoint supplied scripts and text study. The November [listening audio guide](references/testdaf-listening-audio.md) adds the synthetic recordings and phase handoffs. The independently dated [listening ledger](references/testdaf-listening-source-ledger.md) distinguishes inspected text sources from two unresolved official-audio access attempts. No official audio was heard in this review. All 108 deterministic tests, repository validation, official package validation, six sampled cases from two fresh evaluator contexts and the preservation audit passed; [step-6 evidence](references/development-evidence-2.0.0-dev.4.md) records repairs, raw results and limits. The milestone was pushed as `edeade1`.
 
 Step 7 adds separate [digital](references/testdaf-writing-digital.md) and [paper](references/testdaf-writing-paper.md) writing cards, three [original academic writing types](references/academic-writing-practice.md) with graphic/source input, and [advanced feedback](references/advanced-writing-feedback.md). Feedback preserves the unchanged **Original**, then separates **Minimal correction**, **C1/C2-target rewrite**, and **Fresh model**. Coverage, paraphrase, attribution, data denominators, agency and causal limits are checked against the actual supplied sources; missing input limits the judgement. The independent [writing ledger](references/testdaf-writing-source-ledger.md) owns the Oct-10 review. All 129 deterministic tests, repository and official skill-package validation, six sampled cases from two fresh raw-only evaluator contexts, independent fixture/control review and the preservation audit passed. The original SVG was rendered and inspected; official source plots remain visually unverified. [Step-7 evidence](references/development-evidence-2.0.0-dev.5.md) records the final checks, repairs and limits. Public anchors and generated examples are unscored teaching evidence; no official-equivalent TDN rubric, calibrated advanced grade, complete mock or readiness route is activated. The milestone was pushed as af9fd67049491d9d7c6e668f0ae79839afafebf4.
 
@@ -70,7 +71,7 @@ The stable 1.0.0 baseline integrated Work Packages 0–10. Its B2 protocols, pro
 - TestDaF TDN 5 is not a C2 certificate; broader C2 development is optional for the admission target.
 - Mutable exam facts must be checked against current official provider material before high-stakes use.
 - A transcript cannot support pronunciation, prosody, sound-based intelligibility, actual timing/pauses/overlap, a complete fluency rating, or a full provider speaking result; usable audio and all scored tasks are required.
-- Listening scripts, URLs and transcripts do not prove hearing or auditory control. Record actual input, plays, aids and exposure; label text-only work as text study. The original listening specifications are unrendered and uncalibrated.
+- Listening scripts, URLs and transcripts do not prove hearing or auditory control. Record actual input, plays, aids and exposure; label text-only work as text study. The [original listening recordings](references/testdaf-listening-audio.md) support formative practice with declared plays and timing.
 - Writing feedback requires the complete prompt and readable source input for source-fidelity and coverage judgements. Corrections, assisted rewrites and models remain separate from the unchanged response; improved revision does not establish fresh unaided or timed transfer.
 - TestDaF speaking uses verified recorded-response phases and fixed fictional cues. Actual reviewed cue/source input and usable learner audio support only the observations they expose; specifications and text rehearsal cannot establish hearing, sound control or a productive TDN result. Stop/recovery controls are coaching safeguards and do not override examination administration.
 - Live-session transcripts and summaries are derived layers: they never silently replace source audio, typed turns, earlier transcripts, speaker attribution, or a recorded gap.
@@ -134,7 +135,8 @@ German-Skill/
 │   ├── testdaf-listening-paper.md Three paper listening types and transfer controls
 │   ├── listening-media-contract.md Actual-input, recording and text-study boundaries
 │   ├── academic-listening-practice.md Original learner task specifications
-│   ├── original-listening-stimuli.md Private intended scripts; recordings not produced
+│   ├── testdaf-listening-audio.md Ten original listening stimuli with phased delivery
+│   ├── original-listening-stimuli.md Private scripts for the original listening bank
 │   ├── academic-listening-keys.md Private text-grounded keys and evidence
 │   ├── receptive-diagnostics.md Shared receptive evidence ladder and diagnostic tree
 │   ├── writing-provider-cards.md Work Package 5 isolated provider tasks, rubrics, gates, and sample limits
@@ -239,6 +241,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.5 | 2026-11-17 | Development | Adds ten original listening stimuli, two separate voice introduction clips and phased digital/paper delivery |
 | 2.1.0-dev.4 | 2026-11-16 | Development | Bundles all fourteen original speaking cues and both digital source contributions, with a timed delivery guide and missing-audio checks |
 | 2.1.0-dev.3 | 2026-11-16 | Development | Two short four-section practice forms, locally rendered listening and speaking audio, and validation for links in learner materials |
 | 2.1.0-dev.2 | 2026-11-16 | Development | Adds a four-section setup check, original equipment test audio and a pre-rehearsal handoff |

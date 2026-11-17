@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 11, 16)
+AS_OF = dt.date(2026, 11, 17)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -825,13 +825,27 @@ class ReleaseValidationTests(unittest.TestCase):
                 self._assert_has_issue("MISSING_LISTENING_TASK_SECTION", path)
                 self._write(path, original)
 
-    def test_unrendered_listening_bundle_cannot_claim_verified_media(self):
+    def test_synthetic_listening_bundle_cannot_claim_verified_media(self):
         lines, index = self._first_table_data_row(LISTENING_INDEX, "### TestDaF listening coverage")
         cells = validate_release._row_cells(lines[index])
         cells[7] = "Verified audio"
         lines[index] = self._render_row(cells)
         self._write_lines(LISTENING_INDEX, lines)
         self._assert_only_issue("UNVERIFIED_LISTENING_MEDIA", LISTENING_INDEX)
+
+    def test_listening_video_task_must_disclose_the_audio_adaptation(self):
+        row_start = "| D4 | Digital | Aussagen Personen zuordnen |"
+        row = next(line for line in self._read(LISTENING_INDEX).splitlines() if line.startswith(row_start))
+        self._replace_once(LISTENING_INDEX, row, row.replace(" (audio adaptation)", ""))
+        self._assert_only_issue("UNVERIFIED_LISTENING_MEDIA", LISTENING_INDEX)
+
+    def test_rendered_listening_media_require_the_stimulus_and_any_voice_intro(self):
+        stimulus = "assets/testdaf-listening-audio/p3.mp3"
+        intro = "assets/testdaf-listening-audio/d2-voices.mp3"
+        (self.repo / stimulus).unlink()
+        (self.repo / intro).write_bytes(b"")
+        self._assert_has_issue("MISSING_LISTENING_AUDIO", stimulus)
+        self._assert_has_issue("MISSING_LISTENING_AUDIO", intro)
 
     def test_empty_listening_media_contract_cannot_enable_route(self):
         path = "references/listening-media-contract.md"

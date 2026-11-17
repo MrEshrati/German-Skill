@@ -1,8 +1,8 @@
 # Private intended stimuli for original academic listening tasks
 
-**Created:** 2026-10-09. All content is fictional and original. **Media state: Specification only.** No audio/video has been rendered or heard. Use [the media contract](listening-media-contract.md), [learner sheets](academic-listening-practice.md) and [private keys](academic-listening-keys.md). These are shortened uncalibrated scripts, not official texts or full-module stimuli. Paragraph IDs, role tags and production notes are private, not spoken content. No timestamps or recorded duration are asserted.
+**Created:** 2026-10-09. All content is fictional and original. Use these scripts privately with the [rendered audio guide](testdaf-listening-audio.md), [media contract](listening-media-contract.md) and [private keys](academic-listening-keys.md). These are shortened, uncalibrated stimuli. Role tags, paragraph IDs and production notes stay out of the rendered scored stimulus. D2 and D4 use separate, neutral voice introductions before playback.
 
-For auditory practice, record/review the chosen complete script before using it, without showing it to the learner. If no usable input is available, expose the script only in explicitly **text-only** study. A learner who has read it cannot later supply an unseen listening attempt on the same material.
+Use the matching recording for the [learner tasks](academic-listening-practice.md). For text study, present only the selected stimulus in its input phase and record the exposure for any later attempt with the same source.
 
 ## D1 — Overview: student consultation
 
@@ -10,17 +10,17 @@ For auditory practice, record/review the chosen complete script before using it,
 
 [1] Studentin: Ich habe eine Frage zur Methodenberatung. Wo findet sie statt?
 
-[2] Beratung: In Raum zwölf, im Erdgeschoss. Sie beginnt dienstags um neun Uhr. Es geht vor allem darum, Forschungsfragen einzugrenzen; eine vollständige Hausarbeit wird dort nicht korrigiert.
+[2] Beratung: Wir treffen uns in Raum Nummer zwölf, im Erdgeschoss. Die Beratung findet jeden Dienstag statt und beginnt um neun Uhr. Es geht vor allem darum, Forschungsfragen einzugrenzen. Eine vollständige Hausarbeit wird dort nicht korrigiert.
 
 [3] Studentin: Muss ich mich anmelden und etwas mitbringen?
 
-[4] Beratung: Die Anmeldung läuft per E-Mail. Bitte bringen Sie eine Projektskizze mit. Das Angebot kostet nichts; auch Studierende im ersten Semester können teilnehmen. Eine Einzelberatung dauert zwanzig Minuten.
+[4] Beratung: Melden Sie sich bitte per E-Mail an. Bringen Sie bitte eine Skizze mit, in der Sie Ihr Projekt vorstellen. Das Angebot kostet nichts. Auch Studierende im ersten Semester können teilnehmen. Eine Einzelberatung dauert zwanzig Minuten.
 
 ## D2 — Concept pair: requests and reasons
 
-**Production brief:** two distinct discussants, Mara and Jonas. No narrator reading row labels. Their name-to-voice relationship must be established in the actual presentation; a text tag is not an acoustic identity.
+**Production brief:** two voice models for Mara and Jonas. Introduce them before the exercise in a separate clip with “Hallo, mein Name ist Mara.” and “Hallo, mein Name ist Jonas.”, in the same voices as the discussion.
 
-[1] Mara: Ich beantrage einen zusätzlichen Ruheraum. Die Gruppenräume sind weiterhin wichtig, aber auf dem offenen Flur werden Gespräche geführt. Wer konzentriert allein arbeiten möchte, findet deshalb oft keinen geeigneten Platz. Mein Vorschlag betrifft keinen Umbau aller Räume.
+[1] Mara: Ich beantrage einen zusätzlichen Ruheraum. Die Gruppenräume bleiben wichtig. Auf dem Flur unterhalten sich viele Leute. Die Gespräche dort stören die Konzentration. Wer allein arbeitet, braucht deshalb einen ruhigeren Platz. Mein Vorschlag betrifft keinen Umbau aller Räume.
 
 [2] Jonas: Ich beantrage längere Reservierungen für Gruppenräume. Die geltende Obergrenze beträgt eine Stunde, während unsere gemeinsame Projektarbeit häufig länger dauert. Einen zusätzlichen Ruheraum lehne ich damit nicht ab; heute begründe ich nur meinen eigenen Antrag.
 
@@ -28,29 +28,29 @@ For auditory practice, record/review the chosen complete script before using it,
 
 **Production brief:** one speaker. In auditory mode keep the summary hidden until the full recording ends. The private transcript is not a learner preview.
 
-[1] Eine fiktive Hochschule befragte vierzig freiwillige Teilnehmende zu ihrer Bibliothek. Die Befragung umfasste einen Teil der Studierenden, nicht die gesamte Hochschule. Dreißig Personen bevorzugten die verlängerten Öffnungszeiten. Die Befragung erfasste weder Prüfungsergebnisse noch die Nutzung durch alle Studierenden. Aus den Antworten lässt sich deshalb keine Verbesserung der Noten ableiten.
+[1] Eine fiktive Hochschule befragte vierzig freiwillige Teilnehmende zu ihrer Bibliothek. Die Befragung umfasste einen Teil der Studierenden, nicht die gesamte Hochschule. Von den vierzig Befragten sprachen sich dreißig für längere Öffnungszeiten aus. Die Befragung erfasste weder Prüfungsergebnisse noch die Nutzung durch alle Studierenden. Aus den Antworten lässt sich deshalb keine Verbesserung der Noten ableiten.
 
 [2] Die Bibliotheksleitung schlägt einen weiteren Versuch im nächsten Semester vor. Eine dauerhafte Verlängerung ist noch nicht beschlossen. Der neue Versuch soll zusätzlich die tatsächliche Nutzung zählen und unterschiedliche Wochen vergleichen. Eine Entscheidung über einen Neubau gehört nicht zu diesem Vorschlag.
 
 ## D4 — Speaker assignment in a discussion
 
-**Production brief:** video discussion with two stable visual identities A/Lena and B/Omar. A recording with voices only is an audio adaptation; printed role tags are a text adaptation. Preserve the stated positions without acting cues that imply agreement on unstated matters.
+**Production brief:** the audio adaptation uses two voices. In the separate introduction, Lena speaks first and says “Hallo. Sie hören jetzt die Stimme von Person A.” Omar follows and says “Hallo. Sie hören jetzt die Stimme von Person B.” The video version would also require stable visual identities. Preserve the stated positions without adding cues that imply agreement.
 
-[1] Lena: Die neue Gruppenraumregel sollte zunächst ein Semester erprobt werden. Während dieser Zeit möchte ich jede Woche Rückmeldungen sammeln. Ich schlage zusätzlich einen eigenen Ruheraum vor, damit Einzelarbeit nicht in Gespräche gerät.
+[1] Lena: Wir sollten die neue Regel für Gruppenräume ein Semester lang testen. Solange der Versuch läuft, möchte ich jede Woche Rückmeldungen sammeln. Für die Einzelarbeit schlage ich einen eigenen Ruheraum vor. Dort kann man sich besser konzentrieren.
 
-[2] Omar: Auch ich möchte die Regel zunächst ein Semester testen. Jede Woche nach Rückmeldungen zu fragen, halte ich allerdings für unnötig; meine Befragung wäre erst am Semesterende. Einen eigenen Ruheraum lehne ich nicht ab. Heute habe ich dazu aber keinen Vorschlag.
+[2] Omar: Auch ich möchte die Regel zunächst ein Semester testen. Jede Woche nach Feedback zu fragen, halte ich für unnötig. Ich würde die Befragung erst am Ende des Semesters durchführen. Einen eigenen Ruheraum lehne ich nicht ab. Heute habe ich dazu aber keinen Vorschlag.
 
-[3] Lena: Die Gebühren sollten während des Versuchs unverändert bleiben.
+[3] Lena: Die Gebühren sollten während des Versuchs gleich bleiben.
 
-[4] Omar: Dem stimme ich zu. Über eine dauerhafte Regel entscheiden wir erst nach der Auswertung.
+[4] Omar: Die Gebühren sollen gleich bleiben. Da sind wir uns einig. Über eine dauerhafte Regel entscheiden wir erst nach der Auswertung.
 
 ## D5 — Lecture outline: assessing a mentoring pilot
 
-**Production brief:** one video lecturer with stable identity; no slides that reveal the missing answers unless the task is explicitly changed. An audio-only or transcript version is a different declared condition.
+**Production brief:** one lecturer in the audio adaptation. A video edition would need a stable visual identity and any added slides would require a check for early answer exposure.
 
 [1] Ich erläutere einen fiktiven Mentoringversuch. Zunächst beschreibe ich sein Ziel, anschließend die Beobachtungen und am Ende die geplante Prüfung der Grenzen. Das Ziel war, Orientierung im ersten Studienjahr zu erleichtern; bessere Noten wurden nicht als Erfolgskriterium erhoben.
 
-[2] Zwölf freiwillige Gruppen nutzten das Angebot. Die Untersuchung zählte Anwesenheit bei den Treffen. Eine getrennte Befragung sammelte Meinungen, aber keine Untersuchung isolierte die Wirkung des Mentorings von anderen Angeboten.
+[2] Es nahmen zwölf Gruppen teil. Alle meldeten sich freiwillig. Gezählt wurde, wer zu den Treffen kam. Eine getrennte Befragung sammelte Meinungen. Welchen Anteil das Mentoring im Vergleich zu anderen Angeboten hatte, wurde nicht untersucht.
 
 [3] Für die nächste Untersuchung ist eine Vergleichsgruppe vorgesehen. Außerdem sollen unterschiedliche Fächer einbezogen werden. Die bisherigen Ergebnisse erlauben keine pauschale Behauptung, dass alle Studienanfänger profitieren.
 
@@ -60,7 +60,7 @@ For auditory practice, record/review the chosen complete script before using it,
 
 [1] Unser fiktives Projekt stellt ein Datenarchiv vor. Es soll vor allem ermöglichen, dass Seminare bereits erhobene Daten für methodische Übungen nutzen. Drei freiwillig teilnehmende Lehrveranstaltungen aus verschiedenen Fächern erprobten es. Die Auswertung erfasste lediglich, welche Datensätze gewählt wurden. Sie ermittelte weder Noten noch eine Veränderung der Lernleistung.
 
-[2] Roth begrüßt den freien Zugang. Er warnt jedoch, dass Daten ohne Erhebungsdokumentation nicht sicher interpretiert werden können. Seifert stimmt dem Dokumentationsbedarf zu, akzeptiert aber vorläufige Analysen, sofern deren Grenzen ausdrücklich genannt werden. Daraus folgt keine Ablehnung jeder vorläufigen Analyse durch Roth: Seine genaue Position dazu wurde hier nicht erfragt.
+[2] Herr Roth begrüßt den freien Zugang. Für ihn ist die Dokumentation der Erhebung eine Voraussetzung. Fehlt sie, lassen sich die Daten nach seiner Einschätzung nicht sicher interpretieren. Frau Seifert hält die Dokumentation ebenfalls für notwendig. Sie akzeptiert vorläufige Analysen, wenn deren Grenzen ausdrücklich genannt werden. Daraus lässt sich nicht schließen, dass Herr Roth jede vorläufige Analyse ablehnt. Seine genaue Position dazu wurde nicht erfragt.
 
 [3] Die Projektleitung schlägt eine befristete neue Erprobung vor. Eine dauerhafte Ausweitung ist noch nicht beschlossen. Zu den Kosten dieser möglichen Ausweitung gibt es in diesem Bericht keine Angabe. Der nächste Bericht soll zusätzlich zeigen, wie die Dokumentation tatsächlich verwendet wird.
 
@@ -76,49 +76,49 @@ Im nächsten Semester wird die Beratung am Dienstag angeboten. Die Anmeldung erf
 
 [1] Student: Ich würde gern an der Projektwerkstatt teilnehmen. Wer kann sich anmelden?
 
-[2] Mitarbeiterin: Studierende aller Fächer. Das erste Treffen findet im November statt, in Raum sieben. Die Teilnahme kostet nichts.
+[2] Mitarbeiterin: Alle Studierenden können teilnehmen, egal welches Fach sie studieren. Das erste Treffen findet im November statt, in Raum sieben. Die Teilnahme kostet nichts.
 
 [3] Student: Wie melde ich mich an, und was soll ich mitbringen?
 
-[4] Mitarbeiterin: Über das Onlineformular. Bringen Sie einen eigenen Themenvorschlag mit. Wir helfen zuerst dabei, eine Forschungsfrage einzugrenzen; fertige Ergebnisse werden nicht verlangt.
+[4] Mitarbeiterin: Melden Sie sich online über ein Formular an. Bringen Sie eine eigene Idee für Ihr Thema mit. Wir helfen zuerst dabei, eine Forschungsfrage einzugrenzen. Fertige Ergebnisse werden nicht verlangt.
 
 [5] Student: Welche Möglichkeiten zur Datenerhebung werden besprochen?
 
-[6] Mitarbeiterin: Interviews und Beobachtungen. Wir erläutern beide Verfahren anhand kurzer Beispiele. Für vertrauliche Fragen zur eigenen Situation können Sie anschließend eine Einzelberatung vereinbaren. Das gehört nicht zur gemeinsamen Werkstattdiskussion.
+[6] Mitarbeiterin: Wir zeigen Ihnen, wie Sie Interviews führen und wie Sie Beobachtungen durchführen. Wir erläutern beide Verfahren anhand kurzer Beispiele. Für vertrauliche persönliche Fragen können Sie danach einen Termin für eine Einzelberatung vereinbaren.
 
 ## P2 — Discussion: a consultation forum
 
-**Production brief:** three distinguishable speakers, moderator, Ada and Ben. No new role cue before each scored proposition unless it belongs to the chosen adaptation. Preserve corrections and concessions.
+**Production brief:** three voice models for moderation, Ada and Ben. Preserve corrections and concessions. Keep role names out of the rendered discussion.
 
-[1] Moderatorin: Warum wurde das fiktive Forum eingerichtet?
+[1] Moderation: Warum gibt es das neue Forum?
 
 [2] Ada: Wiederholte organisatorische Fragen waren der Anlass. Das Forum ist kein Angebot zur Bewertung vollständiger Hausarbeiten. Telefonische Beratung bleibt möglich, besonders bei dringenden Anliegen.
 
 [3] Ben: Viele waren zufrieden, also müssen nun alle Studierenden das Forum nutzen.
 
-[4] Ada: Das ist gerade nicht vorgeschrieben. In unserer freiwilligen Befragung antworteten neunzig Personen. Vierundfünfzig hatten das Forum schon genutzt; sechsunddreißig von diesen bevorzugten es. Diese Zahlen beschreiben die Antwortenden, nicht alle Studierenden.
+[4] Ada: Das ist gerade nicht vorgeschrieben. An der freiwilligen Umfrage nahmen neunzig Personen teil. Das Forum hatten vierundfünfzig der Befragten schon ausprobiert. Unter diesen Personen bevorzugten sechsunddreißig das Forum. Diese Zahlen beschreiben die Antwortenden, nicht alle Studierenden.
 
-[5] Moderatorin: Wird auch am Wochenende geantwortet?
+[5] Moderation: Antwortet das Forum auch samstags und sonntags?
 
-[6] Ada: Bisher nur an Werktagen. Über Wochenenddienste ist noch nicht entschieden.
+[6] Ada: Das Team antwortet bisher nur an Werktagen. Über Dienste am Wochenende ist noch nicht entschieden.
 
 [7] Ben: Dann sollten die offenen Fragen wenigstens sichtbar sein. Ich schlage eine Übersicht vor, damit niemand denselben Beitrag mehrfach schreibt.
 
-[8] Ada: Diese Übersicht können wir einrichten. Das bedeutet aber noch keine Zusage für Wochenenddienste. Im nächsten Semester möchten wir den Versuch weiterführen und die Bearbeitung dokumentieren. Eine dauerhafte Fortsetzung ist noch nicht beschlossen.
+[8] Ada: Diese Übersicht können wir einrichten. Das bedeutet noch keine Zusage für Dienste am Wochenende. Im nächsten Semester möchten wir den Versuch weiterführen und die Bearbeitung dokumentieren. Es gibt noch keinen Beschluss dazu, ob das Forum dauerhaft bleibt.
 
-[9] Moderatorin: Haben sich dadurch die Noten verbessert?
+[9] Moderation: Haben sich die Noten dadurch verbessert?
 
-[10] Ada: Die Noten wurden nicht untersucht. Ob die Beratungsqualität insgesamt steigt, ist ebenfalls noch offen. Wir sollten organisatorische Entlastung, Qualität und Lernleistung getrennt prüfen.
+[10] Ada: Die Noten hat das Team nicht untersucht. Ob die Qualität der Beratung insgesamt steigt, ist ebenfalls noch offen. Wir sollten organisatorische Entlastung, Qualität und Lernleistung getrennt prüfen.
 
 ## P3 — Academic lecture: access and interpretation
 
-**Production brief:** one lecturer; optional later recordings may use an expert interview only if task/source/version are adapted explicitly. Two plays are a possible declared paper-compatible practice condition once a usable recording exists. No preview/post-play timer is produced by this script.
+**Production brief:** one lecturer. Play the clip twice in the paper practice sequence. Use separate preview and response timers from the delivery guide.
 
 [1] Ich stelle ein fiktives Datenarchiv vor, das Hochschulseminaren Material für methodische Übungen zur Verfügung stellt. Datenzugang und verantwortliche Interpretation sind dabei verschiedene Fragen. Ein frei zugänglicher Datensatz verrät nicht automatisch, welche Personen erfasst wurden, unter welchen Bedingungen die Erhebung stattfand oder welche Vergleiche zulässig sind. Genau diese Informationen enthält die Erhebungsdokumentation.
 
 [2] Drei freiwillig teilnehmende Lehrveranstaltungen aus verschiedenen Fächern erprobten das Archiv. Die Auswertung dokumentierte, welche Datensätze gewählt wurden. Sie erfasste keine Noten und stellte auch keine Veränderung der Lernleistung fest. Das heißt nicht, dass ein Lerneffekt widerlegt wäre: Er wurde mit diesen Daten nicht geprüft. Über die Semesterstufe der teilnehmenden Kurse macht der Bericht keine Angabe. Freiwillige Teilnahme und die kleine Zahl der Veranstaltungen begrenzen die Reichweite der Beobachtungen.
 
-[3] Der Methodenberater Roth begrüßt den freien Zugang, weil Lehrende vorhandene Daten nutzen können. Zugleich warnt er, dass eine sichere Interpretation ohne Erhebungsdokumentation nicht möglich ist. Dieser Einwand richtet sich gegen das Fehlen von Kontext, nicht gegen offenen Zugang an sich. Roths genaue Haltung zu vorläufigen Analysen wurde in dem Bericht nicht erfragt.
+[3] Der Methodenberater Roth begrüßt den freien Zugang, weil Lehrende vorhandene Daten nutzen können. Für ihn ist die Dokumentation der Erhebung eine Voraussetzung. Fehlt sie, lassen sich die Daten nach seiner Einschätzung nicht sicher interpretieren. Roths genaue Haltung zu vorläufigen Analysen wurde in dem Bericht nicht erfragt.
 
 [4] Die Dozentin Seifert teilt den Dokumentationsbedarf. Sie akzeptiert dennoch vorläufige Analysen, sofern deren Grenzen ausdrücklich genannt werden. Eine vorläufige Analyse darf somit als solche diskutiert werden; sie soll nicht als endgültiger Nachweis auftreten. Die Positionen stimmen im Bedarf an Dokumentation überein. Daraus lässt sich weder eine vollständige Übereinstimmung zu jeder Nutzung noch ein kategorischer Gegensatz ableiten.
 
