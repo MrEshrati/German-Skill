@@ -142,7 +142,7 @@ All F choices here have contradiction evidence; do not invent a third no-informa
 
 Equivalent concise wording is eligible. For the two-point questions, keep point-completeness separate from language expression; no official numeric rubric is supplied. If two hearings are declared and actually delivered, second-pass changes belong to that original condition. Extra replay/transcript support must not overwrite it.
 
-**Optional source-synthesis guide:** Roth and Seifert agree on documentation. Seifert's support for provisional work is conditional; Roth's precise stance on that work is unknown. The project leadership proposes a temporary trial, with lasting expansion undecided and actual-documentation-use research planned. Preserve these owners, conditions and statuses rather than constructing categorical disagreement or reporting planned research as completed. This model exposes the source interpretation and is assisted familiar work, not a proficiency certificate.
+**Optional source synthesis after submission:** Ask the learner for a fresh paragraph explaining Roth's and Seifert's shared concern, the condition, what remains open and the project leadership's proposal. Roth and Seifert agree on documentation. Seifert's support for provisional work is conditional, and Roth's precise stance on that work is unknown. The project leadership proposes a temporary trial, with lasting expansion undecided and further research planned on how the documentation is used. Check attribution, conditions and the distinction between a planned study and a measured result. Treat transcript or model exposure as supported work. Use different material and the relevant modality for a later transfer check.
 
 ## Fresh checks and confidence
 

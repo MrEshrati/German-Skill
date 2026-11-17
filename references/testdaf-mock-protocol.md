@@ -15,6 +15,8 @@ Default target: at least TDN 4 in **each** section; retain any controlling highe
 
 For a public-model run, start with the [digital demo and paper model delivery guide](testdaf-public-practice.md). Confirm the required form, media and response capture on the intended setup. For targeted practice, use the [reading](academic-reading-practice.md) and [writing](academic-writing-practice.md) banks or the [listening](testdaf-listening-audio.md) and [speaking](testdaf-speaking-audio.md) audio guides. For mixed practice use the [short four-section forms](testdaf-mini-rehearsal.md). A full original four-section mock requires a separately reviewed form and media.
 
+For an original paper rehearsal with every task type and paper item count, use [Papiertraining 1](testdaf-paper-practice.md). Declare an adapted integrated run because its hearing texts are shorter, the phase timer is manual and the transfer sheet is original. Record which reused source tasks the learner already knows.
+
 ## M0 — Scope, identity and evidence register
 
 Collect only missing consequential inputs: digital/paper format, exact selected form/version, target, actual complete materials and delivery/capture capability. Assign one attempt ID and start date, then stable task IDs prefixed by section, such as `Lesen-D1` and `Hören-D1`; bare D1/P1 is ambiguous across banks. Keep the same identity through permissible continuation. A terminally ended attempt cannot reopen; a later run receives a new ID linked to its predecessor.

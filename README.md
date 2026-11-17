@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.5** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.6** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-17**
 
-Release state **Development**. The latest update adds original Hören recordings and links the relevant digital and paper practice phases. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds a longer four-section paper rehearsal with a new reading booklet, handwriting task and answer sheet. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -12,6 +12,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
 - For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
+- For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Allow about three hours plus breaks. [Papiertraining 1](assets/testdaf-paper-practice/start.md)
 - For Hören, choose an original digital or paper task, its recording, and optional timed instructions. D4 and D5 include an audio adaptation and a route to the official video tasks. [Listening audio guide](references/testdaf-listening-audio.md)
 - To practise a specific Sprechen task, choose any of the seven digital or seven paper types. The audio guide includes response cues, both digital source contributions and phase timing. [Speaking audio guide](references/testdaf-speaking-audio.md)
 - For timed practice, use the response sheet for your format to keep original answers and recordings together. On a new device, check how you will save answers, play audio and record speech before opening the model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
@@ -241,6 +242,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.6 | 2026-11-17 | Development | Adds Papiertraining 1 with a new 30-item reading booklet, original handwriting task, answer transfer and existing local audio for the paper listening and speaking tasks |
 | 2.1.0-dev.5 | 2026-11-17 | Development | Adds ten original listening stimuli, two separate voice introduction clips and phased digital/paper delivery |
 | 2.1.0-dev.4 | 2026-11-16 | Development | Bundles all fourteen original speaking cues and both digital source contributions, with a timed delivery guide and missing-audio checks |
 | 2.1.0-dev.3 | 2026-11-16 | Development | Two short four-section practice forms, locally rendered listening and speaking audio, and validation for links in learner materials |

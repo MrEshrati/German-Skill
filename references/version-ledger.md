@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.5 |
+| Version | 2.1.0-dev.6 |
 | Snapshot date | 2026-11-17 |
 | Release state | Development |
 | Current research | [November source and delivery review](exam-preparation-research.md), including public models, playback-start checks for all 20 official media files, and alternative exams |
@@ -29,7 +29,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 | Primary exam target | TestDaF ≥TDN 4 in each named section; preserve explicit user targets |
 | Current advanced scope | Academic objectives, language/functions, reading, conditional listening, formative writing/speaking, original practice and activity feedback, separately evidenced C2 interaction, and dedicated adaptive TestDaF/C1–C2 plans |
 | TestDaF scope | Four-section [tutoring and planning](testdaf-coaching-path.md) for either format, original task banks and starter drills, [public-model delivery](testdaf-public-practice.md) conditional on usable media and capture, formative feedback, result interpretation and readiness evidence review |
-| Pending operational scope | Actual complete reviewed original form/media production and delivery validation, official-equivalent productive TDN grading, calibrated future pass forecast |
+| Pending operational scope | Observed learner-side pilot of the [original paper rehearsal](testdaf-paper-practice.md), complete reviewed original exam-length forms, official-equivalent productive TDN grading and calibrated future pass forecast |
 | Milestone 8 validation | 2026-10-12: 153 final tests passed (21 B2 scorer, 132 release-validator, including 24 new speaking methods); repository validation returned zero issues and official skill-package validation passed; independent two-test closure, learner/control review and preservation audit passed; all six raw-only sampled cases from two fresh generator contexts root-assessed PASS within recorded limits; details in development-evidence-2.0.0-dev.6.md |
 | Milestone 8 checkpoint | Complete; pushed as 87abb722cb3c4f11245808382e67d124b7487da3 |
 | Milestone 9 validation | 2026-10-12: 182 tests passed (21 B2 scorer, 161 release-validator, including 29 new planning methods); zero-issue repository and passing official package validation; independently recomputed plans, 19 isolated guard controls, all six root-assessed sampled cases and preservation checks passed within limits; development-evidence-2.0.0-dev.7.md retains actual chronology and raw outputs |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.6 | 2026-11-17 | Development | Adds an adapted four-section paper rehearsal with a new reading booklet and writing task, synthetic listening and speaking audio, and a separate receptive transfer sheet |
 | 2.1.0-dev.5 | 2026-11-17 | Development | Bundles all ten original listening stimuli, two voice introductions, a separate D3 reveal and a timed practice guide |
 | 2.1.0-dev.4 | 2026-11-16 | Development | Bundles fourteen original speaking cues and separate D4/D6 contributions with recorded durations, a timed delivery guide and missing-audio checks |
 | 2.1.0-dev.3 | 2026-11-16 | Development | Adds original timed practice forms A/B, playable German listening and speaking cues, and learner-sheet media link validation |
@@ -247,6 +248,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-17 | 2.1.0-dev.6 |  | Adds [Papiertraining 1](testdaf-paper-practice.md) with a new 30-item reading booklet, handwriting task and transfer sheet | It preserves the paper task counts and uses shorter synthetic listening texts, existing speaking cues and manual timing. Reused task exposure stays visible. Learner-side delivery and difficulty remain to be checked |
 | 2026-11-17 | 2.1.0-dev.5 |  | Adds [audio for all ten original listening tasks](testdaf-listening-audio.md), timed practice and media availability checks | Synthetic tracks support original formative practice. D4 and D5 use audio adaptations, with official video available through the publisher. Human listening and learner-device delivery remain pilot checks |
 | 2026-11-16 | 2.1.0-dev.4 |  | Adds [audio for every original speaking task](testdaf-speaking-audio.md), phase-specific delivery and a nonempty-clip check | Original media use one synthetic German voice. Local decoding and transcription checked the clips. Human intelligibility and learner-side playback and capture still need an observed pilot |
 | 2026-11-16 | 2.1.0-dev.3 |  | Adds two short, original four-section rounds with separate listening reveals, generated German speech and scoped feedback | The paired original material uses coaching timings and retains an uncalibrated practice interpretation. Original script-only banks and public full forms keep their existing provenance. Learner-side recording and a complete rehearsal still require an observed run |

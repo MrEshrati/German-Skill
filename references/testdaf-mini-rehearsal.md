@@ -2,6 +2,8 @@
 
 Use [Form A](../assets/testdaf-mini-form-a.md) for a first timed round and keep [Form B](../assets/testdaf-mini-form-b.md) unseen for a later check. Each has one short task in every section. These are coached practice rounds with different topics and uncalibrated difficulty. Set aside about 35–40 minutes for the tasks and immediate handoff. Use the [public-model rehearsal](testdaf-public-practice.md) for complete provider forms and exact model conditions.
 
+For a longer original paper run, use [Papiertraining 1](testdaf-paper-practice.md). It includes the paper task counts, timed answer transfer and seven speaking recordings.
+
 ## Deliver and collect the attempt
 
 1. Ask which delivery mode fits the learner's booked format. Preserve typed digital responses or paper-style working and transferred answers. Use the [equipment check](testdaf-rehearsal-pilot.md) for a new device. Test playable sound and microphone capture without previewing the first source. The original media here uses synthetic German speech. The coach should verify the actual played input and record access before making sound-dependent judgements.

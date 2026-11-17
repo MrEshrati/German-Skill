@@ -146,11 +146,11 @@ Item 7 requires **both** named examples. Retain working answers and final transf
 | 5 | Neunzig Personen beantworteten die Befragung. |
 | 6 | Alle vierundfünfzig bisherigen Nutzenden bevorzugten das Forum. |
 | 7 | Das Forum beantwortet bereits Fragen an Wochenenden. |
-| 8 | Ada akzeptiert eine Übersicht offener Fragen. |
+| 8 | Die Sprecherin, die das Forum erläutert, akzeptiert eine Übersicht offener Fragen. |
 | 9 | Die dauerhafte Fortsetzung ist bereits beschlossen. |
 | 10 | Eine Verbesserung der Noten wurde untersucht. |
 
-Return ten unchanged R/F choices and actual assistance/plays. Do not convert Ben's assertion into Ada's endorsed policy or ignore her correction.
+Return ten unchanged R/F choices and the actual assistance and plays.
 
 ## P3 — Schlüsselantworten zu einem akademischen Vortrag
 
@@ -167,7 +167,3 @@ Return ten unchanged R/F choices and actual assistance/plays. Do not convert Ben
 | 7 | Was soll der nächste Bericht zusätzlich untersuchen? | |
 
 Items 5 and 6 each request **two content points**. Give meaning-equivalent keywords with source/condition preserved. After recording the unchanged answer, compare notes with the final answer rather than scoring note quantity.
-
-### Optional C1/C2 source synthesis
-
-After the original task, explain Roth's and Seifert's shared concern, what is conditional, what their comparison leaves unresolved, and the author's/projektleitung's proposal. In a fresh paragraph preserve the planned study versus measured result and undecided expansion. This is broader academic stretch, not a requirement for TDN 4 or a whole-C2 judgement. Exposure to the transcript/model makes this familiar, supported work; later transfer needs different content and actual modalities.
