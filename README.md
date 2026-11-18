@@ -1,15 +1,16 @@
 # Coach German
 
-Current version: **2.1.0-dev.7** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.8** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-18**
 
-Release state **Development**. The latest update adds a longer digital rehearsal with seven reading tasks, two writing tasks and all original digital listening and speaking types. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds four guided lessons, starter listening recordings and a reusable study record for feedback, fresh checks and planning across sessions. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
 ## Start here
 
+- For a short tutoring session, use a [guided lesson](references/testdaf-guided-lessons.md) and keep a [study record](assets/testdaf-study-record.md) to resume from the next check.
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
 - For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
 - For a longer digital rehearsal, use seven reading tasks, seven listening tasks, two typed texts and seven recorded answers. [Digitaltraining 1](assets/testdaf-digital-practice/start.md)
@@ -243,6 +244,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.8 | 2026-11-18 | Development | Adds guided lessons for all four sections, two starter listening recordings and a study record for continuity and weekly planning |
 | 2.1.0-dev.7 | 2026-11-18 | Development | Adds Digitaltraining 1 with seven new reading tasks, two new writing tasks and staged digital listening and speaking practice |
 | 2.1.0-dev.6 | 2026-11-17 | Development | Adds Papiertraining 1 with a new 30-item reading booklet, original handwriting task, answer transfer and existing local audio for the paper listening and speaking tasks |
 | 2.1.0-dev.5 | 2026-11-17 | Development | Adds ten original listening stimuli, two separate voice introduction clips and phased digital/paper delivery |

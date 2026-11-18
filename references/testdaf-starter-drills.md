@@ -34,7 +34,7 @@ Sie hören eine kurze Mitteilung über eine Besprechung. Hören Sie die Mitteilu
 2. Wo findet sie statt? ___
 3. Wer bringt die Unterlagen mit? ___
 
-Der Coach oder eine andere Person liest den privaten Hörtext außerhalb des sichtbaren Chats vor oder stellt eine vorab geprüfte Aufnahme bereit. Wenn das nicht möglich ist, verwenden Sie eine [öffentliche Höraufgabe](testdaf-public-practice.md) und halten Sie den Wechsel fest.
+[Mitteilung A abspielen](../assets/testdaf-starter-a-hoeren.mp3). Die Aufnahme verwendet eine synthetische deutsche Stimme. Bewahren Sie Ihre ersten Antworten vor der Auswertung auf. Notieren Sie eine zusätzliche Wiedergabe oder eine Unterbrechung.
 
 ## Hören B — Termin und Zuständigkeit
 
@@ -44,7 +44,7 @@ Sie hören eine kurze Ankündigung für eine Einweisung. Hören Sie die Ankündi
 2. In welchem Raum beginnt die Einweisung? ___
 3. Wer verteilt die Karten? ___
 
-Nutzen Sie denselben Ablauf und dieselbe verfügbare Art von Audio wie beim ersten Hörversuch. Wenn Sie das Material wechseln, halten Sie den Wechsel fest.
+[Mitteilung B abspielen](../assets/testdaf-starter-b-hoeren.mp3). Nutzen Sie denselben Ablauf und dieselbe Art von Audio wie beim ersten Hörversuch. Wenn Sie auf eine andere Darbietung wechseln, halten Sie den Wechsel fest.
 
 ## Schreiben A — Vergleich mit Einschränkung
 

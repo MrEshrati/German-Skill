@@ -69,6 +69,8 @@ Map feedback to available evidence: complete inputs for source fidelity, actual 
 
 ## P7 — Publish a reviewable plan
 
+For day-to-day delivery, the [guided lessons](testdaf-guided-lessons.md) supply timed lesson blocks and the [study record](../assets/testdaf-study-record.md) retains attempts, help, exposure and the next check. Link each planned block to an actual task and update its outcome only after receiving the first response.
+
 Use the shared ten-part publication contract, adding a four-section target/evidence/gap table for TestDaF or an activity-profile table for C2. Give each core block minutes, purpose, complete-task/subskill status, input/media condition, an observable completion criterion and a follow-up check. Show core/optional totals and assumptions; calendar capacity is not hours-to-C1/C2 or a TDN forecast. Do not promise one skill's success will compensate for another.
 
 Keep later phases revisable: diagnostic baseline → focused repair and bridging → fresh target-condition checks → consolidation/taper where a real deadline warrants it. Each transition names evidence, not a week number. If requested, a longer calendar can show scheduled workload while later task choices remain contingent. Publish what will be dropped first after disruption, the next review date/trigger and what remains unknown. A full researched timetable is still a coaching design, not experimental validation of its entire sequence.

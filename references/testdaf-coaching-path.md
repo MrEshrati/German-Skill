@@ -21,6 +21,8 @@ When the learner wants a single short timed round, use one [original four-sectio
 
 ## 2. Teach, practise and check one skill
 
+The [four guided lessons](testdaf-guided-lessons.md) turn the starter exercises into short sessions with an initial attempt, diagnosis, targeted repair and fresh check. Choose the lesson from actual evidence and record the outcome before deciding the next exercise. Both Hören starter tasks include local synthetic recordings.
+
 1. **Attempt.** Present the learner task and empty response slots only. In timed work use the declared task conditions. For official public tasks, issue the provider link plus target task ID and explain which pages/links to avoid before attempting.
 2. **Diagnose.** Lock the original and state what happened using the response and source. For a receptive error, ask for the supporting span, speaker, or rationale after submission. For production, map each requested move to the original and check meaning, source fidelity and whether the reader or listener can follow it.
 3. **Teach and repair.** Choose one consequential bottleneck. Give a short German example and have the learner explain the difference or repair their own response. Explain in the learner’s preferred language. A revised performance is assisted work.
@@ -53,6 +55,8 @@ For a learner with no date and a **provisional four-hour reliable week**, one ex
 ## 4. Carry progress across sessions
 
 At each checkpoint give a compact handoff the learner can keep and paste into a new chat. Update it from observed attempts and retain the booked format, target profile and accessibility needs. Use task IDs/sources to avoid accidental repeats.
+
+Use the [reusable study record](../assets/testdaf-study-record.md) when the learner wants an ongoing record. It carries first-response links, source exposure, assisted repairs, fresh checks and the next time budget. Read the supplied record on resumption and confirm only consequential changes before starting the next task. A missing record leaves earlier activity reported until its artifacts are supplied.
 
 ```text
 Format / exam date / reliable weekly minutes / actual target:
