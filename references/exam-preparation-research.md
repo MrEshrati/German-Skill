@@ -94,6 +94,12 @@ The release validator now scans nested learner documents, image links and Markdo
 
 Ten added regression tests exercise missing rehearsal pages and graphs, hidden or missing heading targets, changed or empty audio, invalid metadata, duplicate or omitted tracks and unsafe track paths. The full suite passed all 252 tests. A 12-test focused rerun passed with the final heading-format handling and reading checks, and repository and package validation passed. The checks identify material integrity and routing faults. Performed wording, intelligibility, actual playback and learner delivery still need the recorded production review and learner pilot. [Maintenance contract](source-policy.md)
 
+## Original rehearsal delivery check, 2026-11-18
+
+An automated check used Chrome 157, local browser-rendered candidate pages, and a separate browser audio player. The five-second setup file played to the end. Digital Hören D3 played to the end before opening the five-statement summary. Playing D7 in the task tab replaced the comparison text. With a separate player, the comparison remained available in the foreground task tab during playback. For digital Sprechen D3, the source tab closed before the cue. Paper Hören P3 played the same file to the end twice, and the paper P1 cue played to the end.
+
+The check also opened a reading task or booklet and a writing prompt with its graph in each format, plus both answer sheets and the new setup pages. It saved and reopened six placeholder handoff records and two short captures with simulated microphone input. Playback was accelerated for the automated check. Real-time pacing, speech clarity, speaker distinction, hardware capture, handwriting and actual answer transfer still require a learner-side run. The [setup check](testdaf-rehearsal-pilot.md) uses unrelated samples, and its [record](../assets/testdaf-setup/protokoll.md) identifies who observed each phase, which first artifacts they checked and any fix or retest.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

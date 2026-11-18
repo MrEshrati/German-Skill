@@ -10,7 +10,7 @@ Planen Sie knapp drei Stunden für Aufgaben und Wechsel ein. Legen Sie die Pause
 
 ## Hörverstehen
 
-Öffnen Sie jeweils nur die ausgewählte Aufgabe. Verwenden Sie die Fragen als Arbeitsblatt oder notieren Sie Antworten mit Aufgabennummer auf separatem Papier. Die Zeitangaben stehen in Minuten:Sekunden. Starten Sie die Aufnahme am Ende der Vorschau und lassen Sie sie bis zum Ende bei normaler Geschwindigkeit laufen.
+Öffnen Sie jeweils nur die ausgewählte Aufgabe. Verwenden Sie die Fragen als Arbeitsblatt oder notieren Sie Antworten mit Aufgabennummer auf separatem Papier. Öffnen Sie die Aufnahme in einem eigenen Tab oder in einem lokalen Player, damit das Arbeitsblatt verfügbar bleibt. Die Zeitangaben stehen in Minuten:Sekunden. Starten Sie die Aufnahme am Ende der Vorschau und lassen Sie sie bis zum Ende bei normaler Geschwindigkeit laufen. Starten Sie für die zweite P3-Wiedergabe dieselbe Datei erneut von Anfang an.
 
 | Aufgabe | Arbeitsblatt | Vorschau | Aufnahme | Antwortzeit danach |
 | --- | --- | ---: | --- | --- |
@@ -26,7 +26,7 @@ Planen Sie knapp drei Stunden für Aufgaben und Wechsel ein. Legen Sie die Pause
 
 ## Mündlicher Ausdruck
 
-Lesen Sie die Situation und den Auftrag. Stellen Sie den Timer auf die angegebene Vorbereitungszeit. Spielen Sie danach die Antwortaufforderung einmal ab, starten Sie gleich die Aufnahme und beginnen Sie zu sprechen. Speichern Sie jede erste Antwort oder notieren Sie ihre Position in einer durchgehenden Aufnahme. Notieren Sie einen Aufnahmestopp, einen fehlenden Abschnitt oder fremde Hilfe.
+Lesen Sie die Situation und den Auftrag. Stellen Sie den Timer auf die angegebene Vorbereitungszeit. Spielen Sie danach die Antwortaufforderung einmal ab, starten Sie gleich die Aufnahme und prüfen Sie die Aufnahmeanzeige vor dem ersten Wort. Speichern Sie jede erste Antwort oder notieren Sie ihre Position in einer durchgehenden Aufnahme. Notieren Sie einen Aufnahmestopp, einen fehlenden Abschnitt oder fremde Hilfe.
 
 | Aufgabe | Situation und Auftrag | Vorbereitung | Antwortaufforderung | Antwortzeit |
 | --- | --- | ---: | --- | ---: |

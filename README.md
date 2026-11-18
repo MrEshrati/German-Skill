@@ -1,6 +1,6 @@
 # Coach German
 
-Current version: **2.1.0-dev.9** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.10** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-18**
 
@@ -17,7 +17,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Allow about three hours plus breaks. [Papiertraining 1](assets/testdaf-paper-practice/start.md)
 - For Hören, choose an original digital or paper task, its recording, and optional timed instructions. D4 and D5 include an audio adaptation and a route to the official video tasks. [Listening audio guide](references/testdaf-listening-audio.md)
 - To practise a specific Sprechen task, choose any of the seven digital or seven paper types. The audio guide includes response cues, both digital source contributions and phase timing. [Speaking audio guide](references/testdaf-speaking-audio.md)
-- For timed practice, use the response sheet for your format to keep original answers and recordings together. On a new device, check how you will save answers, play audio and record speech before opening the model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
+- Before a timed rehearsal, use the setup samples to test delayed prompts, listening alongside visible questions, paper transfer and speaking capture on your device. Save the check record before opening your chosen model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Setup record](assets/testdaf-setup/protokoll.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
 - For another exam, use [exam selection and practice](references/exam-alternatives.md). It covers the implemented ÖSD, Goethe and telc B2 routes and official-material coaching for telc C1 Hochschule, Goethe C1 and DSH.
 - For sources and maintenance, use the [November research review](references/exam-preparation-research.md). See the [capability table](references/scope-routing.md) for evidence and assessment boundaries. The coach helps you prepare for 4×4 or higher and report evidence by section. The official exam determines TDN.
 
@@ -244,6 +244,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.10 | 2026-11-18 | Development | Adds format-specific setup samples and a handoff record, and clarifies how to keep listening tasks visible and capture the first speaking response |
 | 2.1.0-dev.9 | 2026-11-18 | Development | Checks nested learner pages, image links, section anchors and published recording checksums, with regressions for missing or changed materials |
 | 2.1.0-dev.8 | 2026-11-18 | Development | Adds guided lessons for all four sections, two starter listening recordings and a study record for continuity and weekly planning |
 | 2.1.0-dev.7 | 2026-11-18 | Development | Adds Digitaltraining 1 with seven new reading tasks, two new writing tasks and staged digital listening and speaking practice |

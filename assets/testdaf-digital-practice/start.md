@@ -22,7 +22,7 @@ Beginnen Sie die nächste Aufgabe jeweils mit der gespeicherten Antwort auf die 
 
 ## Hören
 
-Hören Sie jede Aufnahme einmal bei normaler Geschwindigkeit. Halten Sie die zugehörige Aufgabe während des Hörens offen. Bei D3 öffnen Sie die Zusammenfassung erst nach Ende der Aufnahme. Starten Sie die Antwortzeit nach dem Ende der jeweiligen Aufnahme.
+Hören Sie jede Aufnahme einmal bei normaler Geschwindigkeit. Öffnen Sie die Aufnahme in einem eigenen Tab oder in einem lokalen Player. Wenn der Browser die Datei zum Herunterladen anbietet, öffnen Sie die gespeicherte Datei im Player. Wechseln Sie zur Aufgabe zurück, während der Ton weiterläuft. Halten Sie bei D7 den schriftlichen Vergleichstext während der gesamten Wiedergabe sichtbar. Bei D3 öffnen Sie die Zusammenfassung erst nach Ende der Aufnahme. Starten Sie dann den Antworttimer. Bei den übrigen Aufgaben beginnt die Antwortzeit direkt nach der Aufnahme.
 
 | Aufgabe | Vorbereitung | Aufnahme | Antwortzeit danach |
 | --- | --- | --- | ---: |
@@ -47,7 +47,7 @@ Tippen Sie die Texte in einem Editor und speichern Sie jeden zum Ende seiner Zei
 
 ## Sprechen
 
-Lesen Sie zunächst die Situation und den Auftrag. In dieser Übung folgt die feste Antwortaufforderung nach der letzten Vorbereitungsphase. Starten Sie direkt danach die Antwortaufnahme und den Antworttimer. Speichern Sie die erste Aufnahme zu jeder Aufgabe.
+Lesen Sie zunächst die Situation und den Auftrag. Öffnen Sie die D3-Quellenseite in einem eigenen Tab, damit Sie sie nach der Vorbereitung schließen können. Behalten Sie Ihre Notizen. Spielen Sie nach der letzten Vorbereitungsphase die Antwortaufforderung ab. Starten Sie direkt danach die Aufnahme und den Antworttimer. Prüfen Sie die Aufnahmeanzeige vor dem ersten Wort. Speichern Sie die erste Aufnahme zu jeder Aufgabe.
 
 | Aufgabe | Phasen vor der Antwortaufforderung | Antwortaufforderung | Antwortzeit |
 | --- | --- | --- | ---: |
