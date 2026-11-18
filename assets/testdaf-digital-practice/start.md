@@ -1,0 +1,66 @@
+# Digitaltraining 1 · Vier Prüfungsteile
+
+Sie bearbeiten sieben Leseaufgaben, sieben Höraufgaben, zwei Schreibaufgaben und sieben Sprechaufgaben. Die Übung verwendet Originaltexte und synthetische deutsche Aufnahmen. Zwei Höraufgaben verwenden eine Audiofassung eines Videotyps. Planen Sie ungefähr drei Stunden zuzüglich Pausen, Aufgabenwechsel und Abgabe ein. Die Texte und Aufnahmen sind für diese Übung verkürzt.
+
+Prüfen Sie Kopfhörer und lokale Aufnahme zuerst mit dem [Gerätecheck](../../references/testdaf-rehearsal-pilot.md). Legen Sie einen Timer, Papier für Notizen und eine Möglichkeit zum Speichern bereit. Verwenden Sie die [leeren Antwortfelder](antworten.md). Öffnen Sie jeweils nur die aktuelle Aufgabe und schließen Sie sie nach Ablauf ihrer Zeit. Speichern Sie die erste endgültige Antwort sofort. Die bisherigen Aufgaben bleiben danach geschlossen. Ein Blatt mit ausgefüllten Lösungen ist erst für die Auswertung bestimmt.
+
+Notieren Sie vor Beginn bereits bekannte Aufgaben, Aufnahmen oder Grafiken. Vereinbaren Sie die Pausen vorab. Halten Sie Wiedergaben, zusätzliche Hilfen und technische Unterbrechungen fest. Bei einer Unterbrechung sichern Sie den erreichten Stand und kennzeichnen Sie eine spätere Wiederholung.
+
+## Lesen
+
+| Aufgabe | Material | Zeit |
+| --- | --- | ---: |
+| Lesen-D1 | [Lückentext](lesen-d1.md) | 4:00 |
+| Lesen-D2 | [Textabschnitte ordnen](lesen-d2.md) | 5:00 |
+| Lesen-D3 | [Multiple-Choice](lesen-d3.md) | 15:00 |
+| Lesen-D4 | [Sprachhandlungen](lesen-d4.md) | 6:00 |
+| Lesen-D5 | [Kategorien](lesen-d5.md) | 9:00 |
+| Lesen-D6 | [Begriffspaar](lesen-d6.md) | 7:00 |
+| Lesen-D7 | [Text, Grafik und Zusammenfassung](lesen-d7.md) | 7:00 |
+
+Beginnen Sie die nächste Aufgabe jeweils mit der gespeicherten Antwort auf die vorige. Die angegebenen Aufgabenzeiten ergeben 53 Minuten. Es gibt in dieser Übung eine direkte digitale Abgabe jeder Aufgabe.
+
+## Hören
+
+Hören Sie jede Aufnahme einmal bei normaler Geschwindigkeit. Halten Sie die zugehörige Aufgabe während des Hörens offen. Bei D3 öffnen Sie die Zusammenfassung erst nach Ende der Aufnahme. Starten Sie die Antwortzeit nach dem Ende der jeweiligen Aufnahme.
+
+| Aufgabe | Vorbereitung | Aufnahme | Antwortzeit danach |
+| --- | --- | --- | ---: |
+| Hören-D1 | [Fünf Tabellenfelder](../../references/academic-listening-practice.md#d1--übersicht-ergänzen), 0:15 lesen | [D1 Gespräch](../testdaf-listening-audio/d1.mp3) | 0:20 |
+| Hören-D2 | [Anträge und Gründe](../../references/academic-listening-practice.md#d2--textstellen-zu-begriffspaar-notieren) lesen und die [Stimmen](../testdaf-listening-audio/d2-voices.mp3) kennenlernen | [D2 Diskussion](../testdaf-listening-audio/d2.mp3) | 3:00 |
+| Hören-D3 | [Startseite ohne Zusammenfassung](../testdaf-listening-d3-start.md) | [D3 Vortrag](../testdaf-listening-audio/d3.mp3) | Zusammenfassung über die Startseite öffnen, dann 2:30 |
+| Hören-D4 | [Sechs Aussagen](../../references/academic-listening-practice.md#d4--aussagen-personen-zuordnen) und [Stimmenzuordnung](../testdaf-listening-audio/d4-voices.mp3), danach 0:45 Vorschau | [D4 Diskussion, Audiofassung](../testdaf-listening-audio/d4.mp3) | 0:45 |
+| Hören-D5 | [Vier Gliederungspunkte](../../references/academic-listening-practice.md#d5--gliederungspunkte-ergänzen), 0:10 lesen | [D5 Vortrag, Audiofassung](../testdaf-listening-audio/d5.mp3) | 3:00 |
+| Hören-D6 | [Fünf Fragen](../../references/academic-listening-practice.md#d6--multiple-choice), 1:30 lesen | [D6 Beitrag](../testdaf-listening-audio/d6.mp3) | 1:30 |
+| Hören-D7 | [Schriftlichen Vergleichstext](../../references/academic-listening-practice.md#d7--laut--und-schriftbild-abgleichen) während des Hörens offen halten | [D7 Aufnahme](../testdaf-listening-audio/d7.mp3) | 0:20 |
+
+Verwenden Sie für jede Antwort die Aufgabe und Nummer. Bei D1 gelten höchstens zwei Wörter pro Eintrag. Speichern Sie die Antwort jeweils vor dem Aufgabenwechsel. Notieren Sie bei Bedarf, ob die Stimmenzuordnung verständlich war und ob die gesamte Aufnahme abgespielt wurde.
+
+## Schreiben
+
+| Aufgabe | Material | Zeit |
+| --- | --- | ---: |
+| Schreiben-D1 | [Argumentation](schreiben-d1.md) mit mindestens 200 Wörtern | 30:00 |
+| Schreiben-D2 | [Lesetext und Grafik zusammenfassen](schreiben-d2.md) in etwa 100–150 Wörtern | 30:00 |
+
+Tippen Sie die Texte in einem Editor und speichern Sie jeden zum Ende seiner Zeit. Protokollieren Sie eine aktive Rechtschreibprüfung, Übersetzungshilfe oder andere Unterstützung. Bewahren Sie die erste abgegebene Fassung auf.
+
+## Sprechen
+
+Lesen Sie zunächst die Situation und den Auftrag. In dieser Übung folgt die feste Antwortaufforderung nach der letzten Vorbereitungsphase. Starten Sie direkt danach die Antwortaufnahme und den Antworttimer. Speichern Sie die erste Aufnahme zu jeder Aufgabe.
+
+| Aufgabe | Phasen vor der Antwortaufforderung | Antwortaufforderung | Antwortzeit |
+| --- | --- | --- | ---: |
+| Sprechen-D1 | [Situation und Auftrag](../../references/academic-speaking-practice.md#d1--rat-geben) lesen, 0:30 vorbereiten | [D1](../testdaf-speaking-audio/d1-cue.mp3) | 0:45 |
+| Sprechen-D2 | [Situation und Auftrag](../../references/academic-speaking-practice.md#d2--optionen-abwägen) lesen, 0:45 vorbereiten | [D2](../testdaf-speaking-audio/d2-cue.mp3) | 1:30 |
+| Sprechen-D3 | [Quellenseite](sprechen-d3-quelle.md) für 4:00 öffnen, lesen und Notizen machen, dann schließen | [D3](../testdaf-speaking-audio/d3-cue.mp3) | 2:00 |
+| Sprechen-D4 | [Auftrag](../../references/academic-speaking-practice.md#d4--informationen-abgleichen-stellung-nehmen) lesen, [Grafik](../testdaf-speaking-learning-spaces.svg) 0:30 ansehen, dann den [Beitrag](../testdaf-speaking-audio/d4-source.mp3) einmal hören und 1:30 vorbereiten | [D4](../testdaf-speaking-audio/d4-cue.mp3) | 1:30 |
+| Sprechen-D5 | [Thema und Gliederung](../../references/academic-speaking-practice.md#d5--thema-präsentieren) lesen, 2:00 vorbereiten | [D5](../testdaf-speaking-audio/d5-cue.mp3) | 2:30 |
+| Sprechen-D6 | [Auftrag](../../references/academic-speaking-practice.md#d6--argumente-wiedergeben-stellung-nehmen) lesen, den [Beitrag](../testdaf-speaking-audio/d6-source.mp3) einmal hören, danach 1:30 vorbereiten | [D6](../testdaf-speaking-audio/d6-cue.mp3) | 2:00 |
+| Sprechen-D7 | [Vorschlag und Auftrag](../../references/academic-speaking-practice.md#d7--maßnahmen-kritisieren) lesen, 1:30 vorbereiten | [D7](../testdaf-speaking-audio/d7-cue.mp3) | 1:30 |
+
+Für Sprechen D4 gehören zur Grafik die Tabelle und Datennotiz im verlinkten Auftrag. Nutzen Sie bei Bedarf die Tabelle und kennzeichnen Sie diese Darstellungsform. Verwenden Sie für D4 und D6 die vollständigen hier verlinkten Quellenaufnahmen und halten Sie eine zusätzliche Wiedergabe fest.
+
+## Abgabe
+
+Reichen Sie die gespeicherten ersten Antworten, beide Schreibtexte und alle sieben Originalaufnahmen ein. Ergänzen Sie Notizen, tatsächliche Zeiten, Wiedergaben, bekannte Quellen und technische Lücken. Die Auswertung folgt nach Abschluss der vier Teile.

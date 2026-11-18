@@ -4,6 +4,8 @@ Use [Form A](../assets/testdaf-mini-form-a.md) for a first timed round and keep 
 
 For a longer original paper run, use [Papiertraining 1](testdaf-paper-practice.md). It includes the paper task counts, timed answer transfer and seven speaking recordings.
 
+For the digital format, [Digitaltraining 1](testdaf-digital-practice.md) supplies all 23 task types with separate reading pages and staged source access.
+
 ## Deliver and collect the attempt
 
 1. Ask which delivery mode fits the learner's booked format. Preserve typed digital responses or paper-style working and transferred answers. Use the [equipment check](testdaf-rehearsal-pilot.md) for a new device. Test playable sound and microphone capture without previewing the first source. The original media here uses synthetic German speech. The coach should verify the actual played input and record access before making sound-dependent judgements.

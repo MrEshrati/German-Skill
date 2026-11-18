@@ -17,6 +17,8 @@ For a public-model run, start with the [digital demo and paper model delivery gu
 
 For an original paper rehearsal with every task type and paper item count, use [Papiertraining 1](testdaf-paper-practice.md). Declare an adapted integrated run because its hearing texts are shorter, the phase timer is manual and the transfer sheet is original. Record which reused source tasks the learner already knows.
 
+For the original digital sequence, use [Digitaltraining 1](testdaf-digital-practice.md). It supplies seven reading tasks and two new writing tasks with the existing listening and speaking bank. Preserve each deadline, stage the Hören D3 summary after playback and close the separate Sprechen D3 source after reading. Record shorter stimuli, manual progression and the D4/D5 audio adaptations.
+
 ## M0 — Scope, identity and evidence register
 
 Collect only missing consequential inputs: digital/paper format, exact selected form/version, target, actual complete materials and delivery/capture capability. Assign one attempt ID and start date, then stable task IDs prefixed by section, such as `Lesen-D1` and `Hören-D1`; bare D1/P1 is ambiguous across banks. Keep the same identity through permissible continuation. A terminally ended attempt cannot reopen; a later run receives a new ID linked to its predecessor.

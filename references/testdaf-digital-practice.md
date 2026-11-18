@@ -1,0 +1,103 @@
+# Original digital TestDaF rehearsal
+
+Use [Digitaltraining 1](../assets/testdaf-digital-practice/start.md) for a longer run before opening the reserved official demo. The candidate packet includes seven new reading tasks, two new writing tasks, the existing seven listening stimuli and seven speaking tasks. Its task inventory follows the documented digital types. Record the run as adapted practice with original shortened texts, synthetic speech, manual phase timing and audio adaptations for Hören D4/D5. [Official digital structure](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/)
+
+## Set up the attempt
+
+Use the [equipment check](testdaf-rehearsal-pilot.md) first. Prepare a timer, editor, local recorder and storage for all first responses. Record any spellcheck or accessibility setting. Identify the form as `Digitaltraining 1`, retain its version and assign an attempt ID. The [answer record](../assets/testdaf-digital-practice/antworten.md) gives an empty response template for each task. If capture fails, preserve the available portion and log the missing phase through the [mock protocol](testdaf-mock-protocol.md) or [speaking control](testdaf-speaking-control.md).
+
+Record exposure by source. The reading and writing tasks are new to this packet. Reading D1 and D7 revisit museum-catalogue documentation, and the writing argument also concerns equipment procurement. These themes remain visible in the review. Hören D1–D7 and Sprechen D1–D7 reuse existing tasks. Earlier paper Hören and reading work can expose the forum, archive or workshop content. Sprechen D3 introduces the library-booking theme used again in D6. Its D4 graph is shared with paper Sprechen P3/P6. Mark each known source, prompt, cue and key as familiar. Choose the official demo later when a fresh complete set is needed.
+
+Send only the current task's candidate page or exact selected heading. Keep coach guides, transcripts and keys private. At each deadline preserve the final answer and close the task. A return, retained source, repeated clip or coached response belongs in the assistance log. For a neutral sequence, collect the complete first submission before feedback. Apply the original [listening media contract](listening-media-contract.md) and confirm the actual played source before sound-dependent feedback.
+
+## Deliver the phases
+
+| Section | Delivery and actual scope |
+| --- | --- |
+| Lesen | Seven separate candidate pages with 4/5/15/6/9/7/7 minutes. These public-demo windows total 53 minutes. Save at the end of each task. Within a task, the source and its options remain visible. Typed IDs replace clicking or dragging. |
+| Hören | Follow the candidate phase table and use one play per stimulus. D2 and D4 have separate voice introductions. D2 permits the original table-orientation step without an invented official preview length. For D3 send its start page first and reveal the summary after playback. For D7 display the written comparison during the recording. D4/D5 use audio. Use the matching official `Aufgabe` and `Video` files in a separate selected task when the goal is video comprehension. |
+| Schreiben | Two new typed tasks, 30 minutes each. D1 requests at least 200 words. D2 requests about 100–150 and retains both source inputs during composition. Preserve each first final text before the next task. |
+| Sprechen | Use the original digital cue adaptation after the final prep phase, immediately before recording. D3 has one separate source page for its four-minute reading/preparation phase, then that page closes. Keep notes and play the cue. D4 follows graph preview → source audio → preparation → cue → response. D6 follows source audio → preparation → cue → response. Keep the actual original source durations in the delivery log. |
+
+The fixed windows and recorded files add up to about 2 hours 37 minutes. Allow about three hours with task orientation and transitions, then add the agreed breaks. The sources are shorter than a full official form. The current provider overview includes experimental tasks and variable timing. For the publisher's interactive or video conditions use the selected official materials. [Digital examples](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/beispielaufgaben-zum-digitalen-testdaf/) · [Reading demo](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Lesen.pdf) · [Writing demo](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Schreiben.pdf)
+
+## Review all four sections
+
+Use the saved first answers and actual conditions. Reading has up to 34 local item observations under the conventions below. Listening has up to 30 from the selected [digital listening keys](academic-listening-keys.md). For the two writing responses use the task guides below and [writing feedback protocol](writing-evaluation-protocol.md). For speaking use the [digital task guide](academic-speaking-coach-guide.md), the original recording and its capture log. Report missing, ambiguous or inaccessible evidence in the affected task and use only eligible items in any local denominator.
+
+For each section, give an observed strength, one consequential gap, a repair and a fresh check. Use a new input for the fresh check when the source or key is known. Retain initial speech and handwriting or typed text before a correction, model or coached repeat. Use the [readiness evidence workflow](readiness-decision-protocol.md) for broader review. Practice counts support feedback on these tasks, with no conversion to issuer TDN.
+
+## Private reading key
+
+### D1 · Five gaps
+
+| Gap | Key | Source relation and alternatives |
+| ---: | --- | --- |
+| 1 | C | A sharper photo cannot supply missing provenance. A/B/D claim frequency, completeness or prior success without evidence and conflict with the stated need to enter descriptive information. |
+| 2 | A | A filled field may contain an erroneous date, so completeness does not guarantee correctness. B/C/D describe opening hours, purchasing or distance. |
+| 3 | D | A disputed classification is marked provisional. A/B settle the dispute. C rules out the classification instead of retaining its uncertain status. |
+| 4 | B | Publication still requires the specialist check, consistent with its stated necessity. A makes publication the replacement for that check. C/D prevent or prohibit it. |
+| 5 | B | Change documentation makes a former version traceable. A/C/D claim loss of usability, usefulness or readability, which contradicts the stated purpose of recording changes. |
+
+### D2 · Five segments
+
+**Full order C → E → D → A → B.** C introduces the institution, team and first plan. E refers to that first plan and starts the trial walk. D reports what the trial found. A's *deshalb* responds to those missing route details and describes the corrections. B's *nach diesen Änderungen* places the second trial last and adds the update schedule.
+
+For this original practice, count the four correctly formed adjacent transitions as four local observations. Retain the full submitted order. A misplaced first segment can leave some transitions correct. Report that pattern and the cohesion problem rather than treating the five displayed letters as five independent items.
+
+### D3 · Seven choices
+
+| Item | Key | Support and rejected alternatives |
+| ---: | --- | --- |
+| 1 | B | [1] intact boxes were discarded after one delivery. A/D invent a delivery defect or stopping deliveries. C contradicts separate disposal for damaged boxes. |
+| 2 | C | [2] 144/180 = 0.8 = 80%. A is the non-return share. B/D do not match these quantities. |
+| 3 | A | [2] counts returned boxes, with a separate later condition check. B assumes the outcome of that check. C requires a reuse history. D concerns unmeasured energy. |
+| 4 | D | [3] names future uses and return/check costs. A is a participation restriction absent from the text. B contradicts higher purchasing costs. C removes a control that takes recorded work. |
+| 5 | B | [3] explicitly excludes cleaning energy and material impacts. A contradicts the identifiers. C/D contradict the delivered and returned sample. |
+| 6 | C | [4] the volunteer sample had short routes within one complex. A reverses voluntary entry. B changes the devices. D turns a proposed second site into an existing participant. |
+| 7 | A | [5] tests the second campus and overall return time. B/D replace a conditional future recommendation with approval. C reverses the proposed use of the internal delivery route. |
+
+### D4 · Four functions
+
+| Marker | Key | Decisive sentence |
+| ---: | --- | --- |
+| 1 | F7 | Defines the protocol through its structured form and reference to a single measurement. |
+| 2 | F4 | Illustrates the general format through a participant recording time and thermometer ID. |
+| 3 | F2 | Limits what complete records establish about measurement accuracy. |
+| 4 | F6 | Recommends joint equipment checks alongside introduction to the protocol. |
+
+The other labels require motives, history, proof of an individual's error or cost comparison, each absent from the marked sentences. Accept the declared repeated-label possibility when explaining the task, even though this key uses four different functions.
+
+### D5 · Seven categories
+
+| Item | Key | Support |
+| ---: | --- | --- |
+| 1 | B | Only B is online and accessible from home. |
+| 2 | beide | Both require advance registration. |
+| 3 | A | A begins with hand drawing. B explicitly excludes object-drawing exercises. |
+| 4 | keines | Both admit students from all disciplines. |
+| 5 | B | B requests an existing exhibition-text draft. |
+| 6 | beide | A's tutor comments on drawings. B's peers comment on text drafts. |
+| 7 | keines | Both sessions are free. |
+
+### D6 · Four placed statements
+
+**Sofortversand — 1 and 6. Bündelversand — 4 and 8. Unused — 2, 3, 5 and 7.** The immediate version produces one message per release. The digest combines releases and sends at a fixed weekly time. Statement 2 invents a quality benefit, 5 contradicts the empty-week rule and 7 contradicts the shared access conditions. Statement 3 is true of both and fails the request for a distinguishing characteristic.
+
+Use four local observations for the correct placements. Keep the unused IDs and any extra placement for a separate response-rule check. The two/two distribution belongs to this task.
+
+### D7 · Three summary errors
+
+**Select S2, S5 and S7.** S2 states 50%, while (2400−1200)/1200 gives 100%. S5 turns available catalogue records into page views. S7 invents a fixed expansion quantity and completed decision. S1 matches the 2025 data, S3 matches the search rule, S4 matches provisional labelling and S6 matches revision documentation.
+
+Count the three correct selected error IDs as local item observations and retain any extra or missing selection as a response-rule issue. The graph, text and summary are all required inputs.
+
+## Private writing feedback
+
+### D1 · Argument
+
+Check the audience, advantage and disadvantage, clear recommendation, concrete example and stated condition. Either policy can be defended. For a central check, an example could involve equipment that is suitable for several short projects and a defined turnaround time. For project choice, a defensible case could involve a specialised device that the shared store cannot supply. Check whether the writer distinguishes a hypothetical case from a measured result and addresses an actual disadvantage of their recommendation. Preserve length, timing, language and coverage observations separately before minimal correction and any model.
+
+### D2 · Source synthesis
+
+The number of complete finishes rises from 72 to 90 while the registered group rises from 120 to 180. The completion share therefore falls from 60% to 50% (−10 percentage points). Both count and denominator matter. Keep changes between different cohorts distinct from change in the same participants. The text provides a possible shorter-route explanation, no isolated route effect, no measured later independence or attainment, and a future two-route trial with expansion undecided. The requested report needs both sources, a scoped limitation and the planning status. Use accurate paraphrases in about 100–150 words. Check the question coverage before a correction or model and choose a fresh unequal-denominator graph for follow-up.
