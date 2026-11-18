@@ -274,7 +274,109 @@ class ReleaseValidationTests(unittest.TestCase):
 
     def test_missing_audio_from_learner_sheet_is_rejected(self):
         (self.repo / "assets/testdaf-mini-a-hoeren.mp3").unlink()
-        self._assert_only_issue("BROKEN_LOCAL_LINK", "assets/testdaf-mini-form-a.md")
+        self._assert_has_issue("BROKEN_LOCAL_LINK", "assets/testdaf-mini-form-a.md")
+        self._assert_has_issue("MISSING_PRACTICE_MEDIA", "assets/testdaf-mini-a-hoeren.mp3")
+
+    def test_missing_image_in_nested_learner_material_is_rejected(self):
+        assets = (
+            ("assets/testdaf-digital-practice/orientierungsspiel.png",
+             "assets/testdaf-digital-practice/schreiben-d2.md"),
+            ("assets/testdaf-paper-practice/auslandsaufenthalte.png",
+             "assets/testdaf-paper-practice/schreiben.md"),
+        )
+        for asset, page in assets:
+            with self.subTest(asset=asset):
+                original = (self.repo / asset).read_bytes()
+                (self.repo / asset).unlink()
+                self._assert_only_issue("BROKEN_LOCAL_LINK", page)
+                (self.repo / asset).write_bytes(original)
+
+    def test_missing_page_in_nested_rehearsal_is_rejected(self):
+        (self.repo / "assets/testdaf-digital-practice/lesen-d1.md").unlink()
+        self._assert_only_issue("BROKEN_LOCAL_LINK", "assets/testdaf-digital-practice/start.md")
+
+    def test_heading_links_reject_hidden_or_missing_sections(self):
+        path = "assets/testdaf-digital-practice/anchor-check.md"
+        self._write(path, "## Start\n\n[Start](#start)\n")
+        self.assertEqual(self._issues(), [])
+        for hidden in ("## Ziel\n", "```\n## Start\n```\n", "<!--\n## Start\n-->\n"):
+            with self.subTest(heading=hidden):
+                self._write(path, hidden + "\n[Start](#start)\n")
+                self._assert_only_issue("BROKEN_LOCAL_ANCHOR", path)
+
+    def test_heading_links_support_unicode_duplicate_headings_and_encoded_paths(self):
+        target = "assets/testdaf-digital-practice/Übung mit Platz.md"
+        self._write(target, "# Tipps für Hören\n\n## Nächster Schritt\n\n## Nächster Schritt\n\n## Nächster Schritt-1\n"
+                    '\n## _Wichtig_ und `datei_name`\n\n## [Quelle](https://example.org) &amp; Text\n'
+                    '\n<a name="eigene-marke"></a>\n\n## Eigene Marke\n')
+        self._append("assets/testdaf-digital-practice/start.md",
+                     '\n[Tipps](<Übung mit Platz.md#tipps-für-hören> "Hinweise")\n'
+                     '[Weiter](%C3%9Cbung%20mit%20Platz.md#nächster-schritt-1)\n'
+                     '[Zuletzt](<Übung mit Platz.md#nächster-schritt-1-1>)\n'
+                     '[Formatierung](<Übung mit Platz.md#wichtig-und-datei_name>)\n'
+                     '[Quelle](<Übung mit Platz.md#quelle--text>)\n'
+                     '[Eigene Marke](<Übung mit Platz.md#eigene-marke>)\n')
+        self.assertEqual(self._issues(), [])
+
+    def test_changed_practice_audio_is_rejected(self):
+        path = "assets/testdaf-starter-a-hoeren.mp3"
+        clip = (self.repo / path).read_bytes()
+        (self.repo / path).write_bytes(clip[:-1] + bytes([clip[-1] ^ 1]))
+        self._assert_only_issue("PRACTICE_MEDIA_HASH_MISMATCH", path)
+
+    def test_empty_practice_audio_is_rejected(self):
+        path = "assets/testdaf-starter-b-hoeren.mp3"
+        (self.repo / path).write_bytes(b"")
+        self._assert_only_issue("EMPTY_PRACTICE_MEDIA", path)
+
+    def test_practice_media_inventory_cannot_drop_or_duplicate_a_track(self):
+        path = "references/testdaf-starter-drill-guide.md"
+        original = self._read(path)
+        row = next(line for line in original.splitlines() if line.startswith("| `testdaf-starter-a-hoeren.mp3` |"))
+        self._write(path, original.replace(row + "\n", "", 1))
+        self._assert_only_issue("UNLISTED_PRACTICE_MEDIA", "assets/testdaf-starter-a-hoeren.mp3")
+        self._write(path, original.replace(row, row + "\n" + row, 1))
+        self._assert_only_issue("DUPLICATE_PRACTICE_MEDIA", path)
+
+    def test_practice_media_metadata_rejects_invalid_duration_and_digest(self):
+        path = "references/testdaf-starter-drill-guide.md"
+        original = self._read(path)
+        for value in ("0 s", "-1 s", "NaN s", "inf s", "22.88 minutes"):
+            with self.subTest(duration=value):
+                self._write(path, original)
+                lines, index = self._first_table_data_row(path, "## Starter audio production record")
+                cells = validate_release._row_cells(lines[index])
+                cells[1] = value
+                lines[index] = self._render_row(cells)
+                self._write_lines(path, lines)
+                self._assert_only_issue("INVALID_PRACTICE_MEDIA_DURATION", path)
+        self._write(path, original)
+        lines, index = self._first_table_data_row(path, "## Starter audio production record")
+        cells = validate_release._row_cells(lines[index])
+        cells[2] = "`invalid-hash`"
+        lines[index] = self._render_row(cells)
+        self._write_lines(path, lines)
+        self._assert_only_issue("INVALID_PRACTICE_MEDIA_HASH", path)
+
+    def test_practice_media_manifest_cannot_hide_or_repoint_the_track(self):
+        path = "references/testdaf-starter-drill-guide.md"
+        original = self._read(path)
+        row = next(line for line in original.splitlines() if line.startswith("| `testdaf-starter-a-hoeren.mp3` |"))
+        for name in ("../testdaf-starter-a-hoeren.mp3", "..\\testdaf-starter-a-hoeren.mp3"):
+            with self.subTest(track=name):
+                self._write(path, original.replace("`testdaf-starter-a-hoeren.mp3`", f"`{name}`", 1))
+                self._assert_has_issue("INVALID_PRACTICE_MEDIA_TRACK", path)
+        self._write(path, original.replace(row, f"<!-- {row} -->", 1))
+        self._assert_only_issue("UNLISTED_PRACTICE_MEDIA", "assets/testdaf-starter-a-hoeren.mp3")
+
+    def test_practice_media_manifest_requires_its_schema_and_three_columns(self):
+        path = "references/testdaf-starter-drill-guide.md"
+        original = self._read(path)
+        self._write(path, original.replace("| Track | Decoded duration | SHA-256 |", "| Track | Duration | SHA-256 |", 1))
+        self._assert_only_issue("PRACTICE_MEDIA_SCHEMA", path)
+        row = next(line for line in original.splitlines() if line.startswith("| `testdaf-starter-a-hoeren.mp3` |"))
+        self._write(path, original.replace(row, "| `testdaf-starter-a-hoeren.mp3` | 22.88 s |", 1))
+        self._assert_has_issue("PRACTICE_MEDIA_COLUMNS", path)
 
     def test_duplicate_source_id_is_rejected(self):
         lines, row_index = self._first_table_data_row(

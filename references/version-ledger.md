@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.8 |
+| Version | 2.1.0-dev.9 |
 | Snapshot date | 2026-11-18 |
 | Release state | Development |
 | Current research | [November source and delivery review](exam-preparation-research.md), including public models, playback-start checks for all 20 official media files, and alternative exams |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.9 | 2026-11-18 | Development | Extends validation to nested learner pages, graphs, section links and all published original audio manifests |
 | 2.1.0-dev.8 | 2026-11-18 | Development | Adds four short lesson flows, starter listening audio and a reusable record of responses, source exposure and the next plan |
 | 2.1.0-dev.7 | 2026-11-18 | Development | Adds an original digital rehearsal covering 23 tasks with new reading and writing material, local audio and explicit source phases |
 | 2.1.0-dev.6 | 2026-11-17 | Development | Adds an adapted four-section paper rehearsal with a new reading booklet and writing task, synthetic listening and speaking audio, and a separate receptive transfer sheet |
@@ -250,6 +251,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-18 | 2.1.0-dev.9 |  | Adds recursive learner-material link checks and validates the existing audio manifest tables against local files | Missing pages, images, Markdown sections, empty clips, altered recordings and incomplete audio inventories are reported offline. Playback, sound quality and semantic correspondence need their own review |
 | 2026-11-18 | 2.1.0-dev.8 |  | Adds [guided lessons](testdaf-guided-lessons.md), starter audio and [a study record](../assets/testdaf-study-record.md) | Lesson budgets are coach choices. A fresh check follows the recorded first attempt and repair, and source exposure carries into later sessions. Actual learner-side sound and delivery remain pilot checks |
 | 2026-11-18 | 2.1.0-dev.7 |  | Adds [Digitaltraining 1](testdaf-digital-practice.md) with separate candidate tasks, staged source access and private feedback guides | It uses seven new reading tasks and two new writing tasks, existing synthetic listening and speaking clips, and manual timing. Hören D4/D5 use audio adaptations. Actual delivery and difficulty remain pilot checks |
 | 2026-11-17 | 2.1.0-dev.6 |  | Adds [Papiertraining 1](testdaf-paper-practice.md) with a new 30-item reading booklet, handwriting task and transfer sheet | It preserves the paper task counts and uses shorter synthetic listening texts, existing speaking cues and manual timing. Reused task exposure stays visible. Learner-side delivery and difficulty remain to be checked |

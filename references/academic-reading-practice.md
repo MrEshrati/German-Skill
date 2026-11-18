@@ -6,7 +6,7 @@ Choose one exercise. Show its complete input/instruction/options, but withhold t
 
 ## D1 — Lückentext ergänzen
 
-Choose one word per gap. Reply `1=A, …, 5=D`. This original paragraph has five gaps and four choices per gap.
+Choose one word per gap. Use the response fields `1=___; 2=___; 3=___; 4=___; 5=___`. This original paragraph has five gaps and four choices per gap.
 
 Eine Fachhochschule erprobte eine zusätzliche Sprechstunde. Die Teilnahme an der anschließenden Befragung war freiwillig. Die Ergebnisse beziehen sich deshalb zunächst nur auf diese **[1]**. Von den 40 Befragten empfanden 30 das Angebot als hilfreich. Das beschreibt ihre Bewertung; ihre Prüfungsergebnisse wurden **[2]** erhoben. Der Datensatz enthält keine Angaben zum Lernerfolg. Ob die Beratung bessere Studienleistungen bewirkte, bleibt daher **[3]**. Die Projektleiterin empfiehlt trotzdem, das Angebot vorläufig beizubehalten. Zur **[4]** dieser Empfehlung verweist sie auf die positiven Rückmeldungen. Zugleich fordert sie eine weitere Untersuchung, um die bisherige Datenbasis zu **[5]**.
 
@@ -34,7 +34,7 @@ Arrange all five segments into one coherent text. Reply with the complete order 
 
 ## D3 — Multiple-Choice
 
-Read the passage and choose one of four options for each of the seven questions. Reply `1=A, …`. You may revisit questions in this static exercise; this is not permission to return to an earlier digital exam task.
+Read the passage and choose one of four options for each of the seven questions. Use the response fields `1=___; 2=___; 3=___; 4=___; 5=___; 6=___; 7=___`. You may revisit questions in this static exercise; this is not permission to return to an earlier digital exam task.
 
 **[1]** Die Hochschule Lindenfeld verfügt über zwei unterschiedlich ausgestattete Lerngebäude. Im älteren Gebäude gibt es viele frei zugängliche Tische, im neueren mehrere abschließbare Gruppenräume. Die Bibliothek erhielt Beschwerden, dass einzelne Gruppen Räume für einen ganzen Tag reservierten, obwohl sie diese nur kurz nutzten. Deshalb erprobte sie ein Buchungssystem mit kürzeren Zeitfenstern.
 

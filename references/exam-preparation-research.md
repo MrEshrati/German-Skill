@@ -88,6 +88,12 @@ The [four guided lessons](testdaf-guided-lessons.md) turn the paired starter tas
 
 Both starter Hören tasks now have synthetic local recordings. Decoding and offline German transcription checked the time, room and responsible person against the private scripts. The recording revision changed A's final fictional person's name for clearer recognition and updated its key. The package and repository validators and 77 focused tests passed. Additional checks covered all eight starter tasks, the four lesson budgets, both clip checksums, lesson links, record fields and concealed listening answers. Actual learner use, intelligibility and the proposed lesson budgets remain to be piloted. Keep the first responses, helped revisions and fresh-check results separate in that trial.
 
+## Material integrity review, 2026-11-18
+
+The release validator now scans nested learner documents, image links and Markdown heading links. Its recording checks compare the four existing production tables with the 35 packaged MP3 files, including track inventory, nonempty files, declared positive finite durations and SHA-256. The current package passed these checks across 121 Markdown documents. The two filled response examples in the original reading bank now use empty slots.
+
+Ten added regression tests exercise missing rehearsal pages and graphs, hidden or missing heading targets, changed or empty audio, invalid metadata, duplicate or omitted tracks and unsafe track paths. The full suite passed all 252 tests. A 12-test focused rerun passed with the final heading-format handling and reading checks, and repository and package validation passed. The checks identify material integrity and routing faults. Performed wording, intelligibility, actual playback and learner delivery still need the recorded production review and learner pilot. [Maintenance contract](source-policy.md)
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

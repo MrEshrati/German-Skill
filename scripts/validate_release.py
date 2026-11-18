@@ -11,7 +11,10 @@ from __future__ import annotations
 import argparse
 import dataclasses
 import datetime as dt
+import hashlib
+import html
 import json
+import math
 import pathlib
 import re
 import sys
@@ -28,9 +31,17 @@ SEMVER_RE = re.compile(
 )
 DATE_RE = re.compile(r"\d{4}-\d{2}-\d{2}")
 SOURCE_ID_RE = re.compile(r"\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b")
-LOCAL_LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)]+)\)")
+LOCAL_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 ROUTED_PATH_RE = re.compile(r"`((?:references|scripts|tests)/[A-Za-z0-9._/#-]+)`")
 PROFILE_CITATION_RE = re.compile(r"\[([^\]\n]+)\]")
+
+PRACTICE_MEDIA = (
+    ("references/testdaf-mini-rehearsal.md", "## Media and verification", "assets", "testdaf-mini-*.mp3"),
+    ("references/testdaf-listening-audio.md", "## Recording provenance", "assets/testdaf-listening-audio", "*.mp3"),
+    ("references/testdaf-speaking-audio.md", "## Recording provenance", "assets/testdaf-speaking-audio", "*.mp3"),
+    ("references/testdaf-starter-drill-guide.md", "## Starter audio production record", "assets", "testdaf-starter-*.mp3"),
+)
+PRACTICE_MEDIA_HEADERS = ("Track", "Decoded duration", "SHA-256")
 
 CORE_FILES = (
     "SKILL.md",
@@ -526,6 +537,26 @@ def _validate_metadata(
     return version, snapshot
 
 
+def _markdown_anchors(text: str) -> set[str]:
+    active = _active_markdown(text)
+    anchors: set[str] = set()
+    for heading in re.findall(r"^#{1,6}[ \t]+(.+?)(?:[ \t]+#+)?[ \t]*$", active, re.MULTILINE):
+        heading = re.sub(r"!?\[([^\]]*)\]\([^)]+\)", r"\1", heading)
+        heading = re.sub(r"<[^>]+>", "", heading)
+        heading = re.sub(r"(?<!\w)(_{1,2})(?=\S)(.+?)(?<=\S)\1(?!\w)", r"\2", heading)
+        heading = html.unescape(heading).strip().lower()
+        base = "".join(char for char in heading if char.isalnum() or char in "-_ ").replace(" ", "-")
+        anchor = base
+        suffix = 0
+        while anchor in anchors:
+            suffix += 1
+            anchor = f"{base}-{suffix}"
+        anchors.add(anchor)
+    anchors.update(html.unescape(value) for _, value in re.findall(
+        r"<a\b[^>]*\s(?:name|id)\s*=\s*(['\"])(.*?)\1", active, re.IGNORECASE))
+    return anchors
+
+
 def _validate_paths(root: pathlib.Path, issues: list[Issue], required_files: Iterable[str] = CORE_FILES) -> None:
     for required in required_files:
         if not (root / required).is_file():
@@ -534,9 +565,10 @@ def _validate_paths(root: pathlib.Path, issues: list[Issue], required_files: Ite
     markdown_paths = [
         root / "SKILL.md",
         root / "README.md",
-        *(root / "references").glob("*.md"),
-        *(root / "assets").glob("*.md"),
+        *(root / "references").rglob("*.md"),
+        *(root / "assets").rglob("*.md"),
     ]
+    anchors: dict[pathlib.Path, set[str]] = {}
     for path in markdown_paths:
         if not path.is_file():
             continue
@@ -549,19 +581,77 @@ def _validate_paths(root: pathlib.Path, issues: list[Issue], required_files: Ite
 
         for raw_target in LOCAL_LINK_RE.findall(text):
             target = raw_target.strip()
-            if target.startswith("<") and target.endswith(">"):
-                target = target[1:-1]
-            target = target.split(maxsplit=1)[0]
-            if target.startswith(("https://", "http://", "mailto:", "#")):
+            if target.startswith("<") and ">" in target:
+                target = target[1:target.index(">")]
+            else:
+                target = target.split(maxsplit=1)[0]
+            if target.startswith(("https://", "http://", "mailto:", "data:")):
                 continue
-            target = urllib.parse.unquote(target.split("#", 1)[0])
-            if target and not (path.parent / target).resolve().exists():
+            target, _, fragment = target.partition("#")
+            destination = (path.parent / urllib.parse.unquote(target)).resolve() if target else path
+            if not destination.exists():
                 issues.append(Issue("BROKEN_LOCAL_LINK", relative, raw_target))
+                continue
+            if fragment and destination.is_file() and destination.suffix.lower() == ".md":
+                if destination not in anchors:
+                    try:
+                        anchors[destination] = _markdown_anchors(destination.read_text(encoding="utf-8"))
+                    except UnicodeDecodeError:
+                        continue  # The document scan reports invalid UTF-8 at its own path.
+                if urllib.parse.unquote(fragment) not in anchors[destination]:
+                    issues.append(Issue("BROKEN_LOCAL_ANCHOR", relative, raw_target))
 
         for routed in ROUTED_PATH_RE.findall(text):
             target = routed.split("#", 1)[0]
             if not (root / target).is_file():
                 issues.append(Issue("BROKEN_ROUTED_RESOURCE", relative, routed))
+
+
+def _validate_practice_media(root: pathlib.Path, issues: list[Issue]) -> None:
+    """Check the published file inventory and hashes, without claiming acoustic review."""
+    for guide, heading, directory, pattern in PRACTICE_MEDIA:
+        if not (root / guide).is_file():
+            continue
+        text = _active_markdown(_read(root, guide, issues))
+        table = _section_table(text, heading, guide, issues)
+        if not table or tuple(table[0]) != PRACTICE_MEDIA_HEADERS:
+            issues.append(Issue("PRACTICE_MEDIA_SCHEMA", guide, "expected Track, Decoded duration and SHA-256"))
+            continue
+        recorded: set[str] = set()
+        for row in table[1:]:
+            if len(row) != len(PRACTICE_MEDIA_HEADERS):
+                issues.append(Issue("PRACTICE_MEDIA_COLUMNS", guide, "expected three media columns"))
+                continue
+            track, duration, digest = row
+            match = re.fullmatch(r"`([\w.-]+\.mp3)`", track)
+            if match is None or not pathlib.PurePath(match[1]).match(pattern):
+                issues.append(Issue("INVALID_PRACTICE_MEDIA_TRACK", guide, track))
+                continue
+            name = match[1]
+            if name in recorded:
+                issues.append(Issue("DUPLICATE_PRACTICE_MEDIA", guide, name))
+            recorded.add(name)
+            try:
+                seconds = float(duration.removesuffix(" s"))
+            except ValueError:
+                seconds = math.nan
+            if not duration.endswith(" s") or not math.isfinite(seconds) or seconds <= 0:
+                issues.append(Issue("INVALID_PRACTICE_MEDIA_DURATION", guide, f"{name}: {duration}"))
+            expected_digest = re.fullmatch(r"`([0-9a-f]{64})`", digest)
+            if expected_digest is None:
+                issues.append(Issue("INVALID_PRACTICE_MEDIA_HASH", guide, name))
+            asset = f"{directory}/{name}"
+            clip = root / asset
+            if not clip.is_file():
+                issues.append(Issue("MISSING_PRACTICE_MEDIA", asset, f"listed in {guide}"))
+                continue
+            if not clip.stat().st_size:
+                issues.append(Issue("EMPTY_PRACTICE_MEDIA", asset, f"listed in {guide}"))
+            elif expected_digest and hashlib.sha256(clip.read_bytes()).hexdigest() != expected_digest[1]:
+                issues.append(Issue("PRACTICE_MEDIA_HASH_MISMATCH", asset, f"differs from {guide}"))
+        for clip in sorted((root / directory).glob(pattern)):
+            if clip.is_file() and clip.name not in recorded:
+                issues.append(Issue("UNLISTED_PRACTICE_MEDIA", clip.relative_to(root).as_posix(), guide))
 
 
 def _profile_snapshot(text: str, path: str, issues: list[Issue]) -> dt.date | None:
@@ -1747,6 +1837,7 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     for path in required - text_paths:
         texts[path] = _read(root, path, issues)
     _validate_paths(root, issues, required)
+    _validate_practice_media(root, issues)
     profiles = _validate_profile_registry(texts, parsed, snapshot, as_of, issues)
     _validate_scorer_snapshot(texts["scripts/score_b2.py"], profiles, issues)
 
