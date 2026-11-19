@@ -56,7 +56,7 @@ Use the [private writing guide](testdaf-starter-drill-guide.md#schreiben). Keep 
 | Feedback | 4 | Check audience, both given constraints, a recommendation and its reason. When the audio is accessible, point to one actual time span that affects comprehension. With text only, use a quoted content or wording example. |
 | Repair | 3 | Ask the learner to improve one move, such as tying the recommendation to a constraint. A frame can be “Ich würde …, weil …; damit … trotzdem möglich ist, …”. Record this rehearsal separately from the first attempt. |
 | Fresh response | 3 | Send only Sprechen B's new situation, using the same 0:45/1:30 practice windows. Keep the first B recording before a model or correction. |
-| Record next action | 5 | If one constraint is still omitted, choose a new short peer-advice task. If coverage is adequate, choose the appropriate full digital or paper speaking function and keep its audience, source and phase order. Reserve a later new source for persistence. |
+| Record next action | 5 | If one constraint is still omitted, choose a new short peer-advice task. For practice using a graph or reported argument, use [source-based speaking and transfer](testdaf-speaking-transfer.md). Reserve a later new source for persistence. |
 
 Use the [private speaking guide](testdaf-starter-drill-guide.md#sprechen). Accept either option or a defensible combined proposal that deals with the actual constraints. Actual accessible audio supports sound observations, and a transcript supports its visible content and language.
 

@@ -4,6 +4,8 @@ Start with the [learner task sheet](academic-speaking-practice.md). Pick the dig
 
 In a neutral attempt, the coach delivers only the current task and phase. Play each assigned clip once. If playback fails, log the gap. For declared text practice, the coach can show the corresponding script at that phase. Record any replay, transcript access or help. Leave transcripts and feedback closed until the appropriate phase. D4, P3 and P6 reuse the graph, so log previous exposure to it.
 
+For fresh practice after feedback on a source-based response, use the [paired D4, D6 and P6 tasks](testdaf-speaking-transfer.md). Each pair has different inputs.
+
 ## Digital
 
 The preparation and response times below follow the public demo windows. Playing an original response cue after preparation is a coaching adaptation. Play the original D4/D6 contribution for its own duration. Follow the [digital card](testdaf-speaking-digital.md) for the source and timing details.

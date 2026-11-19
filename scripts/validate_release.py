@@ -40,6 +40,7 @@ PRACTICE_MEDIA = (
     ("references/testdaf-listening-audio.md", "## Recording provenance", "assets/testdaf-listening-audio", "*.mp3"),
     ("references/testdaf-listening-video.md", "## Video provenance", "assets/testdaf-listening-video", "*.mp4"),
     ("references/testdaf-speaking-audio.md", "## Recording provenance", "assets/testdaf-speaking-audio", "*.mp3"),
+    ("references/testdaf-speaking-transfer.md", "## Recording provenance", "assets/testdaf-speaking-transfer/audio", "*.mp3"),
     ("references/testdaf-starter-drill-guide.md", "## Starter audio production record", "assets", "testdaf-starter-*.mp3"),
 )
 PRACTICE_MEDIA_HEADERS = ("Track", "Decoded duration", "SHA-256")
