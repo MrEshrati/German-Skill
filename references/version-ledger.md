@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.11 |
+| Version | 2.1.0-dev.12 |
 | Snapshot date | 2026-11-19 |
 | Release state | Development |
 | Current research | [November source and delivery review](exam-preparation-research.md), including public models, playback-start checks for all 20 official media files, and alternative exams |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.12 | 2026-11-19 | Development | Adds paired full-window digital and paper writing practice with annotated A responses and fresh B prompts |
 | 2.1.0-dev.11 | 2026-11-19 | Development | Adds two original animated digital listening videos with audio-only fallback and packaged-video checks |
 | 2.1.0-dev.10 | 2026-11-18 | Development | Adds a format-specific equipment rehearsal with separate digital phase pages and a reusable handoff record |
 | 2.1.0-dev.9 | 2026-11-18 | Development | Extends validation to nested learner pages, graphs, section links and all published original audio manifests |
@@ -253,6 +254,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-19 | 2.1.0-dev.12 |  | Adds [timed writing and transfer](testdaf-writing-transfer.md) with distinct A and B topics and sources for digital D1, digital D2 and paper integrated writing | Record the first response, assisted repair and later independent performance separately |
 | 2026-11-19 | 2.1.0-dev.11 |  | Adds [animated D4 and D5](testdaf-listening-video.md) as the default original stimuli, with the existing MP3s available for an adapted attempt | Track modality and prior exposure across versions. The publisher’s filmed practice remains a separate source |
 | 2026-11-18 | 2.1.0-dev.10 |  | Tests sampled rehearsal phases in a browser and adds a format-specific [setup check and handoff](testdaf-rehearsal-pilot.md) | Record real audio output, capture, transfer and any failed or unobserved phase on the intended setup before opening a reserved form |
 | 2026-11-18 | 2.1.0-dev.9 |  | Adds recursive learner-material link checks and validates the existing audio manifest tables against local files | Missing pages, images, Markdown sections, empty clips, altered recordings and incomplete audio inventories are reported offline. Playback, sound quality and semantic correspondence need their own review |

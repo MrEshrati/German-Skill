@@ -43,7 +43,7 @@ Use the [private Hören key and source](testdaf-starter-drill-guide.md#hören) a
 | Diagnose | 3 | Check the count comparison, denominator for each share, and the strength of the claimed conclusion. Ask the learner to show the fraction behind one sentence if its basis is unclear. |
 | Teach and repair | 5 | For the observed error, use the two-step frame “Absolut …; bezogen auf …”. If needed, demonstrate with 12 of 20 and 16 of 40 in an unrelated example. The larger count has the smaller share. Then ask for one corrected sentence from A and a reason the data do not establish. |
 | Fresh paragraph | 7 | Send Schreiben B with its new quantities, population and source limit. Preserve the first paragraph before corrections. Allow accurate equivalents and different sentence structures. |
-| Record next action | 3 | If a denominator error recurs, use a new two-row comparison before longer writing. If the source relation is sound, use the selected paper integrated task or digital source-synthesis task and inspect the whole prompt coverage. |
+| Record next action | 3 | If a denominator error recurs, use another two-row comparison. If the source relation is sound, use the selected format from [timed writing and transfer](testdaf-writing-transfer.md) and inspect the whole prompt coverage. |
 
 Use the [private writing guide](testdaf-starter-drill-guide.md#schreiben). Keep the initial text, assisted revision and B response distinct. After feedback, a learner can explain the numerical relation in their own words before another source is shown.
 

@@ -27,4 +27,4 @@ The graphic bases and restrictions from D2 still control. The learner may use th
 
 ### Novel checks after feedback
 
-For source-fidelity transfer, use a new topic, numbers, sample bases and source condition. For argument transfer, change the audience/policy problem and withhold model language. If D2 was already used, P1 reuses familiar input and cannot establish wholly unseen source processing. Record actual delay and aids. Use the optional [advanced feedback examples](advanced-writing-feedback.md) to select a focused intervention; supported revision and unaided new writing remain different evidence.
+For source-fidelity transfer, use a new topic, numbers, sample bases and source condition. For argument transfer, change the audience or policy problem and withhold model language. The D2 and P1 prompts in this bank share their graphic, so record exposure to it. The [timed transfer sets](testdaf-writing-transfer.md) supply separate sources for each task. Record actual delay and aids. Use the [advanced feedback examples](advanced-writing-feedback.md) to select a focused intervention and preserve both the supported revision and the first unaided text.
