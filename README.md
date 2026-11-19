@@ -1,8 +1,8 @@
 # Coach German
 
-Current version: **2.1.0-dev.10** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.11** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-11-18**
+Source snapshot: **2026-11-19**
 
 Release state **Development**. The latest update strengthens release checks for nested lesson materials, graphs, section links and the published audio inventory. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
@@ -15,7 +15,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
 - For a longer digital rehearsal, use seven reading tasks, seven listening tasks, two typed texts and seven recorded answers. [Digitaltraining 1](assets/testdaf-digital-practice/start.md)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Allow about three hours plus breaks. [Papiertraining 1](assets/testdaf-paper-practice/start.md)
-- For Hören, choose an original digital or paper task, its recording, and optional timed instructions. D4 and D5 include an audio adaptation and a route to the official video tasks. [Listening audio guide](references/testdaf-listening-audio.md)
+- For Hören, choose an original digital or paper task and follow its playback sequence. Digital D4 and D5 include animated video, an audio-only fallback and links to the matched official tasks. [Listening practice guide](references/testdaf-listening-audio.md)
 - To practise a specific Sprechen task, choose any of the seven digital or seven paper types. The audio guide includes response cues, both digital source contributions and phase timing. [Speaking audio guide](references/testdaf-speaking-audio.md)
 - Before a timed rehearsal, use the setup samples to test delayed prompts, listening alongside visible questions, paper transfer and speaking capture on your device. Save the check record before opening your chosen model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Setup record](assets/testdaf-setup/protokoll.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
 - For another exam, use [exam selection and practice](references/exam-alternatives.md). It covers the implemented ÖSD, Goethe and telc B2 routes and official-material coaching for telc C1 Hochschule, Goethe C1 and DSH.
@@ -244,6 +244,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.11 | 2026-11-19 | Development | Adds original animated D4 and D5 listening videos, integrates them as defaults in Digitaltraining 1 and verifies their packaged files |
 | 2.1.0-dev.10 | 2026-11-18 | Development | Adds format-specific setup samples and a handoff record, and clarifies how to keep listening tasks visible and capture the first speaking response |
 | 2.1.0-dev.9 | 2026-11-18 | Development | Checks nested learner pages, image links, section anchors and published recording checksums, with regressions for missing or changed materials |
 | 2.1.0-dev.8 | 2026-11-18 | Development | Adds guided lessons for all four sections, two starter listening recordings and a study record for continuity and weekly planning |

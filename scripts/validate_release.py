@@ -38,6 +38,7 @@ PROFILE_CITATION_RE = re.compile(r"\[([^\]\n]+)\]")
 PRACTICE_MEDIA = (
     ("references/testdaf-mini-rehearsal.md", "## Media and verification", "assets", "testdaf-mini-*.mp3"),
     ("references/testdaf-listening-audio.md", "## Recording provenance", "assets/testdaf-listening-audio", "*.mp3"),
+    ("references/testdaf-listening-video.md", "## Video provenance", "assets/testdaf-listening-video", "*.mp4"),
     ("references/testdaf-speaking-audio.md", "## Recording provenance", "assets/testdaf-speaking-audio", "*.mp3"),
     ("references/testdaf-starter-drill-guide.md", "## Starter audio production record", "assets", "testdaf-starter-*.mp3"),
 )
@@ -623,7 +624,7 @@ def _validate_practice_media(root: pathlib.Path, issues: list[Issue]) -> None:
                 issues.append(Issue("PRACTICE_MEDIA_COLUMNS", guide, "expected three media columns"))
                 continue
             track, duration, digest = row
-            match = re.fullmatch(r"`([\w.-]+\.mp3)`", track)
+            match = re.fullmatch(r"`([\w.-]+\.(?:mp3|mp4))`", track)
             if match is None or not pathlib.PurePath(match[1]).match(pattern):
                 issues.append(Issue("INVALID_PRACTICE_MEDIA_TRACK", guide, track))
                 continue
@@ -1235,8 +1236,12 @@ def _validate_listening_coverage(root: pathlib.Path, texts: dict[str, str], sour
         )
         if not name or (card, learner, stimulus, key) != expected_resources:
             issues.append(Issue("LISTENING_ROUTE_MISMATCH", path, task))
-        rendered = "Rendered synthetic (audio adaptation)" if task in {"D4", "D5"} else "Rendered synthetic"
-        if media == rendered:
+        video_status = "Rendered synthetic video (audio fallback)"
+        rendered = (
+            {"Rendered synthetic (audio adaptation)", video_status}
+            if task in {"D4", "D5"} else {"Rendered synthetic"}
+        )
+        if media in rendered:
             track = task.lower()
             tracks = (track, f"{track}-voices") if task in {"D2", "D4"} else (track,)
             for name in tracks:
@@ -1244,9 +1249,14 @@ def _validate_listening_coverage(root: pathlib.Path, texts: dict[str, str], sour
                 clip = root / asset
                 if not clip.is_file() or not clip.stat().st_size:
                     issues.append(Issue("MISSING_LISTENING_AUDIO", asset, f"{task} needs a nonempty {name} clip"))
+            if media == video_status:
+                asset = f"assets/testdaf-listening-video/{track}.mp4"
+                clip = root / asset
+                if not clip.is_file() or not clip.stat().st_size:
+                    issues.append(Issue("MISSING_LISTENING_VIDEO", asset, f"{task} needs a nonempty video"))
         elif media != "Specification only":
             issues.append(Issue("UNVERIFIED_LISTENING_MEDIA", path,
-                                f"{task}: expected Specification only or {rendered}"))
+                                f"{task}: expected Specification only or {' / '.join(sorted(rendered))}"))
         for resource in expected_resources:
             active_text = re.sub(r"<!--.*?-->", "", texts.get(resource, ""), flags=re.DOTALL)
             section = re.search(rf"^## {re.escape(task)}\s+—[^\n]*\n(.*?)(?=^## |\Z)",

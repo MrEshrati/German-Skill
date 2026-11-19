@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 11, 18)
+AS_OF = dt.date(2026, 11, 19)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -935,11 +935,24 @@ class ReleaseValidationTests(unittest.TestCase):
         self._write_lines(LISTENING_INDEX, lines)
         self._assert_only_issue("UNVERIFIED_LISTENING_MEDIA", LISTENING_INDEX)
 
-    def test_listening_video_task_must_disclose_the_audio_adaptation(self):
+    def test_listening_video_task_must_disclose_the_modality(self):
         row_start = "| D4 | Digital | Aussagen Personen zuordnen |"
         row = next(line for line in self._read(LISTENING_INDEX).splitlines() if line.startswith(row_start))
-        self._replace_once(LISTENING_INDEX, row, row.replace(" (audio adaptation)", ""))
+        self._replace_once(LISTENING_INDEX, row, row.replace(" video (audio fallback)", ""))
         self._assert_only_issue("UNVERIFIED_LISTENING_MEDIA", LISTENING_INDEX)
+
+    def test_rendered_listening_video_requires_the_video_file(self):
+        video = "assets/testdaf-listening-video/d4.mp4"
+        (self.repo / video).unlink()
+        self._assert_has_issue("MISSING_LISTENING_VIDEO", video)
+        self._assert_has_issue("MISSING_PRACTICE_MEDIA", video)
+        self._assert_has_issue("BROKEN_LOCAL_LINK", "assets/testdaf-digital-practice/start.md")
+
+    def test_changed_practice_video_is_rejected(self):
+        video = "assets/testdaf-listening-video/d5.mp4"
+        clip = (self.repo / video).read_bytes()
+        (self.repo / video).write_bytes(clip[:-1] + bytes([clip[-1] ^ 1]))
+        self._assert_only_issue("PRACTICE_MEDIA_HASH_MISMATCH", video)
 
     def test_rendered_listening_media_require_the_stimulus_and_any_voice_intro(self):
         stimulus = "assets/testdaf-listening-audio/p3.mp3"

@@ -1,6 +1,6 @@
 # Original academic listening learner sheets
 
-**Created:** 2026-10-09. Choose a recording and phase sequence from the [listening audio guide](testdaf-listening-audio.md). These fictional, shortened tasks use synthetic German audio and original response fields for formative practice. D4 and D5 are audio adaptations of video task types. Use the [digital](testdaf-listening-digital.md) or [paper](testdaf-listening-paper.md) card and [media contract](listening-media-contract.md) for evidence and format decisions.
+**Created:** 2026-10-09. Choose a recording and phase sequence from the [listening practice guide](testdaf-listening-audio.md). These fictional, shortened tasks use synthetic German recordings and original response fields for formative practice. D4 and D5 have animated videos and audio-only versions. Use the [digital](testdaf-listening-digital.md) or [paper](testdaf-listening-paper.md) card and [media contract](listening-media-contract.md) for evidence and format decisions.
 
 The coach privately loads the selected [script](original-listening-stimuli.md) and [key](academic-listening-keys.md). Deliver just the required learner phase. Check audio access with the learner and withhold the script and key. If the recording is inaccessible, offer the transcript as **text-only study** and record that exposure for any later practice on the same source.
 
@@ -41,7 +41,7 @@ Use the [before-audio learner page](../assets/testdaf-listening-d3-start.md). Th
 
 ## D4 — Aussagen Personen zuordnen
 
-**Input:** original D4 audio adaptation of a video discussion. Play the voice introduction before the task. A is Lena (first voice) and B is Omar (second voice). For each statement choose **A**, **B**, **both**, or **neither** independently.
+**Input:** a discussion about group study rooms. A is Lena and B is Omar. Their names are displayed in the video. In audio-only practice, play the separate voice introduction before the task. For each statement choose **A**, **B**, **both**, or **neither** independently.
 
 | ID | Statement |
 | --- | --- |
@@ -56,7 +56,7 @@ Return `1=…` through `6=…`. Not rejecting an idea does not automatically mea
 
 ## D5 — Gliederungspunkte ergänzen
 
-**Input:** original D5 audio adaptation of a video lecture on a mentoring pilot. Use concise notes with the requested detail. Apply the two-word maximum only to D1.
+**Input:** an animated lecture on a mentoring pilot, with an audio-only version available. Fill the outline with concise notes as you listen. Apply the two-word maximum only to D1.
 
 | Field | Outline prompt | Your notes |
 | --- | --- | --- |

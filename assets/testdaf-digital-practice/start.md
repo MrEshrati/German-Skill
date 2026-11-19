@@ -1,6 +1,6 @@
 # Digitaltraining 1 · Vier Prüfungsteile
 
-Sie bearbeiten sieben Leseaufgaben, sieben Höraufgaben, zwei Schreibaufgaben und sieben Sprechaufgaben. Die Übung verwendet Originaltexte und synthetische deutsche Aufnahmen. Zwei Höraufgaben verwenden eine Audiofassung eines Videotyps. Planen Sie ungefähr drei Stunden zuzüglich Pausen, Aufgabenwechsel und Abgabe ein. Die Texte und Aufnahmen sind für diese Übung verkürzt.
+Sie bearbeiten sieben Leseaufgaben, sieben Höraufgaben, zwei Schreibaufgaben und sieben Sprechaufgaben. Die Übung verwendet Originaltexte, synthetische deutsche Stimmen und zwei animierte Videos im Hörteil. Planen Sie ungefähr drei Stunden zuzüglich Pausen, Aufgabenwechsel und Abgabe ein. Die Texte und Aufnahmen sind für diese Übung verkürzt.
 
 Prüfen Sie Kopfhörer und lokale Aufnahme zuerst mit dem [Gerätecheck](../../references/testdaf-rehearsal-pilot.md). Legen Sie einen Timer, Papier für Notizen und eine Möglichkeit zum Speichern bereit. Verwenden Sie die [leeren Antwortfelder](antworten.md). Öffnen Sie jeweils nur die aktuelle Aufgabe und schließen Sie sie nach Ablauf ihrer Zeit. Speichern Sie die erste endgültige Antwort sofort. Die bisherigen Aufgaben bleiben danach geschlossen. Ein Blatt mit ausgefüllten Lösungen ist erst für die Auswertung bestimmt.
 
@@ -22,19 +22,19 @@ Beginnen Sie die nächste Aufgabe jeweils mit der gespeicherten Antwort auf die 
 
 ## Hören
 
-Hören Sie jede Aufnahme einmal bei normaler Geschwindigkeit. Öffnen Sie die Aufnahme in einem eigenen Tab oder in einem lokalen Player. Wenn der Browser die Datei zum Herunterladen anbietet, öffnen Sie die gespeicherte Datei im Player. Wechseln Sie zur Aufgabe zurück, während der Ton weiterläuft. Halten Sie bei D7 den schriftlichen Vergleichstext während der gesamten Wiedergabe sichtbar. Bei D3 öffnen Sie die Zusammenfassung erst nach Ende der Aufnahme. Starten Sie dann den Antworttimer. Bei den übrigen Aufgaben beginnt die Antwortzeit direkt nach der Aufnahme.
+Spielen Sie jede Aufnahme einmal bei normaler Geschwindigkeit ab. Öffnen Sie die Aufnahme in einem eigenen Fenster oder Player. Wenn der Browser die Datei zum Herunterladen anbietet, öffnen Sie die gespeicherte Datei im Player. Halten Sie bei D4 und D5 das Video und die Aufgaben nebeneinander sichtbar. Bei D7 muss der schriftliche Vergleichstext während der gesamten Wiedergabe sichtbar bleiben. Bei D3 öffnen Sie die Zusammenfassung erst nach Ende der Aufnahme. Starten Sie dann den Antworttimer. Bei den übrigen Aufgaben beginnt die Antwortzeit direkt nach der Aufnahme.
 
 | Aufgabe | Vorbereitung | Aufnahme | Antwortzeit danach |
 | --- | --- | --- | ---: |
 | Hören-D1 | [Fünf Tabellenfelder](../../references/academic-listening-practice.md#d1--übersicht-ergänzen), 0:15 lesen | [D1 Gespräch](../testdaf-listening-audio/d1.mp3) | 0:20 |
 | Hören-D2 | [Anträge und Gründe](../../references/academic-listening-practice.md#d2--textstellen-zu-begriffspaar-notieren) lesen und die [Stimmen](../testdaf-listening-audio/d2-voices.mp3) kennenlernen | [D2 Diskussion](../testdaf-listening-audio/d2.mp3) | 3:00 |
 | Hören-D3 | [Startseite ohne Zusammenfassung](../testdaf-listening-d3-start.md) | [D3 Vortrag](../testdaf-listening-audio/d3.mp3) | Zusammenfassung über die Startseite öffnen, dann 2:30 |
-| Hören-D4 | [Sechs Aussagen](../../references/academic-listening-practice.md#d4--aussagen-personen-zuordnen) und [Stimmenzuordnung](../testdaf-listening-audio/d4-voices.mp3), danach 0:45 Vorschau | [D4 Diskussion, Audiofassung](../testdaf-listening-audio/d4.mp3) | 0:45 |
-| Hören-D5 | [Vier Gliederungspunkte](../../references/academic-listening-practice.md#d5--gliederungspunkte-ergänzen), 0:10 lesen | [D5 Vortrag, Audiofassung](../testdaf-listening-audio/d5.mp3) | 3:00 |
+| Hören-D4 | [Sechs Aussagen](../../references/academic-listening-practice.md#d4--aussagen-personen-zuordnen), 0:45 lesen | [D4 Diskussion, Video](../testdaf-listening-video/d4.mp4) | 0:45 |
+| Hören-D5 | [Vier Gliederungspunkte](../../references/academic-listening-practice.md#d5--gliederungspunkte-ergänzen), 0:10 lesen | [D5 Vortrag, Video](../testdaf-listening-video/d5.mp4) | 3:00 |
 | Hören-D6 | [Fünf Fragen](../../references/academic-listening-practice.md#d6--multiple-choice), 1:30 lesen | [D6 Beitrag](../testdaf-listening-audio/d6.mp3) | 1:30 |
 | Hören-D7 | [Schriftlichen Vergleichstext](../../references/academic-listening-practice.md#d7--laut--und-schriftbild-abgleichen) während des Hörens offen halten | [D7 Aufnahme](../testdaf-listening-audio/d7.mp3) | 0:20 |
 
-Verwenden Sie für jede Antwort die Aufgabe und Nummer. Bei D1 gelten höchstens zwei Wörter pro Eintrag. Speichern Sie die Antwort jeweils vor dem Aufgabenwechsel. Notieren Sie bei Bedarf, ob die Stimmenzuordnung verständlich war und ob die gesamte Aufnahme abgespielt wurde.
+Verwenden Sie für jede Antwort die Aufgabe und Nummer. Bei D1 gelten höchstens zwei Wörter pro Eintrag. Speichern Sie die Antwort jeweils vor dem Aufgabenwechsel. Falls das Bild bei D4 oder D5 nicht zugänglich ist, verwenden Sie bei Bedarf die [Audiofassungen](../../references/testdaf-listening-audio.md#audio-only-versions-for-d4-and-d5). Notieren Sie die genutzte Fassung, fehlende Phasen und zusätzliche Wiedergaben.
 
 ## Schreiben
 

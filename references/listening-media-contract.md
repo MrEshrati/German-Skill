@@ -12,7 +12,7 @@ Use public official audio through its authorised page/player when available. The
 
 ## Original listening bundle
 
-The [learner sheets](academic-listening-practice.md), [scripts](original-listening-stimuli.md) and [coach keys](academic-listening-keys.md) are original, fictional training. Use the [audio guide](testdaf-listening-audio.md) for files, phase order and production evidence. All ten stimuli are rendered synthetic audio. D4 and D5 replace the video stimulus with audio. Use the matched official video task through the public practice guide when the goal is visual and auditory integration.
+The [learner sheets](academic-listening-practice.md), [scripts](original-listening-stimuli.md) and [coach keys](academic-listening-keys.md) are original, fictional training. Use the [recording guide](testdaf-listening-audio.md) for files, phase order and production evidence. All ten stimuli use synthetic speech. D4 and D5 each have an animated video and an audio-only version of the same source. For practice with filmed speakers, use the matched official video task through the public practice guide.
 
 The [short original four-section forms](testdaf-mini-rehearsal.md) have separately authored and rendered audio. Follow their own media record and confirm the actual input before auditory diagnosis.
 

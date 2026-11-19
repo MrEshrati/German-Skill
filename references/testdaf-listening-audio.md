@@ -1,6 +1,6 @@
-# Audio for original TestDaF listening practice
+# Recordings for original TestDaF listening practice
 
-Choose one task below. Open only its learner instructions and keep the audio in a separate tab or local player so you can still see the response sheet during playback. On a new setup, check the volume with the [equipment check](testdaf-rehearsal-pilot.md) before opening your task. The files contain the stimulus only. Use a local timer for the optional timed mode.
+Choose one task below. Open only its learner instructions. Use a separate tab or local player for audio so you can still see the response sheet. For D4 and D5, arrange the video and learner sheet side by side. On a new setup, check sound and video with the [equipment check](testdaf-rehearsal-pilot.md) before opening your task. Use a local timer for the optional timed mode.
 
 Play at normal speed for the first attempt. Save your first responses and any notes before checking the coach key. Record the track, plays, prior exposure, interruptions and any help. For text study, the coach can supply the source at its assigned phase and log transcript exposure.
 
@@ -13,12 +13,19 @@ Use one play. The preview and response windows below are optional original coach
 | D1 · Übersicht ergänzen | [Five table fields](academic-listening-practice.md#d1--übersicht-ergänzen) | 0:15 | [D1 consultation](../assets/testdaf-listening-audio/d1.mp3) | 0:20. Up to two words per entry |
 | D2 · Begriffspaare | [Requests and reasons](academic-listening-practice.md#d2--textstellen-zu-begriffspaar-notieren) | Read the table and play the separate [voice introduction](../assets/testdaf-listening-audio/d2-voices.mp3) first | [D2 discussion](../assets/testdaf-listening-audio/d2.mp3) | 3:00. Four short entries |
 | D3 · Fehler in einer Zusammenfassung | [Start D3 without the summary](../assets/testdaf-listening-d3-start.md) | Read the instructions only | [D3 lecture](../assets/testdaf-listening-audio/d3.mp3) | Open the summary after the audio ends. Select two statements in 2:30 |
-| D4 · Aussagen Personen zuordnen | [Six statements](academic-listening-practice.md#d4--aussagen-personen-zuordnen) | Play the [voice introduction](../assets/testdaf-listening-audio/d4-voices.mp3), then preview for 0:45 | [D4 discussion, audio adaptation](../assets/testdaf-listening-audio/d4.mp3) | 0:45. One category per statement |
-| D5 · Gliederungspunkte ergänzen | [Four outline fields](academic-listening-practice.md#d5--gliederungspunkte-ergänzen) | 0:10 | [D5 lecture, audio adaptation](../assets/testdaf-listening-audio/d5.mp3) | 3:00. Complete the outline |
+| D4 · Aussagen Personen zuordnen | [Six statements](academic-listening-practice.md#d4--aussagen-personen-zuordnen) | 0:45 | [D4 discussion video](../assets/testdaf-listening-video/d4.mp4) | 0:45. One category per statement |
+| D5 · Gliederungspunkte ergänzen | [Four outline fields](academic-listening-practice.md#d5--gliederungspunkte-ergänzen) | 0:10 | [D5 lecture video](../assets/testdaf-listening-video/d5.mp4) | 3:00. Complete the outline |
 | D6 · Multiple-Choice | [Five questions](academic-listening-practice.md#d6--multiple-choice) | 1:30 | [D6 presentation](../assets/testdaf-listening-audio/d6.mp3) | 1:30. One option per question |
 | D7 · Laut- und Schriftbild | [Written comparison text](academic-listening-practice.md#d7--laut--und-schriftbild-abgleichen) | Keep the text in view while listening | [D7 comparison](../assets/testdaf-listening-audio/d7.mp3) | 0:20. Mark four written word IDs |
 
-For D4 and D5, use the official `Aufgabe` instruction and `Video` links with the matching publisher task to practise with video. The original D4 voice introduction maps the voices to A and B. Record the audio-only adaptation and its identity cue when debriefing. [Official digital demo](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/beispielaufgaben-zum-digitalen-testdaf/)
+The D4 and D5 videos are animated and use the same scripts and audio as the MP3s. Treat familiarity with one version as source exposure in the other. Practise with the matching provider `Aufgabe` and `Video` for a fresh task with filmed speakers. [Video production record](testdaf-listening-video.md) · [Official digital demo](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/beispielaufgaben-zum-digitalen-testdaf/)
+
+### Audio-only versions for D4 and D5
+
+- **D4.** Play the [voice introduction](../assets/testdaf-listening-audio/d4-voices.mp3), preview the six statements for 0:45, then play the [discussion audio](../assets/testdaf-listening-audio/d4.mp3) once. Allow 0:45 to finish.
+- **D5.** Preview the four fields for 0:10, then play the [lecture audio](../assets/testdaf-listening-audio/d5.mp3) once. Allow 3:00 to finish.
+
+Record the audio-only adaptation and the D4 identity cue. If you switch versions after partial playback, record the portion heard and the extra exposure. Review voice attribution and content from the audio actually heard. Record visual attribution as unavailable.
 
 ## Paper
 

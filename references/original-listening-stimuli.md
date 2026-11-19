@@ -34,7 +34,7 @@ Use the matching recording for the [learner tasks](academic-listening-practice.m
 
 ## D4 — Speaker assignment in a discussion
 
-**Production brief:** the audio adaptation uses two voices. In the separate introduction, Lena speaks first and says “Hallo. Sie hören jetzt die Stimme von Person A.” Omar follows and says “Hallo. Sie hören jetzt die Stimme von Person B.” The video version would also require stable visual identities. Preserve the stated positions without adding cues that imply agreement.
+**Production brief:** the recording uses two voices. In the separate audio-only introduction, Lena speaks first and says “Hallo. Sie hören jetzt die Stimme von Person A.” Omar follows and says “Hallo. Sie hören jetzt die Stimme von Person B.” The animation uses stable visual identities and neutral reactions. Preserve the stated positions without adding cues that imply agreement.
 
 [1] Lena: Wir sollten die neue Regel für Gruppenräume ein Semester lang testen. Solange der Versuch läuft, möchte ich jede Woche Rückmeldungen sammeln. Für die Einzelarbeit schlage ich einen eigenen Ruheraum vor. Dort kann man sich besser konzentrieren.
 
@@ -46,7 +46,7 @@ Use the matching recording for the [learner tasks](academic-listening-practice.m
 
 ## D5 — Lecture outline: assessing a mentoring pilot
 
-**Production brief:** one lecturer in the audio adaptation. A video edition would need a stable visual identity and any added slides would require a check for early answer exposure.
+**Production brief:** one lecturer in both versions. The video shows an illustrated speaker and a topic slide. Keep the four outline answers in the spoken stimulus.
 
 [1] Ich erläutere einen fiktiven Mentoringversuch. Zunächst beschreibe ich sein Ziel, anschließend die Beobachtungen und am Ende die geplante Prüfung der Grenzen. Das Ziel war, Orientierung im ersten Studienjahr zu erleichtern; bessere Noten wurden nicht als Erfolgskriterium erhoben.
 

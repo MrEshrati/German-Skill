@@ -1,6 +1,6 @@
 # Original digital TestDaF rehearsal
 
-Use [Digitaltraining 1](../assets/testdaf-digital-practice/start.md) for a longer run before opening the reserved official demo. The candidate packet includes seven new reading tasks, two new writing tasks, the existing seven listening stimuli and seven speaking tasks. Its task inventory follows the documented digital types. Record the run as adapted practice with original shortened texts, synthetic speech, manual phase timing and audio adaptations for Hören D4/D5. [Official digital structure](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/)
+Use [Digitaltraining 1](../assets/testdaf-digital-practice/start.md) for a longer run before opening the reserved official demo. The candidate packet includes seven reading tasks, two writing tasks, seven listening tasks and seven speaking tasks. Its task inventory follows the documented digital types. Record the run as adapted practice with shortened texts, synthetic speech, animated D4/D5 videos and manual phase timing. [Official digital structure](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/)
 
 ## Set up the attempt
 
@@ -15,7 +15,7 @@ Send only the current task's candidate page or exact selected heading. Keep coac
 | Section | Delivery and actual scope |
 | --- | --- |
 | Lesen | Seven separate candidate pages with 4/5/15/6/9/7/7 minutes. These public-demo windows total 53 minutes. Save at the end of each task. Within a task, the source and its options remain visible. Typed IDs replace clicking or dragging. |
-| Hören | Follow the candidate phase table and use one play per stimulus. D2 and D4 have separate voice introductions. D2 permits the original table-orientation step without an invented official preview length. For D3 send its start page first and reveal the summary after playback. For D7 display the written comparison during the recording. D4/D5 use audio. Use the matching official `Aufgabe` and `Video` files in a separate selected task when the goal is video comprehension. |
+| Hören | Follow the candidate phase table and use one play per stimulus. D2 has an introduction and table orientation. For D3 send its start page first and reveal the summary after playback. For D7 display the written comparison during the recording. Deliver D4 and D5 with the video and questions visible together. D4’s separate voice introduction belongs to its audio-only fallback. Keep the actual modality, switched sources and any prior exposure in the answer record. |
 | Schreiben | Two new typed tasks, 30 minutes each. D1 requests at least 200 words. D2 requests about 100–150 and retains both source inputs during composition. Preserve each first final text before the next task. |
 | Sprechen | Use the original digital cue adaptation after the final prep phase, immediately before recording. D3 has one separate source page for its four-minute reading/preparation phase, then that page closes. Keep notes and play the cue. D4 follows graph preview → source audio → preparation → cue → response. D6 follows source audio → preparation → cue → response. Keep the actual original source durations in the delivery log. |
 

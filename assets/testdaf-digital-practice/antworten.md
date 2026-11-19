@@ -28,6 +28,8 @@ Verwenden Sie für jede Aufgabe einen eigenen Abschnitt oder eine eigene Datei. 
 | Hören-D6 | 1 ___ · 2 ___ · 3 ___ · 4 ___ · 5 ___ |
 | Hören-D7 | Vier Wort-IDs ___ ___ ___ ___ |
 
+D4 und D5 · Video oder Audiofassung, tatsächliche Wiedergaben und Bild- oder Tonunterbrechungen · ___
+
 ## Schreiben
 
 | Aufgabe | Erste endgültige Textfassung |

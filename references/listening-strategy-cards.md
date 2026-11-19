@@ -159,15 +159,15 @@ The original bundle consists of [learner sheets](academic-listening-practice.md)
 
 ### TestDaF listening coverage
 
-Every original task has a learner sheet, key and [synthetic audio recording](testdaf-listening-audio.md). D4 and D5 use audio adaptations. The guide provides the phase order, including the delayed D3 reveal and the two original P3 hearings.
+Every original task has a learner sheet, key and [synthetic recording](testdaf-listening-audio.md). D4 and D5 have animated videos and audio-only versions. The guide provides the phase order, including the delayed D3 reveal and the two original P3 hearings.
 
 | ID | Format | Type | Card | Learner task | Stimulus spec | Coach key | Media state |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | D1 | Digital | Kurzantwort: Übersicht ergänzen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic |
 | D2 | Digital | Kurzantwort: Textstellen zu Begriffspaar notieren | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic |
 | D3 | Digital | Fehler in Zusammenfassung erkennen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic |
-| D4 | Digital | Aussagen Personen zuordnen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic (audio adaptation) |
-| D5 | Digital | Kurzantwort: Gliederungspunkte zu Vortrag ergänzen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic (audio adaptation) |
+| D4 | Digital | Aussagen Personen zuordnen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic video (audio fallback) |
+| D5 | Digital | Kurzantwort: Gliederungspunkte zu Vortrag ergänzen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic video (audio fallback) |
 | D6 | Digital | Multiple-Choice | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic |
 | D7 | Digital | Laut- und Schriftbild abgleichen | references/testdaf-listening-digital.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic |
 | P1 | Paper | Campusdialog: acht kurze Antworten | references/testdaf-listening-paper.md | references/academic-listening-practice.md | references/original-listening-stimuli.md | references/academic-listening-keys.md | Rendered synthetic |
