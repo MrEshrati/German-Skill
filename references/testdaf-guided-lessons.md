@@ -33,7 +33,7 @@ Use the [private starter keys](testdaf-starter-drill-guide.md#lesen). A successf
 | Fresh check | 3 | Send Hören B's questions and its new recording once. Withhold the transcript and key until the first answers are saved. Match the note and play conditions where possible. |
 | Record next action | 5 | If final information is still lost, choose a new short correction-message probe. If it is retained, move to a longer format-specific original task. Log actual plays, any identity cue and whether the device produced usable sound. |
 
-Use the [private Hören key and source](testdaf-starter-drill-guide.md#hören) after each first attempt. The two tracks contain different times, places and people. Replaying A is supported repair, and B checks the same updating action with a new source.
+Use the [private Hören key and source](testdaf-starter-drill-guide.md#hören) after each first attempt. The two tracks contain different times, places and people. Replaying A supports a repair, and B checks the same updating action on a fresh source. If the learner can track those changes, select a longer task in [timed listening and transfer](testdaf-listening-transfer.md).
 
 ## Schreiben · Counts, shares and an inference limit · 25 minutes
 

@@ -38,6 +38,7 @@ PROFILE_CITATION_RE = re.compile(r"\[([^\]\n]+)\]")
 PRACTICE_MEDIA = (
     ("references/testdaf-mini-rehearsal.md", "## Media and verification", "assets", "testdaf-mini-*.mp3"),
     ("references/testdaf-listening-audio.md", "## Recording provenance", "assets/testdaf-listening-audio", "*.mp3"),
+    ("references/testdaf-listening-transfer.md", "## Recording provenance", "assets/testdaf-listening-transfer/audio", "*.mp3"),
     ("references/testdaf-listening-video.md", "## Video provenance", "assets/testdaf-listening-video", "*.mp4"),
     ("references/testdaf-speaking-audio.md", "## Recording provenance", "assets/testdaf-speaking-audio", "*.mp3"),
     ("references/testdaf-speaking-transfer.md", "## Recording provenance", "assets/testdaf-speaking-transfer/audio", "*.mp3"),

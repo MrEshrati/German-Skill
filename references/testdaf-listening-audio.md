@@ -4,6 +4,8 @@ Choose one task below. Open only its learner instructions. Use a separate tab or
 
 Play at normal speed for the first attempt. Save your first responses and any notes before checking the coach key. Record the track, plays, prior exposure, interruptions and any help. For text study, the coach can supply the source at its assigned phase and log transcript exposure.
 
+For fresh material after feedback on digital D3, digital D6 or paper P3, use the [paired listening tasks](testdaf-listening-transfer.md).
+
 ## Digital
 
 Use one play. The preview and response windows below are optional original coaching settings based on the [digital demo windows](testdaf-listening-digital.md#verified-inventory-and-boundaries). Keep the relevant items open during playback except for D3. Start the response timer when the recording ends. For untimed practice, keep the same order and play count.
