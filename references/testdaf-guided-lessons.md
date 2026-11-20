@@ -18,7 +18,7 @@ For a new learner, start one A task immediately and record the other section bas
 | Diagnose | 3 | After submission, ask for the smallest source span behind one consequential error. Check whether the claim is contradicted or simply lacks evidence, and whether a comparison used the right population. |
 | Teach and repair | 4 | Use one unrelated micro-example. “Von 20 eingeladenen Personen antworteten 8. Fünf fanden den Termin passend.” Ask what group the five belong to and whether the sentence supplies the opinions of all invitees. Then let the learner repair the mistaken rationale from A. |
 | Fresh check | 4 | Send only Lesen B with blank response fields. Save its first classifications before explanation. Keep its different fact pattern in view when comparing the error with A. |
-| Record next action | 5 | If the target distinction still fails, choose one simpler supported/contradicted/unstated contrast. If the distinction is sound, choose a new longer source from the booked format and record its task ID. Reserve an unused source for a later check. |
+| Record next action | 5 | If the target distinction still fails, choose one simpler supported/contradicted/unstated contrast. If the distinction is sound, choose a task from the booked format in [timed reading and transfer](testdaf-reading-transfer.md). Record its task ID and reserve the matching fresh source. |
 
 Use the [private starter keys](testdaf-starter-drill-guide.md#lesen). A successful classification with an irrelevant reason calls for a fresh evidence-location probe. Keep item counts tied to these specific three statements.
 

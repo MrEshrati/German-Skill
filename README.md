@@ -1,8 +1,8 @@
 # Coach German
 
-Current version: **2.1.0-dev.13** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.14** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-11-19**
+Source snapshot: **2026-11-20**
 
 Release state **Development**. The latest update strengthens release checks for nested lesson materials, graphs, section links and the published audio inventory. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
@@ -15,6 +15,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
 - For a longer digital rehearsal, use seven reading tasks, seven listening tasks, two typed texts and seven recorded answers. [Digitaltraining 1](assets/testdaf-digital-practice/start.md)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Allow about three hours plus breaks. [Papiertraining 1](assets/testdaf-paper-practice/start.md)
+- For Lesen, practise text order, text and graph comparison, or paper P3 evidence checking. Save your A decisions, work on one reading strategy, and use the fresh B passage to check it. [Paired reading tasks](assets/testdaf-reading-transfer/start.md)
 - For Hören, choose an original digital or paper task and follow its playback sequence. Digital D4 and D5 include animated video, an audio-only fallback and links to the matched official tasks. [Listening practice guide](references/testdaf-listening-audio.md)
 - For Schreiben, complete one timed set, use feedback and annotated responses to repair a specific weakness, then check whether it carries over to an unseen set. [Digital and paper writing sets](assets/testdaf-writing-transfer/start.md)
 - To practise a specific Sprechen task, choose any of the seven digital or seven paper types. The audio guide includes response cues, both digital source contributions and phase timing. [Speaking audio guide](references/testdaf-speaking-audio.md)
@@ -246,6 +247,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.14 | 2026-11-20 | Development | Adds six timed reading tasks for digital D2, digital D7 and paper P3, with two graphs, a paper transfer sheet and source-based explanations |
 | 2.1.0-dev.13 | 2026-11-19 | Development | Adds six source-based speaking tasks, four new graphs and thirteen German clips for digital D4, digital D6 and paper P6 |
 | 2.1.0-dev.12 | 2026-11-19 | Development | Adds six timed writing tasks, four original graphs and three annotated responses for a first attempt, focused repair and independent transfer |
 | 2.1.0-dev.11 | 2026-11-19 | Development | Adds original animated D4 and D5 listening videos, integrates them as defaults in Digitaltraining 1 and verifies their packaged files |

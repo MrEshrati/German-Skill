@@ -21,8 +21,8 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.13 |
-| Snapshot date | 2026-11-19 |
+| Version | 2.1.0-dev.14 |
+| Snapshot date | 2026-11-20 |
 | Release state | Development |
 | Current research | [November source and delivery review](exam-preparation-research.md), including public models, playback-start checks for all 20 official media files, and alternative exams |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.14 | 2026-11-20 | Development | Adds paired digital D2/D7 and paper P3 reading practice with independent follow-up tasks and private explanations |
 | 2.1.0-dev.13 | 2026-11-19 | Development | Adds paired source-based speaking tasks with fresh inputs, response cues and annotated spoken models |
 | 2.1.0-dev.12 | 2026-11-19 | Development | Adds paired full-window digital and paper writing practice with annotated A responses and fresh B prompts |
 | 2.1.0-dev.11 | 2026-11-19 | Development | Adds two original animated digital listening videos with audio-only fallback and packaged-video checks |
@@ -255,6 +256,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-20 | 2.1.0-dev.14 |  | Adds [timed reading and transfer](testdaf-reading-transfer.md) with six distinct passages and paper answer-sheet practice | Keep working and transferred marks separate and evaluate the same reading skill on fresh evidence before drawing conclusions |
 | 2026-11-19 | 2.1.0-dev.13 |  | Adds [source-based speaking and transfer](testdaf-speaking-transfer.md) with distinct D4, D6 and P6 inputs | Preserve the first recorded response before feedback and track actual source access, assisted repair and fresh-task performance |
 | 2026-11-19 | 2.1.0-dev.12 |  | Adds [timed writing and transfer](testdaf-writing-transfer.md) with distinct A and B topics and sources for digital D1, digital D2 and paper integrated writing | Record the first response, assisted repair and later independent performance separately |
 | 2026-11-19 | 2.1.0-dev.11 |  | Adds [animated D4 and D5](testdaf-listening-video.md) as the default original stimuli, with the existing MP3s available for an adapted attempt | Track modality and prior exposure across versions. The publisher’s filmed practice remains a separate source |
