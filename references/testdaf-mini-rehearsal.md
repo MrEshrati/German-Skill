@@ -8,16 +8,18 @@ For the digital format, [Digitaltraining 1](testdaf-digital-practice.md) supplie
 
 ## Use the offline runner
 
-Open [TestDaF Kurztraining](../assets/testdaf-mini-run/index.html) in a browser from the full local skill folder. Keep the files in their supplied folders so the page can load the form and audio. Choose Form A or the unseen Form B, then select digital or paper-style delivery. Test sound with unrelated media and have a separate recorder ready. The page runs locally and provides the timers for this original short practice.
+Open [TestDaF Kurztraining](../assets/testdaf-mini-run/index.html) in a browser from the full local skill folder. Keep the files in their supplied folders so the page can load the form and audio. Choose Form A or the unseen Form B, then select digital or paper-style delivery. Test sound with unrelated media. At the start of Sprechen, choose the browser microphone or a separate recorder. The browser stores the attempt on the current page until you download it.
 
 | Phase | How the runner helps |
 | --- | --- |
 | Lesen | Start the seven-minute window and enter your classifications. In paper-style mode use working paper, then transfer to a separate final sheet in the added one-minute practice window |
 | Hören | Start the contribution when ready. The runner opens the statements after one complete play in digital mode or two in paper-style mode. Then it gives 2 minutes 30 seconds to answer. In paper-style mode keep the notes from the first hearing and use the added one-minute transfer window |
 | Schreiben | Work from the selected prompt and data for 15 minutes. A digital first response is saved when the phase ends. In paper-style mode save the first handwritten version separately |
-| Sprechen | Play the contribution, use the 75-second preparation window and play the cue. Start a separate recorder before starting the 90-second response window. Save the first recording and name it in the report |
+| Sprechen | Set up capture before playing the contribution. Use the 75-second preparation window and play the cue. Select **Aufnahme und Antwortzeit starten** to begin recording and timing together. With a separate recorder, start it just before selecting **Antwortzeit starten**. The response window is 90 seconds |
 
-Download the Markdown report after the attempt. Attach the original recording and, for paper-style practice, the working answers, final sheet and handwritten text. Add any actual timing changes, aid use, missed sounds or interruptions. The report logs playback events and clocks. Use the learner's observation to establish what was audible and the external artifact to establish what was captured. During an attempt, the checkpoint download includes closed phases so far. Keep the page open while working and download before closing it.
+The browser asks for microphone permission only when you select **Mikrofon freigeben**. It keeps the microphone connected through the speaking phases and begins saving audio after the cue when you start the response. Use the separate recorder option if browser capture is unavailable or you prefer it. The browser releases the microphone when the exercise ends, including after an early stop.
+
+Replay the first recording to check the opening, ending and intelligibility. Download the Markdown report and the original audio as two files. The browser report names its matching audio file and records the capture start and stop request. If interrupted, retain any available partial recording with the report. For a separate recorder, include its original file and identify it in the report. Attach the working answers, final sheet and handwritten text in paper-style practice. Record any actual timing changes, aid use, missed sounds or interruptions. During an attempt, the checkpoint download includes closed phases so far. Download the files before closing the page.
 
 If a track fails or cannot be heard, mark the technical failure. The report will distinguish the interrupted portion from a completed task with a blank response. For the subsequent lesson, send the matching source, report and available original artifact. Use the key below after submission and reserve the other form for a fresh check. Keep the [manual forms](../assets/testdaf-mini-form-a.md) available where a browser can’t open the runner or the learner needs different timing.
 

@@ -144,6 +144,12 @@ The [offline runner](../assets/testdaf-mini-run/index.html) uses the two existin
 
 The browser check completed digital Form A and paper-style Form B from local files. It verified the delayed listening reveal, one or two completed plays by mode, transfer windows, late-input rejection, the mobile clock, and actual report downloads. A simulated playback failure left the affected section incomplete without opening its statements. The test used accelerated clocks and audio. The report names external evidence, such as a recording or handwritten original, which the learner supplies separately.
 
+## Local speaking capture, 2026-11-21
+
+The short runner requests the microphone only after the learner chooses browser capture. Permission is resolved before the speaking stimulus, and the track stays disabled until the timed response starts. The first recording and any recoverable interrupted portion are exported separately from the matched report. Report timestamps distinguish the response phase from the browser's request to stop capture. Compatibility depends on the browser and its local-file permission policy. [W3C media capture](https://www.w3.org/TR/mediacapture-streams/#dom-mediadevices-getusermedia) · [W3C recording lifecycle](https://www.w3.org/TR/mediastream-recording/#mediarecorder-api)
+
+Local Chrome checks used a simulated microphone and accelerated phases. They exercised recording at the deadline, preview and download of the original file, early stop, declined permission, late permission after stop, and paper-style use of a separate recorder. The capture tests also check a lost device, final chunk retention and a missing browser stop event. Confirm the actual first and last words and intelligibility on the learner’s device before using the recording for sound-based feedback.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

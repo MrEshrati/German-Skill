@@ -116,6 +116,7 @@ button {
 button.quiet { color: #154d53; background: transparent; border-color: #99b6ad; }
 .utility button { font-size: .9rem; }
 .notice { color: #426567; }
+audio { display: block; width: min(100%, 28rem); margin: .5rem 0 1rem; }
 @media (max-width: 36rem) {
   main { width: calc(100% - 1.25rem); margin: 1.2rem auto; }
   .steps { gap: .2rem; font-size: .84rem; }

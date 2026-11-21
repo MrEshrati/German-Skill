@@ -13,6 +13,7 @@ let attempt;
 let phase;
 let timer;
 let player;
+let microphone;
 let exported = false;
 
 function element(tag, value, parent, classes) {
@@ -55,13 +56,13 @@ function screen(heading, section) {
 
 function setup() {
   screen("Kurzübung starten");
-  element("p", "Üben Sie Lesen, Hören, Schreiben und Sprechen in etwa 35–40 Minuten. Bereiten Sie Kopfhörer und ein separates Aufnahmegerät vor. Testen Sie den Ton mit einer beliebigen anderen Datei.", content);
+  element("p", "Üben Sie Lesen, Hören, Schreiben und Sprechen in etwa 35–40 Minuten. Testen Sie den Ton mit einer beliebigen anderen Datei. Für Sprechen können Sie Ihr Mikrofon im Browser freigeben oder ein separates Aufnahmegerät verwenden.", content);
   const grid = element("div", "", content, "setup-grid");
   const form = field(grid, "Übungsform", "select", [["A", "Form A"], ["B", "Form B"]]);
   const mode = field(grid, "Arbeitsweise", "select", [["digital", "Digital"], ["paper", "Papiernah"]]);
   const notes = field(content, "Hilfsmittel, Anpassungen und bekannte Inhalte (optional)", "textarea");
   notes.className = "short";
-  element("p", "Die Übung speichert im Browser nur bis zum Schließen der Seite. Laden Sie die Antworten am Ende herunter. Papierblätter und Sprachaufnahmen speichern Sie separat.", content, "notice");
+  element("p", "Antworten und Browseraufnahmen bleiben lokal auf dieser Seite. Laden Sie beides vor dem Schließen herunter. Bewahren Sie gegebenenfalls auch Ihre Papierblätter auf.", content, "notice");
   button("Übung beginnen", () => {
     const started = new Date();
     attempt = {
@@ -289,9 +290,47 @@ function writing() {
       }
     }, () => {
       attempt.finished.add(2);
-      speaking();
+      speakingSetup();
     }, digital ? "" : undefined);
   });
+}
+
+function speakingSetup() {
+  screen("Sprechen · Aufnahme einrichten", 3);
+  const record = opened("Sprechen · Aufnahme einrichten", 3);
+  const status = element("p", "", content, "notice");
+  status.setAttribute("role", "status");
+  if (SpeakingCapture.available) {
+    status.textContent = "Mit Ihrer Freigabe bleibt das Mikrofon bis zum Ende des Sprechteils verbunden. Die Aufnahme startet erst nach dem Sprechsignal, wenn Sie die Antwortzeit starten.";
+    const connect = button("Mikrofon freigeben", async () => {
+      connect.disabled = true;
+      status.textContent = "Warten auf die Mikrofonfreigabe. Sie können auch ein separates Gerät verwenden.";
+      try {
+        const selected = await SpeakingCapture.connect();
+        if (phase !== record) {
+          selected.release();
+          return;
+        }
+        microphone = selected;
+        attempt.captureMethod = "Browser";
+        freeze("Mikrofon verbunden");
+        speaking();
+      } catch {
+        if (phase !== record) return;
+        attempt.captureNote = "Die Mikrofonverbindung konnte nicht hergestellt werden.";
+        status.textContent = attempt.captureNote + " Prüfen Sie die Berechtigung oder verwenden Sie ein separates Gerät.";
+        connect.disabled = false;
+      }
+    });
+  } else {
+    attempt.captureNote = "Browseraufnahme in dieser Umgebung nicht verfügbar.";
+    status.textContent = attempt.captureNote + " Verwenden Sie ein separates Gerät.";
+  }
+  button("Separates Aufnahmegerät verwenden", () => {
+    attempt.captureMethod = "Separates Gerät";
+    freeze("Externes Gerät gewählt");
+    speaking();
+  }, "quiet");
 }
 
 function speaking() {
@@ -302,37 +341,112 @@ function speaking() {
       timed("Sprechen · Vorbereitung", 3, 75, () => {
         element("p", "Bereiten Sie Ihre Antwort vor. Verwenden Sie Ihre Stichpunkte. Halten Sie Ihr Aufnahmegerät bereit.", content);
       }, () => audioStage("Sprechen · Signal", 3, data.cue, 1,
-        "Spielen Sie das Signal ab. Starten Sie anschließend Ihre lokale Aufnahme und die Antwortzeit.",
+        "Spielen Sie das Signal ab. Starten Sie anschließend die Aufnahme und die Antwortzeit.",
         responseRecording, complete));
     }, complete);
 }
 
 function responseRecording() {
-  ready("Sprechen · Aufnahme bereit?", 3,
-    "Starten Sie Ihre Aufnahme. Beginnen Sie unmittelbar danach die Antwortzeit und sprechen Sie bis zu 90 Sekunden.",
-    () => timed("Sprechen · Antwortzeit", 3, 90, () => {
-      element("p", "Sprechen Sie jetzt. Speichern Sie die erste Aufnahme nach Ablauf der Zeit oder wenn Sie früher fertig sind.", content);
-    }, () => {
-      attempt.finished.add(3);
-      complete();
-    }), "Antwortzeit starten");
+  if (!microphone) {
+    ready("Sprechen · Aufnahme bereit?", 3,
+      "Starten Sie Ihr separates Aufnahmegerät. Beginnen Sie unmittelbar danach die Antwortzeit und sprechen Sie bis zu 90 Sekunden.",
+      responseTime, "Antwortzeit starten");
+    return;
+  }
+  screen("Sprechen · Aufnahme bereit?", 3);
+  opened("Sprechen · Aufnahme bereit?", 3);
+  const status = element("p", "Starten Sie die Aufnahme und sprechen Sie bis zu 90 Sekunden.", content);
+  status.setAttribute("role", "status");
+  const start = button("Aufnahme und Antwortzeit starten", () => {
+    try {
+      microphone.start(() => {
+        if (phase?.label === "Sprechen · Antwortzeit") {
+          freeze("Technischer Ausfall");
+          complete();
+        }
+      });
+    } catch {
+      attempt.captureNote = "Die Browseraufnahme konnte nicht starten.";
+      status.textContent = attempt.captureNote + " Starten Sie Ihr separates Aufnahmegerät und wählen Sie es unten.";
+      microphone.release();
+      microphone = null;
+      start.disabled = true;
+      return;
+    }
+    freeze("Bereit");
+    responseTime();
+  });
+  button("Separates Gerät ist bereit", () => {
+    microphone?.release();
+    microphone = null;
+    attempt.captureMethod = "Separates Gerät";
+    freeze("Externes Gerät gewählt");
+    responseTime();
+  }, "quiet");
 }
 
-function complete() {
+function responseTime() {
+  timed("Sprechen · Antwortzeit", 3, 90, () => {
+    const instruction = microphone
+      ? "Aufnahme läuft. Sprechen Sie jetzt. Bei Ablauf der Zeit endet die Aufnahme automatisch."
+      : "Sprechen Sie jetzt. Speichern Sie die erste Aufnahme nach Ablauf der Zeit oder wenn Sie früher fertig sind.";
+    element("p", instruction, content);
+  }, () => {
+    attempt.finished.add(3);
+    complete();
+  });
+}
+
+async function complete() {
   attempt.end = new Date().toISOString();
-  screen("Übung beendet");
   document.querySelector(".utility").hidden = true;
+  if (microphone) {
+    const selected = microphone;
+    microphone = null;
+    if (selected.startedAt) {
+      screen("Aufnahme wird gespeichert", 3);
+      attempt.recording = await selected.finish();
+      attempt.recording.partial = attempt.recording.interrupted || !attempt.finished.has(3);
+      if (attempt.recording.partial || !attempt.recording.blob.size) attempt.finished.delete(3);
+    } else {
+      selected.release();
+    }
+  }
+  screen("Übung beendet");
   const interrupted = attempt.log.some(item => ["Technischer Ausfall", "Abgebrochen"].includes(item.outcome));
   element("p", interrupted
     ? "Ihr Protokoll enthält die bearbeiteten Phasen und die erfassten Unterbrechungen."
     : "Laden Sie Ihre ersten Antworten und Zeiten als Protokoll herunter.", content);
+  const recording = attempt.recording;
+  if (recording?.blob.size) {
+    const message = element("p", recording.partial
+      ? "Eine Teilaufnahme ist verfügbar. Prüfen Sie die Datei und beschreiben Sie die Unterbrechung."
+      : "Ihre erste Sprechaufnahme ist verfügbar. Spielen Sie sie ab, um die Verständlichkeit zu prüfen.", content);
+    message.className = "notice";
+    const preview = element("audio", "", content);
+    preview.controls = true;
+    preview.preload = "metadata";
+    preview.setAttribute("aria-label", "Sprechaufnahme abspielen");
+    recording.previewUrl = URL.createObjectURL(recording.blob);
+    preview.src = recording.previewUrl;
+    button("Sprechaufnahme herunterladen", () => {
+      saveFile(recording.blob, recordingName(recording));
+      recording.downloaded = true;
+    }, "quiet");
+  } else if (attempt.captureMethod === "Browser" && attempt.log.some(item => item.label === "Sprechen · Antwortzeit")) {
+    element("p", "Für diese Antwort ist keine Audiodatei verfügbar.", content, "notice");
+  }
   const capture = field(content, "Dateien und tatsächliche Bedingungen (optional)", "textarea");
   capture.placeholder = "Name der Aufnahme, Papierblätter, Hörbarkeit, Pausen oder Nachträge";
   capture.addEventListener("input", () => { exported = false; });
   element("p", "Fügen Sie Ihre ursprüngliche Sprachaufnahme und gegebenenfalls die Papierblätter beim Teilen separat bei.", content, "notice");
   button("Protokoll herunterladen", () => download(capture.value));
   button("Neue Übung", () => {
-    if (!exported && !window.confirm("Ungespeichertes Protokoll verwerfen?")) return;
+    if (unsavedWork() && !window.confirm("Nicht heruntergeladene Dateien dieser Übung verwerfen?")) return;
+    if (recording?.previewUrl) {
+      content.querySelector("audio")?.pause();
+      URL.revokeObjectURL(recording.previewUrl);
+    }
     attempt = null;
     byId("form-label").textContent = "";
     setup();
@@ -341,6 +455,24 @@ function complete() {
 
 function formatTime(value) {
   return new Date(value).toISOString();
+}
+
+function recordingName(recording) {
+  const extensionByType = {
+    "audio/webm": "webm",
+    "video/webm": "webm",
+    "audio/ogg": "ogg",
+    "audio/mp4": "m4a",
+    "audio/mpeg": "mp3",
+    "audio/wav": "wav",
+  };
+  const type = recording.blob.type.split(";")[0];
+  return `testdaf-kurztraining-${attempt.form}-${attempt.id}-sprechen.${extensionByType[type] || "audio"}`;
+}
+
+function unsavedWork() {
+  const recording = attempt?.recording;
+  return attempt && (!exported || (recording?.blob.size && !recording.downloaded));
 }
 
 function download(attachments = "") {
@@ -381,29 +513,53 @@ function download(attachments = "") {
     report.push("");
   }
   if (phase) report.push(`- Aktuelle Phase beim Export: ${phase.label} (noch offen).`, "");
+  const recording = attempt.recording;
+  if (attempt.captureMethod) {
+    report.push("## Sprechaufnahme", "", `- Methode ${attempt.captureMethod}`);
+    if (attempt.captureNote) report.push(`- ${attempt.captureNote}`);
+    if (recording) {
+      if (recording.blob.size) {
+        report.push(`- ${recording.partial ? "Teilaufnahme" : "Browseraufnahme"} ${recordingName(recording)}`);
+      } else {
+        report.push("- Keine Audiodatei erfasst.");
+      }
+      report.push(`- Aufnahmebeginn ${formatTime(recording.startedAt)} · Stopp angefordert ${formatTime(recording.stopRequested)}`);
+    } else if (attempt.captureMethod === "Separates Gerät") {
+      report.push("- Die Aufnahme liegt bei der lernenden Person.");
+    } else {
+      report.push(attempt.end ? "- Keine Antwortaufnahme gestartet." : "- Browseraufnahme noch nicht abgeschlossen.");
+    }
+    report.push("");
+  }
   report.push("## Dateien und tatsächliche Bedingungen", "",
     "Aufnahmen und Papierblätter liegen separat. Wiedergabezeiten stammen vom Player.", "",
     attachments || "Keine Angaben.");
-  const url = URL.createObjectURL(new Blob([report.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }));
+  saveFile(new Blob([report.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
+    `testdaf-kurztraining-${attempt.form}-${attempt.id}.md`);
+  exported = Boolean(attempt.end);
+}
+
+function saveFile(blob, name) {
+  const url = URL.createObjectURL(blob);
   const link = element("a", "", document.body);
   link.href = url;
-  link.download = `testdaf-kurztraining-${attempt.form}-${attempt.id}.md`;
+  link.download = name;
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  exported = Boolean(attempt.end);
 }
 
 if (window.MINI_FORMS) {
   setup();
   byId("checkpoint").addEventListener("click", () => download());
   byId("stop").addEventListener("click", () => {
-    if (!window.confirm("Übung jetzt beenden und bisherige Antworten festhalten?")) return;
+    if (!phase) return;
     stopPlayback();
     freeze("Abgebrochen", phase.track ? mediaEvidence(phase) : {});
     complete();
   });
   window.addEventListener("beforeunload", event => {
-    if (attempt && !exported) event.preventDefault();
+    if (unsavedWork()) event.preventDefault();
   });
+  window.addEventListener("pagehide", () => microphone?.release());
 }
