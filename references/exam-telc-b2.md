@@ -1,6 +1,6 @@
 # telc Deutsch B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-10-13 (controlling text); historical full recheck: 2026-08-26
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-11-21 (controlling text and public model links). See [current evidence](b2-source-review-2026-11-21.md) and [October evidence](release-source-review-2.0.0-b2.md). Historical full recheck: 2026-08-26.
 
 Current-release check: the [Oct-13 B2 source review](release-source-review-2.0.0-b2.md) reconfirms inspected controlling text. The calculator date advances with this profile; historical research and retrieval dates remain unchanged.
 
@@ -34,7 +34,8 @@ The written sitting is 140 minutes without a break. Speaking is normally a pair 
 ## Delivery and aids
 
 - Paper means written work on paper and oral work on site; hybrid means paper written work plus oral video conference; digital means computer written work plus oral video conference. telc describes the content and recognition as equivalent. Availability is centre-specific. `[T-MODES]`
-- Dictionaries, books, personal notes, phones, watches, connected/storage devices, and unauthorised aids are prohibited. Candidates may have writing tools, an eraser/sharpener, a transparent unlabeled drink, and specified hygiene items. Written-exam notes stay in the test booklet; the centre issues stamped paper for oral preparation. `[T-REG §§5,11,20–22]`
+- Book through a telc centre for the delivery mode you plan to practise. The separately branded [telc Remote Tests](https://www.telc.net/sprachpruefungen/zertifikatspruefung/telc-remote-tests/) currently exclude German.
+- Dictionaries, books, personal notes, phones, watches, connected/storage devices, and unauthorised aids are prohibited. Candidates may have writing tools, an eraser/sharpener, a transparent unlabeled drink, and specified hygiene items. Written-exam notes stay in the test booklet; the centre issues stamped paper for oral preparation. `[T-REG pp. 13–14, 19, 23–24]`
 
 ## Scoring map and pass algorithm
 
@@ -109,7 +110,7 @@ Sources were originally retrieved 2026-08-19; the public receptive and writing m
 - **T-LAND:** telc gGmbH, [telc Deutsch B2](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), current sections `Prüfungsaufbau` and `Prüfungsablauf`.
 - **T-MODES:** telc gGmbH, [paper, hybrid, and digital examinations](https://www.telc.net/sprachpruefungen/infos-fuer-pruefungszentren/pruefungen-papierbasiert-hybrid-digital/), current page.
 - **T-REG:** telc gGmbH, [Prüfungsregularien](https://www.telc.net/fileadmin/user_upload/pdfs/AGB_Pruefungsordnung/9994-P00-150010.pdf), valid 2025-04-15; printed pp. 13–16, 19, 23–24, 26.
-- **T-MODEL:** telc gGmbH, [telc Deutsch B2 Übungstest 1 / Modelltest](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), tenth edition 2021; printed pp. 5,15–20,32–46.
+- **T-MODEL:** telc gGmbH, [telc Deutsch B2 Übungstest 1 / Modelltest](https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf), tenth edition 2021, printed pp. 5, 15–20, 32–46. The [ZIP on the exam page](https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b2.zip) contains the ninth edition (2019) of Übungstest 1 and the MP3. Use the key in the booklet you attempt and follow the current regulations for exam-day procedure.
 - **T-HANDBOOK:** telc gGmbH, [telc Deutsch B2 Handbuch](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf), eighth revised edition 2019; printed pp. 18,36–47.
 - **T-TIPS:** telc gGmbH, [Tipps zur Prüfungsvorbereitung: telc Deutsch B2](https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_tipps_zur_Pruefungsvorbereitung.pdf), sixth fully revised edition 2020; writing procedure/rubric pp. 14-21 and nine annotated performances pp. 22-30.
 - **T-SPEAK-VIDEO:** telc gGmbH, [Mündliche Prüfung telc Deutsch B2](https://www.youtube.com/watch?v=D2epCDXIZ2g), published 2014-07-21; official legacy demonstration without a complete public score grid.

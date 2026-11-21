@@ -1,8 +1,8 @@
 # Speaking provider cards
 
-**Current controlling-text snapshot:** 2026-10-13; historical baseline: 2026-08-26
+**Current controlling-text snapshot:** 2026-11-21; historical baseline: 2026-08-26
 
-The historical provider review was completed on 2026-08-26. The Oct-13 release review reopened controlling text; the late ÖSD current-link comparison selects Version 4.0. Its task functions, descriptors, numeric bands and starred-zero gates match Version 3.0. Public audiovisual performances were not newly heard or calibrated. See [dated review](release-source-review-2.0.0-b2.md).
+The November source review confirmed that ÖSD still links version 4.0. The October comparison documented the matching task functions, descriptors, numeric bands and starred-zero gates in version 3.0. Public demonstrations retain their earlier evidence dates. [November review](b2-source-review-2026-11-21.md) · [October comparison](release-source-review-2.0.0-b2.md)
 
 ## Use and isolation rule
 
@@ -25,7 +25,7 @@ For TestDaF, use the separately dated [digital](testdaf-speaking-digital.md) or 
 
 ## ÖSD Zertifikat B2
 
-**Historical task-card baseline:** 2026-08-25; current controlling rubric reviewed 2026-10-13.
+**Historical task-card baseline:** 2026-08-25; current controlling rubric reviewed 2026-11-21.
 
 **Scope:** general adult ZB2; youth topics must remain age-adapted and separate; excludes `/ Österreich` and `/ Pflege und medizinische Berufe`.
 
@@ -116,13 +116,13 @@ They demonstrate flow, roles, and delivery. No public completed Version 3.0 scor
 
 - **OSD-B2-ALIGN:** [ÖSD Zertifikat B2](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/), current landing page.
 - **OSD-EXEC-2023:** [*Durchführungsbestimmungen ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01, especially pp. 8-12.
-- **OSD-SPEAK-2026:** [current *Auswertungsbogen Sprechen*, Version 4.0](https://osd.at/wp-content/uploads/2026/10/ZB2-AW_m_Ver.4.0_WEB_11_09_26.pdf), PDF p. 1; retrieved 2026-10-13; no printed effective date.
+- **OSD-SPEAK-2026:** [current *Auswertungsbogen Sprechen*, Version 4.0](https://osd.at/wp-content/uploads/2026/10/ZB2-AW_m_Ver.4.0_WEB_11_09_26.pdf), PDF p. 1; rechecked 2026-11-21; no printed effective date.
 - **OSD-SPEAK-2024:** [*Auswertungsbogen Sprechen*, Version 3.0](https://www.osd.at/wp-content/uploads/2024/09/ZB2-AW_m_Ver.3.0_WEB_24_09_24.pdf), 2024-09-24.
 - **OSD-SPEAK-INDIVIDUAL-2024:** [*Einzelbewertung Sprechen*, Version 3.0](https://www.osd.at/wp-content/uploads/2024/08/ZB2_Einzelbewertung_m_Ver.3.0_13_08_24.pdf), 2024-08-13.
 - **OSD-SPEAK-CHECKLIST-2023:** [*Checkliste - Mündliche Prüfung Papierversion*](https://www.osd.at/wp-content/uploads/2024/01/checkliste-muendlich.pdf), November 2023.
 - **OSD-RESULT-2026:** [*Gesamtbogen*, Version 5.0](https://osd.at/wp-content/uploads/2026/08/ZB2-GB_Ver.5.0_05_06_26.pdf), file dated 2026-06-05.
 - **OSD-REG-2026:** [*Prüfungsordnung*](https://osd.at/wp-content/uploads/2026/08/OSD-Prufungsordnung_gueltig-ab-01.08.2026.pdf), effective 2026-08-01.
-- **OSD-MODEL-2026:** [current oral model set](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-MA.pdf), January 2026.
+- **OSD-MODEL-2026:** [current adult oral model](https://osd.at/wp-content/uploads/2026/08/ZB2-Modellsatz-Homepage-MA.pdf), August 2026.
 - **OSD-SPEAK-VIDEOS:** [pair-performance example](https://www.youtube.com/watch?v=nFQljN4Oeio), [digital oral-format demonstration](https://www.youtube.com/watch?v=AnBadVsFSu4), and [digital solo example](https://www.youtube.com/watch?v=3H8VMowHb-o), current landing-page links; format and role evidence only, without completed Version 3.0 score forms.
 - **OSD-SPEAK-TRIAL-2025:** [public trial-rating form](https://www.osd.at/wp-content/uploads/2025/02/EQ_ZB2_Name_Vorname_m_27_02_25.pdf), 2025-02-27; blank calibration exercise, not a key.
 
@@ -210,14 +210,14 @@ Pronunciation is global across both parts. Noticeable differences with no compre
 
 ### Public calibration boundary
 
-The adult and youth model books contain prompts, criteria, and blank score forms but no scored speaking performances or criterion commentary. The [official practice page](https://www.goethe.de/ins/de/de/prf/prf/gzb2/ue9.html) embeds one 16:13 adult pair demonstration but publishes no completed score sheet or criterion rationale. It can calibrate format and role behaviour, not exact bands or the cut score. No current official youth video is listed there. `[GOETHE-SPEAK-VIDEO]`
+The adult and youth model books contain prompts, criteria, and blank score forms but no scored speaking performances or criterion commentary. The [official practice page](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html) embeds one 16:13 adult pair demonstration but publishes no completed score sheet or criterion rationale. It can calibrate format and role behaviour, not exact bands or the cut score. No current official youth video is listed there. `[GOETHE-SPEAK-VIDEO]`
 
 ### Controlling Goethe sources
 
 - **GOETHE-DFB-2025:** [*Durchführungsbestimmungen Goethe-Zertifikat B2*](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf), 2025-09-01.
 - **GOETHE-MODEL-A-2025:** [*Modellsatz Erwachsene*](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), second edition August 2025, especially candidate pp. 25-31 and rubric/form pp. 49-50.
 - **GOETHE-MODEL-Y-2025:** [*Modellsatz Jugendliche*](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), second edition August 2025.
-- **GOETHE-SPEAK-VIDEO:** [official B2 practice-material page](https://www.goethe.de/ins/de/de/prf/prf/gzb2/ue9.html), adult speaking demonstration, 16:13.
+- **GOETHE-SPEAK-VIDEO:** [official B2 practice-material page](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html), adult speaking demonstration, 16:13.
 - **GOETHE-RESULTS-LIVE:** [B2 result information](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
 - **GOETHE-BFU-2018:** [legacy accessible speaking page](https://bfu.goethe.de/b2_mod_2MX6/sprechen.php), c2018; accessibility aid only where consistent.
 

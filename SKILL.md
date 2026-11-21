@@ -47,7 +47,7 @@ Read only the resources needed for the request. Existing B2 protocols are scoped
 | Supported B2 writing evaluation | `references/writing-evaluation-protocol.md`; for provider scoring add `references/writing-provider-cards.md` and only the selected B2 profile |
 | Supported B2 speaking simulation/assessment | `references/speaking-exam-protocol.md`; for provider work add `references/speaking-provider-cards.md` and only the selected B2 profile |
 | Supported B2 mock/readiness or established point arithmetic | `references/readiness-decision-protocol.md`; add `references/assessment-calibration-evidence.md` for calibration. Use `scripts/score_b2.py` only for established inputs from those B2 profiles |
-| Compare German exam styles or prepare for telc C1 Hochschule, Goethe C1 or DSH | `references/exam-alternatives.md`; select the exact official model and coach from its own tasks and keys. Verify admission requirements separately |
+| Compare exam styles or start practising with an official B2, C1 or DSH model | `references/exam-alternatives.md`; pair the exact booklet and recording, then coach from the provider's task and criteria. Verify admission requirements separately |
 | Research, maintenance, or release validation | `references/exam-preparation-research.md` for source priorities and update steps; use `references/source-policy.md`, `references/version-ledger.md`, `references/acceptance-prompts.md` and `scripts/validate_release.py` |
 
 Supported secondary profiles: `references/exam-osd-zb2.md`, `references/exam-goethe-b2.md`, `references/exam-telc-b2.md`. Load more than one only for an explicit comparison, keeping every rule and result separately attributed.

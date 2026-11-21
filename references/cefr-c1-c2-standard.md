@@ -134,7 +134,7 @@ The new records below own this step's review dates. They supplement historical `
 | ADV-COE-PURPOSE | Official explanation / Council of Europe | [Purposes of the CEFR](https://www.coe.int/en/web/common-european-framework-reference-languages/uses-and-objectives), undated live page | 2026-10-06 | Contextual adaptation and non-prescriptive use | Supports curriculum boundary, not a learning-effect claim |
 | ADV-TD-CANDO | Official provider guidance / g.a.s.t./TestDaF | [Subtest level descriptions](https://www.testdaf.de/de/teilnehmende/warum-testdaf/testdaf-levels-englisch/), undated live page | 2026-10-06 | Four section headings, TDN 4/5 | Broad guidance; no complete scoring algorithm or separate digital/paper grid |
 
-For live-page claims, next completed maintenance review is due no later than **2027-01-06** (92 days), or sooner before consequential use, integration, or a relevant change. Recheck the stable volume's edition/link at integration. This date does not change the legacy B2 deadline **2026-11-26** or the step-1 TestDaF deadline **2027-01-05**.
+For live-page claims, next completed maintenance review is due no later than **2027-01-06** (92 days), or sooner before consequential use, integration, or a relevant change. Recheck the stable volume's edition/link at integration. The step-1 TestDaF deadline is **2027-01-05**. The [current release ledger](version-ledger.md) gives the B2 deadline.
 
 ## Step-2 verification record
 

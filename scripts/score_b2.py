@@ -15,7 +15,7 @@ from decimal import Decimal, InvalidOperation
 from typing import Any
 
 
-SNAPSHOT_DATE = "2026-10-13"
+SNAPSHOT_DATE = "2026-11-21"
 GOETHE_RAW_TO_RESULT = {
     30: 100, 29: 97, 28: 93, 27: 90, 26: 87, 25: 83,
     24: 80, 23: 77, 22: 73, 21: 70, 20: 67, 19: 63,

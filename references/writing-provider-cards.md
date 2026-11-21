@@ -81,7 +81,7 @@ Use these texts for blind application of the current Version 6.0 rubric, not as 
 ### Official sources
 
 - **OSD-WRITE-2024:** ÖSD, [*Auswertungsbogen Schriftliche Prüfung*, Version 6.0](https://www.osd.at/wp-content/uploads/2024/09/ZB2-AW_s_Ver.6.0_WEB_24_09_24.pdf), 2024-09-24, PDF pp. 2–3.
-- **OSD-MODEL-2026:** ÖSD, [current adult writing model](https://www.osd.at/wp-content/uploads/2026/01/ZB2-Modellsatz-SA.pdf), January 2026, PDF pp. 1–3 / printed model pp. 9–11.
+- **OSD-MODEL-2026:** ÖSD, [current adult writing model](https://osd.at/wp-content/uploads/2026/08/ZB2-Modellsatz-Homepage-SA.pdf), August 2026, PDF pp. 2–4 (printed pp. 1–3).
 - **OSD-EXEC-2023:** ÖSD, [*Durchführungsbestimmungen ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2023/09/ZB2-Durchfuhrungsbestimmungen_10_2023.pdf), effective 2023-10-01, printed p. 11 and digital provisions pp. 14–15.
 - **OSD-WRITE-SAMPLES-2022:** ÖSD, [*Mustertexte zu Schreiben ÖSD Zertifikat B2*](https://www.osd.at/wp-content/uploads/2022/03/Mustertexte-zu-Schreiben-OeSD-Zertifikat-B2.pdf), eight public pages.
 - **OSD-DIGITAL-TRAINING:** ÖSD, [official digital test training](https://test-training-digital.osd.at/), current public portal; typed writing is not rated and published examples are for comparison only.
@@ -150,7 +150,7 @@ Use them as broad B2 exemplars and blind practice material, not calibrated band 
 - **GOETHE-MODEL-A-2025:** Goethe-Institut, [adult model, second edition](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), August 2025, task pp. 23–24 and rubric/examples pp. 46–48.
 - **GOETHE-MODEL-Y-2025:** Goethe-Institut, [youth model, second edition](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), August 2025, task pp. 23–24 and rubric/examples pp. 46–48.
 - **GOETHE-DFB-2025:** Goethe-Institut, [B2 Terms and Conditions](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf), effective 2025-09-01, writing provisions on printed pp. 7 and 9.
-- **GOETHE-PRACTICE:** Goethe-Institut, [current B2 training hub](https://www.goethe.de/de/spr/prf/ueb/pb2.html).
+- **GOETHE-PRACTICE:** Goethe-Institut, [current B2 training hub](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html).
 - **GOETHE-BFU-2018:** Goethe-Institut, [legacy accessible writing portal](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and [legacy help](https://bfu.goethe.de/b2_mod_2MX6/hilfe.php), ©2018; limited to accessible rubric corroboration because current model/rule wording controls conflicts.
 
 Conflict decision: the August/September 2025 sources control over the old pre-modular handbook and conflicting ©2018 practice-page wording. The rubric's older internal form code remains current because Goethe embeds the sheet in both 2025 model PDFs.

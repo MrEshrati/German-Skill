@@ -300,7 +300,7 @@ Repeat the following research separately for ÖSD ZB2, Goethe-Zertifikat B2, and
 - **Deterministic stream:** the provider score boundary suite remains the arithmetic authority. The release validator separately checks required resources, metadata agreement, source-ledger structure and age, change-ID resolution, citation attachment, provider isolation, and acceptance-matrix structure. The official skill-package validator remains a third structural gate. Exact candidate commands and results are retained in the release-evidence record.
 - **Behavioural stream:** the frozen candidate, evaluator configuration, 13 raw requests, complete raw results, per-case decisions, limitations, defects, and retests are retained in [`release-evidence-1.0.0.md`](release-evidence-1.0.0.md). The cases cover sentence teaching, adaptive planning, unchanged Goethe writing assessment, interrupted telc speaking, current telc rule lookup, two negative-trigger cases, ÖSD/Goethe isolation, guarantee/probability refusal, transcript/audio boundaries, telc/Goethe rubric isolation, old/new telc rule supersession, and an intended implicit trigger.
 - **Evaluator limitation:** fresh-context behavioural checks support sampled routing and protocol conformance only. They are not authorised-provider ratings, qualified-human rater studies, sealed exam trials, psychometric validation, or proof of universal reliability.
-- **Next review:** active provider-mutable sources are due for another completed review no later than 2026-11-26, or sooner if a provider publishes a relevant change.
+- **Deadline recorded for 1.0.0:** 2026-11-26. See the [latest source review](b2-source-review-2026-11-21.md) for current B2 maintenance.
 
 ## Definition of done
 

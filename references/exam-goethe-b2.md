@@ -1,6 +1,6 @@
 # Goethe-Zertifikat B2 provider profile
 
-**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-10-13 (controlling text); historical full recheck: 2026-08-26
+**Profile baseline snapshot:** 2026-08-19; receptive- and writing-source recheck: 2026-08-22; speaking-source recheck: 2026-08-23; full official-source recheck: 2026-11-21 (controlling text and public model links). See [current evidence](b2-source-review-2026-11-21.md) and [October evidence](release-source-review-2.0.0-b2.md). Historical full recheck: 2026-08-26.
 
 Current-release check: the [Oct-13 B2 source review](release-source-review-2.0.0-b2.md) reconfirms the inspected rules and records current canonical landing/material URLs. The controlling-text snapshot and B2 calculator date advance to Oct 13; historical source/retrieval dates and scoring arithmetic remain unchanged.
 
@@ -98,7 +98,7 @@ Sources were originally retrieved 2026-08-19; the public receptive models, writi
 - **G-MODEL-A:** Goethe-Institut, [Modellsatz Erwachsene](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf), second edition 2025-08; pp. 6–50.
 - **G-MODEL-Y:** Goethe-Institut, [Modellsatz Jugendliche](https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf), second edition 2025-08; pp. 6–50.
 - **G-RESULTS:** Goethe-Institut, [Informationen zu den Prüfungsergebnissen B2](https://www.goethe.de/de/spr/prf/pes/pab2.html), current page.
-- **G-PRACTICE:** Goethe-Institut, [Prüfungstraining B2](https://www.goethe.de/de/spr/prf/ueb/pb2.html), current public-model entry point.
+- **G-PRACTICE:** Goethe-Institut, [Übungsmaterialien B2](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html), entry point for both models and matching listening downloads.
 - **G-SPEAK-VIDEO:** Goethe-Institut, [official B2 practice-material page](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html), current page; embedded 16:13 adult pair demonstration without public criterion scores.
 - **G-BFU:** Goethe-Institut, [legacy accessible writing portal](https://bfu.goethe.de/b2_mod_2MX6/schreiben.php) and [legacy help](https://bfu.goethe.de/b2_mod_2MX6/hilfe.php), ©2018; superseded for conflicting length and delivery wording.
 
