@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.16 |
+| Version | 2.1.0-dev.17 |
 | Snapshot date | 2026-11-21 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.17 | 2026-11-21 | Development | Adds the offline runner for both four-section mini forms with timed reveals, paper transfer practice and a first-response report |
 | 2.1.0-dev.16 | 2026-11-21 | Development | Updates official Goethe, ÖSD and telc B2 practice routes and verifies current scoring and delivery rules |
 | 2.1.0-dev.15 | 2026-11-20 | Development | Adds paired digital D3/D6 and paper P3 listening practice with six original recordings and private keys |
 | 2.1.0-dev.14 | 2026-11-20 | Development | Adds paired digital D2/D7 and paper P3 reading practice with independent follow-up tasks and private explanations |
@@ -262,6 +263,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-21 | 2.1.0-dev.17 |  | Adds the [offline mini-form runner](../assets/testdaf-mini-run/index.html) for digital and paper-style practice | Exports timed first responses and logs playback. Use the original recording and paper artifacts when reviewing capture and final answers. |
 | 2026-11-21 | 2.1.0-dev.16 | OSD-REG-2026, OSD-RESULT-2026, OSD-SPEAK-2026, OSD-MODEL-2026, OSD-MODEL-J-2026, OSD-FAQ-LIVE, GOETHE-DFB-2025, GOETHE-PRACTICE, TELC-REG-2025, TELC-MODEL-2021, TELC-MODEL-BUNDLE, TELC-REMOTE-LIVE | Brings the B2 practice links and controlling sources up to date. Adds guidance on pairing models with audio and choosing the booked delivery mode | The verified scales support the existing calculator. See the [source review](b2-source-review-2026-11-21.md) for archive editions, locator changes and review limits. |
 | 2026-11-20 | 2.1.0-dev.15 |  | Adds [timed listening and transfer](testdaf-listening-transfer.md) with distinct D3, D6 and P3 sources | Preserve playback conditions, staged reveal and paper working versions. Check the repair on a fresh recording |
 | 2026-11-20 | 2.1.0-dev.14 |  | Adds [timed reading and transfer](testdaf-reading-transfer.md) with six distinct passages and paper answer-sheet practice | Keep working and transferred marks separate and evaluate the same reading skill on fresh evidence before drawing conclusions |

@@ -138,6 +138,12 @@ The [learner packet](../assets/testdaf-listening-transfer/start.md) adds six dis
 
 Production review checked the final recordings against their scripts, decoded lengths and file checksums. Offline transcription informed wording revisions in three recordings and still showed word-level differences. An accelerated Chrome check played each final source to the end, opened each D3 summary after playback and played each P3 file twice before checking the transfer sheet. Learner intelligibility, real-time pacing and independent transfer still require observation.
 
+## Offline short rehearsal, 2026-11-21
+
+The [offline runner](../assets/testdaf-mini-run/index.html) uses the two existing original short forms and their local audio. The [delivery guide](testdaf-mini-rehearsal.md#use-the-offline-runner) describes phase order, paper-style transfer windows and the first-response report. Refresh the generated learner content with `python scripts/build_testdaf_mini_runner.py` after editing the form pages. Run the same command with `--check` when verifying the package.
+
+The browser check completed digital Form A and paper-style Form B from local files. It verified the delayed listening reveal, one or two completed plays by mode, transfer windows, late-input rejection, the mobile clock, and actual report downloads. A simulated playback failure left the affected section incomplete without opening its statements. The test used accelerated clocks and audio. The report names external evidence, such as a recording or handwritten original, which the learner supplies separately.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

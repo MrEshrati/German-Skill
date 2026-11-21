@@ -10,7 +10,7 @@ Use this route for “prepare me for TestDaF”, an ongoing tutoring plan, or a 
 
 If the learner brings a result from g.a.s.t.’s **Fit für den TestDaF?**, record it as a short cloze-screening result. Its two timed texts can suggest a lexical or grammatical prerequisite to probe. Gather separate first samples for each section before using the learner’s performance to prioritise the plan. [Official cloze screening](https://www.testdaf.de/fit-fuer-testdaf/)
 
-When the learner wants a single short timed round, use one [original four-section form](testdaf-mini-rehearsal.md) with available sound and recording. Keep the other form for a later fresh check and preserve its different topic and conditions in the progress record.
+When the learner wants a single short timed round, use the [offline runner](../assets/testdaf-mini-run/index.html) or a [manual original form](testdaf-mini-rehearsal.md) with available sound and recording. Keep the other form for a later fresh check. Use the downloaded report or manual answer record to preserve the topics, timings and conditions in the progress record.
 
 | Section | First sample | Observable baseline | When evidence is missing |
 | --- | --- | --- | --- |

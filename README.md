@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.16** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.17** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-21**
 
-Release state **Development**. The latest update refreshes the Goethe, ÖSD and telc B2 routes with current model downloads and guidance for a timed first attempt. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds an offline timed runner for both four-section TestDaF mini forms. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -12,7 +12,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 
 - For a short tutoring session, use a [guided lesson](references/testdaf-guided-lessons.md) and keep a [study record](assets/testdaf-study-record.md) to resume from the next check.
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
-- For a shorter timed practice round, use one original task in each section with bundled German audio for Hören and Sprechen. Keep the second round for a later check. [Practice Form A](assets/testdaf-mini-form-a.md) · [Coach delivery guide](references/testdaf-mini-rehearsal.md)
+- For a shorter timed round, open [TestDaF Kurztraining](assets/testdaf-mini-run/index.html) in your browser from the full local skill folder. Complete one task per section, download the report, and attach your own speaking recording. Keep the second form for a later check. [Manual forms and coaching guide](references/testdaf-mini-rehearsal.md)
 - For a longer digital rehearsal, use seven reading tasks, seven listening tasks, two typed texts and seven recorded answers. [Digitaltraining 1](assets/testdaf-digital-practice/start.md)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Allow about three hours plus breaks. [Papiertraining 1](assets/testdaf-paper-practice/start.md)
 - For Lesen, practise text order, text and graph comparison, or paper P3 evidence checking. Save your A decisions, work on one reading strategy, and use the fresh B passage to check it. [Paired reading tasks](assets/testdaf-reading-transfer/start.md)
@@ -247,6 +247,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.17 | 2026-11-21 | Development | Adds the offline runner for both four-section mini forms with timed reveals, paper transfer practice and a first-response report |
 | 2.1.0-dev.16 | 2026-11-21 | Development | Updates official Goethe, ÖSD and telc B2 practice routes and verifies current scoring and delivery rules |
 | 2.1.0-dev.15 | 2026-11-20 | Development | Adds six timed listening tasks and recordings for digital D3/D6 and paper P3, with separate summary reveals and paper transfer practice |
 | 2.1.0-dev.14 | 2026-11-20 | Development | Adds six timed reading tasks for digital D2, digital D7 and paper P3, with two graphs, a paper transfer sheet and source-based explanations |

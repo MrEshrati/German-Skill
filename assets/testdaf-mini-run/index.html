@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TestDaF Kurztraining</title>
+  <link rel="stylesheet" href="runner.css">
+  <script defer src="forms.js"></script>
+  <script defer src="runner.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">T</span> TestDaF Kurztraining</div>
+    <span id="form-label"></span>
+  </header>
+  <main>
+    <ol class="steps" aria-label="Prüfungsteile">
+      <li>Lesen</li>
+      <li>Hören</li>
+      <li>Schreiben</li>
+      <li>Sprechen</li>
+    </ol>
+    <section class="panel" aria-labelledby="phase-title">
+      <header class="phase-header">
+        <h1 id="phase-title" tabindex="-1">Kurzübung starten</h1>
+        <output id="clock" role="timer" aria-live="off" aria-label="Verbleibende Zeit" hidden></output>
+      </header>
+      <div id="content">
+        <p>Öffnen Sie die Übung aus dem vollständigen Ordner. Falls diese Meldung bleibt, prüfen Sie, ob JavaScript im Browser aktiviert ist.</p>
+      </div>
+      <div class="actions" id="actions"></div>
+    </section>
+    <footer class="utility" hidden>
+      <button id="checkpoint" type="button" class="quiet">Zwischenstand herunterladen</button>
+      <button id="stop" type="button" class="quiet">Übung beenden</button>
+    </footer>
+  </main>
+</body>
+</html>

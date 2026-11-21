@@ -6,6 +6,21 @@ For a longer original paper run, use [Papiertraining 1](testdaf-paper-practice.m
 
 For the digital format, [Digitaltraining 1](testdaf-digital-practice.md) supplies all 23 task types with separate reading pages and staged source access.
 
+## Use the offline runner
+
+Open [TestDaF Kurztraining](../assets/testdaf-mini-run/index.html) in a browser from the full local skill folder. Keep the files in their supplied folders so the page can load the form and audio. Choose Form A or the unseen Form B, then select digital or paper-style delivery. Test sound with unrelated media and have a separate recorder ready. The page runs locally and provides the timers for this original short practice.
+
+| Phase | How the runner helps |
+| --- | --- |
+| Lesen | Start the seven-minute window and enter your classifications. In paper-style mode use working paper, then transfer to a separate final sheet in the added one-minute practice window |
+| Hören | Start the contribution when ready. The runner opens the statements after one complete play in digital mode or two in paper-style mode. Then it gives 2 minutes 30 seconds to answer. In paper-style mode keep the notes from the first hearing and use the added one-minute transfer window |
+| Schreiben | Work from the selected prompt and data for 15 minutes. A digital first response is saved when the phase ends. In paper-style mode save the first handwritten version separately |
+| Sprechen | Play the contribution, use the 75-second preparation window and play the cue. Start a separate recorder before starting the 90-second response window. Save the first recording and name it in the report |
+
+Download the Markdown report after the attempt. Attach the original recording and, for paper-style practice, the working answers, final sheet and handwritten text. Add any actual timing changes, aid use, missed sounds or interruptions. The report logs playback events and clocks. Use the learner's observation to establish what was audible and the external artifact to establish what was captured. During an attempt, the checkpoint download includes closed phases so far. Keep the page open while working and download before closing it.
+
+If a track fails or cannot be heard, mark the technical failure. The report will distinguish the interrupted portion from a completed task with a blank response. For the subsequent lesson, send the matching source, report and available original artifact. Use the key below after submission and reserve the other form for a fresh check. Keep the [manual forms](../assets/testdaf-mini-form-a.md) available where a browser can’t open the runner or the learner needs different timing.
+
 ## Deliver and collect the attempt
 
 1. Ask which delivery mode fits the learner's booked format. Preserve typed digital responses or paper-style working and transferred answers. Use the [equipment check](testdaf-rehearsal-pilot.md) for a new device. Test playable sound and microphone capture without previewing the first source. The original media here uses synthetic German speech. The coach should verify the actual played input and record access before making sound-dependent judgements.
