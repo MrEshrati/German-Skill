@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.19 |
+| Version | 2.1.0-dev.20 |
 | Snapshot date | 2026-11-22 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.20 | 2026-11-22 | Development | Adds an offline runner for all seven Digitaltraining 1 listening tasks and exports first responses with playback evidence |
 | 2.1.0-dev.19 | 2026-11-22 | Development | Turns a short TestDaF report into four-section feedback, a targeted repair and a fresh practice check |
 | 2.1.0-dev.18 | 2026-11-21 | Development | Adds local browser speaking capture, replay and download, with partial recording evidence and external-device fallback |
 | 2.1.0-dev.17 | 2026-11-21 | Development | Adds the offline runner for both four-section mini forms with timed reveals, paper transfer practice and a first-response report |
@@ -265,6 +266,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-22 | 2.1.0-dev.20 |  | Delivers all seven Digitaltraining 1 Hören tasks in the [offline runner](../assets/testdaf-digital-listening-run/index.html) | Log actual media and preserve incomplete work. Confirm audibility before interpreting answers. |
 | 2026-11-22 | 2.1.0-dev.19 |  | Connects the offline report and matching original files to the [short-attempt review](testdaf-mini-review.md) | Keep technically unavailable evidence separate from omissions. Use the material ID to match forms and preserve the unused form for a later independent check. |
 | 2026-11-21 | 2.1.0-dev.18 |  | Adds local speaking capture to the [offline mini-form runner](../assets/testdaf-mini-run/index.html) with separate recording and report downloads | Retain the first or partial recording and check its audibility before evaluating speech. A separate recorder remains available. |
 | 2026-11-21 | 2.1.0-dev.17 |  | Adds the [offline mini-form runner](../assets/testdaf-mini-run/index.html) for digital and paper-style practice | Exports timed first responses and logs playback. Use the original recording and paper artifacts when reviewing capture and final answers. |

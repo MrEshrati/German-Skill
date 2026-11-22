@@ -1,0 +1,17 @@
+.steps { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.media { margin: .9rem 0; }
+.media video { width: 100%; max-height: 275px; background: #10272c; border-radius: .5rem; }
+.worksheet { margin-top: 1rem; }
+.worksheet fieldset { border: 0; padding: 0; min-width: 0; margin: 0 0 1rem; }
+.worksheet legend { font-weight: 650; }
+.worksheet label { display: block; margin: .45rem 0; cursor: pointer; }
+.worksheet input[type="text"], .worksheet select { display: block; margin-top: .28rem; width: min(100%, 33rem); }
+.worksheet input[type="radio"], .worksheet input[type="checkbox"] { margin-inline-end: .5rem; }
+.worksheet .word { display: inline-flex; gap: .15rem; align-items: baseline; margin: .16rem .15rem .16rem 0; padding: .17rem .28rem; border: 1px solid #aac0b6; border-radius: .32rem; }
+.worksheet .word input { margin: 0 .08rem 0 0; }
+.word small { color: #426567; }
+.worksheet ol { padding-inline-start: 1.5rem; }
+.under-video { position: sticky; top: 0; z-index: 2; background: #fffefa; }
+@media (max-width: 36rem) {
+  .media video { max-height: 25vh; }
+}

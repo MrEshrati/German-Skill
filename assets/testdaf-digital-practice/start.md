@@ -22,6 +22,8 @@ Beginnen Sie die nächste Aufgabe jeweils mit der gespeicherten Antwort auf die 
 
 ## Hören
 
+Öffnen Sie für alle sieben Aufgaben den [Offline-Hörteil](../testdaf-digital-listening-run/index.html) im vollständigen lokalen Ordner. Laden Sie am Ende das Hörprotokoll herunter und fahren Sie unten mit Schreiben fort. Die folgende Tabelle dient der manuellen Durchführung mit eigenen Timern.
+
 Spielen Sie jede Aufnahme einmal bei normaler Geschwindigkeit ab. Öffnen Sie die Aufnahme in einem eigenen Fenster oder Player. Wenn der Browser die Datei zum Herunterladen anbietet, öffnen Sie die gespeicherte Datei im Player. Halten Sie bei D4 und D5 das Video und die Aufgaben nebeneinander sichtbar. Bei D7 muss der schriftliche Vergleichstext während der gesamten Wiedergabe sichtbar bleiben. Bei D3 öffnen Sie die Zusammenfassung erst nach Ende der Aufnahme. Starten Sie dann den Antworttimer. Bei den übrigen Aufgaben beginnt die Antwortzeit direkt nach der Aufnahme.
 
 | Aufgabe | Vorbereitung | Aufnahme | Antwortzeit danach |

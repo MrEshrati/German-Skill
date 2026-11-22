@@ -12,6 +12,14 @@ Send only the current task's candidate page or exact selected heading. Keep coac
 
 ## Deliver the phases
 
+### Run the listening section offline
+
+Open the [offline Hören runner](../assets/testdaf-digital-listening-run/index.html) from the complete local folder. It delivers all seven Digitaltraining 1 listening tasks in order, opens D3’s statements after the source, and presents D7’s written comparison during playback. The D2 voice introduction is followed by a learner-controlled orientation. Other timed previews follow the [candidate phase table](../assets/testdaf-digital-practice/start.md#hören). Use the D4/D5 videos by default. The audio option is chosen before the task starts and includes the separate D4 voice introduction.
+
+If the browser blocks automatic playback after a preview, select **Wiedergabe starten**. Record a media failure with **Technische Störung festhalten**. The app preserves available working answers, labels the interrupted task and advances to the next one. Download the listening report and keep original notes. The report identifies the played file and phase times. Confirm which parts were audible before using the keys. Start the writing section from the candidate start page after saving the report.
+
+### Four-section handoff
+
 | Section | Delivery and actual scope |
 | --- | --- |
 | Lesen | Seven separate candidate pages with 4/5/15/6/9/7/7 minutes. These public-demo windows total 53 minutes. Save at the end of each task. Within a task, the source and its options remain visible. Typed IDs replace clicking or dragging. |

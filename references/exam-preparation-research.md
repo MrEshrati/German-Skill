@@ -156,6 +156,12 @@ The [short-attempt review](testdaf-mini-review.md) links the first-response repo
 
 Local browser checks covered completed digital and paper-style reports, checkpoints, stopped reading before transfer, and interrupted listening with notes but no delivered statements. The tests also matched the speaking download to the final report and checked that changing one form’s recording changes only that form’s Material-ID. The checks used simulated responses and a simulated microphone.
 
+## Offline Digitaltraining 1 listening section, 2026-11-22
+
+The [offline Hören runner](../assets/testdaf-digital-listening-run/index.html) uses the existing learner sheets, phase table, recordings and videos. Rebuild the browser data with `python scripts/build_testdaf_digital_listening.py` when those sheets or timings change. The exported Markdown records requested and observed playback boundaries, first responses and any interrupted working state for the [digital debrief](testdaf-digital-practice.md).
+
+Local Chrome checks completed all seven tasks in order and downloaded the first answers. They covered deadline enforcement, D2's voice introduction, D3's delayed statements, simultaneous video and questions for D4/D5, and D7’s visible written comparison. A second run exercised blocked autoplay, both audio fallbacks, failed playback without a D3 reveal, and export after an early stop. The checks used accelerated time and playback. Confirm intelligibility and actual listening conditions on the learner’s device.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.
