@@ -174,6 +174,12 @@ The [offline Schreiben runner](../assets/testdaf-digital-writing-run/index.html)
 
 Local Chrome checks used simulated text and clocks. They verified both writing windows, a blocked late edit, exact retention of blank lines and Markdown-like text, the D2 table fallback, and mobile layout. The reading walkthrough passed with the shared source renderer. The listening walkthrough passed and opened the writing runner from its final report screen.
 
+## Offline Digitaltraining 1 speaking section, 2026-11-22
+
+The [offline Sprechen runner](../assets/testdaf-digital-speaking-run/index.html) completes browser delivery of the 23 original Digitaltraining 1 tasks across four sections. It generates the phase sequence from the candidate schedule and uses the existing source pages, cues and contributions. Rebuild the browser data with `python scripts/build_testdaf_digital_speaking.py` when those materials or timings change.
+
+Local Chrome checks used accelerated phases and a simulated microphone. They produced seven labelled audio downloads with a matching report, checked replay, verified D3 source withdrawal and D4/D6 phase order, and retained an early-stopped response as a partial recording. The checks also exercised denied and late permission, an external-recorder route and an unavailable cue. The writing handoff, listening walkthrough and short-form recording still worked after the shared controls were added. Confirm real-device audibility and capture before using the recordings for sound-based feedback.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

@@ -15,6 +15,19 @@ class SpeakingCapture {
     }
   }
 
+  static extension(blob) {
+    const extensionByType = {
+      "audio/webm": "webm",
+      "video/webm": "webm",
+      "audio/ogg": "ogg",
+      "audio/mp4": "m4a",
+      "audio/mpeg": "mp3",
+      "audio/wav": "wav",
+    };
+    const type = blob.type.split(";")[0];
+    return extensionByType[type] || "audio";
+  }
+
   constructor(stream) {
     this.tracks = stream.getAudioTracks();
     if (!this.tracks.some(track => track.readyState === "live")) {

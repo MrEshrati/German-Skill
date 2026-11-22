@@ -464,16 +464,7 @@ function formatTime(value) {
 }
 
 function recordingName(recording) {
-  const extensionByType = {
-    "audio/webm": "webm",
-    "video/webm": "webm",
-    "audio/ogg": "ogg",
-    "audio/mp4": "m4a",
-    "audio/mpeg": "mp3",
-    "audio/wav": "wav",
-  };
-  const type = recording.blob.type.split(";")[0];
-  return `testdaf-kurztraining-${attempt.form}-${attempt.id}-sprechen.${extensionByType[type] || "audio"}`;
+  return `testdaf-kurztraining-${attempt.form}-${attempt.id}-sprechen.${SpeakingCapture.extension(recording.blob)}`;
 }
 
 function unsavedWork() {

@@ -68,7 +68,8 @@ if (window.WRITING_TASKS) {
     describe: describeWriting,
     describeDraft: record => record.start ? draftBlock(record, `### Offene Arbeitsfassung · Schreiben-D${record.task.number}`) : [],
     submitLabel: "Text abgeben",
-    completionNotice: "Laden Sie das Schreibprotokoll herunter. Danach folgt Sprechen in Digitaltraining 1.",
+    completionNotice: "Laden Sie das Schreibprotokoll herunter.",
     finalNotes: "Rechtschreibhilfen, Unterbrechungen und weitere Bedingungen (optional)",
+    nextSection: { label: "Weiter zum Sprechtraining", href: "../testdaf-digital-speaking-run/index.html" },
   });
 }

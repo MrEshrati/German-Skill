@@ -1,0 +1,13 @@
+.steps { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.speaking-material {
+  padding: 1rem;
+  border-inline-start: .25rem solid #8bb1a4;
+  background: #f4f7f1;
+}
+.speaking-material h2 { margin: 0 0 .5rem; }
+.speaking-material img { display: block; width: min(100%, 40rem); height: auto; margin: .5rem auto; }
+.capture-status { color: #7a332d; font-weight: 700; }
+.recordings { list-style: none; padding: 0; }
+.recordings li { border-bottom: 1px solid #c4d2c9; padding: .7rem 0 1rem; }
+.recordings h3 { margin: 0; font-size: 1rem; }
+.recordings audio { width: min(100%, 32rem); }

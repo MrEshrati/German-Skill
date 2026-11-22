@@ -53,6 +53,8 @@ Tippen Sie die Texte in einem Editor und speichern Sie jeden zum Ende seiner Zei
 
 ## Sprechen
 
+Öffnen Sie für alle sieben Aufgaben den [Offline-Sprechteil](../testdaf-digital-speaking-run/index.html) im vollständigen lokalen Ordner. Wählen Sie je Aufgabe die Browseraufnahme oder ein separates Gerät. Laden Sie die Originalaufnahmen und das Sprechprotokoll herunter. Die folgende Tabelle dient der manuellen Durchführung.
+
 Lesen Sie zunächst die Situation und den Auftrag. Öffnen Sie die D3-Quellenseite in einem eigenen Tab, damit Sie sie nach der Vorbereitung schließen können. Behalten Sie Ihre Notizen. Spielen Sie nach der letzten Vorbereitungsphase die Antwortaufforderung ab. Starten Sie direkt danach die Aufnahme und den Antworttimer. Prüfen Sie die Aufnahmeanzeige vor dem ersten Wort. Speichern Sie die erste Aufnahme zu jeder Aufgabe.
 
 | Aufgabe | Phasen vor der Antwortaufforderung | Antwortaufforderung | Antwortzeit |

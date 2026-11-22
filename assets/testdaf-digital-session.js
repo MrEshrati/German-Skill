@@ -117,7 +117,11 @@ function check(parent, id, text, className = "") {
 }
 
 function interruptionButton() {
-  button("Technische Störung festhalten", () => closeTask("Technischer Ausfall"), true);
+  button("Technische Störung festhalten", () => endTask("Technischer Ausfall"), true);
+}
+
+function endTask(outcome, proceed = true) {
+  (session.endTask || closeTask)(outcome, proceed);
 }
 
 function answerButtons() {
@@ -148,7 +152,7 @@ function renderSource(section, task) {
       image.hidden = true;
       add("p", section, "Die Grafik konnte nicht geladen werden. Die Werte stehen in der Tabelle.", "notice");
     });
-    image.src = "../testdaf-digital-practice/" + task.graph.file;
+    image.src = task.graph.path || "../testdaf-digital-practice/" + task.graph.file;
   }
   if (task.table) renderTable(section, task.table);
   if (task.caption) add("p", section, task.caption, "notice");
@@ -168,7 +172,7 @@ function renderTable(section, [headings, ...rows]) {
 function closeTask(outcome, proceed = true) {
   const result = current;
   session.stopMedia?.();
-  result.end = Date.now();
+  result.end ??= Date.now();
   result.outcome = outcome;
   run.results.push(result);
   current = null;
@@ -178,7 +182,7 @@ function closeTask(outcome, proceed = true) {
 }
 
 function stop() {
-  if (current?.start) closeTask("Abgebrochen", false);
+  if (current?.start) endTask("Abgebrochen", false);
   else complete();
 }
 
@@ -192,12 +196,14 @@ function complete() {
   utility.hidden = true;
   const done = run.results.filter(submitted).length;
   screen(session.name + " beendet", `${done} von ${session.tasks.length} Aufgaben abgegeben. ${session.completionNotice}`);
+  session.showResults?.(run.results);
   const label = add("label", content, session.finalNotes, "field");
   const notes = add("textarea", label, "", "short");
   notes.addEventListener("input", () => { exported = false; });
   button(session.report + " herunterladen", () => download(notes.value));
   button("Neue Übung", () => {
-    if (!exported && !window.confirm("Ungespeichertes Protokoll verwerfen?")) return;
+    if (unsavedWork() && !window.confirm("Nicht heruntergeladene Dateien dieser Übung verwerfen?")) return;
+    session.reset?.(run.results);
     run = null;
     for (const step of byId("steps").children) step.removeAttribute("aria-current");
     setup();
@@ -230,14 +236,23 @@ function download(notes = "") {
   if (pending.length) lines.push(`Noch nicht bearbeitet · ${pending.map(task => "D" + task.number).join(", ")}`, "");
   lines.push("## Beobachtete Bedingungen", "", notes || "Keine Angaben.",
     "", "Teilen Sie dieses Protokoll mit dem Coach. Ergänzen Sie vorhandene Stichpunkte und etwaige Abweichungen.");
-  const url = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }));
+  saveFile(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
+    `digitaltraining-1-${session.slug}-${run.start.toISOString().replaceAll(":", "-")}.md`);
+  exported = Boolean(run.end);
+}
+
+function saveFile(blob, name) {
+  const url = URL.createObjectURL(blob);
   const link = add("a", document.body);
   link.href = url;
-  link.download = `digitaltraining-1-${session.slug}-${run.start.toISOString().replaceAll(":", "-")}.md`;
+  link.download = name;
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
-  exported = Boolean(run.end);
+}
+
+function unsavedWork() {
+  return run && (!exported || session.hasUnsavedFiles?.(run.results));
 }
 
 function initDigitalSession(settings) {
@@ -247,6 +262,6 @@ function initDigitalSession(settings) {
   byId("checkpoint").addEventListener("click", () => download());
   byId("stop").addEventListener("click", stop);
   window.addEventListener("beforeunload", event => {
-    if (run && !exported) event.preventDefault();
+    if (unsavedWork()) event.preventDefault();
   });
 }
