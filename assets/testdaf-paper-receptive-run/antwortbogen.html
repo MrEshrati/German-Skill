@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Papiertraining 1 · Antwortbogen</title>
+  <style>
+    body { max-width: 52rem; margin: 1.4rem auto; padding: 0 1rem; font: 16px/1.5 system-ui, sans-serif; }
+    section { margin-bottom: 2rem; }
+    table { border-spacing: 0; border: 1px solid #5c6d69; width: calc(100% - 1px); }
+    caption { text-align: left; font-weight: 700; margin-bottom: .45rem; }
+    th, td { border: 0; border-right: 1px solid #5c6d69; border-bottom: 1px solid #5c6d69; text-align: left; padding: .3rem .5rem; }
+    tr > :last-child { border-right: 0; }
+    tbody tr:last-child > * { border-bottom: 0; }
+    th { background: #edf1eb; }
+    td { height: 1.5rem; }
+    td.empty { background: #f2f3f1; }
+    .listening-sheet table { table-layout: fixed; }
+    .listening-sheet col { width: 8%; }
+    .listening-sheet col:nth-child(2), .listening-sheet col:nth-child(6) { width: 34%; }
+    .listening-sheet td { height: 2.4rem; }
+    button { font: inherit; padding: .45rem .7rem; }
+    @page { size: A4; margin: 12mm 10mm; }
+    @media print {
+      button, .screen { display: none; }
+      section + section { break-before: page; }
+      tr { break-inside: avoid; }
+      body { margin: 0; padding: 0; }
+    }
+  </style>
+  <script defer src="tasks.js"></script>
+  <script defer src="answer-sheet.js"></script>
+</head>
+<body>
+  <h1 class="screen">Papiertraining 1 · Antwortbogen</h1>
+  <p class="screen">Verwenden Sie die Bögen erst beim Übertragen. Halten Sie vorher Ihre Arbeitsantworten getrennt fest.</p>
+  <button id="print" type="button">Antwortbogen drucken</button>
+  <main id="sheets"></main>
+  <noscript>Aktivieren Sie JavaScript oder verwenden Sie den Antwortbogen aus dem Aufgabenordner.</noscript>
+</body>
+</html>

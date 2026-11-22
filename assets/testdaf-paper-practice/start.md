@@ -4,6 +4,8 @@ Diese Originalübung umfasst 30 Teilaufgaben im Leseverstehen, 25 im Hörversteh
 
 Planen Sie knapp drei Stunden für Aufgaben und Wechsel ein. Legen Sie die Pausen vorher fest. Die Hörtexte sind kürzer als in einem offiziellen Modellsatz. Melden Sie vor Beginn Aufgaben, Grafiken oder Aufnahmen, die Sie schon kennen. Halten Sie die ersten Antworten fest und verschieben Sie Korrekturen und Lösungen bis nach der Abgabe.
 
+Nutzen Sie den [Offline-Teil für Lesen und Hören](../testdaf-paper-receptive-run/index.html), wenn Sie die Zeitfenster, Audiowiedergaben und Übertragung im Browser führen möchten. Drucken Sie dafür den [leeren Antwortbogen](../testdaf-paper-receptive-run/antwortbogen.html). Die anschließenden Aufgabenblätter erlauben auch die manuelle Durchführung.
+
 ## Leseverstehen
 
 Öffnen oder drucken Sie [das Leseheft](lesen.md). Arbeiten Sie 50 Minuten und übertragen Sie danach in 10 Minuten Ihre Entscheidungen auf den [Antwortbogen](antwortbogen.md#leseverstehen). Legen Sie Aufgabenheft und ausgefüllten Bogen ab, bevor Sie zum Hören wechseln.

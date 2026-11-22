@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.23 |
+| Version | 2.1.0-dev.24 |
 | Snapshot date | 2026-11-22 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.24 | 2026-11-22 | Development | Adds offline paper reading and listening with separate transfer, both P3 passes and a printable answer sheet |
 | 2.1.0-dev.23 | 2026-11-22 | Development | Adds all seven Digitaltraining 1 speaking tasks with local recording, completing browser delivery of the four original sections |
 | 2.1.0-dev.22 | 2026-11-22 | Development | Adds both timed Digitaltraining 1 writing tasks with draft checkpoints and unchanged first-text exports |
 | 2.1.0-dev.21 | 2026-11-22 | Development | Adds all seven timed Digitaltraining 1 reading tasks with first-response export and graph fallback |
@@ -269,6 +270,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-22 | 2.1.0-dev.24 |  | Adds the [paper Lesen and Hören runner](../assets/testdaf-paper-receptive-run/index.html) | Retain both working versions in P3 and keep final transfer separate. Record paper or typed delivery and incomplete phases. |
 | 2026-11-22 | 2.1.0-dev.23 |  | Delivers D1–D7 in the [offline speaking runner](../assets/testdaf-digital-speaking-run/index.html) | Matches each recording to the task and phase log. Keep partial recordings and confirm audibility on the learner’s device. |
 | 2026-11-22 | 2.1.0-dev.22 |  | Delivers both Digitaltraining 1 Schreiben tasks in the [offline runner](../assets/testdaf-digital-writing-run/index.html) | Preserve untouched first texts and label checkpoints and interruptions as working drafts. Retain the D2 data source and record any graph fallback. |
 | 2026-11-22 | 2.1.0-dev.21 |  | Delivers all seven Digitaltraining 1 Lesen tasks in the [offline runner](../assets/testdaf-digital-reading-run/index.html) | Save first submissions, partial work and graph fallback separately. Use the original keys for local feedback. |

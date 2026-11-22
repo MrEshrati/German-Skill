@@ -44,6 +44,12 @@ function setup() {
   const label = add("label", content, "Bekannte Aufgaben, Hilfsmittel und Einstellungen (optional)", "field");
   const notes = add("textarea", label, "", "short");
   add("p", content, session.storageNotice, "notice");
+  if (session.setupLink) {
+    const link = add("a", content, session.setupLink.label);
+    link.href = session.setupLink.href;
+    link.target = "_blank";
+    link.rel = "noopener";
+  }
   button(session.name + " starten", () => {
     run = { start: new Date(), notes: notes.value, results: [] };
     exported = false;
@@ -62,7 +68,7 @@ function nextTask() {
   const steps = byId("steps");
   for (const step of steps.children) step.removeAttribute("aria-current");
   steps.children[task.number - 1].setAttribute("aria-current", "step");
-  screen(`${session.section} · D${task.number}`, session.readyNotice(task));
+  screen(task.label || `${session.section} · D${task.number}`, session.readyNotice(task));
   session.prepare(task);
 }
 
@@ -125,7 +131,7 @@ function endTask(outcome, proceed = true) {
 }
 
 function answerButtons() {
-  button(session.submitLabel || "Antworten abgeben", () => closeTask(Date.now() >= current.deadline ? "Zeitlimit" : "Abgegeben"));
+  button(session.submitLabel || "Antworten abgeben", () => endTask(Date.now() >= current.deadline ? "Zeitlimit" : "Abgegeben"));
   interruptionButton();
 }
 
@@ -195,7 +201,7 @@ function complete() {
   current = null;
   utility.hidden = true;
   const done = run.results.filter(submitted).length;
-  screen(session.name + " beendet", `${done} von ${session.tasks.length} Aufgaben abgegeben. ${session.completionNotice}`);
+  screen(session.name + " beendet", `${done} von ${session.tasks.length} ${session.progressLabel || "Aufgaben abgegeben"}. ${session.completionNotice}`);
   session.showResults?.(run.results);
   const label = add("label", content, session.finalNotes, "field");
   const notes = add("textarea", label, "", "short");
@@ -217,27 +223,32 @@ function timestamp(value) {
   return value ? new Date(value).toISOString() : "–";
 }
 
+function taskKey(task) {
+  return task.key || `${session.section}-D${task.number}`;
+}
+
 function download(notes = "") {
   const lines = [
-    `# Digitaltraining 1 · ${session.report}`, "",
+    `# ${session.formName || "Digitaltraining 1"} · ${session.report}`, "",
     `- Beginn ${run.start.toISOString()}`, `- Ende ${run.end?.toISOString() || "Offener Zwischenstand"}`,
+    ...(session.describeRun?.(run) || []),
     "", "## Arbeitsbedingungen und Vorwissen", "", run.notes || "Keine Angaben.", "",
   ];
   for (const record of run.results) {
-    lines.push(`## ${session.section}-D${record.task.number}`, "",
+    lines.push(`## ${taskKey(record.task)}`, "",
       `- ${record.outcome} · Start ${timestamp(record.start)} · Ende ${timestamp(record.end)}`,
       ...session.describe(record), "");
   }
   if (current) {
-    lines.push(`Aktiv beim Export · ${session.section}-D${current.task.number}. Die aktuelle Aufgabe bleibt offen.`, "");
+    lines.push(`Aktiv beim Export · ${taskKey(current.task)}. Die aktuelle Aufgabe bleibt offen.`, "");
     if (session.describeDraft) lines.push(...session.describeDraft(current), "");
   }
   const pending = session.tasks.filter(task => !run.results.some(record => record.task === task) && current?.task !== task);
-  if (pending.length) lines.push(`Noch nicht bearbeitet · ${pending.map(task => "D" + task.number).join(", ")}`, "");
+  if (pending.length) lines.push(`Noch nicht bearbeitet · ${pending.map(task => task.key || "D" + task.number).join(", ")}`, "");
   lines.push("## Beobachtete Bedingungen", "", notes || "Keine Angaben.",
     "", "Teilen Sie dieses Protokoll mit dem Coach. Ergänzen Sie vorhandene Stichpunkte und etwaige Abweichungen.");
   saveFile(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
-    `digitaltraining-1-${session.slug}-${run.start.toISOString().replaceAll(":", "-")}.md`);
+    `${session.formSlug || "digitaltraining-1"}-${session.slug}-${run.start.toISOString().replaceAll(":", "-")}.md`);
   exported = Boolean(run.end);
 }
 
@@ -257,7 +268,7 @@ function unsavedWork() {
 
 function initDigitalSession(settings) {
   session = settings;
-  for (const task of session.tasks) add("li", byId("steps"), "D" + task.number);
+  for (const task of session.tasks) add("li", byId("steps"), task.step || "D" + task.number);
   setup();
   byId("checkpoint").addEventListener("click", () => download());
   byId("stop").addEventListener("click", stop);

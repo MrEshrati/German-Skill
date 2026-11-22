@@ -4,7 +4,7 @@ let player;
 
 function playPracticeMedia(path, label, render, next) {
   const task = current.task;
-  const status = screen(`D${task.number} · ${label}`, "Wiedergabe wird vorbereitet.");
+  const status = screen(`${task.mediaTitle || "D" + task.number} · ${label}`, "Wiedergabe wird vorbereitet.");
   current.stage = "loading";
   const wrap = add("div", content, "", "media");
   const video = path.endsWith(".mp4");

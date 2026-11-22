@@ -180,6 +180,12 @@ The [offline Sprechen runner](../assets/testdaf-digital-speaking-run/index.html)
 
 Local Chrome checks used accelerated phases and a simulated microphone. They produced seven labelled audio downloads with a matching report, checked replay, verified D3 source withdrawal and D4/D6 phase order, and retained an early-stopped response as a partial recording. The checks also exercised denied and late permission, an external-recorder route and an unavailable cue. The writing handoff, listening walkthrough and short-form recording still worked after the shared controls were added. Confirm real-device audibility and capture before using the recordings for sound-based feedback.
 
+## Offline Papiertraining 1 reading and listening, 2026-11-22
+
+The [paper receptive runner](../assets/testdaf-paper-receptive-run/index.html) delivers 30 reading items, 25 listening items and two separate ten-minute transfers. It generates phases from the candidate schedule and uses the existing original materials. The typed substitute keeps the P3 snapshot after the first play separate from later working answers and the final transfer. Rebuild the data with `python scripts/build_testdaf_paper_receptive.py` after changes to the source sheets or timings.
+
+Local Chrome checks used accelerated phases and simulated answers. They covered late-input rejection, blank final fields at the start of transfer, the two P3 plays and working versions, differences introduced in transfer, interrupted playback, and the physical-sheet prompts on a mobile layout. The print proof contains two A4 pages with 55 usable answer cells. The digital listening and speaking walkthroughs also passed with the shared controls. Actual handwriting and audibility remain learner evidence to collect.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.
