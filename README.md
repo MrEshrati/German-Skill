@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.25** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.26** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-22**
 
-Release state **Development**. The latest update completes the offline Papiertraining 1 rehearsal with handwritten writing and seven recorded speaking tasks. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update links the sections of each offline TestDaF rehearsal with a shared attempt ID and adds a four-section coaching debrief. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -15,6 +15,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a shorter timed round, open [TestDaF Kurztraining](assets/testdaf-mini-run/index.html) from the full local skill folder. Complete one task per section and download the report and first speaking recording. Share them with the coach for feedback and a fresh check. Keep the second form unseen. [Manual forms](references/testdaf-mini-rehearsal.md) · [Follow-up lesson](references/testdaf-mini-review.md)
 - For a longer digital rehearsal, use the timed offline pages for all four sections. Download each first-response report and the original speaking recordings for feedback. [Digitaltraining 1](assets/testdaf-digital-practice/start.md) · [Offline reading](assets/testdaf-digital-reading-run/index.html) · [Offline listening](assets/testdaf-digital-listening-run/index.html) · [Offline writing](assets/testdaf-digital-writing-run/index.html) · [Offline speaking](assets/testdaf-digital-speaking-run/index.html)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Save both transfer versions, your first handwritten pages and the original recordings. [Papiertraining 1](assets/testdaf-paper-practice/start.md) · [Timed Lesen and Hören](assets/testdaf-paper-receptive-run/index.html) · [Timed Schreiben and Sprechen](assets/testdaf-paper-productive-run/index.html) · [Printable answer sheet](assets/testdaf-paper-receptive-run/antwortbogen.html)
+- After either longer rehearsal, follow the section links to keep one attempt ID, combine the saved reports and share the originals with the coach. The debrief uses the four sections to select a priority repair and fresh checks. [Combine reports offline](assets/testdaf-rehearsal-review/index.html) · [Four-section debrief](references/testdaf-rehearsal-review.md)
 - For Lesen, practise text order, text and graph comparison, or paper P3 evidence checking. Save your A decisions, work on one reading strategy, and use the fresh B passage to check it. [Paired reading tasks](assets/testdaf-reading-transfer/start.md)
 - For Hören, choose an original task and follow its playback sequence. Use the paired digital D3/D6 or paper P3 recordings to retest a skill with fresh audio. Digital D4 and D5 in the full bank have animated video and audio-only versions. [Paired listening tasks](assets/testdaf-listening-transfer/start.md) · [Listening practice guide](references/testdaf-listening-audio.md)
 - For Schreiben, complete one timed set, use feedback and annotated responses to repair a specific weakness, then check whether it carries over to an unseen set. [Digital and paper writing sets](assets/testdaf-writing-transfer/start.md)
@@ -247,6 +248,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.26 | 2026-11-22 | Development | Links TestDaF sections by attempt ID and adds an offline combined report and four-section coaching review |
 | 2.1.0-dev.25 | 2026-11-22 | Development | Adds handwritten writing and seven recorded speaking tasks, completing offline delivery for the four Papiertraining 1 sections |
 | 2.1.0-dev.24 | 2026-11-22 | Development | Adds offline paper reading and listening with separate transfer, both P3 passes and a printable answer sheet |
 | 2.1.0-dev.23 | 2026-11-22 | Development | Adds all seven Digitaltraining 1 speaking tasks with local recording, completing browser delivery of the four original sections |

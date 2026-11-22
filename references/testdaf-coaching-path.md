@@ -12,6 +12,8 @@ If the learner brings a result from g.a.s.t.’s **Fit für den TestDaF?**, reco
 
 When the learner wants a single short timed round, use the [offline runner](../assets/testdaf-mini-run/index.html) or a [manual original form](testdaf-mini-rehearsal.md) with available sound and recording. Use the [short-attempt review](testdaf-mini-review.md) to turn the downloaded report and original artifacts into feedback, a repair and a fresh check. Keep the other form unseen for the later check.
 
+After a longer Digitaltraining 1 or Papiertraining 1 run, use the [four-section debrief](testdaf-rehearsal-review.md) with the shared attempt ID, first-response reports and originals. Carry the most consequential observed gap and a fresh check into the next work block.
+
 | Section | First sample | Observable baseline | When evidence is missing |
 | --- | --- | --- | --- |
 | Lesen | An unseen passage, original responses, time and source spans from the debrief | Meaning, inference or attribution versus lexical parsing, answer mapping, navigation or time loss | Give a fresh passage of manageable length and probe the suspected issue afterwards |

@@ -153,8 +153,7 @@ async function endSpeaking(outcome, proceed = true) {
 }
 
 function recordingName(record) {
-  const stamp = run.start.toISOString().replaceAll(":", "-");
-  return `${session.formSlug || "digitaltraining-1"}-sprechen-${stamp}-${speakingCode(record.task)}.${SpeakingCapture.extension(record.audio)}`;
+  return `${reportFilePrefix("sprechen")}-${speakingCode(record.task)}.${SpeakingCapture.extension(record.audio)}`;
 }
 
 function downloadRecording(record) {
@@ -203,6 +202,7 @@ function describeSpeaking(record) {
 }
 
 const speakingControls = {
+  reportFiles: results => results.filter(record => record.audio).map(recordingName),
   prepare: prepareSpeaking,
   endTask: endSpeaking,
   stopMedia: stopPlayback,

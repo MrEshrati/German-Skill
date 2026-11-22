@@ -192,6 +192,12 @@ The [paper productive runner](../assets/testdaf-paper-productive-run/index.html)
 
 The Chrome walkthrough used accelerated clocks, simulated page filenames and a simulated microphone. It checked the writing cutoff, the page handoff, a missing writing graph and its table fallback, all P1–P7 cues and audio filenames, reuse of the graph in P3 and P6, and denied permission with a separate-recorder route. The receptive-to-productive link and the digital speaking walkthrough passed with the shared controls. The learner’s original handwriting and real-device intelligibility remain evidence to collect.
 
+## Combined rehearsal reports and tutoring handoff, 2026-11-22
+
+The linked offline runners carry a shared attempt ID across each digital or paper rehearsal. The [report combiner](../assets/testdaf-rehearsal-review/index.html) keeps the selected report texts as downloaded. It identifies missing and checkpoint reports and lists original files by name for separate handoff. The [four-section review](testdaf-rehearsal-review.md) covers the observations those reports support, the evidence still needed and the task to try next.
+
+The Chrome handoff check followed all format links, generated reports and captured one response with a simulated microphone. It checked distinct attempts, older reports, duplicate reports, missing audio, filename matching and the downloaded text without any web requests. These are local delivery checks. The coaching review still depends on the learner's original responses and actual conditions.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

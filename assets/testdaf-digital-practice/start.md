@@ -8,7 +8,7 @@ Notieren Sie vor Beginn bereits bekannte Aufgaben, Aufnahmen oder Grafiken. Vere
 
 ## Lesen
 
-Öffnen Sie für alle sieben Aufgaben den [Offline-Leseteil](../testdaf-digital-reading-run/index.html) im vollständigen lokalen Ordner. Starten Sie jede Aufgabe einzeln. Laden Sie am Ende das Leseprotokoll herunter und fahren Sie danach mit Hören fort. Die folgende Tabelle dient der manuellen Durchführung mit eigenen Timern.
+Öffnen Sie für alle sieben Aufgaben den [Offline-Leseteil](../testdaf-digital-reading-run/index.html) im vollständigen lokalen Ordner. Starten Sie jede Aufgabe einzeln. Laden Sie am Ende das Leseprotokoll herunter und wählen Sie **Weiter zum Hörtraining**. Folgen Sie für den ganzen Durchlauf den Weiter-Links, damit die Berichte dieselbe Versuchs-ID tragen. Die folgende Tabelle dient der manuellen Durchführung mit eigenen Timern.
 
 | Aufgabe | Material | Zeit |
 | --- | --- | ---: |
@@ -72,3 +72,5 @@ Für Sprechen D4 gehören zur Grafik die Tabelle und Datennotiz im verlinkten Au
 ## Abgabe
 
 Reichen Sie die gespeicherten ersten Antworten, beide Schreibtexte und alle sieben Originalaufnahmen ein. Ergänzen Sie Notizen, tatsächliche Zeiten, Wiedergaben, bekannte Quellen und technische Lücken. Die Auswertung folgt nach Abschluss der vier Teile.
+
+Für die Offline-Protokolle können Sie ein [Sammelprotokoll](../testdaf-rehearsal-review/index.html) erstellen und die Originalaufnahmen separat beifügen.

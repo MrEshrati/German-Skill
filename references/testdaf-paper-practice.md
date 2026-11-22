@@ -18,6 +18,8 @@ The [offline Schreiben and Sprechen runner](../assets/testdaf-paper-productive-r
 
 For P1–P7, select browser capture or a separate recorder before opening each task. The app uses the candidate schedule for preparation and response and plays the fixed cue between them. P3 and P6 use the same graph and data table. The report records the reuse within the rehearsal. Add any earlier exposure. After the cue, begin recording and the response timer together. Preserve each original or available partial recording. Download the speaking files and report. If using a separate recorder, attach the original files or identify the relevant timestamps. Compare the audio with the task and confirm what is audible before giving feedback.
 
+The link from the receptive runner carries the same Versuchs-ID into the productive runner. With both reports and the original files, follow [the four-section debrief](testdaf-rehearsal-review.md). The [offline Sammelprotokoll](../assets/testdaf-rehearsal-review/index.html) lists the selected originals by name.
+
 ### Manual delivery and whole-rehearsal setup
 
 1. Use the [equipment check](testdaf-rehearsal-pilot.md) before the target material opens. Confirm audio, local recording and storage for all four sections. Print the [original answer sheet](../assets/testdaf-paper-practice/antwortbogen.md), or record a digital substitute. Use separate working answers, final sheets and handwritten pages. Assign the form ID `Papiertraining 1` and retain actual starts, finishes and breaks.

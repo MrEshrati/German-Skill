@@ -1,0 +1,10 @@
+input[type=file] { max-inline-size: 100%; }
+.hint { color: #345358; font-size: .93rem; margin-block: .3rem .9rem; }
+#selection { border-top: 1px solid #c4d2c9; margin-top: 1.2rem; padding-top: .4rem; }
+.report-section { border-bottom: 1px solid #e2e8df; padding-block: .55rem; }
+.report-section h3 { font-size: 1rem; margin-block: .2rem; }
+.report-section p { margin: .25rem 0; }
+.report-section label { margin-top: .4rem; }
+#selection, #rejected, #attachments { overflow-wrap: anywhere; }
+#attachments { margin-top: 1rem; }
+#attachments ul, #rejected ul { margin-block: .4rem; padding-inline-start: 1.5rem; }

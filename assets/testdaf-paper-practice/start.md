@@ -4,7 +4,7 @@ Diese Originalübung umfasst 30 Teilaufgaben im Leseverstehen, 25 im Hörversteh
 
 Planen Sie knapp drei Stunden für Aufgaben und Wechsel ein. Legen Sie die Pausen vorher fest. Die Hörtexte sind kürzer als in einem offiziellen Modellsatz. Melden Sie vor Beginn Aufgaben, Grafiken oder Aufnahmen, die Sie schon kennen. Halten Sie die ersten Antworten fest und verschieben Sie Korrekturen und Lösungen bis nach der Abgabe.
 
-Nutzen Sie den [Offline-Teil für Lesen und Hören](../testdaf-paper-receptive-run/index.html), wenn Sie die Zeitfenster, Audiowiedergaben und Übertragung im Browser führen möchten. Drucken Sie dafür den [leeren Antwortbogen](../testdaf-paper-receptive-run/antwortbogen.html). Die anschließenden Aufgabenblätter erlauben auch die manuelle Durchführung.
+Nutzen Sie den [Offline-Teil für Lesen und Hören](../testdaf-paper-receptive-run/index.html), wenn Sie die Zeitfenster, Audiowiedergaben und Übertragung im Browser führen möchten. Drucken Sie dafür den [leeren Antwortbogen](../testdaf-paper-receptive-run/antwortbogen.html). Speichern Sie am Ende das Protokoll und wählen Sie **Weiter zu Schreiben und Sprechen**, um die Versuchs-ID zu übernehmen. Die anschließenden Aufgabenblätter erlauben auch die manuelle Durchführung.
 
 ## Leseverstehen
 
@@ -49,3 +49,5 @@ Zur Grafik in P3 und P6 gehören zwei verschiedene freiwillige Gruppen mit genau
 ## Abgabe
 
 Geben Sie je Teil die erste endgültige Fassung ab. Fügen Sie die Arbeitsantworten und die tatsächlichen Zeiten, Wiedergaben, Unterbrechungen und Hilfen hinzu. Kennzeichnen Sie fehlende Dateien oder Passagen. Für das Schreiben geben Sie alle Seiten ab, für das Sprechen die Originalaufnahme mit Aufgabe oder Zeitmarke.
+
+Für die Offline-Protokolle können Sie ein [Sammelprotokoll](../testdaf-rehearsal-review/index.html) erstellen. Geben Sie die Antwortbögen, handschriftlichen Seiten und Aufnahmen separat ab.

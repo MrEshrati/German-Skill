@@ -11,6 +11,18 @@ let run;
 let current;
 let interval;
 let exported = false;
+let continuedAttempt;
+
+function rehearsalLink(path) {
+  const url = new URL(path, window.location.href);
+  url.searchParams.set("attempt", run.id);
+  return url.href;
+}
+
+function reportFilePrefix(slug = session.slug) {
+  const stamp = run.start.toISOString().replaceAll(":", "-");
+  return `${session.formSlug || "digitaltraining-1"}-${slug}-${run.id}-${stamp}`;
+}
 
 function add(tag, parent, text = "", className = "") {
   const node = document.createElement(tag);
@@ -41,6 +53,7 @@ function screen(heading, statusText) {
 
 function setup() {
   screen(session.name + " beginnen", session.intro);
+  if (continuedAttempt) add("p", content, "Fortsetzung · Versuchs-ID " + continuedAttempt);
   const label = add("label", content, "Bekannte Aufgaben, Hilfsmittel und Einstellungen (optional)", "field");
   const notes = add("textarea", label, "", "short");
   add("p", content, session.storageNotice, "notice");
@@ -51,7 +64,10 @@ function setup() {
     link.rel = "noopener";
   }
   button(session.name + " starten", () => {
-    run = { start: new Date(), notes: notes.value, results: [] };
+    const id = continuedAttempt ||
+      Array.from(crypto.getRandomValues(new Uint8Array(8)), byte => byte.toString(16).padStart(2, "0")).join("");
+    run = { id, start: new Date(), notes: notes.value, results: [] };
+    continuedAttempt = null;
     exported = false;
     utility.hidden = false;
     nextTask();
@@ -206,6 +222,7 @@ function complete() {
   utility.hidden = true;
   const done = run.results.filter(submitted).length;
   screen(session.name + " beendet", `${done} von ${session.tasks.length} ${session.progressLabel || "Aufgaben abgegeben"}. ${session.completionNotice}`);
+  add("p", content, "Versuchs-ID " + run.id);
   session.showResults?.(run.results);
   const label = add("label", content, session.finalNotes, "field");
   const notes = add("textarea", label, "", "short");
@@ -219,8 +236,9 @@ function complete() {
     setup();
   }, true);
   if (session.nextSection) {
-    add("a", actions, session.nextSection.label).href = session.nextSection.href;
+    add("a", actions, session.nextSection.label).href = rehearsalLink(session.nextSection.href);
   }
+  add("a", actions, "Protokolle zusammenführen").href = rehearsalLink("../testdaf-rehearsal-review/index.html");
 }
 
 function timestamp(value) {
@@ -234,7 +252,9 @@ function taskKey(task) {
 function download(notes = "") {
   const lines = [
     `# ${session.formName || "Digitaltraining 1"} · ${session.report}`, "",
+    `- Versuchs-ID ${run.id}`,
     `- Beginn ${run.start.toISOString()}`, `- Ende ${run.end?.toISOString() || "Offener Zwischenstand"}`,
+    ...(session.reportFiles?.(run.results) || []).map(name => "- Aufnahmedatei " + name),
     ...(session.describeRun?.(run) || []),
     "", "## Arbeitsbedingungen und Vorwissen", "", run.notes || "Keine Angaben.", "",
   ];
@@ -252,7 +272,7 @@ function download(notes = "") {
   lines.push("## Beobachtete Bedingungen", "", notes || "Keine Angaben.",
     "", "Teilen Sie dieses Protokoll mit dem Coach. Ergänzen Sie vorhandene Stichpunkte und etwaige Abweichungen.");
   saveFile(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
-    `${session.formSlug || "digitaltraining-1"}-${session.slug}-${run.start.toISOString().replaceAll(":", "-")}.md`);
+    reportFilePrefix() + ".md");
   exported = Boolean(run.end);
 }
 
@@ -272,6 +292,8 @@ function unsavedWork() {
 
 function initDigitalSession(settings) {
   session = settings;
+  const requested = new URLSearchParams(window.location.search).get("attempt");
+  continuedAttempt = /^[a-f0-9]{16}$/.test(requested) ? requested : null;
   for (const task of session.tasks) add("li", byId("steps"), task.step || "D" + task.number);
   setup();
   byId("checkpoint").addEventListener("click", () => download());

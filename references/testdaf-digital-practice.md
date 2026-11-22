@@ -4,7 +4,7 @@ Use [Digitaltraining 1](../assets/testdaf-digital-practice/start.md) for a longe
 
 ## Set up the attempt
 
-Use the [equipment check](testdaf-rehearsal-pilot.md) first. Prepare a timer, editor, local recorder and storage for all first responses. Record any spellcheck or accessibility setting. Identify the form as `Digitaltraining 1`, retain its version and assign an attempt ID. The [answer record](../assets/testdaf-digital-practice/antworten.md) gives an empty response template for each task. If capture fails, preserve the available portion and log the missing phase through the [mock protocol](testdaf-mock-protocol.md) or [speaking control](testdaf-speaking-control.md).
+Use the [equipment check](testdaf-rehearsal-pilot.md) first. Prepare a timer, editor, local recorder and storage for all first responses. Record any spellcheck or accessibility setting. Identify the form as `Digitaltraining 1` and retain its version. The offline pages assign the attempt ID. For manual delivery, assign a label and use the [answer record](../assets/testdaf-digital-practice/antworten.md) for the responses. If capture fails, preserve the available portion and log the missing phase through the [mock protocol](testdaf-mock-protocol.md) or [speaking control](testdaf-speaking-control.md).
 
 Record exposure by source. The reading and writing tasks are new to this packet. Reading D1 and D7 revisit museum-catalogue documentation, and the writing argument also concerns equipment procurement. These themes remain visible in the review. Hören D1–D7 and Sprechen D1–D7 reuse existing tasks. Earlier paper Hören and reading work can expose the forum, archive or workshop content. Sprechen D3 introduces the library-booking theme used again in D6. Its D4 graph is shared with paper Sprechen P3/P6. Mark each known source, prompt, cue and key as familiar. Choose the official demo later when a fresh complete set is needed.
 
@@ -16,7 +16,7 @@ Send only the current task's candidate page or exact selected heading. Keep coac
 
 Open the [offline Lesen runner](../assets/testdaf-digital-reading-run/index.html) from the complete local folder. It delivers all seven tasks in sequence with the times in the [candidate phase table](../assets/testdaf-digital-practice/start.md#lesen). The material appears when each clock starts, and the first answers lock at submission or the deadline. D2 uses ordered positions, D4 permits repeated function labels, and D6 records explicit unused IDs separately from blanks. D7 shows the graph and its equivalent data table. If the graph fails to load, the report records the table fallback.
 
-Download the reading report before starting the [offline Hörteil](../assets/testdaf-digital-listening-run/index.html). If the attempt was interrupted, use the saved working answers only for feedback they can support. Apply the original reading key after submission. Count D2’s four adjacent transitions and examine D6’s category decisions before combining any local observations.
+Download the reading report and select **Weiter zum Hörtraining** to keep the same attempt ID. If the attempt was interrupted, use the saved working answers only for feedback they can support. Apply the original reading key after submission. Count D2’s four adjacent transitions and examine D6’s category decisions before combining any local observations.
 
 ### Run the listening section offline
 
@@ -48,6 +48,8 @@ After each cue use the combined browser recording and timer button, or start the
 The fixed windows and recorded files add up to about 2 hours 37 minutes. Allow about three hours with task orientation and transitions, then add the agreed breaks. The sources are shorter than a full official form. The current provider overview includes experimental tasks and variable timing. For the publisher's interactive or video conditions use the selected official materials. [Digital examples](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/vorbereitung-auf-den-digitalen-testdaf/beispielaufgaben-zum-digitalen-testdaf/) · [Reading demo](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Lesen.pdf) · [Writing demo](https://www.testdaf.de/fileadmin/testdaf/downloads/Demo_Version_digitaler_TestDaF/Beispielaufgaben_Demo-Version_digitaler_TestDaF_Schreiben.pdf)
 
 ## Review all four sections
+
+Follow the **Weiter** links and download each report before leaving its section. The shared Versuchs-ID carries into the next section. Use [the four-section debrief](testdaf-rehearsal-review.md) with the [offline Sammelprotokoll](../assets/testdaf-rehearsal-review/index.html) and the original recordings.
 
 Use the saved first answers and actual conditions. Reading has up to 34 local item observations under the conventions below. Listening has up to 30 from the selected [digital listening keys](academic-listening-keys.md). For the two writing responses use the task guides below and [writing feedback protocol](writing-evaluation-protocol.md). For speaking use the [digital task guide](academic-speaking-coach-guide.md), the original recording and its capture log. Report missing, ambiguous or inaccessible evidence in the affected task and use only eligible items in any local denominator.
 

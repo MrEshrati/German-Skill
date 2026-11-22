@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TestDaF · Protokolle zusammenführen</title>
+  <link rel="stylesheet" href="../testdaf-mini-run/runner.css">
+  <link rel="stylesheet" href="review.css">
+  <script defer src="reports.js"></script>
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">T</span> TestDaF Training</div>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="heading">
+      <h1 id="heading">Protokolle zusammenführen</h1>
+      <p>Laden Sie ein Sammelprotokoll für das Coaching herunter. Teilen Sie Ihre Originalaufnahmen und handschriftlichen Seiten separat mit dem Coach. Alles bleibt in diesem Browserfenster, bis Sie es herunterladen oder selbst teilen.</p>
+      <label class="field">Übungsprotokolle (Markdown)
+        <input type="file" id="reports" multiple accept=".md">
+      </label>
+      <p class="hint">Wählen Sie alle Protokolle gemeinsam aus. Bei einer neuen Auswahl ersetzt der Browser die bisher ausgewählten Dateien.</p>
+      <label class="field">Originalaufnahmen und handschriftliche Seiten (optional)
+        <input type="file" id="originals" multiple accept="audio/*,video/webm,image/*,.pdf,.m4a,.ogg,.audio">
+      </label>
+      <p class="hint">Dateinamen werden abgeglichen. Prüfen Sie Hörbarkeit und Lesbarkeit der Originale selbst.</p>
+      <p id="status" class="notice" role="status">Wählen Sie Protokolle aus Digitaltraining 1 oder Papiertraining 1.</p>
+      <div id="rejected"></div>
+      <section id="selection" aria-labelledby="selection-heading" hidden>
+        <h2 id="selection-heading">Ausgewählter Versuch</h2>
+        <label class="field">Format und Versuchs-ID
+          <select id="attempt"></select>
+        </label>
+        <div id="sections"></div>
+        <div id="attachments" class="notice"></div>
+        <div class="actions">
+          <button id="save" type="button" disabled>Sammelprotokoll herunterladen</button>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
