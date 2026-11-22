@@ -162,6 +162,10 @@ function renderSource(section, task) {
   }
   if (task.table) renderTable(section, task.table);
   if (task.caption) add("p", section, task.caption, "notice");
+  for (const part of task.following || []) {
+    if (part.startsWith("## ")) add("h3", section, part.slice(3));
+    else appendMarked(add("p", section), part);
+  }
 }
 
 function renderTable(section, [headings, ...rows]) {

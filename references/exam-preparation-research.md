@@ -186,6 +186,12 @@ The [paper receptive runner](../assets/testdaf-paper-receptive-run/index.html) d
 
 Local Chrome checks used accelerated phases and simulated answers. They covered late-input rejection, blank final fields at the start of transfer, the two P3 plays and working versions, differences introduced in transfer, interrupted playback, and the physical-sheet prompts on a mobile layout. The print proof contains two A4 pages with 55 usable answer cells. The digital listening and speaking walkthroughs also passed with the shared controls. Actual handwriting and audibility remain learner evidence to collect.
 
+## Offline Papiertraining 1 writing and speaking, 2026-11-22
+
+The [paper productive runner](../assets/testdaf-paper-productive-run/index.html) completes browser delivery of the four original Papiertraining 1 sections. It closes the 60-minute writing window before the page handoff. The report records optional page filenames and the actual phase boundaries, and the learner keeps the handwritten originals separately. Rebuild the data after source changes with `python -m scripts.build_testdaf_paper_productive`.
+
+The Chrome walkthrough used accelerated clocks, simulated page filenames and a simulated microphone. It checked the writing cutoff, the page handoff, a missing writing graph and its table fallback, all P1–P7 cues and audio filenames, reuse of the graph in P3 and P6, and denied permission with a separate-recorder route. The receptive-to-productive link and the digital speaking walkthrough passed with the shared controls. The learner’s original handwriting and real-device intelligibility remain evidence to collect.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

@@ -24,9 +24,13 @@ Nutzen Sie den [Offline-Teil für Lesen und Hören](../testdaf-paper-receptive-r
 
 ## Schriftlicher Ausdruck
 
+Öffnen Sie den [Offline-Teil für Schreiben und Sprechen](../testdaf-paper-productive-run/index.html), um die Schreibzeit zu starten und die Seiten nach der Abgabe zu erfassen. Sie schreiben weiterhin von Hand und bewahren die erste Fassung separat auf.
+
 Öffnen Sie die [Schreibaufgabe](schreiben.md). Planen und formulieren Sie Ihren Text innerhalb von 60 Minuten. Schreiben Sie die endgültige Fassung von Hand. Speichern oder fotografieren Sie alle Seiten in Reihenfolge und legen Sie den Text zum Ende der Schreibzeit ab.
 
 ## Mündlicher Ausdruck
+
+Fahren Sie im [Offline-Teil für Schreiben und Sprechen](../testdaf-paper-productive-run/index.html) nach der Schreibabgabe mit P1–P7 fort. Wählen Sie je Aufgabe die Browseraufnahme oder ein separates Gerät. Die folgende Tabelle dient der manuellen Durchführung.
 
 Lesen Sie die Situation und den Auftrag. Stellen Sie den Timer auf die angegebene Vorbereitungszeit. Spielen Sie danach die Antwortaufforderung einmal ab, starten Sie gleich die Aufnahme und prüfen Sie die Aufnahmeanzeige vor dem ersten Wort. Speichern Sie jede erste Antwort oder notieren Sie ihre Position in einer durchgehenden Aufnahme. Notieren Sie einen Aufnahmestopp, einen fehlenden Abschnitt oder fremde Hilfe.
 

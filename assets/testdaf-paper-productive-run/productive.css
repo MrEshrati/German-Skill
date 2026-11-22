@@ -1,0 +1,11 @@
+.steps { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+.masthead > span { text-align: end; }
+.writing-material {
+  padding: 1rem;
+  border-inline-start: .25rem solid #8bb1a4;
+  background: #f4f7f1;
+}
+.writing-material img { display: block; width: min(100%, 42rem); height: auto; margin: .6rem auto; }
+.writing-material table { font-size: .92rem; }
+.writing-material h2 { margin: 0 0 .6rem; }
+.page-reference { max-width: 42rem; }

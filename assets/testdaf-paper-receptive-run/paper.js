@@ -252,5 +252,6 @@ if (window.PAPER_TASKS) {
     progressLabel: "Phasen abgeschlossen",
     completionNotice: "Laden Sie das Protokoll herunter und bewahren Sie vorhandene Arbeitsblätter und Antwortbögen auf.",
     finalNotes: "Dateinamen, Hörbarkeit, Unterbrechungen und weitere Bedingungen (optional)",
+    nextSection: { label: "Weiter zu Schreiben und Sprechen", href: "../testdaf-paper-productive-run/index.html" },
   });
 }

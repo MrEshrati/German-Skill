@@ -10,7 +10,13 @@ Open the [offline Lesen and Hören runner](../assets/testdaf-paper-receptive-run
 
 For Hören, the runner uses the three local recordings and their individual preview and response windows. In P3 capture the first working version during the minute between the two plays. Preserve the second working version before the separate ten-minute transfer. Download the receptive report and attach the physical originals. Record an inaccessible recording as a technical failure and identify the affected phase before reviewing the surviving work.
 
-Use **Am Bildschirm beginnen** if a physical sheet is impractical. This substitute starts each transfer with blank final fields and a frozen working version for comparison. The report distinguishes the first and second P3 working versions, and lists differences between working and final entries. Check any difference with the learner before assigning a cause. Continue with the [handwritten task](../assets/testdaf-paper-practice/schreiben.md) after exporting the receptive report.
+Use **Am Bildschirm beginnen** if a physical sheet is impractical. This substitute starts each transfer with blank final fields and a frozen working version for comparison. The report distinguishes the first and second P3 working versions, and lists differences between working and final entries. Check any difference with the learner before assigning a cause. Export the receptive report and select **Weiter zu Schreiben und Sprechen**.
+
+### Run writing and speaking offline
+
+The [offline Schreiben and Sprechen runner](../assets/testdaf-paper-productive-run/index.html) opens the writing prompt and graph with the 60-minute timer. Write on paper. When time ends, put the pen down and capture the first final pages in order. The handoff takes optional filenames and keeps any interrupted work marked as partial. Save the actual photos or scans separately and attach them for review. If the graph fails, use the equivalent table and retain the report’s fallback note.
+
+For P1–P7, select browser capture or a separate recorder before opening each task. The app uses the candidate schedule for preparation and response and plays the fixed cue between them. P3 and P6 use the same graph and data table. The report records the reuse within the rehearsal. Add any earlier exposure. After the cue, begin recording and the response timer together. Preserve each original or available partial recording. Download the speaking files and report. If using a separate recorder, attach the original files or identify the relevant timestamps. Compare the audio with the task and confirm what is audible before giving feedback.
 
 ### Manual delivery and whole-rehearsal setup
 

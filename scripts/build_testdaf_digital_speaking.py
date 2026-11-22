@@ -20,7 +20,7 @@ def seconds(clock):
 def learner_material(label, worksheet):
     if label == "3":
         _, directions, report = (PRACTICE / "sprechen-d3-quelle.md").read_text(encoding="utf-8").strip().split("\n\n", 2)
-        return {"source": ["Fassen Sie" + directions.split("Fassen Sie", 1)[1], report]}
+        return {"source": ["Fassen Sie" + directions.split("Fassen Sie", 1)[1], report], "withdrawSource": True}
     paragraphs = worksheet.strip().split("\n\n")
     if label == "4":
         _, graph, table, note, assignment = paragraphs

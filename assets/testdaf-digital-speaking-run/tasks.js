@@ -25,6 +25,7 @@ window.SPEAKING_TASKS = [
       "Fassen Sie für zwei Mitstudierende das Problem, den vorgesehenen Versuch und die offene Entscheidung in eigenen Worten zusammen. Verwenden Sie Ihre Notizen und trennen Sie Wünsche, vorgeschlagene Maßnahmen und noch ausstehende Ergebnisse.",
       "Die Hochschulbibliothek plant für das nächste Semester einen Versuch mit reservierbaren Gruppenräumen. Bisher können Studierende Räume spontan nutzen. Laut einer freiwilligen Befragung wünschen einige Gruppen verlässlich planbare Termine; zugleich befürchten andere, dass freie Plätze trotz Reservierung leer bleiben. Die Befragung erfasst Wünsche, nicht die tatsächliche Auslastung. Im Versuch soll nur die Hälfte der Gruppenräume reservierbar sein. Die übrigen bleiben ohne Buchung zugänglich. Eine Buchung verfällt, wenn die Gruppe nach zehn Minuten nicht eintrifft. Erfasst werden zunächst nur die für die Buchung nötigen Kontaktdaten; nach Ablauf des Termins sollen sie gelöscht werden. Die Bibliothek will prüfen, wie oft reservierte Räume genutzt werden und ob spontane Gruppen weiterhin Platz finden. Erst nach dieser Auswertung wird über eine dauerhafte Regel entschieden. Die Planung belegt daher weder einen Lernerfolg noch eine bereits beschlossene Vollumstellung."
     ],
+    "withdrawSource": true,
     "number": 3,
     "prepare": 240,
     "cue": "testdaf-speaking-audio/d3-cue.mp3",
