@@ -14,46 +14,6 @@ function prepareReading(task) {
   });
 }
 
-function appendMarked(parent, text) {
-  text.split(/\*\*(.*?)\*\*/).forEach((piece, index) => {
-    if (index % 2) add("strong", parent, piece);
-    else parent.append(piece);
-  });
-}
-
-function renderSource(section, task) {
-  add("h2", section, "Material");
-  for (const part of task.source) {
-    if (part.startsWith("## ")) add("h3", section, part.slice(3));
-    else appendMarked(add("p", section), part);
-  }
-  if (task.graph) {
-    const record = current;
-    const image = add("img", section);
-    image.alt = task.graph.alt;
-    image.addEventListener("error", () => {
-      if (current !== record) return;
-      record.graphUnavailable = true;
-      image.hidden = true;
-      add("p", section, "Die Grafik konnte nicht geladen werden. Die Werte stehen in der Tabelle.", "notice");
-    });
-    image.src = "../testdaf-digital-practice/" + task.graph.file;
-  }
-  if (task.table) renderTable(section, task.table);
-  if (task.caption) add("p", section, task.caption, "notice");
-}
-
-function renderTable(section, [headings, ...rows]) {
-  const table = add("table", add("div", section, "", "table"));
-  const head = add("tr", add("thead", table));
-  for (const label of headings) add("th", head, label).scope = "col";
-  const body = add("tbody", table);
-  for (const values of rows) {
-    const row = add("tr", body);
-    for (const value of values) add("td", row, value);
-  }
-}
-
 function renderAnswers(section, task) {
   add("h2", section, "Antworten");
   const count = task.kind === "summary" ? add("p", section, "0 IDs ausgewählt", "answer-count notice") : null;

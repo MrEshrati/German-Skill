@@ -42,6 +42,8 @@ Verwenden Sie für jede Antwort die Aufgabe und Nummer. Bei D1 gelten höchstens
 
 ## Schreiben
 
+Öffnen Sie für beide Aufgaben den [Offline-Schreibteil](../testdaf-digital-writing-run/index.html) im vollständigen lokalen Ordner. Speichern Sie bei Bedarf eine offene Arbeitsfassung als Zwischenstand. Laden Sie das Schreibprotokoll herunter und fahren Sie dann mit Sprechen fort. Die folgenden Aufgabenblätter können Sie auch mit eigenem Timer und Editor verwenden.
+
 | Aufgabe | Material | Zeit |
 | --- | --- | ---: |
 | Schreiben-D1 | [Argumentation](schreiben-d1.md) mit mindestens 200 Wörtern | 30:00 |

@@ -121,8 +121,48 @@ function interruptionButton() {
 }
 
 function answerButtons() {
-  button("Antworten abgeben", () => closeTask(Date.now() >= current.deadline ? "Zeitlimit" : "Abgegeben"));
+  button(session.submitLabel || "Antworten abgeben", () => closeTask(Date.now() >= current.deadline ? "Zeitlimit" : "Abgegeben"));
   interruptionButton();
+}
+
+function appendMarked(parent, text) {
+  text.split(/\*\*(.*?)\*\*/).forEach((piece, index) => {
+    if (index % 2) add("strong", parent, piece);
+    else parent.append(piece);
+  });
+}
+
+function renderSource(section, task) {
+  add("h2", section, "Material");
+  for (const part of task.source) {
+    if (part.startsWith("## ")) add("h3", section, part.slice(3));
+    else appendMarked(add("p", section), part);
+  }
+  if (task.graph) {
+    const record = current;
+    const image = add("img", section);
+    image.alt = task.graph.alt;
+    image.addEventListener("error", () => {
+      if (current !== record) return;
+      record.graphUnavailable = true;
+      image.hidden = true;
+      add("p", section, "Die Grafik konnte nicht geladen werden. Die Werte stehen in der Tabelle.", "notice");
+    });
+    image.src = "../testdaf-digital-practice/" + task.graph.file;
+  }
+  if (task.table) renderTable(section, task.table);
+  if (task.caption) add("p", section, task.caption, "notice");
+}
+
+function renderTable(section, [headings, ...rows]) {
+  const table = add("table", add("div", section, "", "table"));
+  const head = add("tr", add("thead", table));
+  for (const label of headings) add("th", head, label).scope = "col";
+  const body = add("tbody", table);
+  for (const values of rows) {
+    const row = add("tr", body);
+    for (const value of values) add("td", row, value);
+  }
 }
 
 function closeTask(outcome, proceed = true) {
@@ -151,7 +191,7 @@ function complete() {
   current = null;
   utility.hidden = true;
   const done = run.results.filter(submitted).length;
-  screen(session.name + " beendet", `${done} von sieben Aufgaben abgegeben. ${session.completionNotice}`);
+  screen(session.name + " beendet", `${done} von ${session.tasks.length} Aufgaben abgegeben. ${session.completionNotice}`);
   const label = add("label", content, session.finalNotes, "field");
   const notes = add("textarea", label, "", "short");
   notes.addEventListener("input", () => { exported = false; });
@@ -182,7 +222,10 @@ function download(notes = "") {
       `- ${record.outcome} · Start ${timestamp(record.start)} · Ende ${timestamp(record.end)}`,
       ...session.describe(record), "");
   }
-  if (current) lines.push(`Aktiv beim Export · ${session.section}-D${current.task.number}. Die aktuelle Aufgabe bleibt offen.`, "");
+  if (current) {
+    lines.push(`Aktiv beim Export · ${session.section}-D${current.task.number}. Die aktuelle Aufgabe bleibt offen.`, "");
+    if (session.describeDraft) lines.push(...session.describeDraft(current), "");
+  }
   const pending = session.tasks.filter(task => !run.results.some(record => record.task === task) && current?.task !== task);
   if (pending.length) lines.push(`Noch nicht bearbeitet · ${pending.map(task => "D" + task.number).join(", ")}`, "");
   lines.push("## Beobachtete Bedingungen", "", notes || "Keine Angaben.",

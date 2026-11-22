@@ -168,6 +168,12 @@ The [offline Lesen runner](../assets/testdaf-digital-reading-run/index.html) use
 
 Local Chrome checks used simulated answers and clocks. They covered all seven reading tasks, rejected a post-deadline answer change, preserved the difference between unused and unassigned D6 statements, and recorded the D7 table fallback after a simulated missing graph. The browser also checked mobile layout and incomplete report export. The listening walkthrough passed after the common controls were extracted. These checks verify the delivered practice mechanics.
 
+## Offline Digitaltraining 1 writing section, 2026-11-22
+
+The [offline Schreiben runner](../assets/testdaf-digital-writing-run/index.html) uses the two original learner sheets and their 30-minute windows. It preserves open checkpoints, first final responses and interrupted drafts in the exported report. The word counter is approximate. The text, graphic and equivalent table stay accessible during D2. Rebuild the browser data with `python scripts/build_testdaf_digital_writing.py` after changes to those sheets or their phase table.
+
+Local Chrome checks used simulated text and clocks. They verified both writing windows, a blocked late edit, exact retention of blank lines and Markdown-like text, the D2 table fallback, and mobile layout. The reading walkthrough passed with the shared source renderer. The listening walkthrough passed and opened the writing runner from its final report screen.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

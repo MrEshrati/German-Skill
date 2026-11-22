@@ -204,5 +204,6 @@ if (window.LISTENING_TASKS) {
     describe: describeListening,
     completionNotice: "Laden Sie Ihre ersten Antworten und die Wiedergabezeiten für die Rückmeldung herunter.",
     finalNotes: "Hörbarkeit, Unterbrechungen und weitere Bedingungen (optional)",
+    nextSection: { label: "Weiter zum Schreibtraining", href: "../testdaf-digital-writing-run/index.html" },
   });
 }

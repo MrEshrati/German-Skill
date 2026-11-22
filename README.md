@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.21** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.22** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-22**
 
-Release state **Development**. The latest update delivers all seven Digitaltraining 1 reading tasks with timers and first-response export. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds both Digitaltraining 1 writing tasks with timers, draft checkpoints and first-draft export. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -13,7 +13,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a short tutoring session, use a [guided lesson](references/testdaf-guided-lessons.md) and keep a [study record](assets/testdaf-study-record.md) to resume from the next check.
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
 - For a shorter timed round, open [TestDaF Kurztraining](assets/testdaf-mini-run/index.html) from the full local skill folder. Complete one task per section and download the report and first speaking recording. Share them with the coach for feedback and a fresh check. Keep the second form unseen. [Manual forms](references/testdaf-mini-rehearsal.md) · [Follow-up lesson](references/testdaf-mini-review.md)
-- For a longer digital rehearsal, use the offline reading and listening sections, then complete two typed texts and seven recorded answers. [Digitaltraining 1](assets/testdaf-digital-practice/start.md) · [Offline reading](assets/testdaf-digital-reading-run/index.html) · [Offline listening](assets/testdaf-digital-listening-run/index.html)
+- For a longer digital rehearsal, use the offline pages for reading, listening and writing, then record seven speaking answers. [Digitaltraining 1](assets/testdaf-digital-practice/start.md) · [Offline reading](assets/testdaf-digital-reading-run/index.html) · [Offline listening](assets/testdaf-digital-listening-run/index.html) · [Offline writing](assets/testdaf-digital-writing-run/index.html)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Allow about three hours plus breaks. [Papiertraining 1](assets/testdaf-paper-practice/start.md)
 - For Lesen, practise text order, text and graph comparison, or paper P3 evidence checking. Save your A decisions, work on one reading strategy, and use the fresh B passage to check it. [Paired reading tasks](assets/testdaf-reading-transfer/start.md)
 - For Hören, choose an original task and follow its playback sequence. Use the paired digital D3/D6 or paper P3 recordings to retest a skill with fresh audio. Digital D4 and D5 in the full bank have animated video and audio-only versions. [Paired listening tasks](assets/testdaf-listening-transfer/start.md) · [Listening practice guide](references/testdaf-listening-audio.md)
@@ -247,6 +247,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.22 | 2026-11-22 | Development | Adds both timed Digitaltraining 1 writing tasks with draft checkpoints and unchanged first-text exports |
 | 2.1.0-dev.21 | 2026-11-22 | Development | Adds all seven timed Digitaltraining 1 reading tasks with first-response export and graph fallback |
 | 2.1.0-dev.20 | 2026-11-22 | Development | Adds an offline runner for all seven Digitaltraining 1 listening tasks and exports first responses with playback evidence |
 | 2.1.0-dev.19 | 2026-11-22 | Development | Turns a short TestDaF report into four-section feedback, a targeted repair and a fresh practice check |

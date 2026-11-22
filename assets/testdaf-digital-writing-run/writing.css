@@ -1,0 +1,19 @@
+.steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.writing-grid { display: grid; align-items: start; gap: 1.3rem; margin-top: 1rem; }
+.writing-grid section { min-width: 0; }
+.writing-grid h2 { margin: 0 0 .65rem; }
+.writing-source {
+  padding: 1rem;
+  border-inline-start: .25rem solid #8bb1a4;
+  background: #f4f7f1;
+}
+.writing-source img { display: block; width: 100%; height: auto; margin: .6rem auto 1rem; }
+.writing-source table { font-size: .9rem; }
+.writing-editor label { display: grid; gap: .55rem; }
+.writing-editor textarea { width: 100%; min-height: 18rem; line-height: 1.65; }
+.writing-editor output { display: inline-block; margin-top: .65rem; font: inherit; background: #edf1eb; }
+@media (min-width: 56rem) {
+  .writing-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .writing-source { max-height: 64vh; overflow-y: auto; }
+  .writing-editor textarea { min-height: 23rem; }
+}
