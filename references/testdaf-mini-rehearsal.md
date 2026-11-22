@@ -8,7 +8,7 @@ For the digital format, [Digitaltraining 1](testdaf-digital-practice.md) supplie
 
 ## Use the offline runner
 
-Open [TestDaF Kurztraining](../assets/testdaf-mini-run/index.html) in a browser from the full local skill folder. Keep the files in their supplied folders so the page can load the form and audio. Choose Form A or the unseen Form B, then select digital or paper-style delivery. Test sound with unrelated media. At the start of Sprechen, choose the browser microphone or a separate recorder. The browser stores the attempt on the current page until you download it.
+Open [TestDaF Kurztraining](../assets/testdaf-mini-run/index.html) in a browser from the full local skill folder. Keep the files in their supplied folders so the page can load the form and audio. Choose Form A or B and select digital or paper-style delivery. Under **Übungsumfang**, choose **Alle vier Teile** for the round or the one section you want to check. A single-section run starts there and opens no other task. Test sound with unrelated media. At the start of Sprechen, choose the browser microphone or a separate recorder. The browser stores the attempt on the current page until you download it.
 
 | Phase | How the runner helps |
 | --- | --- |
@@ -21,7 +21,7 @@ The browser asks for microphone permission only when you select **Mikrofon freig
 
 Replay the first recording to check the opening, ending and intelligibility. Download the Markdown report and the original audio as two files. The browser report names its matching audio file and records the capture start and stop request. If interrupted, retain any available partial recording with the report. For a separate recorder, include its original file and identify it in the report. Attach the working answers, final sheet and handwritten text in paper-style practice. Record any actual timing changes, aid use, missed sounds or interruptions. During an attempt, the checkpoint download includes closed phases so far. Download the files before closing the page.
 
-If a track fails or cannot be heard, mark the technical failure. The final report lists the requested original files and includes a four-section feedback request. For the subsequent lesson, send the report and available originals, and follow the [short-attempt review](testdaf-mini-review.md). Reserve the other form for a fresh check. Use the [manual forms](../assets/testdaf-mini-form-a.md) where a browser can’t open the runner or the learner needs different timing.
+If a track fails or cannot be heard, mark the technical failure. The final report lists the requested originals and asks for feedback on the chosen scope. Sections marked **Nicht gewählt** were outside the attempt. Send the report and available originals for the [short-attempt review](testdaf-mini-review.md). Reserve unseen tasks for later checks. For manual delivery, send only the selected excerpt from the form and reveal its listening statements after playback. [Form A](../assets/testdaf-mini-form-a.md) · [Form B](../assets/testdaf-mini-form-b.md)
 
 ## Deliver and collect the attempt
 

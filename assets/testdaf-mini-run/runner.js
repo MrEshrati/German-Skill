@@ -5,8 +5,10 @@ const content = byId("content");
 const actions = byId("actions");
 const title = byId("phase-title");
 const clock = byId("clock");
-const steps = Array.from(document.querySelectorAll(".steps li"));
+const progress = byId("steps");
+const steps = Array.from(progress.children);
 const sections = ["Lesen", "Hören", "Schreiben", "Sprechen"];
+const sectionStarts = [reading, listening, writing, speakingSetup];
 const paperHint = "Arbeiten Sie auf Papier. Datieren und beschriften Sie Ihre Arbeitsfassung.";
 const mediaPath = "../";
 let attempt;
@@ -55,11 +57,15 @@ function screen(heading, section) {
 }
 
 function setup() {
+  progress.hidden = false;
   screen("Kurzübung starten");
-  element("p", "Üben Sie Lesen, Hören, Schreiben und Sprechen in etwa 35–40 Minuten. Testen Sie den Ton mit einer beliebigen anderen Datei. Für Sprechen können Sie Ihr Mikrofon im Browser freigeben oder ein separates Aufnahmegerät verwenden.", content);
+  element("p", "Wählen Sie einen Teil für eine kurze Übung. Für alle vier Teile brauchen Sie etwa 35–40 Minuten. Testen Sie für Hören und Sprechen den Ton mit einer anderen Datei. Für Sprechen können Sie das Mikrofon freigeben oder ein separates Gerät verwenden.", content);
   const grid = element("div", "", content, "setup-grid");
   const form = field(grid, "Übungsform", "select", [["A", "Form A"], ["B", "Form B"]]);
   const mode = field(grid, "Arbeitsweise", "select", [["digital", "Digital"], ["paper", "Papiernah"]]);
+  const scope = field(content, "Übungsumfang", "select", [
+    ["all", "Alle vier Teile"], ...sections.map((section, index) => [String(index), section]),
+  ]);
   const notes = field(content, "Hilfsmittel, Anpassungen und bekannte Inhalte (optional)", "textarea");
   notes.className = "short";
   element("p", "Antworten und Browseraufnahmen bleiben lokal auf dieser Seite. Laden Sie beides vor dem Schließen herunter. Bewahren Sie gegebenenfalls auch Ihre Papierblätter auf.", content, "notice");
@@ -70,13 +76,16 @@ function setup() {
       start: started.toISOString(),
       form: form.value,
       mode: mode.value,
+      focus: scope.value === "all" ? null : Number(scope.value),
       notes: notes.value,
       log: [],
       finished: new Set(),
     };
-    byId("form-label").textContent = `Form ${attempt.form} · ${mode.options[mode.selectedIndex].text}`;
+    const section = sections[attempt.focus];
+    byId("form-label").textContent = `Form ${attempt.form} · ${mode.options[mode.selectedIndex].text}` + (section ? " · " + section : "");
+    progress.hidden = Boolean(section);
     document.querySelector(".utility").hidden = false;
-    reading();
+    sectionStarts[attempt.focus ?? 0]();
   });
 }
 
@@ -153,23 +162,25 @@ function reading() {
           save(answers.slice());
         });
       });
-    }, () => transfer("Lesen", 0, listening), attempt.mode === "digital" ? answers.slice() : undefined);
+    }, () => transfer("Lesen", 0), attempt.mode === "digital" ? answers.slice() : undefined);
   });
 }
 
-function transfer(label, section, next) {
-  const sectionFinished = () => {
-    attempt.finished.add(section);
-    next();
-  };
+function advance(section, finished = true) {
+  if (finished) attempt.finished.add(section);
+  if (attempt.focus !== null || section === sections.length - 1) complete();
+  else sectionStarts[section + 1]();
+}
+
+function transfer(label, section) {
   if (attempt.mode === "digital") {
-    sectionFinished();
+    advance(section);
     return;
   }
   ready(`${label} · Übertragen`, section, "Halten Sie Ihre Arbeitsfassung fest. In der nächsten Minute übertragen Sie die endgültigen Antworten auf ein separates nummeriertes Blatt.", () => {
     timed(`${label} · Antwortblatt`, section, 60, () => {
       element("p", "Übertragen Sie jetzt Ihre Antworten. Beschriften Sie das Blatt als endgültige Fassung und bewahren Sie beide Fassungen auf.", content);
-    }, sectionFinished);
+    }, () => advance(section));
   });
 }
 
@@ -261,8 +272,8 @@ function listening() {
             save(Array.from(selected).sort((left, right) => left - right));
           });
         });
-      }, () => transfer("Hören", 1, writing), paper ? undefined : []);
-    }, writing);
+      }, () => transfer("Hören", 1), paper ? undefined : []);
+    }, () => advance(1, false));
 }
 
 function writing() {
@@ -288,10 +299,7 @@ function writing() {
       } else {
         element("p", "Schreiben Sie von Hand. Bewahren Sie den Text auf und fotografieren Sie das Blatt nach der Übung.", content, "notice");
       }
-    }, () => {
-      attempt.finished.add(2);
-      speakingSetup();
-    }, digital ? "" : undefined);
+    }, () => advance(2), digital ? "" : undefined);
   });
 }
 
@@ -391,10 +399,7 @@ function responseTime() {
       ? "Aufnahme läuft. Sprechen Sie jetzt. Bei Ablauf der Zeit endet die Aufnahme automatisch."
       : "Sprechen Sie jetzt. Speichern Sie die erste Aufnahme nach Ablauf der Zeit oder wenn Sie früher fertig sind.";
     element("p", instruction, content);
-  }, () => {
-    attempt.finished.add(3);
-    complete();
-  });
+  }, () => advance(3));
 }
 
 async function complete() {
@@ -445,7 +450,8 @@ async function complete() {
   const capture = field(content, "Dateien und tatsächliche Bedingungen (optional)", "textarea");
   capture.placeholder = "Name der Aufnahme, Papierblätter, Hörbarkeit, Pausen oder Nachträge";
   capture.addEventListener("input", () => { exported = false; });
-  element("p", "Teilen Sie das Protokoll und die vorhandenen Originaldateien für eine Rückmeldung zu allen vier Teilen.", content, "notice");
+  const feedbackScope = sections[attempt.focus] ?? "alle vier Teile";
+  element("p", `Teilen Sie das Protokoll und die vorhandenen Originaldateien für eine Rückmeldung zu ${feedbackScope}.`, content, "notice");
   button("Protokoll herunterladen", () => download(capture.value));
   button("Neue Übung", () => {
     if (unsavedWork() && !window.confirm("Nicht heruntergeladene Dateien dieser Übung verwerfen?")) return;
@@ -498,17 +504,19 @@ function reviewAttachments() {
 function download(attachments = "") {
   const mode = attempt.mode === "paper" ? "Papiernah" : "Digital";
   const completed = attempt.end ?? "Offen – Zwischenstand";
+  const focus = sections[attempt.focus];
   const report = [
     "# TestDaF Kurztraining · Protokoll", "",
     `- Versuchs-ID ${attempt.id}`,
     `- Original-Kurzübung ${attempt.form} · ${mode}`,
+    `- Übungsumfang ${focus ?? "Alle vier Teile"}`,
     `- Material-ID ${MINI_FORMS[attempt.form].materialId}`,
     `- Beginn ${attempt.start}`, `- Ende ${completed}`, "",
     "## Hilfsmittel, Anpassungen und Vorwissen", "", attempt.notes || "Keine Angaben.", "",
     "## Phasenübersicht", "",
   ];
   sections.forEach((section, index) => {
-    let status = "Nicht begonnen";
+    let status = attempt.focus === null || attempt.focus === index ? "Nicht begonnen" : "Nicht gewählt";
     if (attempt.finished.has(index)) status = "Phasen abgeschlossen";
     else if (attempt.log.some(item => item.section === index) || phase?.section === index) status = "Nicht vollständig";
     report.push(`- ${section} · ${status}`);
@@ -557,7 +565,9 @@ function download(attachments = "") {
     attachments || "Keine Angaben.");
   if (attempt.end) {
     report.push("", "## Für die Rückmeldung", "",
-      "Bitte besprich meinen ersten Versuch in Lesen, Hören, Schreiben und Sprechen. Benenne pro Teil einen belegten Befund oder den fehlenden Beleg und jeweils einen nächsten Schritt. Wähle die wichtigste Übung für meine verfügbare Lernzeit. Halte die Lösungen einer noch ungesehenen Folgeform für den nächsten Versuch zurück.");
+      focus
+        ? `Bitte besprich meinen ersten Versuch in ${focus}. Nenne einen belegten Befund oder den fehlenden Beleg und einen nächsten Schritt. Halte die übrigen Aufgaben und Lösungen zurück.`
+        : "Bitte besprich meinen ersten Versuch in Lesen, Hören, Schreiben und Sprechen. Benenne pro Teil einen belegten Befund oder den fehlenden Beleg und jeweils einen nächsten Schritt. Wähle die wichtigste Übung für meine verfügbare Lernzeit. Halte die Lösungen einer noch ungesehenen Folgeform für den nächsten Versuch zurück.");
     const evidence = reviewAttachments();
     if (evidence.length) report.push("", ...evidence.map(item => `- ${item}`));
   }

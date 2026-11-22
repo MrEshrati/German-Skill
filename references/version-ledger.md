@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.26 |
+| Version | 2.1.0-dev.27 |
 | Snapshot date | 2026-11-22 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.27 | 2026-11-22 | Development | Adds single-section Kurztraining for independent checks and a task selection guide after the rehearsal debrief |
 | 2.1.0-dev.26 | 2026-11-22 | Development | Links TestDaF sections by attempt ID and adds an offline combined report and four-section coaching review |
 | 2.1.0-dev.25 | 2026-11-22 | Development | Adds handwritten writing and seven recorded speaking tasks, completing offline delivery for the four Papiertraining 1 sections |
 | 2.1.0-dev.24 | 2026-11-22 | Development | Adds offline paper reading and listening with separate transfer, both P3 passes and a printable answer sheet |
@@ -272,6 +273,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-22 | 2.1.0-dev.27 |  | Adds focused delivery in [Kurztraining](../assets/testdaf-mini-run/index.html) and [follow-up task selection](testdaf-rehearsal-review.md#choose-a-focused-recheck) | Focused reports mark other sections outside the attempt. Track exposure to each task and retain earlier evidence in the other sections. |
 | 2026-11-22 | 2.1.0-dev.26 |  | Adds shared rehearsal IDs, a [local report combiner](../assets/testdaf-rehearsal-review/index.html), and the [four-section review](testdaf-rehearsal-review.md) | File matches use names. Review original sound, handwriting, task outcomes and exposure independently. |
 | 2026-11-22 | 2.1.0-dev.25 |  | Adds the [paper Schreiben and Sprechen runner](../assets/testdaf-paper-productive-run/index.html) | Capture handwritten pages after the writing timer closes. Match recordings to P1–P7 and keep partial evidence. |
 | 2026-11-22 | 2.1.0-dev.24 |  | Adds the [paper Lesen and Hören runner](../assets/testdaf-paper-receptive-run/index.html) | Retain both working versions in P3 and keep final transfer separate. Record paper or typed delivery and incomplete phases. |

@@ -2,7 +2,7 @@
 
 Copy this record for your own study and update it after each lesson. Keep links or filenames for your first answers and recordings so a coach can review the actual work. When starting a new chat, paste the handoff at the end and provide any answer or recording needed for the next lesson.
 
-After a Kurztraining attempt, save the report’s form and attempt ID together with its original files. Use the [short-attempt review](../references/testdaf-mini-review.md) to fill the four section rows and record which form is still unseen.
+After a Kurztraining attempt, save its report and original files. Record the form, attempt ID and section actually practised. Update only the rows supported by the [short-attempt review](../references/testdaf-mini-review.md). Track exposure by task so an unused task from the same form can still serve as a focused check. Reserve every task in a form you plan to use for a wholly unseen round.
 
 ## Target and time
 
@@ -45,7 +45,7 @@ Copy this short block for each lesson. Preserve earlier entries when adding a co
 - Skill to repair and explanation in my own words · ___
 - Assisted correction or rehearsal, saved separately · ___
 - Fresh task attempted before help, with conditions and outcome · ___
-- Later check to schedule, with source reserved · ___
+- Later check to schedule, with section, reserved source and what to look for · ___
 
 ## Next study cycle
 
