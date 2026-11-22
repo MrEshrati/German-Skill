@@ -1,0 +1,209 @@
+"use strict";
+
+const byId = id => document.getElementById(id);
+const content = byId("content");
+const actions = byId("actions");
+const title = byId("phase-title");
+const clock = byId("clock");
+const utility = document.querySelector(".utility");
+let session;
+let run;
+let current;
+let interval;
+let exported = false;
+
+function add(tag, parent, text = "", className = "") {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  node.className = className;
+  parent.append(node);
+  return node;
+}
+
+function button(text, click, secondary = false) {
+  const node = add("button", actions, text, secondary ? "quiet" : "");
+  node.type = "button";
+  node.addEventListener("click", click);
+  return node;
+}
+
+function screen(heading, statusText) {
+  clearInterval(interval);
+  clock.hidden = true;
+  title.textContent = heading;
+  title.focus();
+  content.replaceChildren();
+  actions.replaceChildren();
+  const status = add("p", content, statusText, "notice");
+  status.setAttribute("role", "status");
+  return status;
+}
+
+function setup() {
+  screen(session.name + " beginnen", session.intro);
+  const label = add("label", content, "Bekannte Aufgaben, Hilfsmittel und Einstellungen (optional)", "field");
+  const notes = add("textarea", label, "", "short");
+  add("p", content, session.storageNotice, "notice");
+  button(session.name + " starten", () => {
+    run = { start: new Date(), notes: notes.value, results: [] };
+    exported = false;
+    utility.hidden = false;
+    nextTask();
+  });
+}
+
+function nextTask() {
+  const task = session.tasks[run.results.length];
+  if (!task) {
+    complete();
+    return;
+  }
+  current = { task, answers: {}, stage: "ready" };
+  const steps = byId("steps");
+  for (const step of steps.children) step.removeAttribute("aria-current");
+  steps.children[task.number - 1].setAttribute("aria-current", "step");
+  screen(`${session.section} · D${task.number}`, session.readyNotice(task));
+  session.prepare(task);
+}
+
+function countdown(seconds, done) {
+  const attempt = current;
+  attempt.deadline = Date.now() + seconds * 1000;
+  clock.hidden = false;
+  const tick = () => {
+    if (current !== attempt) return;
+    const remaining = Math.max(0, Math.ceil((attempt.deadline - Date.now()) / 1000));
+    clock.textContent = `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, "0")}`;
+    if (!remaining) {
+      clearInterval(interval);
+      done();
+    }
+  };
+  interval = setInterval(tick, 125);
+  tick();
+}
+
+function update(id, value) {
+  if (current.stage === "playing" || (current.stage === "answer" && Date.now() < current.deadline)) {
+    current.answers[id] = value;
+  }
+}
+
+function renderQuestion(row, id, [question, ...options], interactive = true) {
+  const group = add("fieldset", row);
+  add("legend", group, question);
+  for (const text of options) {
+    const label = add("label", group);
+    if (interactive) {
+      const option = add("input", label);
+      option.type = "radio";
+      option.name = "frage-" + id;
+      option.value = text[0];
+      option.checked = current.answers[id] === option.value;
+      option.addEventListener("change", () => update(id, option.value));
+    }
+    label.append(text);
+  }
+}
+
+function check(parent, id, text, className = "") {
+  const label = add("label", parent, "", className);
+  const option = add("input", label);
+  option.type = "checkbox";
+  option.checked = Boolean(current.answers[id]);
+  option.addEventListener("change", () => update(id, option.checked));
+  label.append(text);
+  return label;
+}
+
+function interruptionButton() {
+  button("Technische Störung festhalten", () => closeTask("Technischer Ausfall"), true);
+}
+
+function answerButtons() {
+  button("Antworten abgeben", () => closeTask(Date.now() >= current.deadline ? "Zeitlimit" : "Abgegeben"));
+  interruptionButton();
+}
+
+function closeTask(outcome, proceed = true) {
+  const result = current;
+  session.stopMedia?.();
+  result.end = Date.now();
+  result.outcome = outcome;
+  run.results.push(result);
+  current = null;
+  exported = false;
+  if (proceed) nextTask();
+  else complete();
+}
+
+function stop() {
+  if (current?.start) closeTask("Abgebrochen", false);
+  else complete();
+}
+
+function submitted(record) {
+  return ["Zeitlimit", "Abgegeben"].includes(record.outcome);
+}
+
+function complete() {
+  run.end = new Date();
+  current = null;
+  utility.hidden = true;
+  const done = run.results.filter(submitted).length;
+  screen(session.name + " beendet", `${done} von sieben Aufgaben abgegeben. ${session.completionNotice}`);
+  const label = add("label", content, session.finalNotes, "field");
+  const notes = add("textarea", label, "", "short");
+  notes.addEventListener("input", () => { exported = false; });
+  button(session.report + " herunterladen", () => download(notes.value));
+  button("Neue Übung", () => {
+    if (!exported && !window.confirm("Ungespeichertes Protokoll verwerfen?")) return;
+    run = null;
+    for (const step of byId("steps").children) step.removeAttribute("aria-current");
+    setup();
+  }, true);
+  if (session.nextSection) {
+    add("a", actions, session.nextSection.label).href = session.nextSection.href;
+  }
+}
+
+function timestamp(value) {
+  return value ? new Date(value).toISOString() : "–";
+}
+
+function download(notes = "") {
+  const lines = [
+    `# Digitaltraining 1 · ${session.report}`, "",
+    `- Beginn ${run.start.toISOString()}`, `- Ende ${run.end?.toISOString() || "Offener Zwischenstand"}`,
+    "", "## Arbeitsbedingungen und Vorwissen", "", run.notes || "Keine Angaben.", "",
+  ];
+  for (const record of run.results) {
+    lines.push(`## ${session.section}-D${record.task.number}`, "",
+      `- ${record.outcome} · Start ${timestamp(record.start)} · Ende ${timestamp(record.end)}`,
+      ...session.describe(record), "");
+  }
+  if (current) lines.push(`Aktiv beim Export · ${session.section}-D${current.task.number}. Die aktuelle Aufgabe bleibt offen.`, "");
+  const pending = session.tasks.filter(task => !run.results.some(record => record.task === task) && current?.task !== task);
+  if (pending.length) lines.push(`Noch nicht bearbeitet · ${pending.map(task => "D" + task.number).join(", ")}`, "");
+  lines.push("## Beobachtete Bedingungen", "", notes || "Keine Angaben.",
+    "", "Teilen Sie dieses Protokoll mit dem Coach. Ergänzen Sie vorhandene Stichpunkte und etwaige Abweichungen.");
+  const url = URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }));
+  const link = add("a", document.body);
+  link.href = url;
+  link.download = `digitaltraining-1-${session.slug}-${run.start.toISOString().replaceAll(":", "-")}.md`;
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  exported = Boolean(run.end);
+}
+
+function initDigitalSession(settings) {
+  session = settings;
+  for (const task of session.tasks) add("li", byId("steps"), "D" + task.number);
+  setup();
+  byId("checkpoint").addEventListener("click", () => download());
+  byId("stop").addEventListener("click", stop);
+  window.addEventListener("beforeunload", event => {
+    if (run && !exported) event.preventDefault();
+  });
+}

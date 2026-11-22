@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TestDaF Digitaltraining · Lesen</title>
+  <link rel="stylesheet" href="../testdaf-mini-run/runner.css">
+  <link rel="stylesheet" href="reading.css">
+  <script defer src="tasks.js"></script>
+  <script defer src="../testdaf-digital-session.js"></script>
+  <script defer src="reading.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">T</span> TestDaF Digitaltraining</div>
+    <span>Lesen</span>
+  </header>
+  <main>
+    <ol class="steps" id="steps" aria-label="Leseaufgaben"></ol>
+    <section class="panel" aria-labelledby="phase-title">
+      <header class="phase-header">
+        <h1 id="phase-title" tabindex="-1">Lesetraining beginnen</h1>
+        <output id="clock" role="timer" aria-live="off" aria-label="Verbleibende Zeit" hidden></output>
+      </header>
+      <div id="content">
+        <p>Öffnen Sie die Übung aus dem vollständigen Ordner und aktivieren Sie JavaScript.</p>
+      </div>
+      <div id="actions" class="actions"></div>
+    </section>
+    <footer class="utility" hidden>
+      <button id="checkpoint" type="button" class="quiet">Zwischenstand herunterladen</button>
+      <button id="stop" type="button" class="quiet">Lesetraining beenden</button>
+    </footer>
+  </main>
+</body>
+</html>

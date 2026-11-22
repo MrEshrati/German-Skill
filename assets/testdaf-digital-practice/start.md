@@ -8,6 +8,8 @@ Notieren Sie vor Beginn bereits bekannte Aufgaben, Aufnahmen oder Grafiken. Vere
 
 ## Lesen
 
+Öffnen Sie für alle sieben Aufgaben den [Offline-Leseteil](../testdaf-digital-reading-run/index.html) im vollständigen lokalen Ordner. Starten Sie jede Aufgabe einzeln. Laden Sie am Ende das Leseprotokoll herunter und fahren Sie danach mit Hören fort. Die folgende Tabelle dient der manuellen Durchführung mit eigenen Timern.
+
 | Aufgabe | Material | Zeit |
 | --- | --- | ---: |
 | Lesen-D1 | [Lückentext](lesen-d1.md) | 4:00 |

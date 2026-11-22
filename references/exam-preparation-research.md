@@ -162,6 +162,12 @@ The [offline Hören runner](../assets/testdaf-digital-listening-run/index.html) 
 
 Local Chrome checks completed all seven tasks in order and downloaded the first answers. They covered deadline enforcement, D2's voice introduction, D3's delayed statements, simultaneous video and questions for D4/D5, and D7’s visible written comparison. A second run exercised blocked autoplay, both audio fallbacks, failed playback without a D3 reveal, and export after an early stop. The checks used accelerated time and playback. Confirm intelligibility and actual listening conditions on the learner’s device.
 
+## Offline Digitaltraining 1 reading section, 2026-11-22
+
+The [offline Lesen runner](../assets/testdaf-digital-reading-run/index.html) uses the existing seven sheets and the 53-minute phase table. It shares timing, first-response export and interruption handling with the listening runner. Rebuild the reading data with `python scripts/build_testdaf_digital_reading.py` after changes to those materials.
+
+Local Chrome checks used simulated answers and clocks. They covered all seven reading tasks, rejected a post-deadline answer change, preserved the difference between unused and unassigned D6 statements, and recorded the D7 table fallback after a simulated missing graph. The browser also checked mobile layout and incomplete report export. The listening walkthrough passed after the common controls were extracted. These checks verify the delivered practice mechanics.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

@@ -1,0 +1,23 @@
+.steps { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.reading-grid { display: grid; gap: 1.3rem; margin-top: 1rem; }
+.reading-grid section { min-width: 0; }
+.reading-grid h2 { margin: 0 0 .65rem; }
+.reading-source {
+  padding: 1rem;
+  border-inline-start: .25rem solid #8bb1a4;
+  background: #f4f7f1;
+}
+.reading-source img { display: block; width: 100%; height: auto; margin: .6rem auto 1rem; }
+.reading-source table { font-size: .9rem; }
+.reading-items { margin: 0; padding: 0; list-style: none; }
+.reading-items li { margin-bottom: .9rem; }
+.reading-items fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.reading-items legend { font-weight: 680; }
+.reading-items label { display: block; margin: .35rem 0; }
+.reading-items input { margin-inline: .05rem .5rem; accent-color: #236f74; }
+.reading-items select { display: block; margin-top: .3rem; min-width: 12rem; max-width: 100%; }
+.reading-items input[type="checkbox"] { vertical-align: middle; }
+.answer-count { margin: -.3rem 0 .85rem; font-variant-numeric: tabular-nums; }
+@media (min-width: 56rem) {
+  .reading-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: start; }
+}

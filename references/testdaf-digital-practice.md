@@ -1,6 +1,6 @@
 # Original digital TestDaF rehearsal
 
-Use [Digitaltraining 1](../assets/testdaf-digital-practice/start.md) for a longer run before opening the reserved official demo. The candidate packet includes seven reading tasks, two writing tasks, seven listening tasks and seven speaking tasks. Its task inventory follows the documented digital types. Record the run as adapted practice with shortened texts, synthetic speech, animated D4/D5 videos and manual phase timing. [Official digital structure](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/)
+Use [Digitaltraining 1](../assets/testdaf-digital-practice/start.md) for a longer run before opening the reserved official demo. The candidate packet includes seven reading tasks, seven listening tasks, two writing tasks and seven speaking tasks. Its task inventory follows the documented digital types. Record the run as adapted practice with shortened texts, synthetic speech and animated D4/D5 videos. Record the actual timing and capture method for each section. [Official digital structure](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/)
 
 ## Set up the attempt
 
@@ -12,6 +12,12 @@ Send only the current task's candidate page or exact selected heading. Keep coac
 
 ## Deliver the phases
 
+### Run the reading section offline
+
+Open the [offline Lesen runner](../assets/testdaf-digital-reading-run/index.html) from the complete local folder. It delivers all seven tasks in sequence with the times in the [candidate phase table](../assets/testdaf-digital-practice/start.md#lesen). The material appears when each clock starts, and the first answers lock at submission or the deadline. D2 uses ordered positions, D4 permits repeated function labels, and D6 records explicit unused IDs separately from blanks. D7 shows the graph and its equivalent data table. If the graph fails to load, the report records the table fallback.
+
+Download the reading report before starting the [offline Hörteil](../assets/testdaf-digital-listening-run/index.html). If the attempt was interrupted, use the saved working answers only for feedback they can support. Apply the original reading key after submission. Count D2’s four adjacent transitions and examine D6’s category decisions before combining any local observations.
+
 ### Run the listening section offline
 
 Open the [offline Hören runner](../assets/testdaf-digital-listening-run/index.html) from the complete local folder. It delivers all seven Digitaltraining 1 listening tasks in order, opens D3’s statements after the source, and presents D7’s written comparison during playback. The D2 voice introduction is followed by a learner-controlled orientation. Other timed previews follow the [candidate phase table](../assets/testdaf-digital-practice/start.md#hören). Use the D4/D5 videos by default. The audio option is chosen before the task starts and includes the separate D4 voice introduction.
@@ -22,7 +28,7 @@ If the browser blocks automatic playback after a preview, select **Wiedergabe st
 
 | Section | Delivery and actual scope |
 | --- | --- |
-| Lesen | Seven separate candidate pages with 4/5/15/6/9/7/7 minutes. These public-demo windows total 53 minutes. Save at the end of each task. Within a task, the source and its options remain visible. Typed IDs replace clicking or dragging. |
+| Lesen | The offline runner and manual candidate pages use 4/5/15/6/9/7/7 minutes, for 53 minutes total. Save at each deadline. Keep sources and answer options accessible within the active task. The runner uses selection controls and numbered positions for ordering. |
 | Hören | Follow the candidate phase table and use one play per stimulus. D2 has an introduction and table orientation. For D3 send its start page first and reveal the summary after playback. For D7 display the written comparison during the recording. Deliver D4 and D5 with the video and questions visible together. D4’s separate voice introduction belongs to its audio-only fallback. Keep the actual modality, switched sources and any prior exposure in the answer record. |
 | Schreiben | Two new typed tasks, 30 minutes each. D1 requests at least 200 words. D2 requests about 100–150 and retains both source inputs during composition. Preserve each first final text before the next task. |
 | Sprechen | Use the original digital cue adaptation after the final prep phase, immediately before recording. D3 has one separate source page for its four-minute reading/preparation phase, then that page closes. Keep notes and play the cue. D4 follows graph preview → source audio → preparation → cue → response. D6 follows source audio → preparation → cue → response. Keep the actual original source durations in the delivery log. |
