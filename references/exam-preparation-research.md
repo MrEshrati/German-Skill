@@ -150,6 +150,12 @@ The short runner requests the microphone only after the learner chooses browser 
 
 Local Chrome checks used a simulated microphone and accelerated phases. They exercised recording at the deadline, preview and download of the original file, early stop, declined permission, late permission after stop, and paper-style use of a separate recorder. The capture tests also check a lost device, final chunk retention and a missing browser stop event. Confirm the actual first and last words and intelligibility on the learner’s device before using the recording for sound-based feedback.
 
+## Tutoring handoff from a short rehearsal, 2026-11-22
+
+The [short-attempt review](testdaf-mini-review.md) links the first-response report and original artifacts to four evidence-based findings, the priority repair and an unseen check. The report now identifies the bundled learner pages and audio with a Material-ID and lists the originals relevant to the phases reached. The coach also accepts older reports and manual first responses when the material can be matched.
+
+Local browser checks covered completed digital and paper-style reports, checkpoints, stopped reading before transfer, and interrupted listening with notes but no delivered statements. The tests also matched the speaking download to the final report and checked that changing one form’s recording changes only that form’s Material-ID. The checks used simulated responses and a simulated microphone.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

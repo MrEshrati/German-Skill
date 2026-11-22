@@ -21,8 +21,8 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.18 |
-| Snapshot date | 2026-11-21 |
+| Version | 2.1.0-dev.19 |
+| Snapshot date | 2026-11-22 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.19 | 2026-11-22 | Development | Turns a short TestDaF report into four-section feedback, a targeted repair and a fresh practice check |
 | 2.1.0-dev.18 | 2026-11-21 | Development | Adds local browser speaking capture, replay and download, with partial recording evidence and external-device fallback |
 | 2.1.0-dev.17 | 2026-11-21 | Development | Adds the offline runner for both four-section mini forms with timed reveals, paper transfer practice and a first-response report |
 | 2.1.0-dev.16 | 2026-11-21 | Development | Updates official Goethe, ÖSD and telc B2 practice routes and verifies current scoring and delivery rules |
@@ -264,6 +265,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-22 | 2.1.0-dev.19 |  | Connects the offline report and matching original files to the [short-attempt review](testdaf-mini-review.md) | Keep technically unavailable evidence separate from omissions. Use the material ID to match forms and preserve the unused form for a later independent check. |
 | 2026-11-21 | 2.1.0-dev.18 |  | Adds local speaking capture to the [offline mini-form runner](../assets/testdaf-mini-run/index.html) with separate recording and report downloads | Retain the first or partial recording and check its audibility before evaluating speech. A separate recorder remains available. |
 | 2026-11-21 | 2.1.0-dev.17 |  | Adds the [offline mini-form runner](../assets/testdaf-mini-run/index.html) for digital and paper-style practice | Exports timed first responses and logs playback. Use the original recording and paper artifacts when reviewing capture and final answers. |
 | 2026-11-21 | 2.1.0-dev.16 | OSD-REG-2026, OSD-RESULT-2026, OSD-SPEAK-2026, OSD-MODEL-2026, OSD-MODEL-J-2026, OSD-FAQ-LIVE, GOETHE-DFB-2025, GOETHE-PRACTICE, TELC-REG-2025, TELC-MODEL-2021, TELC-MODEL-BUNDLE, TELC-REMOTE-LIVE | Brings the B2 practice links and controlling sources up to date. Adds guidance on pairing models with audio and choosing the booked delivery mode | The verified scales support the existing calculator. See the [source review](b2-source-review-2026-11-21.md) for archive editions, locator changes and review limits. |

@@ -436,10 +436,16 @@ async function complete() {
   } else if (attempt.captureMethod === "Browser" && attempt.log.some(item => item.label === "Sprechen · Antwortzeit")) {
     element("p", "Für diese Antwort ist keine Audiodatei verfügbar.", content, "notice");
   }
+  element("h2", "Für die Rückmeldung", content);
+  const attachments = reviewAttachments();
+  if (attachments.length) {
+    const list = element("ul", "", content);
+    for (const attachment of attachments) element("li", attachment, list);
+  }
   const capture = field(content, "Dateien und tatsächliche Bedingungen (optional)", "textarea");
   capture.placeholder = "Name der Aufnahme, Papierblätter, Hörbarkeit, Pausen oder Nachträge";
   capture.addEventListener("input", () => { exported = false; });
-  element("p", "Fügen Sie Ihre ursprüngliche Sprachaufnahme und gegebenenfalls die Papierblätter beim Teilen separat bei.", content, "notice");
+  element("p", "Teilen Sie das Protokoll und die vorhandenen Originaldateien für eine Rückmeldung zu allen vier Teilen.", content, "notice");
   button("Protokoll herunterladen", () => download(capture.value));
   button("Neue Übung", () => {
     if (unsavedWork() && !window.confirm("Nicht heruntergeladene Dateien dieser Übung verwerfen?")) return;
@@ -475,6 +481,29 @@ function unsavedWork() {
   return attempt && (!exported || (recording?.blob.size && !recording.downloaded));
 }
 
+function reviewAttachments() {
+  const sawTask = label => attempt.log.some(item => item.label === label);
+  const attachments = [];
+  if (attempt.mode === "paper") {
+    for (const [section, label] of [["Lesen", "Text und Aussagen"], ["Hören", "Aussagen"]]) {
+      if (!sawTask(`${section} · ${label}`)) continue;
+      const finalSheet = sawTask(`${section} · Antwortblatt`) ? " und vorhandenes endgültiges Antwortblatt" : "";
+      attachments.push(`${section} · Arbeitsblatt${finalSheet}`);
+    }
+    if (!sawTask("Hören · Aussagen") && attempt.log.some(item => item.label === "Hören · Beitrag" && item.playStarts?.length)) {
+      attachments.push("Hören · Stichpunkte zur gehörten Passage, falls vorhanden");
+    }
+    if (sawTask("Schreiben · Aufgabe")) attachments.push("Schreiben · erste handschriftliche Fassung");
+  }
+  const recording = attempt.recording;
+  if (recording?.blob.size) {
+    attachments.push(`Sprechen · ${recording.partial ? "Teilaufnahme" : "Originalaufnahme"} ${recordingName(recording)}`);
+  } else if (attempt.captureMethod === "Separates Gerät" && sawTask("Sprechen · Antwortzeit")) {
+    attachments.push("Sprechen · Originaldatei vom separaten Gerät, falls vorhanden");
+  }
+  return attachments;
+}
+
 function download(attachments = "") {
   const mode = attempt.mode === "paper" ? "Papiernah" : "Digital";
   const completed = attempt.end ?? "Offen – Zwischenstand";
@@ -482,6 +511,7 @@ function download(attachments = "") {
     "# TestDaF Kurztraining · Protokoll", "",
     `- Versuchs-ID ${attempt.id}`,
     `- Original-Kurzübung ${attempt.form} · ${mode}`,
+    `- Material-ID ${MINI_FORMS[attempt.form].materialId}`,
     `- Beginn ${attempt.start}`, `- Ende ${completed}`, "",
     "## Hilfsmittel, Anpassungen und Vorwissen", "", attempt.notes || "Keine Angaben.", "",
     "## Phasenübersicht", "",
@@ -525,7 +555,7 @@ function download(attachments = "") {
       }
       report.push(`- Aufnahmebeginn ${formatTime(recording.startedAt)} · Stopp angefordert ${formatTime(recording.stopRequested)}`);
     } else if (attempt.captureMethod === "Separates Gerät") {
-      report.push("- Die Aufnahme liegt bei der lernenden Person.");
+      report.push("- Eine vorhandene Aufnahme vom separaten Gerät bitte beifügen.");
     } else {
       report.push(attempt.end ? "- Keine Antwortaufnahme gestartet." : "- Browseraufnahme noch nicht abgeschlossen.");
     }
@@ -534,6 +564,12 @@ function download(attachments = "") {
   report.push("## Dateien und tatsächliche Bedingungen", "",
     "Aufnahmen und Papierblätter liegen separat. Wiedergabezeiten stammen vom Player.", "",
     attachments || "Keine Angaben.");
+  if (attempt.end) {
+    report.push("", "## Für die Rückmeldung", "",
+      "Bitte besprich meinen ersten Versuch in Lesen, Hören, Schreiben und Sprechen. Benenne pro Teil einen belegten Befund oder den fehlenden Beleg und jeweils einen nächsten Schritt. Wähle die wichtigste Übung für meine verfügbare Lernzeit. Halte die Lösungen einer noch ungesehenen Folgeform für den nächsten Versuch zurück.");
+    const evidence = reviewAttachments();
+    if (evidence.length) report.push("", ...evidence.map(item => `- ${item}`));
+  }
   saveFile(new Blob([report.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
     `testdaf-kurztraining-${attempt.form}-${attempt.id}.md`);
   exported = Boolean(attempt.end);

@@ -21,7 +21,7 @@ The browser asks for microphone permission only when you select **Mikrofon freig
 
 Replay the first recording to check the opening, ending and intelligibility. Download the Markdown report and the original audio as two files. The browser report names its matching audio file and records the capture start and stop request. If interrupted, retain any available partial recording with the report. For a separate recorder, include its original file and identify it in the report. Attach the working answers, final sheet and handwritten text in paper-style practice. Record any actual timing changes, aid use, missed sounds or interruptions. During an attempt, the checkpoint download includes closed phases so far. Download the files before closing the page.
 
-If a track fails or cannot be heard, mark the technical failure. The report will distinguish the interrupted portion from a completed task with a blank response. For the subsequent lesson, send the matching source, report and available original artifact. Use the key below after submission and reserve the other form for a fresh check. Keep the [manual forms](../assets/testdaf-mini-form-a.md) available where a browser can’t open the runner or the learner needs different timing.
+If a track fails or cannot be heard, mark the technical failure. The final report lists the requested original files and includes a four-section feedback request. For the subsequent lesson, send the report and available originals, and follow the [short-attempt review](testdaf-mini-review.md). Reserve the other form for a fresh check. Use the [manual forms](../assets/testdaf-mini-form-a.md) where a browser can’t open the runner or the learner needs different timing.
 
 ## Deliver and collect the attempt
 

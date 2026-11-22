@@ -2,6 +2,8 @@
 
 Copy this record for your own study and update it after each lesson. Keep links or filenames for your first answers and recordings so a coach can review the actual work. When starting a new chat, paste the handoff at the end and provide any answer or recording needed for the next lesson.
 
+After a Kurztraining attempt, save the report’s form and attempt ID together with its original files. Use the [short-attempt review](../references/testdaf-mini-review.md) to fill the four section rows and record which form is still unseen.
+
 ## Target and time
 
 - Format, or still deciding · ___

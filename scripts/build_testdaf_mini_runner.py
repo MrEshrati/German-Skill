@@ -1,6 +1,7 @@
 """Build the offline runner's learner content from the original two mini forms."""
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -46,10 +47,18 @@ def read_form(label):
     oral_context = speaking.strip().split("Hören Sie einmal", 1)
     if len(oral_context) != 2:
         raise ValueError(f"Missing speaking context in Form {label}.")
+    listening_track, = media(listening, 1)
     contribution, cue = media(speaking, 2)
+    track_digests = [
+        hashlib.sha256((ASSETS / filename).read_bytes()).hexdigest()
+        for filename in (listening_track, contribution, cue)
+    ]
+    source = json.dumps([form, summary, *track_digests], ensure_ascii=False)
+    material_id = hashlib.sha256(source.encode("utf-8")).hexdigest()[:12]
     return {
+        "materialId": material_id,
         "reading": {"passage": passage, "items": numbered_items(reading)},
-        "listening": {"track": media(listening, 1)[0], "items": numbered_items(summary)},
+        "listening": {"track": listening_track, "items": numbered_items(summary)},
         "writing": {"table": table, **writing_texts},
         "speaking": {"context": oral_context[0].strip(), "track": contribution, "cue": cue},
     }
