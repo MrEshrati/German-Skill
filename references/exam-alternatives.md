@@ -1,6 +1,6 @@
 # Choose and practise a German exam style
 
-The B2 routes were reviewed on **2026-11-21**. The other exam routes were reviewed on **2026-11-16**. Identify the exact exam, level, variant, intended recipient and delivery mode if they matter. For admission, verify accepted certificates and deadlines against the [programme-specific workflow](university-language-requirements.md).
+The telc C1 Hochschule route was reviewed on **2026-11-23**, the B2 routes on **2026-11-21**, and Goethe C1 and DSH on **2026-11-16**. Identify the exact exam, level, variant, intended recipient and delivery mode if they matter. For admission, verify accepted certificates and deadlines against the [programme-specific workflow](university-language-requirements.md).
 
 | Requested exam | What to practise | Start here |
 | --- | --- | --- |
@@ -8,7 +8,7 @@ The B2 routes were reviewed on **2026-11-21**. The other exam routes were review
 | Goethe-Zertifikat B2 | Prepare the adult or youth module you will take. Practise the short talk and discussion with a partner where possible | [Implemented Goethe B2 profile](exam-goethe-b2.md) · [Official practice](https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html) |
 | ÖSD Zertifikat B2 | Prepare the written module and the oral format booked at your centre. Use the ZB2 or ZB2/J model that matches your registration | [Implemented ÖSD ZB2 profile](exam-osd-zb2.md) · [Adult materials](https://osd.at/portfolio-item/osd-zertifikat-b2-zb2/) · [Youth materials](https://osd.at/portfolio-item/osd-zertifikat-b2-jugendliche-zb2-j/) |
 | telc Deutsch B2 | Include Sprachbausteine alongside the other written work and practise the relevant interactive oral tasks | [Implemented telc Deutsch B2 profile](exam-telc-b2.md) · [Official format and mock](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/) |
-| telc Deutsch C1 Hochschule | Use the provider’s model. Include Sprachbausteine, lecture notes, extended writing, and presentation, follow-up and discussion with an actual partner where feasible | [Official format, model audio, handbook and feedback examples](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-c1-hochschule/) |
+| telc Deutsch C1 Hochschule | Use the matching model or start with an original exercise. Include Sprachbausteine, lecture notes, an extended argument and a partner presentation, summary, follow-up and discussion | [Five-area coaching and verified model](telc-c1-hochschule-coaching.md) · [Original exercises](../assets/telc-c1-hochschule/uebungen.md) |
 | Goethe-Zertifikat C1 | Use the current modular model for Lesen, Hören, Schreiben and Sprechen. For oral training use the example and a partner where possible | [Official online and downloadable practice](https://www.goethe.de/de/spr/prf/ueb/pc1.html) |
 | DSH | Select the actual host institution. Use its own reading and scientific-language structures, lecture note processing, text production and oral requirements | [RO-DT and DSH model regulation](https://www.hrk.de/fileadmin/redaktion/hrk/02-Dokumente/02-07-Internationales/02-07-22_DSH/20260105_RO-DT_Fassung-HRK-v-04-11-2025-und-KMK-v-27-11-2025.pdf) · [Heidelberg example and local materials](https://www.isz.uni-heidelberg.de/de/dsh) |
 

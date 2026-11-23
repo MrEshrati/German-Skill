@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.28** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.29** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-23**
 
-Release state **Development**. The latest update adds Kurztraining Form C with four original tasks, separate German listening and speaking inputs, and feedback for a fresh check after Forms A and B. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds a dedicated telc C1 Hochschule tutoring route with a verified model bundle and five original exercises. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -23,6 +23,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For source-based Sprechen, try digital D4, digital D6 or paper P6. Record A, use an annotated spoken example to repair a specific move, then record B with fresh inputs. [Paired speaking tasks](assets/testdaf-speaking-transfer/start.md)
 - Before a timed rehearsal, use the setup samples to test delayed prompts, listening alongside visible questions, paper transfer and speaking capture on your device. Save the check record before opening your chosen model. [Setup check](references/testdaf-rehearsal-pilot.md) · [Setup record](assets/testdaf-setup/protokoll.md) · [Rehearsal guide](references/testdaf-public-practice.md) · [Digital sheet](assets/testdaf-digital-rehearsal-sheet.md) · [Paper sheet](assets/testdaf-paper-rehearsal-sheet.md)
 - For another exam, use [exam selection and practice](references/exam-alternatives.md). It covers the implemented ÖSD, Goethe and telc B2 routes and official-material coaching for telc C1 Hochschule, Goethe C1 and DSH.
+- For **telc Deutsch C1 Hochschule**, use the selected official model or begin with an original task. The route covers Lesen, Sprachbausteine, Hören, Schreiben, and partner Sprechen. [Coaching and weekly plan](references/telc-c1-hochschule-coaching.md) · [Learner exercises](assets/telc-c1-hochschule/uebungen.md)
 - For sources and maintenance, use the [November research review](references/exam-preparation-research.md). See the [capability table](references/scope-routing.md) for evidence and assessment boundaries. The coach helps you prepare for 4×4 or higher and report evidence by section. The official exam determines TDN.
 
 ## C1–C2 and TestDaF upgrade progress
@@ -248,6 +249,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.29 | 2026-11-23 | Development | Adds a dedicated telc C1 Hochschule route with verified model access, original exercises and a weekly practice plan |
 | 2.1.0-dev.28 | 2026-11-23 | Development | Adds Kurztraining Form C with four fresh tasks, two German recordings and task-specific tutoring |
 | 2.1.0-dev.27 | 2026-11-22 | Development | Adds single-section Kurztraining for independent checks and a task selection guide after the rehearsal debrief |
 | 2.1.0-dev.26 | 2026-11-22 | Development | Links TestDaF sections by attempt ID and adds an offline combined report and four-section coaching review |

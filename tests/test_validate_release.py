@@ -319,10 +319,15 @@ class ReleaseValidationTests(unittest.TestCase):
         self.assertEqual(self._issues(), [])
 
     def test_changed_practice_audio_is_rejected(self):
-        path = "assets/testdaf-starter-a-hoeren.mp3"
-        clip = (self.repo / path).read_bytes()
-        (self.repo / path).write_bytes(clip[:-1] + bytes([clip[-1] ^ 1]))
-        self._assert_only_issue("PRACTICE_MEDIA_HASH_MISMATCH", path)
+        for path in ("assets/testdaf-starter-a-hoeren.mp3", "assets/telc-c1-hochschule/hoeren-vortrag.mp3"):
+            with self.subTest(path=path):
+                target = self.repo / path
+                clip = target.read_bytes()
+                target.write_bytes(clip[:-1] + bytes([clip[-1] ^ 1]))
+                try:
+                    self._assert_only_issue("PRACTICE_MEDIA_HASH_MISMATCH", path)
+                finally:
+                    target.write_bytes(clip)
 
     def test_empty_practice_audio_is_rejected(self):
         path = "assets/testdaf-starter-b-hoeren.mp3"
