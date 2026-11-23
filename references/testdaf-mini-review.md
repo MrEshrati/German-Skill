@@ -1,6 +1,6 @@
 # Turn a short TestDaF attempt into the next tutoring session
 
-Use this when the learner sends a full or single-section TestDaF Kurztraining report or manual first responses from Form A or B. Review the submitted work, choose the smallest repair that could improve the next performance, and keep reserved tasks unseen. [Form delivery and private key](testdaf-mini-rehearsal.md)
+Use this when the learner sends a full or single-section TestDaF Kurztraining report or manual first responses from Form A, B or C. Review the submitted work, choose the smallest repair that could improve the next performance, and keep reserved tasks unseen. [Form delivery and private key](testdaf-mini-rehearsal.md)
 
 ## 1. Match the evidence
 
@@ -33,7 +33,7 @@ Freeze the first answers before teaching. Start with the most consequential obse
 | Schreiben · The comparison drops the denominator or infers a result that the study did not measure | Have the learner name the base for each share, write one sentence contrasting the count with the rate, and add a separate sentence on the source limit | Ask for an independent comparison on new data with the same demand and a limit that differs from the first source. Choose an unused [writing transfer task](testdaf-writing-transfer.md) and preserve the complete first draft |
 | Sprechen · Two reasons merge or the learner’s stance is attributed to the source speaker | Ask the learner to state the proposal and each reason once, then use a transition such as `Meine eigene Einschätzung ist …` before their view | Use a fresh recorded proposal with two distinguishable reasons. Capture the first reply and check the attribution before language details. The [digital D6 speaking transfer route](testdaf-speaking-transfer.md) supplies an original source task for this skill |
 
-For a short check, select the target section under **Übungsumfang** and use a form whose chosen task and sources are unseen. If B Lesen has been practised, B Hören can still be fresh if its input, statements and key were withheld. Record exposure by section, including audio that was partly heard during a failed play. Save a wholly unseen round when a comparison across all four sections is planned. Use a separate exercise for the repair. Keep mode, aids, plays and timing comparable, and record any differences. If both tasks in the chosen section are familiar, use an unseen matched exercise from the table. After a technical failure, use the first usable fresh probe as the baseline for the affected evidence.
+For a short check, select the target section under **Übungsumfang** and use a form whose chosen task and sources are unseen. If B Lesen has been practised, B Hören can still be fresh if its input, statements and key were withheld. If the learner has practised a section in both A and B, check whether C is available. Record exposure by section, including audio that was partly heard during a failed play. Save a wholly unseen round when a comparison across all four sections is planned. Use a separate exercise for the repair. Keep mode, aids, plays and timing comparable, and record any differences. If all three tasks in the chosen section are familiar, use an unseen matched exercise from the table. After a technical failure, use the first usable fresh probe as the baseline for the affected evidence.
 
 ## 4. Save the next decision
 

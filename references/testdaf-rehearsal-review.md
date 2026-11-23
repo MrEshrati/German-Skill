@@ -27,7 +27,7 @@ Keep four rows. Record the evidence and any limitations, one supported observati
 
 ### Choose a focused recheck
 
-Use **Einen Teil gezielt nachüben** from the report combiner, or open [Kurztraining](../assets/testdaf-mini-run/index.html) and select one section under **Übungsumfang**. Use A or B for an independent check if the task and sources for that section are still unseen. Collect the first response before giving feedback. For a format-specific problem, choose the task that reproduces the relevant demand.
+Use **Einen Teil gezielt nachüben** from the report combiner, or open [Kurztraining](../assets/testdaf-mini-run/index.html) and select one section under **Übungsumfang**. Use A, B or C for an independent check if the task and sources for that section are still unseen. Collect the first response before giving feedback. For a format-specific problem, choose the task that reproduces the relevant demand.
 
 | Rehearsal finding | Short recheck in Kurztraining | Recheck a specific task demand |
 | --- | --- | --- |

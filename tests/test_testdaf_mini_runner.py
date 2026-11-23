@@ -22,8 +22,17 @@ class MiniRunnerAssetsTests(unittest.TestCase):
                 if source.is_file():
                     shutil.copyfile(source, assets / source.name)
             with mock.patch.object(build_testdaf_mini_runner, "ASSETS", assets):
-                first = build_testdaf_mini_runner.read_form("A")
-                second = build_testdaf_mini_runner.read_form("B")
-                (assets / first["listening"]["track"]).write_bytes(b"replacement recording")
-                self.assertNotEqual(first["materialId"], build_testdaf_mini_runner.read_form("A")["materialId"])
-                self.assertEqual(second["materialId"], build_testdaf_mini_runner.read_form("B")["materialId"])
+                labels = ("A", "B", "C")
+                original = {label: build_testdaf_mini_runner.read_form(label) for label in labels}
+                self.assertEqual(len({form["materialId"] for form in original.values()}), len(labels))
+                for edited_label in labels:
+                    with self.subTest(form=edited_label):
+                        track = assets / original[edited_label]["listening"]["track"]
+                        saved = track.read_bytes()
+                        track.write_bytes(b"replacement recording")
+                        try:
+                            for label in labels:
+                                new_id = build_testdaf_mini_runner.read_form(label)["materialId"]
+                                self.assertEqual(new_id == original[label]["materialId"], label != edited_label)
+                        finally:
+                            track.write_bytes(saved)

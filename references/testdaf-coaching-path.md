@@ -10,7 +10,7 @@ Use this route for “prepare me for TestDaF”, an ongoing tutoring plan, or a 
 
 If the learner brings a result from g.a.s.t.’s **Fit für den TestDaF?**, record it as a short cloze-screening result. Its two timed texts can suggest a lexical or grammatical prerequisite to probe. Gather separate first samples for each section before using the learner’s performance to prioritise the plan. [Official cloze screening](https://www.testdaf.de/fit-fuer-testdaf/)
 
-When the learner wants a single short timed round, use the [offline runner](../assets/testdaf-mini-run/index.html) or a [manual original form](testdaf-mini-rehearsal.md) with available sound and recording. Use the [short-attempt review](testdaf-mini-review.md) to turn the downloaded report and original artifacts into feedback, a repair and a fresh check. Keep the other form unseen for the later check.
+When the learner wants a single short timed round, use the [offline runner](../assets/testdaf-mini-run/index.html) or a [manual original form](testdaf-mini-rehearsal.md) with available sound and recording. Use the [short-attempt review](testdaf-mini-review.md) to turn the downloaded report and original artifacts into feedback, a repair and a fresh check. Reserve an unseen form for a later round, or choose an unused task for a focused recheck.
 
 After a longer Digitaltraining 1 or Papiertraining 1 run, use the [four-section debrief](testdaf-rehearsal-review.md) with the shared attempt ID, first-response reports and originals. Carry the most consequential observed gap into the next work block. Use the [focused recheck menu](testdaf-rehearsal-review.md#choose-a-focused-recheck) to choose the smallest exercise that tests the repair.
 

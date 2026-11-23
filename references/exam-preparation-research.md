@@ -204,6 +204,14 @@ The [Kurztraining runner](../assets/testdaf-mini-run/index.html) lets a learner 
 
 Offline Chrome checks used accelerated clocks and a simulated microphone. They opened each section directly, checked a digital first text and paper handoff, confirmed the separate paper-style transfer after two plays, and reopened the speaking artifact by filename. The checks covered early stop, media failure, checkpoint exports, return to the full round and the link from the report combiner. These checks cover delivery and evidence capture.
 
+## A third Kurztraining form, 2026-11-23
+
+[Form C](../assets/testdaf-mini-form-c.md) provides a fresh short round after A and B. The four tasks train scope in a reading passage, discrepancies in a listening summary, comparing rates and counts with a source limit, and attributing a spoken proposal and two reasons before giving an opinion. The [coach key](testdaf-mini-rehearsal.md#form-c) gives evidence for the receptive answers and a targeted repair for each section.
+
+The official digital structure page lists summary discrepancy, synthesis across written and visual sources, and responding to spoken arguments. Form C applies these skills to original shorter tasks. The paper-style option keeps handwritten writing and separate answer transfer. The official paper listening sequence uses one play for texts 1 and 2 and two plays for text 3, with answers recorded during the listening tasks. Form C uses a brief two-play exercise with a delayed reveal and separate transfer. Use the provider's model for the complete paper sequence. [Official digital structure](https://www.testdaf.de/de/teilnehmende/der-digitale-testdaf/aufbau-des-digitalen-testdaf/) · [Official paper structure](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/aufbau-des-papierbasierten-testdaf/)
+
+The two Form C recordings decoded locally and their key propositions were recovered with German speech recognition. The [media inventory](testdaf-mini-rehearsal.md#media-and-verification) records durations, hashes and the remaining listener audit. Offline Chrome checks used accelerated clocks and a simulated microphone for a complete digital C run and the focused paper-style listening route. The generated data for A and B retains its earlier material identifiers.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

@@ -99,5 +99,55 @@ window.MINI_FORMS = {
       "track": "testdaf-mini-b-sprechen-quelle.mp3",
       "cue": "testdaf-mini-sprechen-signal.mp3"
     }
+  },
+  "C": {
+    "materialId": "13fae8080abe",
+    "reading": {
+      "passage": "Das Gebäudeteam einer Hochschule hat die Steuerung der Beleuchtung in drei Hörsälen verändert. Vorher blieb das Licht am Ende einer Veranstaltung häufig noch an. Seit dem Umbau schaltet es sich nach einer festgelegten Zeit automatisch ab. Das Team verglich die Laufzeiten jeweils über vier Wochen im laufenden Lehrbetrieb.\nVor dem Umbau war die Beleuchtung in den drei Sälen im Mittel 82 Stunden pro Woche eingeschaltet. Danach waren es im Mittel 57 Stunden. Ausgewertet wurden die Schaltprotokolle. Das Team erhob weder den Stromverbrauch noch die tatsächliche Belegung der Räume. Auch zur Wahrnehmung der Beleuchtung wurden keine Daten erhoben.\nDer Abschlussbericht empfiehlt einen weiteren Versuch. Bei vergleichbaren Lehrwochen sollen dann auch der Stromverbrauch und die Nutzung der Räume erfasst werden. So möchte das Team besser beurteilen, ob sich die Steuerung für weitere Gebäude eignet. Die Hochschulleitung will erst nach diesem Versuch über eine Ausweitung entscheiden.",
+      "items": [
+        "Nach dem Umbau war die Beleuchtung im Mittel länger eingeschaltet als vorher.",
+        "Das Gebäudeteam erprobte die neue Steuerung in drei Hörsälen.",
+        "Studierende empfanden die Beleuchtung nach dem Umbau häufiger als blendend.",
+        "Das Team erfasste für den Vergleich den tatsächlichen Stromverbrauch.",
+        "Bei einem weiteren Versuch soll auch die Nutzung der Räume erfasst werden."
+      ]
+    },
+    "listening": {
+      "track": "testdaf-mini-c-hoeren.mp3",
+      "items": [
+        "Alle Praktikumsgruppen des Kurses nahmen an der Erprobung teil.",
+        "Das Team prüfte, ob die Schachteln am Ende der Stunde im vorgesehenen Fach lagen.",
+        "Etwa 80 Prozent der kontrollierten Schachteln lagen im richtigen Fach.",
+        "Das Team erhob die Noten der späteren praktischen Prüfung.",
+        "Für den nächsten Durchgang plant die Kursleitung eine zusätzliche Beschriftung."
+      ]
+    },
+    "writing": {
+      "table": [
+        [
+          "Arbeitsweise",
+          "Angemeldete Personen",
+          "Mindestens eine Übung abgegeben"
+        ],
+        [
+          "Termin vor Ort",
+          "50",
+          "70 % (35 Personen)"
+        ],
+        [
+          "Online-Selbststudium",
+          "110",
+          "50 % (55 Personen)"
+        ]
+      ],
+      "Material": "Eine Geografiewerkstatt führte in das Arbeiten mit Kartenprogrammen ein. Angemeldete Studierende wählten zwischen einem Termin vor Ort und der selbstständigen Arbeit mit Online-Material. Die Werkstatt erfasste, wer innerhalb von zwei Wochen mindestens eine Übung abgab. Die Qualität der Karten wurde für den Vergleich nicht bewertet. Die Lehrenden möchten im nächsten Durchgang auch untersuchen, wie sicher die Teilnehmenden verschiedene Datenebenen kombinieren können.",
+      "Digital": "Fassen Sie für ein Seminar in etwa 100–140 Wörtern zusammen, wie sich die beiden Gruppen bei der Abgabe unterscheiden und welche Schlüsse die Erhebung zulässt. Verbinden Sie die Angaben aus Text und Tabelle und formulieren Sie in eigenen Worten.",
+      "Papiernah": "Stellen Sie die wichtigsten Unterschiede dar. Empfehlen Sie, ob die Werkstatt weiterhin beide Arbeitsweisen anbieten sollte. Begründen Sie Ihre Empfehlung und nennen Sie eine Einschränkung des Vergleichs. Schreiben Sie einen zusammenhängenden Text."
+    },
+    "speaking": {
+      "context": "Bei einer Besprechung geht es um die Einführung in die technischen Werkstätten eines Fachbereichs.",
+      "track": "testdaf-mini-c-sprechen-quelle.mp3",
+      "cue": "testdaf-mini-sprechen-signal.mp3"
+    }
   }
 };

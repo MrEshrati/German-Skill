@@ -61,7 +61,7 @@ function setup() {
   screen("Kurzübung starten");
   element("p", "Wählen Sie einen Teil für eine kurze Übung. Für alle vier Teile brauchen Sie etwa 35–40 Minuten. Testen Sie für Hören und Sprechen den Ton mit einer anderen Datei. Für Sprechen können Sie das Mikrofon freigeben oder ein separates Gerät verwenden.", content);
   const grid = element("div", "", content, "setup-grid");
-  const form = field(grid, "Übungsform", "select", [["A", "Form A"], ["B", "Form B"]]);
+  const form = field(grid, "Übungsform", "select", Object.keys(MINI_FORMS).map(label => [label, "Form " + label]));
   const mode = field(grid, "Arbeitsweise", "select", [["digital", "Digital"], ["paper", "Papiernah"]]);
   const scope = field(content, "Übungsumfang", "select", [
     ["all", "Alle vier Teile"], ...sections.map((section, index) => [String(index), section]),
