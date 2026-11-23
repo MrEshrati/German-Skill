@@ -218,6 +218,12 @@ The provider's exam page, handbook and preparation tips establish the shared Les
 
 The [dedicated coaching route](telc-c1-hochschule-coaching.md) links the verified model to five [original learner exercises](../assets/telc-c1-hochschule/uebungen.md), the accompanying key and a feasible four-hour week. The new lecture recording decoded and a German speech-recognition check recovered all four target note meanings. Human review of the synthetic audio and a live partner pilot remain pending. The practice guide supplies formative feedback and points the learner back to the exact model for keyed items.
 
+## Goethe-Zertifikat C1 modular coaching, 2026-11-23
+
+The current training index links printable model Vs0.2, its Hören MP3 and the accessible online model. The downloaded PDF's candidate and examiner pages were checked against its contents. A task in each module matched the online model, so switching medium does not restore freshness. A 512 KiB sample of the official MP3 decoded through its first 13 seconds. For actual practice, confirm access to the complete file and use the supplied play and preview instructions. [Training index](https://www.goethe.de/de/spr/prf/ueb/pc1.html) · [Online model](https://bfu.goethe.de/c1mod/)
+
+The [coaching route](goethe-c1-coaching.md) applies the provider's current modular timing and pair sequence to the learner's booked modules. The [original exercises](../assets/goethe-c1/uebungen.md) train attribution in reading and listening, both writing genres, and presentation, questions and interaction. Formative observations are tied to first artifacts. Human listening review of the synthetic podcast and a live partner pilot remain pending. [Administration terms](https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_C1.pdf) · [Test description and examples](https://www.goethe.de/pro/relaunch/prf/de/Handbuch_Pruefungsziele_Testbeschreibung_C1.pdf)
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

@@ -319,7 +319,12 @@ class ReleaseValidationTests(unittest.TestCase):
         self.assertEqual(self._issues(), [])
 
     def test_changed_practice_audio_is_rejected(self):
-        for path in ("assets/testdaf-starter-a-hoeren.mp3", "assets/telc-c1-hochschule/hoeren-vortrag.mp3"):
+        paths = (
+            "assets/testdaf-starter-a-hoeren.mp3",
+            "assets/telc-c1-hochschule/hoeren-vortrag.mp3",
+            "assets/goethe-c1/hoeren-podcast.mp3",
+        )
+        for path in paths:
             with self.subTest(path=path):
                 target = self.repo / path
                 clip = target.read_bytes()
