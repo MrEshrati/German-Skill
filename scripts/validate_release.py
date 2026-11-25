@@ -45,6 +45,7 @@ PRACTICE_MEDIA = (
     ("references/testdaf-starter-drill-guide.md", "## Starter audio production record", "assets", "testdaf-starter-*.mp3"),
     ("references/telc-c1-hochschule-coaching.md", "## Recording provenance", "assets/telc-c1-hochschule", "*.mp3"),
     ("references/goethe-c1-coaching.md", "## Recording provenance", "assets/goethe-c1", "*.mp3"),
+    ("references/dsh-coaching.md", "## Recording provenance", "assets/dsh", "*.mp3"),
 )
 PRACTICE_MEDIA_HEADERS = ("Track", "Decoded duration", "SHA-256")
 

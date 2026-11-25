@@ -33,7 +33,7 @@ Paper and digital TestDaF remain separate. Infer format from available context a
 | ÖSD ZB2, Goethe-Zertifikat B2, telc Deutsch B2 | Implemented secondary profiles | Preserve isolated teaching/practice/simulation/assessment/mock/readiness workflows for the documented selected variant |
 | telc Deutsch C1 Hochschule | Provider-material and original task coaching | [Official model and five-area practice route](telc-c1-hochschule-coaching.md) with a shared Lesen and Sprachbausteine block, source-linked listening, formative writing and partner interaction. Provider-specific assessment profile is pending |
 | Goethe-Zertifikat C1 | Provider-material and original task coaching | [Official modular model and four-module practice](goethe-c1-coaching.md) with both writing genres and paired speaking. Plan only around the modules the learner needs. Provider-specific assessment profile is pending |
-| DSH | Provider-material coaching | [Official models and local exam rules](exam-alternatives.md), individual practice, feedback and adaptation using the host institution's materials. Provider-specific assessment profile is pending |
+| DSH | Host-specific model and original task coaching | [DSH planning and exercises](dsh-coaching.md) use the administering centre's rules, with Heidelberg sample delivery and examples of local sequencing differences. Provider-specific assessment profile is pending |
 | Other certificate or specialist exams | General language help and source research | Identify exact exam and current provider materials. Use their published tasks for scoped practice when available |
 
 The whole-exam profiles marked `Research-only` provide dated context. Use the capability table for tutoring, mock preflight, scoring and readiness requests. Complete delivery and assessment depend on the materials, conditions and evidence required by the selected route.
@@ -91,7 +91,7 @@ Use the highest useful **eligible** scope: supported provider work, provider-awa
 - A missing B2 resume checkpoint permits only recovery clarification, a new attempt or ending; preserve assistance and capture limits.
 - Unknown current rules remain dated and qualified until checked. Never refresh a source date because the skill was renamed.
 - A study plan without samples begins diagnostically; successful revision, hours or calendar completion do not establish readiness.
-- Use the [telc C1 Hochschule route](telc-c1-hochschule-coaching.md), [Goethe C1 modular route](goethe-c1-coaching.md) or the host-specific DSH materials for the selected exam. For another exam, verify the exact version and use provider material or scoped general tutoring.
+- Use the [telc C1 Hochschule route](telc-c1-hochschule-coaching.md), [Goethe C1 modular route](goethe-c1-coaching.md) or [host-specific DSH route](dsh-coaching.md) for the selected exam. For another exam, verify the exact version and use provider material or scoped general tutoring.
 - A translation-only or unrelated legal, business, travel, product or coding request does not activate this coach solely because it mentions German.
 
 ## Assessment and release boundaries

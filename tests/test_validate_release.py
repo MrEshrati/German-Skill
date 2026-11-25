@@ -18,7 +18,7 @@ sys.modules[MODULE_NAME] = validate_release
 assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_release)
 
-AS_OF = dt.date(2026, 11, 23)
+AS_OF = dt.date(2026, 11, 25)
 LEDGER = "references/version-ledger.md"
 ACCEPTANCE = "references/acceptance-prompts.md"
 OSD_PROFILE = "references/exam-osd-zb2.md"
@@ -323,6 +323,7 @@ class ReleaseValidationTests(unittest.TestCase):
             "assets/testdaf-starter-a-hoeren.mp3",
             "assets/telc-c1-hochschule/hoeren-vortrag.mp3",
             "assets/goethe-c1/hoeren-podcast.mp3",
+            "assets/dsh/hoeren-innenhoefe.mp3",
         )
         for path in paths:
             with self.subTest(path=path):

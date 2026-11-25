@@ -1,6 +1,6 @@
 # Choose and practise a German exam style
 
-The telc C1 Hochschule and Goethe C1 routes were reviewed on **2026-11-23**, the B2 routes on **2026-11-21**, and the DSH route on **2026-11-16**. Identify the exact exam, level, variant, intended recipient and delivery mode if they matter. For admission, verify accepted certificates and deadlines against the [programme-specific workflow](university-language-requirements.md).
+The DSH route was reviewed on **2026-11-25**, the telc C1 Hochschule and Goethe C1 routes on **2026-11-23**, and the B2 routes on **2026-11-21**. Identify the exact exam, level, variant, intended recipient and delivery mode if they matter. For admission, verify accepted certificates and deadlines against the [programme-specific workflow](university-language-requirements.md).
 
 | Requested exam | What to practise | Start here |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ The telc C1 Hochschule and Goethe C1 routes were reviewed on **2026-11-23**, the
 | telc Deutsch B2 | Include Sprachbausteine alongside the other written work and practise the relevant interactive oral tasks | [Implemented telc Deutsch B2 profile](exam-telc-b2.md) · [Official format and mock](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/) |
 | telc Deutsch C1 Hochschule | Use the matching model or start with an original exercise. Include Sprachbausteine, lecture notes, an extended argument and a partner presentation, summary, follow-up and discussion | [Five-area coaching and verified model](telc-c1-hochschule-coaching.md) · [Original exercises](../assets/telc-c1-hochschule/uebungen.md) |
 | Goethe-Zertifikat C1 | Prepare the booked modules. Practise the forum contribution and formal message, and use a partner for presentation questions and discussion | [Modular coaching and verified model](goethe-c1-coaching.md) · [Original exercises](../assets/goethe-c1/uebungen.md) |
-| DSH | Select the actual host institution. Use its own reading and scientific-language structures, lecture note processing, text production and oral requirements | [RO-DT and DSH model regulation](https://www.hrk.de/fileadmin/redaktion/hrk/02-Dokumente/02-07-Internationales/02-07-22_DSH/20260105_RO-DT_Fassung-HRK-v-04-11-2025-und-KMK-v-27-11-2025.pdf) · [Heidelberg example and local materials](https://www.isz.uni-heidelberg.de/de/dsh) |
+| DSH | Train the host's written sequence, listening reveal, scientific-language transformations and individual examiner conversation | [Host-specific coaching and Heidelberg example](dsh-coaching.md) · [Original exercises](../assets/dsh/uebungen.md) |
 
 For telc C1 Hochschule, Goethe C1 and DSH, guide the learner through the official task or model, preserve its stated conditions, give scoped formative feedback and use the publisher’s own key for defensible item checks. If practical, begin with one specific model task and build an adaptive plan from the learner’s unchanged response. Provider-specific scoring, mock certification and readiness verdicts require separately implemented assessment profiles. For a different exam, find the exact provider model and rules first, or offer general language coaching if they are unavailable.
 
