@@ -39,6 +39,14 @@ The link from the receptive runner carries the same Versuchs-ID into the product
 
 Compare version, timing, modality and aids with the [readiness evidence workflow](readiness-decision-protocol.md) before drawing broader conclusions. Report two local receptive counts and two qualitative productive assessments. Practice totals have no official TDN conversion. Finish with one concrete fresh check per section, reserving the named public model if unseen. [Provider evaluation](https://www.testdaf.de/de/teilnehmende/der-papierbasierte-testdaf/auswertung-des-papierbasierten-testdaf/) · [Public rehearsal guide](testdaf-public-practice.md)
 
+### Check the first transferred answers offline
+
+After the [offline Lesen and Hören runner](../assets/testdaf-paper-receptive-run/index.html) closes, open **Selbstcheck** to choose one task. The task and its transfer must both be finalized. For Hören the runner also checks that the assigned recordings and response windows finished and asks you to confirm you heard every required play clearly. If you are doing all four sections in one sitting, save the original reports and open the keys during the debrief.
+
+- In screen mode, Lesen 1–3 and Hören P2 count correct final choices and show blanks. Compare work and final answers to find transfer differences. Hören P1 and P3 give expected meanings for you or your coach to compare with the notes, including answers that require two points. P3 shows the first and second working versions beside the final transfer.
+- In paper mode, confirm that you have the first transferred sheet and compare it with the displayed key. Keep the working notes handy to trace any differences. For P3, keep the two working versions separate.
+- Download the report again after checking. It keeps the first answers and records the tasks and times for which you opened the keys. Use those entries in the [four-section debrief](testdaf-rehearsal-review.md) when choosing fresh practice.
+
 ## Private reading key
 
 ### Aufgabe 1 · Matching

@@ -244,6 +244,7 @@ if (window.PAPER_TASKS) {
     endTask: finishPaper,
     stopMedia: stopPlayback,
     describe: describePaper,
+    review: PaperReceptiveReview.render,
     describeDraft(record) {
       if (!typed() || !record.firstPass) return [];
       return ["Erste Arbeitsfassung P3 · " + paperValues(record.task.items, record.firstPass)];

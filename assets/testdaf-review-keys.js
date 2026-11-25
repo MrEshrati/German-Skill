@@ -26,3 +26,42 @@ function loadRehearsalKeys(path, getKeys) {
   }
   return rehearsalKeyRequests.get(path);
 }
+
+function addRehearsalReviewControl(panel, title, confirmations, load, show) {
+  const controls = confirmations.map(text => {
+    const label = add("label", panel, "", "check");
+    const checkbox = add("input", label);
+    checkbox.type = "checkbox";
+    label.append(text);
+    return checkbox;
+  });
+  const reveal = add("button", panel, `Lösungen für ${title} öffnen`, "quiet");
+  reveal.type = "button";
+  reveal.disabled = controls.length > 0;
+  for (const checkbox of controls) {
+    checkbox.addEventListener("change", () => { reveal.disabled = !controls.every(input => input.checked); });
+  }
+  const status = add("p", panel, "", "notice");
+  status.setAttribute("role", "status");
+  status.hidden = true;
+
+  reveal.addEventListener("click", async () => {
+    reveal.disabled = true;
+    for (const checkbox of controls) checkbox.disabled = true;
+    status.hidden = false;
+    status.textContent = "Lösungen werden geladen.";
+    try {
+      const key = await load();
+      if (!panel.isConnected) return;
+      if (!key) throw new Error("Missing task key");
+      show(key);
+      status.hidden = true;
+      reveal.textContent = `Lösungen für ${title} geöffnet`;
+    } catch {
+      if (!panel.isConnected) return;
+      status.textContent = "Die Lösungen konnten nicht geladen werden. Öffnen Sie die Übung aus dem vollständigen Ordner.";
+      for (const checkbox of controls) checkbox.disabled = false;
+      reveal.disabled = false;
+    }
+  });
+}

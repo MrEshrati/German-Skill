@@ -276,7 +276,10 @@ function download(notes = "") {
   if (run.reviewed?.size) {
     lines.push("", "## Lösungen nach dem Abschnitt geöffnet", "");
     for (const [task, time] of run.reviewed) lines.push(`- ${task} · ${time}`);
-    if (session.section === "Hören") lines.push("- Vollständige, verständliche Wiedergabe für diese Aufgaben selbst bestätigt.");
+    if ([...run.reviewed.keys()].some(task => task.startsWith("Hören-"))) {
+      lines.push("- Vollständige, verständliche Wiedergabe für diese Aufgaben selbst bestätigt.");
+    }
+    if (run.mode === "paper") lines.push("- Erster Papierbogen für die geöffneten Aufgaben selbst bestätigt.");
   }
   saveFile(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
     reportFilePrefix() + ".md");

@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.33** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.34** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-25**
 
-Release state **Development**. The latest update extends the TestDaF self-check to all fourteen Lesen and Hören tasks in Digitaltraining 1. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update adds TestDaF self-checks for the transferred answers in Papiertraining 1. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -17,6 +17,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a longer digital rehearsal, use the timed offline pages for all four sections. Download each first-response report and the original speaking recordings for feedback. [Digitaltraining 1](assets/testdaf-digital-practice/start.md) · [Offline reading](assets/testdaf-digital-reading-run/index.html) · [Offline listening](assets/testdaf-digital-listening-run/index.html) · [Offline writing](assets/testdaf-digital-writing-run/index.html) · [Offline speaking](assets/testdaf-digital-speaking-run/index.html)
 - Use **Selbstcheck** after the longer digital Lesen or Hören section to review submitted answers by task. The listening note tasks display expected meanings for comparison. [Digital self-check instructions](references/testdaf-digital-practice.md#check-the-first-receptive-responses-offline)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Save both transfer versions, your first handwritten pages and the original recordings. [Papiertraining 1](assets/testdaf-paper-practice/start.md) · [Timed Lesen and Hören](assets/testdaf-paper-receptive-run/index.html) · [Timed Schreiben and Sprechen](assets/testdaf-paper-productive-run/index.html) · [Printable answer sheet](assets/testdaf-paper-receptive-run/antwortbogen.html)
+- Use **Selbstcheck** after Papiertraining 1 Lesen and Hören to check your final transferred answers. In screen mode, compare the working answers and both P3 versions with what you transferred. In paper mode, have your first answer sheet ready to compare with the key. [Paper self-check instructions](references/testdaf-paper-practice.md#check-the-first-transferred-answers-offline)
 - After either longer rehearsal, follow the section links to keep one attempt ID, combine the saved reports and share the originals with the coach. The debrief uses the four sections to select a priority repair and fresh checks. [Combine reports offline](assets/testdaf-rehearsal-review/index.html) · [Four-section debrief](references/testdaf-rehearsal-review.md)
 - For Lesen, practise text order, text and graph comparison, or paper P3 evidence checking. Save your A decisions, work on one reading strategy, and use the fresh B passage to check it. [Paired reading tasks](assets/testdaf-reading-transfer/start.md)
 - For Hören, choose an original task and follow its playback sequence. Use the paired digital D3/D6 or paper P3 recordings to retest a skill with fresh audio. Digital D4 and D5 in the full bank have animated video and audio-only versions. [Paired listening tasks](assets/testdaf-listening-transfer/start.md) · [Listening practice guide](references/testdaf-listening-audio.md)
@@ -253,6 +254,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.34 | 2026-11-25 | Development | Adds offline review for the six Papiertraining 1 reading and listening tasks, including both P3 working versions and final answer transfer |
 | 2.1.0-dev.33 | 2026-11-25 | Development | Adds offline review for the fourteen Digitaltraining 1 reading and listening tasks, including ordered links, placements and notes |
 | 2.1.0-dev.32 | 2026-11-25 | Development | Adds an offline Kurztraining self-check for frozen digital Lesen and Hören answers with evidence and key exposure |
 | 2.1.0-dev.31 | 2026-11-25 | Development | Adds host-specific DSH tutoring, a worked Heidelberg model, local delivery differences, and five original exercises |

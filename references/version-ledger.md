@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.33 |
+| Version | 2.1.0-dev.34 |
 | Snapshot date | 2026-11-25 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.34 | 2026-11-25 | Development | Adds offline review for the six Papiertraining 1 reading and listening tasks, including both P3 working versions and final answer transfer |
 | 2.1.0-dev.33 | 2026-11-25 | Development | Adds offline review for the fourteen Digitaltraining 1 reading and listening tasks, including ordered links, placements and notes |
 | 2.1.0-dev.32 | 2026-11-25 | Development | Adds an offline Kurztraining self-check for frozen digital Lesen and Hören answers with evidence and key exposure |
 | 2.1.0-dev.31 | 2026-11-25 | Development | Adds host-specific DSH tutoring, a worked Heidelberg model, local delivery differences, and five original exercises |
@@ -279,6 +280,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-25 | 2.1.0-dev.34 |  | Adds [Papiertraining 1 receptive review](testdaf-paper-practice.md#check-the-first-transferred-answers-offline) from the existing practice keys | The screen review uses first final transferred choices for local counts and preserves both P3 working versions. Paper-mode learners compare their own originals. Record each exposed key. |
 | 2026-11-25 | 2.1.0-dev.33 |  | Adds [Digitaltraining 1 receptive review](testdaf-digital-practice.md#check-the-first-receptive-responses-offline) from the private practice keys | Review only submitted tasks with their delivered input. Compare free-text Hören against the expected meanings and record each exposed key. |
 | 2026-11-25 | 2.1.0-dev.32 |  | Adds [digital Kurztraining self-check](../assets/testdaf-mini-run/index.html) and [A/B/C receptive evidence](testdaf-mini-receptive-keys.md) | Keep first responses and later key exposure distinct. Audio-based review uses the learner's audibility confirmation and the saved playback phase. |
 | 2026-11-25 | 2.1.0-dev.31 |  | Adds [DSH coaching](dsh-coaching.md) and [original exercises](../assets/dsh/uebungen.md) | Verify the host's written order, listening reveal, permitted aids and oral sequence. Preserve lecture scripts for the tutor and retain the learner's first artifacts. |

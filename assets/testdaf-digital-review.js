@@ -105,42 +105,15 @@ const DigitalReceptiveReview = (() => {
       const task = record.task;
       const panel = add("details", region, "", "review-panel");
       add("summary", panel, `D${task.number} · Erste Antworten prüfen`);
-      let audible;
-      if (section === "Hören") {
-        const label = add("label", panel, "", "check");
-        audible = add("input", label);
-        audible.type = "checkbox";
-        label.append("Ich habe die Wiedergabe dieser Aufgabe vollständig und verständlich gehört.");
-      }
-      const reveal = add("button", panel, `Lösungen für D${task.number} öffnen`, "quiet");
-      reveal.type = "button";
-      reveal.disabled = Boolean(audible);
-      audible?.addEventListener("change", () => { reveal.disabled = !audible.checked; });
-      const loading = add("p", panel, "", "notice");
-      loading.setAttribute("role", "status");
-      loading.hidden = true;
-      reveal.addEventListener("click", async () => {
-        reveal.disabled = true;
-        if (audible) audible.disabled = true;
-        loading.hidden = false;
-        loading.textContent = "Lösungen werden geladen.";
-        try {
-          const keys = await loadRehearsalKeys("../testdaf-digital-review-keys.js", () => window.DIGITAL_RECEPTIVE_KEYS);
-          if (!panel.isConnected) return;
-          const key = keys[section]?.[task.number];
-          if (!key) throw new Error("Missing task key");
-          showTask(panel, reviewTask(task, record.answers, key));
-          loading.hidden = true;
-          reveal.textContent = `Lösungen für D${task.number} geöffnet`;
-          attempt.reviewed ??= new Map();
-          attempt.reviewed.set(`${section}-D${task.number}`, new Date().toISOString());
-          onReveal();
-        } catch {
-          if (!panel.isConnected) return;
-          loading.textContent = "Die Lösungen konnten nicht geladen werden. Öffnen Sie die Übung aus dem vollständigen Ordner.";
-          if (audible) audible.disabled = false;
-          reveal.disabled = false;
-        }
+      const confirmations = section === "Hören" ? ["Ich habe die Wiedergabe dieser Aufgabe vollständig und verständlich gehört."] : [];
+      addRehearsalReviewControl(panel, `D${task.number}`, confirmations, async () => {
+        const keys = await loadRehearsalKeys("../testdaf-digital-review-keys.js", () => window.DIGITAL_RECEPTIVE_KEYS);
+        return keys[section]?.[task.number];
+      }, key => {
+        showTask(panel, reviewTask(task, record.answers, key));
+        attempt.reviewed ??= new Map();
+        attempt.reviewed.set(`${section}-D${task.number}`, new Date().toISOString());
+        onReveal();
       });
     }
   }

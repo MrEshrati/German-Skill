@@ -244,6 +244,12 @@ The [digital rehearsal guide](testdaf-digital-practice.md#check-the-first-recept
 
 Offline Chrome checks opened the review for all fourteen tasks, including the reading order, categories and summary selections, and the listening video, note and word tasks. They also checked the audio fallback, exclusions after media failure or early stop, the mobile layout, and that re-export preserves the first answers and records key exposure. The short rehearsal and combined report walkthroughs passed with the shared code.
 
+## Papiertraining 1 receptive self-check, 2026-11-25
+
+The [paper rehearsal guide](testdaf-paper-practice.md#check-the-first-transferred-answers-offline) now connects the private Lesen and Hören keys to the first final transferred answers. The offline runner compares screen entries with their working versions, including the P3 notes from each hearing. Paper-mode learners use their own sheet. The counts for Lesen 1–3 and Hören P2 come from the first final choices in screen mode. Hören P1 and P3 require a comparison of meanings. Rebuild the keys after changes to the coach guides with `python -m scripts.build_testdaf_paper_review`.
+
+Offline Chrome checks covered all six screen reviews, both confirmations for a paper listening review, the exclusion of interrupted listening tasks, and the handoff to the productive runner. At a phone-width viewport, the comparison fit without horizontal scrolling. Re-export preserved the first response records and logged the keys opened. The automated rehearsal and release checks and the longer digital and Kurztraining browser walkthroughs also passed.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.
