@@ -132,6 +132,7 @@ if (window.LISTENING_TASKS) {
     },
     stopMedia: stopPlayback,
     describe: describeListening,
+    review: DigitalReceptiveReview.render,
     completionNotice: "Laden Sie Ihre ersten Antworten und die Wiedergabezeiten für die Rückmeldung herunter.",
     finalNotes: "Hörbarkeit, Unterbrechungen und weitere Bedingungen (optional)",
     nextSection: { label: "Weiter zum Schreibtraining", href: "../testdaf-digital-writing-run/index.html" },

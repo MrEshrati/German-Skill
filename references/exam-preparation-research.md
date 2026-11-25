@@ -238,6 +238,12 @@ The [A/B/C evidence guide](testdaf-mini-receptive-keys.md) gives one rationale p
 
 The offline Chrome walkthrough checked a completed receptive phase before the end of the full run, independent reveals after a stopped run, the audibility prompt, an extra mark, a blank submission, a playback failure and a paper-style attempt. It also checked that the first answers survive solution exposure and that the report excludes the revealed answer key. These checks cover local practice and tutoring evidence.
 
+## Digitaltraining 1 receptive self-check, 2026-11-25
+
+The [digital rehearsal guide](testdaf-digital-practice.md#check-the-first-receptive-responses-offline) adds task-by-task self-checks after each receptive section. The local keys are generated from the existing reading and listening coach guides. The review compares the first saved responses and records when the learner opens each task key. The listening route also checks playback of the delivered source and any required voice introduction. Hören D1, D2 and D5 give meaning references for manual comparison.
+
+Offline Chrome checks opened the review for all fourteen tasks, including the reading order, categories and summary selections, and the listening video, note and word tasks. They also checked the audio fallback, exclusions after media failure or early stop, the mobile layout, and that re-export preserves the first answers and records key exposure. The short rehearsal and combined report walkthroughs passed with the shared code.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

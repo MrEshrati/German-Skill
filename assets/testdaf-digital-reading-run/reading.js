@@ -90,6 +90,7 @@ if (window.READING_TASKS) {
     readyNotice: task => `Sie haben ${task.duration / 60} Minuten. Das Material erscheint, wenn Sie die Aufgabe starten.`,
     prepare: prepareReading,
     describe: describeReading,
+    review: DigitalReceptiveReview.render,
     completionNotice: "Laden Sie das Leseprotokoll herunter.",
     finalNotes: "Hilfen, technische Unterbrechungen und weitere Bedingungen (optional)",
     nextSection: { label: "Weiter zum Hörtraining", href: "../testdaf-digital-listening-run/index.html" },

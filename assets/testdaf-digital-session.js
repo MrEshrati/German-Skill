@@ -46,6 +46,7 @@ function screen(heading, statusText) {
   title.focus();
   content.replaceChildren();
   actions.replaceChildren();
+  byId("review")?.replaceChildren();
   const status = add("p", content, statusText, "notice");
   status.setAttribute("role", "status");
   return status;
@@ -239,6 +240,7 @@ function complete() {
     add("a", actions, session.nextSection.label).href = rehearsalLink(session.nextSection.href);
   }
   add("a", actions, "Protokolle zusammenführen").href = rehearsalLink("../testdaf-rehearsal-review/index.html");
+  session.review?.(run, session.section, () => { exported = false; });
 }
 
 function timestamp(value) {
@@ -271,6 +273,11 @@ function download(notes = "") {
   if (pending.length) lines.push(`Noch nicht bearbeitet · ${pending.map(task => task.key || "D" + task.number).join(", ")}`, "");
   lines.push("## Beobachtete Bedingungen", "", notes || "Keine Angaben.",
     "", "Teilen Sie dieses Protokoll mit dem Coach. Ergänzen Sie vorhandene Stichpunkte und etwaige Abweichungen.");
+  if (run.reviewed?.size) {
+    lines.push("", "## Lösungen nach dem Abschnitt geöffnet", "");
+    for (const [task, time] of run.reviewed) lines.push(`- ${task} · ${time}`);
+    if (session.section === "Hören") lines.push("- Vollständige, verständliche Wiedergabe für diese Aufgaben selbst bestätigt.");
+  }
   saveFile(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
     reportFilePrefix() + ".md");
   exported = Boolean(run.end);

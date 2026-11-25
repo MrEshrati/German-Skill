@@ -1,8 +1,6 @@
 "use strict";
 
 const MiniReceptiveReview = (() => {
-  let keyRequest;
-
   function eligible(attempt, form) {
     if (!attempt.end || attempt.mode !== "digital") return [];
 
@@ -36,27 +34,6 @@ const MiniReceptiveReview = (() => {
     const count = answers.length !== 2 ? ` Gefordert sind zwei Markierungen. Sie haben ${answers.length} gesetzt.` : "";
     const summary = `${hits} von 2 falschen Aussagen erkannt. Zusätzliche Markierungen · ${extra}.${count}`;
     return { summary, rows };
-  }
-
-  function loadKeys() {
-    keyRequest ??= new Promise((resolve, reject) => {
-      const script = document.createElement("script");
-      script.src = "review-keys.js";
-      script.addEventListener("load", () => {
-        script.remove();
-        if (window.MINI_RECEPTIVE_KEYS) resolve(window.MINI_RECEPTIVE_KEYS);
-        else reject(new Error("Missing review keys"));
-      }, { once: true });
-      script.addEventListener("error", () => {
-        script.remove();
-        reject(new Error("Could not open review keys"));
-      }, { once: true });
-      document.head.append(script);
-    }).catch(error => {
-      keyRequest = undefined;
-      throw error;
-    });
-    return keyRequest;
   }
 
   function add(parent, tag, text = "", className = "") {
@@ -113,7 +90,7 @@ const MiniReceptiveReview = (() => {
         loading.hidden = false;
         loading.textContent = "Lösungen werden geladen.";
         try {
-          const keys = (await loadKeys())[attempt.form];
+          const keys = (await loadRehearsalKeys("review-keys.js", () => window.MINI_RECEPTIVE_KEYS))[attempt.form];
           if (!panel.isConnected) return;
           if (keys?.materialId !== form.materialId) throw new Error("Review key does not match the delivered form");
           loading.hidden = true;

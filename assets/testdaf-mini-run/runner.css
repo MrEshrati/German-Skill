@@ -118,6 +118,8 @@ button.quiet { color: #154d53; background: transparent; border-color: #99b6ad; }
 .notice { color: #426567; }
 .receptive-review { border-top: 1px solid #c4d2c9; margin-top: 1.4rem; padding-top: .35rem; }
 .review-panel + .review-panel { margin-top: 1.05rem; }
+.review-panel > summary { cursor: pointer; font-weight: 650; padding-block: .3rem; }
+.review-panel[open] > summary { margin-bottom: .45rem; }
 .review-panel .check { margin-bottom: .45rem; }
 .review-result { font-weight: 700; margin-top: .8rem; }
 .review-items { padding-inline-start: 1.5rem; }

@@ -55,6 +55,14 @@ Use the saved first answers and actual conditions. Reading has up to 34 local it
 
 For each section, give an observed strength, one consequential gap, a repair and a fresh check. Use a new input for the fresh check when the source or key is known. Retain initial speech and handwriting or typed text before a correction, model or coached repeat. Use the [readiness evidence workflow](readiness-decision-protocol.md) for broader review. Practice counts support feedback on these tasks, with no conversion to issuer TDN.
 
+### Check the first receptive responses offline
+
+After the Lesen or Hören section ends, open a submitted task under **Selbstcheck** and select **Lösungen öffnen**. For a continuous four-section rehearsal, save the first reports and open the keys in the debrief. For individual practice, review the task at the end of its section and re-download the report to record when you opened it. Any completed earlier task remains reviewable when a later task was interrupted.
+
+Lesen D2 counts the four directed adjacent links and keeps the original order, blanks and repeated segments visible. D6 counts the four intended placements and shows extra placements, explicitly unused IDs and blanks separately. Lesen D7 and Hören D3/D7 report target selections and extra marks separately. For Hören, the check requires the saved end of the actual source and any required voice introduction. Confirm audibility for each task before you reveal its key.
+
+Hören D1, D2 and D5 show the saved notes beside the expected meanings for a learner or coach to compare. Accept intelligible paraphrases that preserve the required content and consider the task's response instructions separately. The automatic checks apply to the original fixed-choice tasks. The explanations reuse the source evidence in these guides, including English notes. The report retains first answers and the list of opened keys.
+
 ## Private reading key
 
 ### D1 · Five gaps
