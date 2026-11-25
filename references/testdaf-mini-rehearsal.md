@@ -25,6 +25,12 @@ The Sprechen forms use a common response cue with separate contributions. When s
 
 If a track fails or cannot be heard, mark the technical failure. The final report lists the requested originals and asks for feedback on the chosen scope. Sections marked **Nicht gewählt** were outside the attempt. Send the report and available originals for the [short-attempt review](testdaf-mini-review.md). Reserve unseen tasks for later checks. For manual delivery, send only the selected excerpt from the form and reveal its listening statements after playback.
 
+### Check the first receptive answers
+
+After a digital attempt ends, **Selbstcheck** offers an independent solution button for each completed receptive section. In Hören, confirm that you heard the complete recording clearly before opening its review. The listening result separates recognised false statements, extra marks and the number of marks set. For each section, compare the explanation with the first answer that was stored at submission. Download the report after opening solutions so it includes which sections you reviewed.
+
+For paper-style or manual practice, freeze the work and compare the handwritten final sheet with the [matching receptive key](testdaf-mini-receptive-keys.md). Leave working notes separate. If a listening input was inaccessible, record the missing evidence and use a fresh audio task.
+
 ## Deliver and collect the attempt
 
 1. Ask which delivery mode fits the learner's booked format. Preserve typed digital responses or paper-style working and transferred answers. Use the [equipment check](testdaf-rehearsal-pilot.md) for a new device. Test playable sound and microphone capture without previewing the first source. The original media here uses synthetic German speech. The coach should verify the actual played input and record access before making sound-dependent judgements.
@@ -61,22 +67,19 @@ Withhold this section and the intended audio wording before the relevant attempt
 
 ### Form A
 
-- **Lesen.** 1 belegt by the first paragraph. 2 widersprochen because 31 of all 72 is under half. 3 offen because text quality was unmeasured. 4 widersprochen because the comparison is planned for later. 5 belegt by that follow-up plan.
-- **Hören.** Mark 2 and 4. The boxes and count relate to Campus Nord only. The study did not track theft. The afternoon count and proposed further trial are supported.
+- **Lesen and Hören.** [Form A receptive answers and evidence](testdaf-mini-receptive-keys.md#form-a).
 - **Schreiben.** The in-person group had more attenders (90 vs 60), while the video group had the higher attendance rate (75% vs 60%). Keep rates relative to registered people and treat attendance separately from presentation quality. Accept either justified paper-style recommendation, including a conditional trial. For digital synthesis prioritize a question-focused account and source limits rather than an independent policy recommendation.
 - **Sprechen.** The proposal is to develop shared digital flashcards. The two reasons are mutual review of explanations and reusable material for later cohorts. The speaker also values voluntary participation and a trial in one module. Check whether the learner attributes the reasons accurately, marks their own stance and explains it. Either stance is acceptable.
 
 ### Form B
 
-- **Lesen.** 1 widersprochen because cleaning energy was not measured. 2 belegt because 336 of 420 is a majority. 3 widersprochen because the administration has yet to decide. 4 offen because the count did not track individual repeats. 5 belegt by the stated evaluation plan.
-- **Hören.** Mark 3 and 5. The study checked no neighbourhood bottle sales. No permanent installation has been decided. The two buildings, measured water usage and proposed third building are supported.
+- **Lesen and Hören.** [Form B receptive answers and evidence](testdaf-mini-receptive-keys.md#form-b).
 - **Schreiben.** The later slot had more attenders (48 vs 36), while the morning had the higher rate (60% vs 40%). Keep both group bases explicit. Attendance supplies no later exam effect, and the reasons for attendance are still uncollected. Accept either justified paper-style recommendation. In digital synthesis look for a faithful connection between the data and the research limits.
 - **Sprechen.** The proposal is to hold monthly short talks about final projects. The two reasons are finding possible research topics and practising explanation to audiences outside one's field. The speaker wants no recordings and proposes testing two dates. Check attributed reasons versus the learner's own stance and justification.
 
 ### Form C
 
-- **Lesen.** 1 widersprochen because 57 lighting hours are below 82. 2 belegt by the three halls in the first paragraph. 3 offen because perceptions were unmeasured. 4 widersprochen by the explicit exclusion of electricity consumption. 5 belegt by the proposed collection of room use. If 3 and 4 are confused, have the learner locate the sentence that rules out the team's measurement and explain what remains unknown about the occupants' experience.
-- **Hören.** Mark 1 and 4. Only two groups participated, and the examination grades were excluded. The team checked where boxes were placed. About 80% were in the expected compartment. The extra names are planned. During a debrief replay, ask the learner to note what was included, checked and planned. Compare with the learner's original notes before suggesting a fix.
+- **Lesen and Hören.** If Lesen 3 and 4 are confused, have the learner locate the sentence that rules out the team's measurement and explain what remains unknown about the occupants' experience. During a Hören debrief replay, ask the learner to note what was included, checked and planned. Compare with the first notes. [Form C receptive answers and evidence](testdaf-mini-receptive-keys.md#form-c)
 - **Schreiben.** More students submitted online in absolute terms (55 versus 35). The share was higher in the on-site group (70% of 50 versus 50% of 110). The data measure submissions within two weeks. Course participants chose the conditions, and map quality was unmeasured. For digital, look for a clear synthesis of the opposite count and rate comparisons and at least one defensible limit. For paper-style, accept either recommendation if the learner explains it. If terms are mixed, ask for one count sentence, one share sentence and a separate limit before assigning a different dataset.
 - **Sprechen.** The proposal is a workshop tour for new students before they choose their projects. One reason is to see what equipment they can use. The other is to meet the people who can help with later technical questions. Registration, an initial trial and feedback are implementation details. In playback, locate where the speaker's reasons end and the learner's own justification begins. Ask for a short repaired transition before providing a fresh proposal.
 

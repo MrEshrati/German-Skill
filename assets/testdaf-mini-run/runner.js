@@ -50,6 +50,7 @@ function screen(heading, section) {
   title.textContent = heading;
   content.replaceChildren();
   actions.replaceChildren();
+  byId("review").replaceChildren();
   clock.hidden = true;
   for (const step of steps) step.removeAttribute("aria-current");
   if (section !== undefined) steps[section].setAttribute("aria-current", "step");
@@ -80,6 +81,7 @@ function setup() {
       notes: notes.value,
       log: [],
       finished: new Set(),
+      reviewed: new Map(),
     };
     const section = sections[attempt.focus];
     byId("form-label").textContent = `Form ${attempt.form} · ${mode.options[mode.selectedIndex].text}` + (section ? " · " + section : "");
@@ -450,8 +452,9 @@ async function complete() {
   const capture = field(content, "Dateien und tatsächliche Bedingungen (optional)", "textarea");
   capture.placeholder = "Name der Aufnahme, Papierblätter, Hörbarkeit, Pausen oder Nachträge";
   capture.addEventListener("input", () => { exported = false; });
-  const feedbackScope = sections[attempt.focus] ?? "alle vier Teile";
+  const feedbackScope = sections[attempt.focus] ?? "allen vier Teilen";
   element("p", `Teilen Sie das Protokoll und die vorhandenen Originaldateien für eine Rückmeldung zu ${feedbackScope}.`, content, "notice");
+  MiniReceptiveReview.render(byId("review"), attempt, MINI_FORMS[attempt.form], () => { exported = false; });
   button("Protokoll herunterladen", () => download(capture.value));
   button("Neue Übung", () => {
     if (unsavedWork() && !window.confirm("Nicht heruntergeladene Dateien dieser Übung verwerfen?")) return;
@@ -563,6 +566,11 @@ function download(attachments = "") {
   report.push("## Dateien und tatsächliche Bedingungen", "",
     "Aufnahmen und Papierblätter liegen separat. Wiedergabezeiten stammen vom Player.", "",
     attachments || "Keine Angaben.");
+  if (attempt.reviewed.size) {
+    report.push("", "## Lösungen nach dem Versuch geöffnet", "");
+    for (const [section, time] of attempt.reviewed) report.push(`- ${section} · ${time}`);
+    if (attempt.reviewed.has("Hören")) report.push("- Hörtext vollständig und verständlich laut eigener Bestätigung.");
+  }
   if (attempt.end) {
     report.push("", "## Für die Rückmeldung", "",
       focus

@@ -232,6 +232,12 @@ The local examples show why to verify the first-play response surface. Hannover 
 
 The original recording decoded successfully and its answer evidence was checked with German speech recognition. A listener audit and a live rehearsal with an examiner role remain pending. The coaching route supports formative feedback from the learner's actual artifacts.
 
+## Kurztraining receptive self-check, 2026-11-25
+
+The [A/B/C evidence guide](testdaf-mini-receptive-keys.md) gives one rationale per reading and listening item. The release builds the same guide into a separate local key file tied to the original material identifiers. The [offline runner](../assets/testdaf-mini-run/index.html) offers the key by section after the digital attempt ends and marks any solution exposure in the downloadable report. In Hören it checks for completed playback of the assigned track and asks the learner to confirm audibility. The result distinguishes correctly recognised false statements, extra marks and the required number of selections.
+
+The offline Chrome walkthrough checked a completed receptive phase before the end of the full run, independent reveals after a stopped run, the audibility prompt, an extra mark, a blank submission, a playback failure and a paper-style attempt. It also checked that the first answers survive solution exposure and that the report excludes the revealed answer key. These checks cover local practice and tutoring evidence.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.
