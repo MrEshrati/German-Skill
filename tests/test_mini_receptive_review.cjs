@@ -10,16 +10,37 @@ const form = {
 };
 const reading = { section: 0, label: "Lesen · Text und Aussagen", outcome: "Abgegeben", answer: ["belegt", "", "", "", ""] };
 const playback = { section: 1, label: "Hören · Beitrag", track: form.listening.track,
-  outcome: "Wiedergabe beendet", playEnds: [1] };
+  outcome: "Wiedergabe beendet", playStarts: [0], playEnds: [1] };
 const listening = { section: 1, label: "Hören · Aussagen", outcome: "Zeitlimit", answer: [1, 2, 4] };
 
-test("withholds both keys until an attempt ends and uses only completed digital phases", () => {
+test("withholds both keys until an attempt ends and uses the completed digital phases", () => {
   const attempt = { mode: "digital", finished: new Set([0, 1]), log: [reading, playback, listening] };
   assert.deepEqual(eligible(attempt, form), []);
   const ended = { ...attempt, end: "2026-11-25T10:00:00.000Z" };
   assert.deepEqual(eligible({ ...ended, mode: "paper" }, form), []);
   assert.deepEqual(eligible({ ...ended, finished: new Set([0]) }, form).map(item => item.section), ["Lesen"]);
   assert.deepEqual(eligible(ended, form).map(item => item.answers), [reading.answer, listening.answer]);
+});
+
+test("paper review requires both working and final transfer phases and both listening plays", () => {
+  const transfer = (section, label) => ({ section, label: `${label} · Antwortblatt`, outcome: "Zeitlimit" });
+  const paper = { mode: "paper", end: "2026-11-26T10:00:00.000Z", finished: new Set([0, 1]), log: [
+    { ...reading, answer: undefined }, transfer(0, "Lesen"),
+    { ...playback, playStarts: [0, 2], playEnds: [1, 3] },
+    { ...listening, answer: undefined }, transfer(1, "Hören"),
+  ] };
+  assert.deepEqual(eligible(paper, form).map(item => [item.section, item.paper, item.answers]),
+    [["Lesen", true, undefined], ["Hören", true, undefined]]);
+  assert.deepEqual(eligible({ ...paper, log: paper.log.slice(0, -1) }, form).map(item => item.section), ["Lesen"]);
+  paper.log[2].playEnds.pop();
+  assert.deepEqual(eligible(paper, form).map(item => item.section), ["Lesen"]);
+});
+
+test("paper solution comparison displays evidence without inferring marks or scores", () => {
+  const key = [[true, "first"], [false, "second"]];
+  const report = compare("Hören", undefined, key);
+  assert.match(report.summary, /erst.*endgültigen Antwortblatt/);
+  assert.deepEqual(report.rows, [{ expected: true, evidence: "first" }, { expected: false, evidence: "second" }]);
 });
 
 test("leaves listening pending after failed playback, wrong source or interrupted answers", () => {

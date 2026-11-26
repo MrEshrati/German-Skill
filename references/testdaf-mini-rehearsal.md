@@ -27,9 +27,15 @@ If a track fails or cannot be heard, mark the technical failure. The final repor
 
 ### Check the first receptive answers
 
-After a digital attempt ends, **Selbstcheck** offers an independent solution button for each completed receptive section. In Hören, confirm that you heard the complete recording clearly before opening its review. The listening result separates recognised false statements, extra marks and the number of marks set. For each section, compare the explanation with the first answer that was stored at submission. Download the report after opening solutions so it includes which sections you reviewed.
+After an attempt ends, **Selbstcheck** offers an independent solution button for each completed receptive section. In digital mode, compare the explanation with the first saved answers. The listening result separates recognised false statements, extra marks and the number of marks set. Confirm that you heard the complete recording clearly before opening Hören. Download the report after opening solutions so it includes which sections you reviewed.
 
-For paper-style or manual practice, freeze the work and compare the handwritten final sheet with the [matching receptive key](testdaf-mini-receptive-keys.md). Leave working notes separate. If a listening input was inaccessible, record the missing evidence and use a fresh audio task.
+In paper-style mode, the review requires completed working and transfer phases. Confirm that the first final answer sheet is available and, for Hören, that both complete plays were audible. Compare the displayed key manually with the first transferred decisions and keep the working notes separate. For manual practice, use the [matching receptive key](testdaf-mini-receptive-keys.md). If a listening input was inaccessible, record the missing evidence and use a fresh audio task.
+
+### Review the first productive responses
+
+For each completed writing or speaking section, open its **Selbstcheck** after the attempt ends. The matching form guide gives short repair exercises and four criteria for each task. The writing guide revisits the task and source table. The digital first text is shown unchanged, and paper-style practice requires confirmation that the complete first handwritten pages are available. Check the actual count/rate comparison, research limit, format-specific writing requirement and language. The speaking guide requires complete source and cue playback and a completed response. Confirm the complete audible first browser recording or first external audio before reviewing it. Then check the proposal and its attributed reasons, your own reasoned position, organisation and spoken delivery.
+
+For each criterion, select **Im ersten Versuch belegt**, **Nacharbeiten** or **Noch offen**. Choose one priority and a passage, timestamp or file reference for further feedback. Download the updated report and share the original material with the coach. The self-observations need verification from the actual first text or audio. Corrections and repeated answers belong to a separate repair. Choose an unused section in another form for the independent check.
 
 ## Deliver and collect the attempt
 

@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.36** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.37** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-26**
 
-Release state **Development**. The latest update adds guided speaking self-review and repair exercises for all fourteen Digitaltraining 1 and Papiertraining 1 speaking tasks. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update completes the guided offline review for all four Kurztraining sections in Forms A, B and C. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -13,7 +13,7 @@ Coach German is a research-grounded skill for German learning and academic devel
 - For a short tutoring session, use a [guided lesson](references/testdaf-guided-lessons.md) and keep a [study record](assets/testdaf-study-record.md) to resume from the next check.
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
 - For a shorter timed round, open [TestDaF Kurztraining](assets/testdaf-mini-run/index.html) from the full local skill folder. Choose A, B or C, then select one section or all four under **Übungsumfang**. Download the report and any first speaking recording. Share the available originals for feedback, and reserve unseen tasks for later. [Manual forms](references/testdaf-mini-rehearsal.md) · [Follow-up lesson](references/testdaf-mini-review.md)
-- After a completed digital Lesen or Hören task, open **Selbstcheck** to compare the saved answers with item-by-item evidence. Download the report after checking so it records which solutions you opened. [Self-check instructions](references/testdaf-mini-rehearsal.md#check-the-first-receptive-answers)
+- After Kurztraining, use **Selbstcheck** to compare digital or paper final receptive answers with the evidence, then review the first text and original speaking recording with the matching task guides. Download your updated report with the repair priorities and keep the originals. [Receptive checks](references/testdaf-mini-rehearsal.md#check-the-first-receptive-answers) · [Productive checks](references/testdaf-mini-rehearsal.md#review-the-first-productive-responses)
 - For a longer digital rehearsal, use the timed offline pages for all four sections. Download each first-response report and the original speaking recordings for feedback. [Digitaltraining 1](assets/testdaf-digital-practice/start.md) · [Offline reading](assets/testdaf-digital-reading-run/index.html) · [Offline listening](assets/testdaf-digital-listening-run/index.html) · [Offline writing](assets/testdaf-digital-writing-run/index.html) · [Offline speaking](assets/testdaf-digital-speaking-run/index.html)
 - Use **Selbstcheck** after the longer digital Lesen or Hören section to review submitted answers by task. The listening note tasks display expected meanings for comparison. [Digital self-check instructions](references/testdaf-digital-practice.md#check-the-first-receptive-responses-offline)
 - For a longer paper rehearsal, work through 30 reading items, 25 listening items, one handwritten text and seven recorded answers. Save both transfer versions, your first handwritten pages and the original recordings. [Papiertraining 1](assets/testdaf-paper-practice/start.md) · [Timed Lesen and Hören](assets/testdaf-paper-receptive-run/index.html) · [Timed Schreiben and Sprechen](assets/testdaf-paper-productive-run/index.html) · [Printable answer sheet](assets/testdaf-paper-receptive-run/antwortbogen.html)
@@ -256,6 +256,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.37 | 2026-11-26 | Development | Adds paper-style receptive review and guided writing and speaking reviews for all three Kurztraining forms |
 | 2.1.0-dev.36 | 2026-11-26 | Development | Adds guided self-review of all fourteen longer rehearsal speaking tasks, original-audio confirmation and time-located repair priorities |
 | 2.1.0-dev.35 | 2026-11-26 | Development | Adds self-review of all three longer rehearsal writing tasks, short repair exercises and a learner-recorded priority |
 | 2.1.0-dev.34 | 2026-11-25 | Development | Adds offline review for the six Papiertraining 1 reading and listening tasks, including both P3 working versions and final answer transfer |

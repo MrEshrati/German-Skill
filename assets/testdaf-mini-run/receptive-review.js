@@ -1,26 +1,33 @@
 "use strict";
 
 const MiniReceptiveReview = (() => {
-  function eligible(attempt, form) {
-    if (!attempt.end || attempt.mode !== "digital") return [];
+  const evidence = typeof module !== "undefined" ? require("./review-evidence.js") : MiniReviewEvidence;
 
-    const finalAnswers = (section, label) => {
-      if (!attempt.finished.has(section)) return undefined;
-      return attempt.log.find(item => item.section === section && item.label === label &&
-        ["Abgegeben", "Zeitlimit"].includes(item.outcome) && Array.isArray(item.answer))?.answer;
+  function eligible(attempt, form) {
+    if (!attempt.end || !["digital", "paper"].includes(attempt.mode)) return [];
+    const paper = attempt.mode === "paper";
+
+    const final = (section, workLabel, transferLabel) => {
+      const work = evidence.finalPhase(attempt, section, workLabel);
+      if (!work) return undefined;
+      if (paper) return evidence.finalPhase(attempt, section, transferLabel);
+      return Array.isArray(work.answer) ? work : undefined;
     };
-    const reading = finalAnswers(0, "Lesen · Text und Aussagen");
-    const playback = attempt.log.some(item => item.label === "Hören · Beitrag" &&
-      item.track === form.listening.track && item.outcome === "Wiedergabe beendet" && item.playEnds?.length === 1);
-    const listening = playback ? finalAnswers(1, "Hören · Aussagen") : undefined;
+    const reading = final(0, "Lesen · Text und Aussagen", "Lesen · Antwortblatt");
+    const playback = evidence.playback(attempt, 1, "Hören · Beitrag", form.listening.track, paper ? 2 : 1);
+    const listening = playback ? final(1, "Hören · Aussagen", "Hören · Antwortblatt") : undefined;
     const result = [];
-    if (reading) result.push({ section: "Lesen", answers: reading, statements: form.reading.items });
-    if (listening) result.push({ section: "Hören", answers: listening, statements: form.listening.items });
+    if (reading) result.push({ section: "Lesen", paper, answers: paper ? undefined : reading.answer, statements: form.reading.items });
+    if (listening) result.push({ section: "Hören", paper, answers: paper ? undefined : listening.answer, statements: form.listening.items });
     return result;
   }
 
   function compare(section, answers, key) {
     const listening = section === "Hören";
+    if (!answers) return {
+      summary: "Vergleichen Sie die Lösungen mit Ihrem ersten endgültigen Antwortblatt.",
+      rows: key.map(([expected, evidence]) => ({ expected, evidence })),
+    };
     const rows = key.map(([expected, evidence], index) => {
       const actual = listening ? answers.includes(index + 1) : answers[index] || "";
       return { expected, actual, evidence, correct: actual === expected };
@@ -36,74 +43,49 @@ const MiniReceptiveReview = (() => {
     return { summary, rows };
   }
 
-  function add(parent, tag, text = "", className = "") {
-    const node = document.createElement(tag);
-    node.textContent = text;
-    node.className = className;
-    parent.append(node);
-    return node;
-  }
-
   function showReview(panel, review, key) {
     const { summary, rows } = compare(review.section, review.answers, key);
-    const status = add(panel, "p", summary, "review-result");
+    const status = add("p", panel, summary, "review-result");
     status.setAttribute("role", "status");
-    const list = add(panel, "ol", "", "review-items");
+    const list = add("ol", panel, "", "review-items");
     rows.forEach((row, index) => {
-      const item = add(list, "li");
-      add(item, "strong", review.statements[index]);
+      const item = add("li", list);
+      add("strong", item, review.statements[index]);
       const listening = review.section === "Hören";
-      const answer = listening ? (row.actual ? "markiert" : "frei gelassen") : row.actual || "offengelassen";
       const solution = listening ? (row.expected ? "markieren" : "frei lassen") : row.expected;
-      add(item, "p", `${row.correct ? "Richtig" : "Abweichung"} · Ihre Antwort ${answer} · Lösung ${solution}`);
-      add(item, "p", row.evidence);
+      if (review.paper) add("p", item, `Lösung · ${solution}`);
+      else {
+        const answer = listening ? (row.actual ? "markiert" : "frei gelassen") : row.actual || "offengelassen";
+        add("p", item, `${row.correct ? "Richtig" : "Abweichung"} · Ihre Antwort ${answer} · Lösung ${solution}`);
+      }
+      add("p", item, row.evidence);
     });
   }
 
   function render(container, attempt, form, onReveal) {
     const reviews = eligible(attempt, form);
     if (!reviews.length) return;
-    const region = add(container, "section", "", "receptive-review");
-    const heading = add(region, "h2", "Selbstcheck");
+    const region = add("section", container, "", "receptive-review");
+    const heading = add("h2", region, "Selbstcheck");
     heading.id = "receptive-review-title";
     region.setAttribute("aria-labelledby", heading.id);
-    add(region, "p", "Vergleichen Sie Ihre ersten Antworten mit den Lösungen dieser Übung. Das Protokoll hält fest, welche Lösungen Sie öffnen.", "notice");
+    add("p", region, "Vergleichen Sie Ihre ersten Antworten mit den Lösungen dieser Übung. Das Protokoll hält fest, welche Lösungen Sie öffnen.", "notice");
     for (const review of reviews) {
-      const panel = add(region, "div", "", "review-panel");
-      let audible;
+      const panel = add("div", region, "", "review-panel");
+      const confirmations = [];
+      if (review.paper) confirmations.push(`Mein erstes endgültiges Papier-Antwortblatt für ${review.section} liegt vor.`);
       if (review.section === "Hören") {
-        const label = add(panel, "label", "", "check");
-        audible = add(label, "input");
-        audible.type = "checkbox";
-        label.append("Ich habe den Hörtext vollständig und verständlich gehört.");
+        confirmations.push(review.paper ? "Ich habe beide Wiedergaben vollständig und verständlich gehört." :
+          "Ich habe den Hörtext vollständig und verständlich gehört.");
       }
-      const reveal = add(panel, "button", "Lösungen für " + review.section + " öffnen", "quiet");
-      reveal.type = "button";
-      reveal.disabled = Boolean(audible);
-      audible?.addEventListener("change", () => { reveal.disabled = !audible.checked; });
-      const loading = add(panel, "p", "", "notice");
-      loading.setAttribute("role", "status");
-      loading.hidden = true;
-      reveal.addEventListener("click", async () => {
-        reveal.disabled = true;
-        if (audible) audible.disabled = true;
-        loading.hidden = false;
-        loading.textContent = "Lösungen werden geladen.";
-        try {
-          const keys = (await loadRehearsalKeys("review-keys.js", () => window.MINI_RECEPTIVE_KEYS))[attempt.form];
-          if (!panel.isConnected) return;
-          if (keys?.materialId !== form.materialId) throw new Error("Review key does not match the delivered form");
-          loading.hidden = true;
-          showReview(panel, review, keys[review.section]);
-          reveal.textContent = "Lösungen für " + review.section + " geöffnet";
-          attempt.reviewed.set(review.section, new Date().toISOString());
-          onReveal();
-        } catch {
-          if (!panel.isConnected) return;
-          loading.textContent = "Die passenden Lösungen konnten nicht geladen werden. Öffnen Sie die Übung aus dem vollständigen Ordner.";
-          if (audible) audible.disabled = false;
-          reveal.disabled = false;
-        }
+      addRehearsalReviewControl(panel, review.section, confirmations, async () => {
+        const keys = (await loadRehearsalKeys("review-keys.js", () => window.MINI_RECEPTIVE_KEYS))[attempt.form];
+        if (keys?.materialId !== form.materialId) throw new Error("Review key does not match the delivered form");
+        return keys[review.section];
+      }, key => {
+        showReview(panel, review, key);
+        attempt.reviewed.set(review.section, new Date().toISOString());
+        onReveal();
       });
     }
   }

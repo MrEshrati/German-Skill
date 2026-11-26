@@ -262,6 +262,12 @@ The [digital speaking review](testdaf-digital-practice.md#review-the-first-speak
 
 Offline Chrome walkthroughs with simulated microphone input checked seven browser captures and seven opened speaking guides in each format, the D4/D6 input replay and graph data, external-recorder confirmation, missing cue and partial response exclusions, unchanged original report content and the phone-width layout. The combined paper writing and speaking reviews and the digital writing regression passed. The recorded simulations test delivery and preservation, with learner-side performance and calibrated speaking scores still awaiting separate evidence.
 
+## Four-section Kurztraining self-review, 2026-11-26
+
+The [Kurztraining runner](../assets/testdaf-mini-run/index.html) now offers self-review of the first answers and both productive tasks for digital and paper-style practice on Forms A, B and C. Paper receptive review requires finalized working and transfer phases and both complete plays for Hören. The learner confirms availability of the final sheet and compares it manually. The productive guide is tied to each form's material ID and uses the existing prompt-specific evidence. Its four writing and four speaking criteria include short repairs, learner self-observations and a chosen next priority. The coach checks observations against the original text, sheets or audio.
+
+Offline Chrome walkthroughs with accelerated timing and simulated capture completed all six form and format combinations. They checked the source-specific numbers and speaking proposals, original audio reuse, external recorder confirmation, manual paper comparison, exclusion of incomplete transfers and listening or productive failures, the phone-width layout and unchanged original reports after guide exposure. The automated tests also check each guide against its matching material ID and source table. These results support the local tutoring workflow and artifact integrity.
+
 ## Maintenance record for a changed claim
 
 For each claim, record the review date, format, edition, issuer, title, URL, page or section, and modality inspected. Record the prior claim, decision, affected route and next test. For paid or restricted materials record discovery and access limits. Resolve conflicts using the authoritative source for the exact exam and edition, and leave uncertain claims conditional. Refresh the public material access paths by **2027-02-16** or sooner when needed. Retain earlier review dates in their respective ledgers.

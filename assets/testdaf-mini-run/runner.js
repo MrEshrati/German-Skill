@@ -26,6 +26,10 @@ function element(tag, value, parent, classes) {
   return node;
 }
 
+function add(tag, parent, text = "", className = "") {
+  return element(tag, text, parent, className);
+}
+
 function button(text, action, classes) {
   const node = element("button", text, actions, classes);
   node.type = "button";
@@ -278,21 +282,25 @@ function listening() {
     }, () => advance(1, false));
 }
 
+function renderWritingMaterial(parent, data, mode) {
+  element("p", data.Material, parent);
+  const table = element("table", "", element("div", "", parent, "table"));
+  const head = element("tr", "", element("thead", "", table));
+  for (const value of data.table[0]) element("th", value, head).scope = "col";
+  const body = element("tbody", "", table);
+  for (const entries of data.table.slice(1)) {
+    const row = element("tr", "", body);
+    for (const value of entries) element("td", value, row);
+  }
+  element("p", mode === "digital" ? data.Digital : data.Papiernah, parent);
+}
+
 function writing() {
   ready("Schreiben", 2, "Sie haben 15 Minuten. Lesen Sie die Aufgabe und vergleichen Sie die Angaben im Text und in der Tabelle.", () => {
     const data = MINI_FORMS[attempt.form].writing;
     const digital = attempt.mode === "digital";
     timed("Schreiben · Aufgabe", 2, 900, save => {
-      element("p", data.Material, content);
-      const table = element("table", "", element("div", "", content, "table"));
-      const head = element("tr", "", element("thead", "", table));
-      for (const value of data.table[0]) element("th", value, head).scope = "col";
-      const body = element("tbody", "", table);
-      for (const entries of data.table.slice(1)) {
-        const row = element("tr", "", body);
-        for (const value of entries) element("td", value, row);
-      }
-      element("p", digital ? data.Digital : data.Papiernah, content);
+      renderWritingMaterial(content, data, attempt.mode);
       if (digital) {
         const text = field(content, "Ihre erste Fassung", "textarea");
         text.spellcheck = false;
@@ -455,11 +463,12 @@ async function complete() {
   const feedbackScope = sections[attempt.focus] ?? "allen vier Teilen";
   element("p", `Teilen Sie das Protokoll und die vorhandenen Originaldateien für eine Rückmeldung zu ${feedbackScope}.`, content, "notice");
   MiniReceptiveReview.render(byId("review"), attempt, MINI_FORMS[attempt.form], () => { exported = false; });
+  MiniProductiveReview.render(byId("review"), attempt, MINI_FORMS[attempt.form], () => { exported = false; });
   button("Protokoll herunterladen", () => download(capture.value));
   button("Neue Übung", () => {
     if (unsavedWork() && !window.confirm("Nicht heruntergeladene Dateien dieser Übung verwerfen?")) return;
+    for (const audio of document.querySelectorAll("#content audio, #review audio")) audio.pause();
     if (recording?.previewUrl) {
-      content.querySelector("audio")?.pause();
       URL.revokeObjectURL(recording.previewUrl);
     }
     attempt = null;
@@ -570,7 +579,11 @@ function download(attachments = "") {
     report.push("", "## Lösungen nach dem Versuch geöffnet", "");
     for (const [section, time] of attempt.reviewed) report.push(`- ${section} · ${time}`);
     if (attempt.reviewed.has("Hören")) report.push("- Hörtext vollständig und verständlich laut eigener Bestätigung.");
+    if (attempt.mode === "paper" && (attempt.reviewed.has("Lesen") || attempt.reviewed.has("Hören"))) {
+      report.push("- Erstes endgültiges Papier-Antwortblatt für die geöffneten rezeptiven Abschnitte selbst bestätigt.");
+    }
   }
+  report.push(...MiniProductiveReview.describe(attempt));
   if (attempt.end) {
     report.push("", "## Für die Rückmeldung", "",
       focus

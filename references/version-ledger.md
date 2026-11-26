@@ -21,7 +21,7 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.36 |
+| Version | 2.1.0-dev.37 |
 | Snapshot date | 2026-11-26 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.37 | 2026-11-26 | Development | Adds paper-style receptive review and guided writing and speaking reviews for all three Kurztraining forms |
 | 2.1.0-dev.36 | 2026-11-26 | Development | Adds guided self-review of all fourteen longer rehearsal speaking tasks, original-audio confirmation and time-located repair priorities |
 | 2.1.0-dev.35 | 2026-11-26 | Development | Adds self-review of all three longer rehearsal writing tasks, short repair exercises and a learner-recorded priority |
 | 2.1.0-dev.34 | 2026-11-25 | Development | Adds offline review for the six Papiertraining 1 reading and listening tasks, including both P3 working versions and final answer transfer |
@@ -282,6 +283,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-26 | 2.1.0-dev.37 |  | Extends [Kurztraining self-checks](testdaf-mini-rehearsal.md#review-the-first-productive-responses) to paper-style final receptive sheets and the writing and speaking responses of A/B/C | Check the form's material ID and finished phases, record self-confirmed originals and keep the individual repair priorities for coach review. |
 | 2026-11-26 | 2.1.0-dev.36 |  | Adds guided speaking self-review to [Digitaltraining 1](testdaf-digital-practice.md#review-the-first-speaking-recordings-offline) and [Papiertraining 1](testdaf-paper-practice.md#review-the-first-speaking-recordings-offline) | Use the first complete recording and the actual delivered inputs. Record learner-confirmed sound availability, qualitative observations and a fresh practice priority. |
 | 2026-11-26 | 2.1.0-dev.35 |  | Adds guided writing self-review to [Digitaltraining 1](testdaf-digital-practice.md#review-the-first-writing-responses-offline) and [Papiertraining 1](testdaf-paper-practice.md#review-the-first-handwritten-text-offline) | Compare the first final text with prompt-specific evidence, practise one repair and export the learner's own observations for coach review. |
 | 2026-11-25 | 2.1.0-dev.34 |  | Adds [Papiertraining 1 receptive review](testdaf-paper-practice.md#check-the-first-transferred-answers-offline) from the existing practice keys | The screen review uses first final transferred choices for local counts and preserves both P3 working versions. Paper-mode learners compare their own originals. Record each exposed key. |
