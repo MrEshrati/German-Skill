@@ -9,7 +9,9 @@
   <script defer src="../testdaf-mini-run/forms.js"></script>
   <script defer src="../testdaf-rehearsal-review/reports.js"></script>
   <script defer src="rehearsals.js"></script>
+  <script defer src="results.js"></script>
   <script defer src="planner.js"></script>
+  <script defer src="results-ui.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -18,8 +20,69 @@
     <a href="../testdaf-mini-run/index.html">Kurztraining</a>
   </header>
   <main>
+    <section class="panel" aria-labelledby="goal-title">
+      <h1 id="goal-title">Mein TestDaF-Ziel</h1>
+      <p>Setzen Sie ein Mindestniveau pro Teil und halten Sie tatsächliche Prüfungsergebnisse getrennt von Ihren Übungen fest.</p>
+      <div class="setup-grid">
+        <label class="field">Geplanter Prüfungstermin (optional)
+          <input id="exam-date" type="date">
+        </label>
+        <label class="field">Zusätzlich gewünschte Mindestanzahl TDN 5
+          <select id="minimum-fives"><option value="0">Keine zusätzliche Vorgabe</option><option value="1">1 Teil</option><option value="2">2 Teile</option><option value="3">3 Teile</option><option value="4">4 Teile</option></select>
+        </label>
+      </div>
+      <label class="field">Zielgrundlage oder Studiengang (optional)
+        <input id="target-reference" type="text">
+      </label>
+      <label class="field">Prüfungsergebnis für die Planung auswählen
+        <select id="selected-result"></select>
+      </label>
+      <div id="goal-grid" class="table"></div>
+      <p id="result-status" role="status" class="notice"></p>
+      <p id="result-source-note" class="notice" hidden></p>
+      <p class="notice">Vergleichen Sie hier eingetragene TDN-Werte. Für die Echtheit des Dokuments, die Hochschulzulassung und die zukünftige Leistung sind gesonderte Nachweise erforderlich.</p>
+      <div class="actions">
+        <button id="add-result" type="button" class="quiet">Prüfungsergebnis eintragen</button>
+        <button id="edit-result" type="button" class="quiet" disabled>Ausgewählten Eintrag bearbeiten</button>
+      </div>
+      <section id="result-editor" class="result-editor" aria-labelledby="result-editor-title" hidden>
+        <h2 id="result-editor-title">Prüfungsergebnis eintragen</h2>
+        <div class="setup-grid">
+          <label class="field">Prüfungsformat des Ergebnisses
+            <select id="result-format"><option value="digital">Digital</option><option value="paper">Papierbasiert</option></select>
+          </label>
+          <label class="field">Ergebnisart
+            <select id="result-kind"></select>
+          </label>
+          <label class="field">Herkunft des Ergebnisses
+            <select id="result-evidence"></select>
+          </label>
+          <label class="field"><span id="result-date-label">Prüfungsdatum</span>
+            <input id="result-date" type="date">
+          </label>
+        </div>
+        <label class="field">Persönlicher Dokument- oder Portalverweis (optional bei eigener Angabe)
+          <input id="result-source" type="text" placeholder="z. B. Zertifikat_November.pdf">
+        </label>
+        <p class="notice">Tragen Sie nur TDN-Werte aus dem tatsächlichen Ergebnis ein. Bewahren Sie die Unterlagen separat auf. Zugangsdaten und Teilnehmendennummern werden hier nicht benötigt.</p>
+        <div id="result-levels" class="result-fields"></div>
+        <section id="result-section-dates" hidden>
+          <p class="notice">Übertragen Sie die Prüfungstermine aus dem bereits ausgestellten kombinierten Zertifikat.</p>
+          <div id="result-dates" class="result-fields"></div>
+        </section>
+        <p id="result-error" role="status" class="notice" hidden></p>
+        <div class="actions">
+          <button id="store-result" type="button">Eintrag übernehmen</button>
+          <button id="cancel-result" type="button" class="quiet">Abbrechen</button>
+        </div>
+      </section>
+      <details id="result-history" hidden>
+        <summary>Alle eingetragenen Prüfungsergebnisse</summary>
+        <div id="result-history-grid" class="table"></div>
+      </details>
+    </section>
     <section class="panel" aria-labelledby="history-title">
-      <h1 id="history-title">Meine Lernplanung</h1>
+      <h2 id="history-title">Meine Lernplanung</h2>
       <p>Planen Sie mit Ihren bisherigen Kurztraining-, Digitaltraining- und Papiertraining-Protokollen. Ergänzen Sie Aufgaben oder Quellen, die Sie außerhalb der Übungen kennengelernt haben. Dateien und Angaben bleiben lokal in diesem Fenster.</p>
       <div class="setup-grid">
         <label class="field">Übungs- und Sammelprotokolle hinzufügen (.md)

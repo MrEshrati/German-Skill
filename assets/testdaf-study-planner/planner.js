@@ -2,6 +2,7 @@
 
 const StudyPlanner = (() => {
   const longer = typeof module !== "undefined" ? require("./rehearsals.js") : LongStudyReports;
+  const resultTracker = typeof module !== "undefined" ? require("./results.js") : TestDaFResults;
   const forms = ["A", "B", "C"];
   const sections = ["Lesen", "Hören", "Schreiben", "Sprechen"];
   const statuses = ["Nicht gewählt", "Nicht begonnen", "Nicht vollständig", "Phasen abgeschlossen"];
@@ -14,7 +15,11 @@ const StudyPlanner = (() => {
 
   function initial() {
     return { version: 1, mode: "digital", minutes: 60, priority: "", reserve: "", manual: [], reports: [],
-      observations: Object.fromEntries(sections.map(section => [section, ""])) };
+      observations: Object.fromEntries(sections.map(section => [section, ""])), ...resultTracker.defaults() };
+  }
+
+  function restoreState(state) {
+    return { ...resultTracker.defaults(), ...state };
   }
 
   function oneIndex(lines, heading) {
@@ -106,7 +111,7 @@ const StudyPlanner = (() => {
         !["", ...sections].includes(state.priority) || !["", ...forms].includes(state.reserve) ||
         !Array.isArray(state.manual) || !state.manual.every(id => knownIds.includes(id)) ||
         !state.observations || !sections.every(section => typeof state.observations[section] === "string") ||
-        !Array.isArray(state.reports)) return false;
+        !Array.isArray(state.reports) || !resultTracker.validState(restoreState(state))) return false;
     return state.reports.every(report => {
       if (!(report && typeof report.name === "string" && typeof report.id === "string" && validMode(report.mode) && Number.isFinite(Date.parse(report.start)) &&
       (report.end === "Offen – Zwischenstand" || (Number.isFinite(Date.parse(report.end)) && Date.parse(report.end) >= Date.parse(report.start))) &&
@@ -168,16 +173,21 @@ const StudyPlanner = (() => {
     const used = Object.fromEntries(forms.map(form => [form, sections.filter(section => exposure(state, form, section).known).length]));
     const hasComplete = section => state.reports.some(report => report.mode === state.mode && report.phases[section] === "Phasen abgeschlossen" &&
       !(report.form === "Papiertraining 1" && ["Lesen", "Hören"].includes(section) && report.delivery !== "Papier"));
-    const order = [...sections].sort((a, b) => Number(b === state.priority) - Number(a === state.priority) || Number(hasComplete(a)) - Number(hasComplete(b)));
+    const result = resultTracker.selected(state);
+    const comparison = result && resultTracker.compare(result, state.targets, state.minimumFives);
+    const belowTarget = section => comparison?.rows.some(row => row.section === section && row.status === "unter Ziel") || false;
+    const order = [...sections].sort((a, b) => Number(b === state.priority) - Number(a === state.priority) ||
+      Number(belowTarget(b)) - Number(belowTarget(a)) || Number(hasComplete(a)) - Number(hasComplete(b)));
     let remaining = state.minutes;
     const rows = order.map(section => {
       const form = forms.filter(form => form !== state.reserve && !exposure(state, form, section).known)
         .sort((a, b) => used[b] - used[a])[0];
       const minutes = budgets[state.mode][sections.indexOf(section)];
-      if (!form) return { section, minutes: 0, needsMaterial: true, reason: "Kein ungenutzter, unreservierter Kurztraining-Teil erfasst. Neues Material auswählen." };
-      if (minutes > remaining) return { section, minutes: 0, reason: `Für einen vollständigen Block sind etwa ${minutes} Minuten nötig. In die nächste Einheit übernehmen.` };
+      const gap = belowTarget(section) ? "Im ausgewählten Ergebnis unter dem Mindestziel. " : "";
+      if (!form) return { section, minutes: 0, needsMaterial: true, reason: gap + "Kein ungenutzter, unreservierter Kurztraining-Teil erfasst. Neues Material auswählen." };
+      if (minutes > remaining) return { section, minutes: 0, reason: `${gap}Für einen vollständigen Block sind etwa ${minutes} Minuten nötig. In die nächste Einheit übernehmen.` };
       remaining -= minutes;
-      return { section, form, minutes, reason: "Vor dem Start prüfen, ob Aufgabe und Quellen noch unbekannt sind." };
+      return { section, form, minutes, reason: gap + "Vor dem Start prüfen, ob Aufgabe und Quellen noch unbekannt sind." };
     });
     return { rows, used: state.minutes - remaining, remaining };
   }
@@ -192,12 +202,36 @@ const StudyPlanner = (() => {
   }
 
   function handoff(state) {
+    state = restoreState(state);
     const schedule = plan(state);
     const lines = ["# TestDaF · Lernplan und Übungsstand", "",
       `- Arbeitsweise · ${state.mode === "digital" ? "Digital" : "Papiernah"}`,
       `- Verlässliche Lernzeit · ${state.minutes} Minuten`, `- Gewählte Priorität · ${state.priority || "Noch offen"}`,
       `- Reservierte Form · ${state.reserve || "Keine"}`, "",
-      "## Bisherige Quellen", "", "| Teil | A | B | C |", "| --- | --- | --- | --- |"];
+      "## Persönliches Ziel und eingetragene Prüfungsergebnisse", "",
+      `- Zieltermin · ${state.examDate || "Offen"}`,
+      `- Zielgrundlage · ${markdownCell(state.targetReference)}`,
+      `- Mindestanzahl TDN 5 zusätzlich · ${state.minimumFives}`, "",
+      "| Teil | Gewünschtes Mindestniveau | Ausgewähltes berichtetes Ergebnis | Vergleich |", "| --- | --- | --- | --- |"];
+    const selected = resultTracker.selected(state);
+    const comparison = resultTracker.compare(selected, state.targets, state.minimumFives);
+    for (const row of comparison.rows) lines.push(`| ${row.section} | TDN ${row.target} | ${resultTracker.labelLevel(row.level)} | ${row.status} |`);
+    if (selected) {
+      lines.push("", `Ausgewähltes Ergebnis · ${resultTracker.labelRecord(selected)} · ${resultTracker.evidence[selected.evidence]}.`,
+        `Vergleich der eingetragenen Werte · ${comparison.overall}.`, `Dokumentverweis · ${markdownCell(selected.source)}.`);
+      if (state.minimumFives) lines.push(`Zusätzlicher TDN-5-Vergleich · ${comparison.fives} eingetragen · ${comparison.distribution}.`);
+      if (selected.sectionDates) lines.push(`Prüfungstermine der Teile · ${sections.map(section => `${section} ${selected.sectionDates[section]}`).join(" · ")}.`);
+    } else lines.push("", "Noch kein Prüfungsergebnis für die Planung ausgewählt.");
+    lines.push("", "Die eingetragenen Werte stammen aus der eigenen Angabe zum jeweiligen Ergebnis. Die Echtheit, Annahme durch eine Hochschule und zukünftige Leistung bleiben gesondert zu prüfen.");
+    if (state.resultRecords.length) {
+      lines.push("", "| Ergebnisdatensatz | Quelle | Lesen | Hören | Schreiben | Sprechen |", "| --- | --- | --- | --- | --- | --- |");
+      for (const record of state.resultRecords) {
+        lines.push(`| ${markdownCell(resultTracker.labelRecord(record) + " · " + resultTracker.evidence[record.evidence])} | ${markdownCell(record.source)} | ${sections.map(section => resultTracker.labelLevel(record.levels[section])).join(" | ")} |`);
+        if (record.sectionDates) lines.push(`| Prüfungstermine | — | ${sections.map(section => record.sectionDates[section]).join(" | ")} |`);
+      }
+    }
+    lines.push("",
+      "## Bisherige Quellen", "", "| Teil | A | B | C |", "| --- | --- | --- | --- |");
     for (const section of sections) {
       const cells = forms.map(form => {
         const status = exposure(state, form, section);
@@ -239,7 +273,7 @@ const StudyPlanner = (() => {
     return lines.join("\n") + "\n";
   }
 
-  return { forms, longForms, sections, initial, validMinutes, parse, parseFile, mergeReports, validateState, exposure, latest, longCoverage, formLabel, modeLabel, deliveryLabel, priorSuggestion, plan, taskId, taskUrl, handoff };
+  return { forms, longForms, sections, initial, restoreState, validMinutes, parse, parseFile, mergeReports, validateState, exposure, latest, longCoverage, formLabel, modeLabel, deliveryLabel, priorSuggestion, plan, taskId, taskUrl, handoff };
 })();
 
 if (typeof module !== "undefined") module.exports = StudyPlanner;

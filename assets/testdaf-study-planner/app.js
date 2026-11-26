@@ -168,6 +168,7 @@ function refresh() {
   renderExposure();
   renderHistory();
   renderLongCoverage();
+  refreshResults();
   renderPlan();
 }
 
@@ -206,7 +207,8 @@ byId("restore").addEventListener("change", async event => {
     const loaded = JSON.parse(await file.text());
     if (generation !== readGeneration) return;
     if (!StudyPlanner.validateState(loaded)) throw new Error("Invalid study record");
-    state = loaded;
+    state = StudyPlanner.restoreState(loaded);
+    resetResultEditor();
     showImport(`Lernstand geladen · ${state.reports.length} Protokolle.`);
     refresh();
   } catch {
@@ -235,4 +237,5 @@ function download(text, filename, type) {
 byId("save-plan").addEventListener("click", () => download(JSON.stringify(state, null, 2) + "\n", "testdaf-lernstand.json", "application/json"));
 byId("save-handoff").addEventListener("click", () => download(StudyPlanner.handoff(state), "testdaf-lernplan.md", "text/markdown;charset=utf-8"));
 
+initializeResultsUI();
 refresh();
