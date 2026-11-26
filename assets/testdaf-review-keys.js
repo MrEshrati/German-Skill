@@ -69,3 +69,52 @@ function addRehearsalReviewControl(panel, title, confirmations, load, show, word
     }
   });
 }
+
+function showReviewMaterial(panel, task) {
+  const material = add("details", panel);
+  add("summary", material, "Aufgabenstellung und Quellen erneut ansehen");
+  if (task.guidance) appendMarked(add("p", material), task.guidance);
+  const showParts = parts => {
+    for (const part of parts) {
+      if (part.startsWith("## ")) add("h3", material, part.slice(3));
+      else appendMarked(add("p", material), part);
+    }
+  };
+  showParts(task.source);
+  if (task.table) renderTable(material, task.table);
+  if (task.caption) add("p", material, task.caption);
+  showParts(task.following || []);
+  return material;
+}
+
+function showReviewChecklist(panel, guide, review, changed, levels, noteText) {
+  const list = add("ol", panel, "", "review-items");
+  guide.checks.forEach((check, index) => {
+    const item = add("li", list);
+    add("strong", item, check.name);
+    add("p", item, check.evidence);
+    add("p", item, "Übung · " + check.repair);
+    const label = add("label", item, "Selbstbeurteilung · " + check.name, "field");
+    const select = add("select", label);
+    for (const level of levels) add("option", select, level).value = level;
+    select.addEventListener("change", () => {
+      review.checks[index].status = select.value;
+      changed();
+    });
+  });
+  const priorityLabel = add("label", panel, "Meine Priorität für die nächste Übung", "field");
+  const priority = add("select", priorityLabel);
+  add("option", priority, "Noch offen").value = "";
+  for (const check of guide.checks) add("option", priority, check.name).value = check.name;
+  priority.addEventListener("change", () => {
+    review.priority = priority.value;
+    changed();
+  });
+  const noteLabel = add("label", panel, noteText, "field");
+  const note = add("input", noteLabel);
+  note.type = "text";
+  note.addEventListener("input", () => {
+    review.note = note.value;
+    changed();
+  });
+}

@@ -11,6 +11,8 @@ if (window.SPEAKING_TASKS) {
     storageNotice: "Wählen Sie je Aufgabe die Browseraufnahme oder ein separates Gerät. Im Browser beginnt die Aufnahme erst nach der Antwortaufforderung. Laden Sie die Originaldateien und das Protokoll vor dem Schließen herunter.",
     readyNotice: () => "Wählen Sie die Aufnahmemethode, um die Aufgabe zu öffnen.",
     ...speakingControls,
+    review: SpeakingReview.render,
+    describeReview: SpeakingReview.describe,
     completionNotice: "Laden Sie die Originalaufnahmen und das Protokoll herunter.",
     finalNotes: "Dateinamen, Zeitmarken, Hörbarkeit und weitere Bedingungen (optional)",
   });

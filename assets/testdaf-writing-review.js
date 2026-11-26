@@ -37,19 +37,7 @@ const WritingReview = (() => {
 
   function showOriginal(panel, entry) {
     const { record, paper } = entry;
-    const material = add("details", panel);
-    add("summary", material, "Aufgabenstellung und Quellen erneut ansehen");
-    if (record.task.guidance) appendMarked(add("p", material), record.task.guidance);
-    for (const part of record.task.source) {
-      if (part.startsWith("## ")) add("h3", material, part.slice(3));
-      else appendMarked(add("p", material), part);
-    }
-    if (record.task.table) renderTable(material, record.task.table);
-    if (record.task.caption) add("p", material, record.task.caption);
-    for (const part of record.task.following || []) {
-      if (part.startsWith("## ")) add("h3", material, part.slice(3));
-      else appendMarked(add("p", material), part);
-    }
+    showReviewMaterial(panel, record.task);
     if (paper) {
       add("p", panel, "Vergleichen Sie die folgenden Hinweise mit Ihren ersten handschriftlichen Seiten. Halten Sie Korrekturen getrennt fest.");
       if (record.pages) add("p", panel, "Dateinamen der Originalseiten · " + record.pages);
@@ -65,35 +53,7 @@ const WritingReview = (() => {
     showOriginal(panel, entry);
     add("h3", panel, guide.title);
     add("p", panel, "Suchen Sie für jeden Punkt einen Beleg im ersten Text. Wählen Sie danach eine Priorität für die nächste Übung.");
-    const list = add("ol", panel, "", "review-items");
-    guide.checks.forEach((check, index) => {
-      const item = add("li", list);
-      add("strong", item, check.name);
-      add("p", item, check.evidence);
-      add("p", item, "Übung · " + check.repair);
-      const label = add("label", item, "Selbstbeurteilung · " + check.name, "field");
-      const select = add("select", label);
-      for (const level of levels) add("option", select, level).value = level;
-      select.addEventListener("change", () => {
-        review.checks[index].status = select.value;
-        changed();
-      });
-    });
-    const priorityLabel = add("label", panel, "Meine Priorität für die nächste Übung", "field");
-    const priority = add("select", priorityLabel);
-    add("option", priority, "Noch offen").value = "";
-    for (const check of guide.checks) add("option", priority, check.name).value = check.name;
-    priority.addEventListener("change", () => {
-      review.priority = priority.value;
-      changed();
-    });
-    const noteLabel = add("label", panel, "Eigener Textbeleg, Seite oder nächster Schritt (optional)", "field");
-    const note = add("input", noteLabel);
-    note.type = "text";
-    note.addEventListener("input", () => {
-      review.note = note.value;
-      changed();
-    });
+    showReviewChecklist(panel, guide, review, changed, levels, "Eigener Textbeleg, Seite oder nächster Schritt (optional)");
     add("p", panel, "Übertragen Sie die gewählte Priorität anschließend auf eine neue Aufgabe mit unbekanntem Thema oder neuen Quellen.");
     const link = add("a", panel, "Weitere Schreibaufgaben zur Überprüfung");
     link.href = "../testdaf-writing-transfer/start.md";

@@ -210,7 +210,7 @@ const speakingControls = {
   showResults: showSpeakingResults,
   hasUnsavedFiles: results => results.some(record => record.audio && !record.downloaded),
   reset(results) {
-    for (const audio of content.querySelectorAll("audio")) audio.pause();
+    for (const audio of document.querySelectorAll("#content audio, #review audio")) audio.pause();
     for (const record of results) if (record.previewUrl) URL.revokeObjectURL(record.previewUrl);
   },
 };

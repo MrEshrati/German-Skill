@@ -69,6 +69,12 @@ At the end of the [offline writing section](../assets/testdaf-digital-writing-ru
 
 Select **Im ersten Text belegt** when you can identify the relevant passage, **Nacharbeiten** for a gap and **Noch offen** while unsure. Choose one priority and record a passage or concrete next step. Complete a fresh task from the [writing transfer route](testdaf-writing-transfer.md) after the repair. Download the report again to include your self-review and guide exposure time. The learner's selections are formative observations. Confirm them from the actual writing in a coaching session. Keep the revised work separate from the original report. For a continuous rehearsal, wait until debrief to open the guides.
 
+### Review the first speaking recordings offline
+
+At the end of the [offline speaking section](../assets/testdaf-digital-speaking-run/index.html), open **Sprechen · Selbstcheck** for a submitted task. The runner requires a recorded response window and complete cue playback, including the contribution in D4 and D6. Listen to the complete first browser recording in the task panel or use the original file from your separate recorder. Confirm that the recording is audible and that the required spoken inputs were heard during the original attempt. Interrupted responses and partial browser recordings remain available for a coach's review of the surviving evidence.
+
+The guides cover the seven task demands, including D3 source summarisation, the D4 numerical contradiction and D6 attribution. Reopen the prompt and its delivered sources during the debrief. Each guide also includes checks for structure, language, register, pronunciation, fluency and use of the response time. Choose **In der ersten Aufnahme belegt**, **Nacharbeiten** or **Noch offen** for each check. Record one priority, a time reference or the next exercise. Save the report again after the review with the original audio files. The selections are the learner's own judgments. Use the [speaking transfer route](testdaf-speaking-transfer.md) or an unseen task of the matched type for a later independent recording.
+
 ## Private reading key
 
 ### D1 · Five gaps

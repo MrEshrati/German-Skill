@@ -53,6 +53,12 @@ After the [offline Schreiben and Sprechen runner](../assets/testdaf-paper-produc
 
 Record your own observations using the three available choices and select one priority for the next short repair. Add a page reference or a concrete next step, keep any rewritten passages on separate paper, and download the updated report. Attach the original pages for the coach. Use the [writing transfer route](testdaf-writing-transfer.md) to test the repaired move on a fresh prompt. For a continuous rehearsal, open the guide during the debrief.
 
+### Review the first speaking recordings offline
+
+At the end of the [offline Schreiben and Sprechen runner](../assets/testdaf-paper-productive-run/index.html), use **Sprechen · Selbstcheck** alongside the handwriting review. For an eligible submitted task, listen to the first browser recording or play the complete original on your separate device. Confirm audibility of the recording and the original response cue before opening the guide. If a task was interrupted or the recording is partial, share the surviving evidence and its conditions with the coach.
+
+The seven guides cover information requests, description, graph comparison, formal argument, advice and hypotheses. The P3 review focuses on the observed data and P6 on possible explanations and their limits. Both use the same familiar data within this practice form. For each task check the four suggested criteria against what you hear, choose a short repair and record a timestamp or external filename. Download the updated report and preserve the recordings. Use the [speaking transfer route](testdaf-speaking-transfer.md) or another unseen task for the next independent check.
+
 ## Private reading key
 
 ### Aufgabe 1 · Matching

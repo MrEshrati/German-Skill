@@ -74,8 +74,11 @@ if (window.PAPER_PRODUCTIVE_TASKS) {
     prepare: task => task.kind === "writing" ? preparePaperWriting(task) : prepareSpeaking(task),
     endTask: finishPaperProductive,
     describe: describePaperProductive,
-    review: WritingReview.render,
-    describeReview: WritingReview.describe,
+    review(attempt, section, changed) {
+      WritingReview.render(attempt, section, changed);
+      SpeakingReview.render(attempt, section, changed);
+    },
+    describeReview: attempt => [...WritingReview.describe(attempt), ...SpeakingReview.describe(attempt)],
     describeDraft(record) {
       if (record.stage !== "handoff") return [];
       return ["Schreibzeit beendet · " + record.writingOutcome, "", record.pages || "Dateinamen noch offen."];
