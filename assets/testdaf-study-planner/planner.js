@@ -1,6 +1,7 @@
 "use strict";
 
 const StudyPlanner = (() => {
+  const longer = typeof module !== "undefined" ? require("./rehearsals.js") : LongStudyReports;
   const forms = ["A", "B", "C"];
   const sections = ["Lesen", "Hören", "Schreiben", "Sprechen"];
   const statuses = ["Nicht gewählt", "Nicht begonnen", "Nicht vollständig", "Phasen abgeschlossen"];
@@ -9,6 +10,7 @@ const StudyPlanner = (() => {
   const validMode = value => Object.hasOwn(budgets, value);
   const taskId = (form, section) => `${form}-${section}`;
   const knownIds = forms.flatMap(form => sections.map(section => taskId(form, section)));
+  const longForms = Object.keys(longer.layouts);
 
   function initial() {
     return { version: 1, mode: "digital", minutes: 60, priority: "", reserve: "", manual: [], reports: [],
@@ -93,19 +95,28 @@ const StudyPlanner = (() => {
     return [...unique.values()];
   }
 
+  function parseFile(name, text) {
+    if (/^\uFEFF?# (?:Digitaltraining 1|Papiertraining 1|Sammelprotokoll) · /.test(text)) return longer.parse(name, text);
+    const report = parse(name, text);
+    return report.issue ? { reports: [], issues: [`${name} · ${report.issue}`] } : { reports: [report], issues: [] };
+  }
+
   function validateState(state) {
     if (!state || state.version !== 1 || !validMode(state.mode) || !validMinutes(state.minutes) ||
         !["", ...sections].includes(state.priority) || !["", ...forms].includes(state.reserve) ||
         !Array.isArray(state.manual) || !state.manual.every(id => knownIds.includes(id)) ||
         !state.observations || !sections.every(section => typeof state.observations[section] === "string") ||
         !Array.isArray(state.reports)) return false;
-    return state.reports.every(report => report && typeof report.name === "string" && typeof report.id === "string" && /^[0-9TZ.\-]+$/.test(report.id) &&
-      forms.includes(report.form) && validMode(report.mode) && /^[0-9a-f]{12}$/.test(report.materialId) &&
-      ["Alle vier Teile", ...sections].includes(report.scope) && Number.isFinite(Date.parse(report.start)) &&
+    return state.reports.every(report => {
+      if (!(report && typeof report.name === "string" && typeof report.id === "string" && validMode(report.mode) && Number.isFinite(Date.parse(report.start)) &&
       (report.end === "Offen – Zwischenstand" || (Number.isFinite(Date.parse(report.end)) && Date.parse(report.end) >= Date.parse(report.start))) &&
       report.phases && sections.every(section => statuses.includes(report.phases[section])) &&
-      sections.every(section => ((report.scope !== "Alle vier Teile" && report.scope !== section) === (report.phases[section] === "Nicht gewählt"))) &&
-      report.priorities && ["Schreiben", "Sprechen"].every(section => report.priorities[section] === undefined || typeof report.priorities[section] === "string"));
+      report.priorities && ["Schreiben", "Sprechen"].every(section => report.priorities[section] === undefined || typeof report.priorities[section] === "string"))) return false;
+      if (longForms.includes(report.form)) return longer.validate(report);
+      return forms.includes(report.form) && /^[0-9TZ.\-]+$/.test(report.id) && /^[0-9a-f]{12}$/.test(report.materialId) &&
+        ["Alle vier Teile", ...sections].includes(report.scope) &&
+        sections.every(section => ((report.scope !== "Alle vier Teile" && report.scope !== section) === (report.phases[section] === "Nicht gewählt")));
+    });
   }
 
   function exposure(state, form, section) {
@@ -117,8 +128,33 @@ const StudyPlanner = (() => {
   }
 
   function latest(state, section) {
+    const completed = report => Object.values(report.tasks || {}).filter(longer.submitted).length;
     return state.reports.filter(report => ["Nicht vollständig", "Phasen abgeschlossen"].includes(report.phases[section]))
-      .sort((a, b) => Date.parse(b.start) - Date.parse(a.start) || Number(b.phases[section] === "Phasen abgeschlossen") - Number(a.phases[section] === "Phasen abgeschlossen"))[0];
+      .sort((a, b) => Date.parse(b.start) - Date.parse(a.start) ||
+        Number(b.phases[section] === "Phasen abgeschlossen") - Number(a.phases[section] === "Phasen abgeschlossen") ||
+        Number(b.end !== "Offen – Zwischenstand") - Number(a.end !== "Offen – Zwischenstand") || completed(b) - completed(a))[0];
+  }
+
+  function longCoverage(state, form, section) {
+    const reports = state.reports.filter(report => report.form === form && report.phases[section] !== "Nicht gewählt");
+    const attempted = reports.filter(report => ["Nicht vollständig", "Phasen abgeschlossen"].includes(report.phases[section]));
+    const report = latest({ reports: attempted }, section) || reports.sort((a, b) => Date.parse(b.start) - Date.parse(a.start))[0];
+    if (!report) return undefined;
+    const keys = longer.layouts[form][report.scope][section];
+    return { report, completed: keys.filter(key => longer.submitted(report.tasks[key])).length, total: keys.length };
+  }
+
+  function formLabel(report) {
+    return forms.includes(report.form) ? `Kurztraining ${report.form}` : report.form;
+  }
+
+  function modeLabel(report) {
+    const delivery = deliveryLabel(report);
+    return (report.mode === "digital" ? "Digital" : "Papiernah") + (delivery ? ` · ${delivery}` : "");
+  }
+
+  function deliveryLabel(report) {
+    return report.delivery || (report.form === "Papiertraining 1" && report.scope === "Lesen und Hören" ? "Durchführung offen" : "");
   }
 
   function priorSuggestion(state, section) {
@@ -130,7 +166,8 @@ const StudyPlanner = (() => {
 
   function plan(state) {
     const used = Object.fromEntries(forms.map(form => [form, sections.filter(section => exposure(state, form, section).known).length]));
-    const hasComplete = section => state.reports.some(report => report.mode === state.mode && report.phases[section] === "Phasen abgeschlossen");
+    const hasComplete = section => state.reports.some(report => report.mode === state.mode && report.phases[section] === "Phasen abgeschlossen" &&
+      !(report.form === "Papiertraining 1" && ["Lesen", "Hören"].includes(section) && report.delivery !== "Papier"));
     const order = [...sections].sort((a, b) => Number(b === state.priority) - Number(a === state.priority) || Number(hasComplete(a)) - Number(hasComplete(b)));
     let remaining = state.minutes;
     const rows = order.map(section => {
@@ -156,7 +193,7 @@ const StudyPlanner = (() => {
 
   function handoff(state) {
     const schedule = plan(state);
-    const lines = ["# TestDaF · Lernplan und Kurztraining-Stand", "",
+    const lines = ["# TestDaF · Lernplan und Übungsstand", "",
       `- Arbeitsweise · ${state.mode === "digital" ? "Digital" : "Papiernah"}`,
       `- Verlässliche Lernzeit · ${state.minutes} Minuten`, `- Gewählte Priorität · ${state.priority || "Noch offen"}`,
       `- Reservierte Form · ${state.reserve || "Keine"}`, "",
@@ -168,11 +205,23 @@ const StudyPlanner = (() => {
       });
       lines.push(`| ${section} | ${cells.join(" | ")} |`);
     }
-    lines.push("", "Vor dem nächsten Versuch bekannte Gesprächsthemen, Texte, Aufnahmen und Lösungen prüfen. Das Sprechsignal ist in A–C gleich.",
+    lines.push("", "Vor dem nächsten Versuch bekannte Gesprächsthemen, Texte, Aufnahmen und Lösungen prüfen. Das Sprechsignal ist in A–C gleich.");
+    if (state.reports.some(report => longForms.includes(report.form))) {
+      lines.push("", "## Längere Übungsprotokolle", "", "| Teil | Digitaltraining 1 | Papiertraining 1 |", "| --- | --- | --- |");
+      for (const section of sections) {
+        const cells = longForms.map(form => {
+          const result = longCoverage(state, form, section);
+          const delivery = result && deliveryLabel(result.report);
+          return result ? `${result.completed} von ${result.total} Phasen abgegeben · ${result.report.start.slice(0, 10)}${delivery ? " · " + delivery : ""}` : "Kein Protokoll";
+        });
+        lines.push(`| ${section} | ${cells.map(markdownCell).join(" | ")} |`);
+      }
+    }
+    lines.push(
       "", "## Letzter dokumentierter Stand", "", "| Teil | Letzter Versuch | Eigener oder Coach-Befund | Selbstpriorität aus Protokoll |", "| --- | --- | --- | --- |");
     for (const section of sections) {
       const report = latest(state, section);
-      lines.push(`| ${section} | ${markdownCell(report ? `${report.form} · ${report.mode === "digital" ? "Digital" : "Papiernah"} · ${report.start} · ${report.phases[section]} · ${report.name}` : "Noch kein Protokoll")} | ${markdownCell(state.observations[section])} | ${markdownCell(priorSuggestion(state, section).join(" / "))} |`);
+      lines.push(`| ${section} | ${markdownCell(report ? `${formLabel(report)} · ${modeLabel(report)} · ${report.start} · ${report.phases[section]} · ${report.name}` : "Noch kein Protokoll")} | ${markdownCell(state.observations[section])} | ${markdownCell(priorSuggestion(state, section).join(" / "))} |`);
     }
     lines.push("", "## Nächste Lerneinheit", "", "| Teil | Geplante Aufgabe | Minuten | Nächster Schritt |", "| --- | --- | ---: | --- |");
     for (const row of schedule.rows) lines.push(`| ${row.section} | ${row.form ? `Kurztraining ${row.form} · ${row.section}` : "Offen"} | ${row.minutes} | ${row.reason} |`);
@@ -180,12 +229,17 @@ const StudyPlanner = (() => {
       "Die Zeiten sind Planungswerte. Bestätigen Sie die Frische der Quellen, bewahren Sie den ersten Versuch und getrennte Überarbeitungen auf, und prüfen Sie die Befunde mit dem Coach. Die Protokolle und Originale bleiben separate Dateien.");
     if (state.reports.length) {
       lines.push("", "## Erfasste Protokolle", "", "| Datei | Form und Arbeitsweise | Umfang | Material-ID | Beginn |", "| --- | --- | --- | --- | --- |");
-      for (const report of state.reports) lines.push(`| ${markdownCell(report.name)} | ${report.form} · ${report.mode === "digital" ? "Digital" : "Papiernah"} | ${report.scope} | ${report.materialId} | ${report.start} |`);
+      for (const report of state.reports) lines.push(`| ${markdownCell(report.name)} | ${markdownCell(formLabel(report) + " · " + modeLabel(report))} | ${report.scope} | ${report.materialId || "—"} | ${report.start} |`);
+      for (const report of state.reports.filter(report => longForms.includes(report.form))) {
+        lines.push("", `- ${markdownCell(report.name)} · Versuchs-ID ${report.id} · ${Object.entries(report.tasks).map(([key, value]) => key + " " + value).join(" · ")}`);
+        if (report.reviewed.length) lines.push(`  - Geöffnete Lösungen oder Leitfäden · ${report.reviewed.join(", ")}`);
+        if (report.recordings.length) lines.push(`  - Verzeichnete Originalaufnahmen · ${report.recordings.map(markdownCell).join(", ")}`);
+      }
     }
     return lines.join("\n") + "\n";
   }
 
-  return { forms, sections, initial, validMinutes, parse, mergeReports, validateState, exposure, latest, priorSuggestion, plan, taskId, taskUrl, handoff };
+  return { forms, longForms, sections, initial, validMinutes, parse, parseFile, mergeReports, validateState, exposure, latest, longCoverage, formLabel, modeLabel, deliveryLabel, priorSuggestion, plan, taskId, taskUrl, handoff };
 })();
 
 if (typeof module !== "undefined") module.exports = StudyPlanner;

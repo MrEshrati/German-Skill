@@ -11,6 +11,11 @@ summary { cursor: pointer; color: #154d53; }
 #exposure-grid table { min-width: 34rem; }
 #exposure-grid th { vertical-align: top; font-weight: 650; }
 #exposure-grid td { vertical-align: top; min-width: 9rem; }
+#long-grid table { min-width: 30rem; }
+#long-grid td, #long-grid th { vertical-align: top; }
+#long-grid td p { font-size: .86rem; margin: .2rem 0; overflow-wrap: anywhere; }
+.report-evidence { margin-top: .35rem; font-size: .87rem; }
+.report-evidence li + li { margin-top: .2rem !important; }
 .exposure-status { font-size: .88rem; display: block; margin-bottom: .4rem; }
 .exposure-status[data-known=true] { color: #154d53; font-weight: 650; }
 .exposure-status + .check { font-size: .83rem; }
@@ -29,4 +34,9 @@ summary { cursor: pointer; color: #154d53; }
 @media (max-width: 36rem) {
   main { width: calc(100% - 1.25rem); }
   .observations, .plan-grid { grid-template-columns: 1fr; }
+  #long-grid table { min-width: 0; }
+  #long-grid thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #long-grid tbody tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #long-grid tbody th { grid-column: 1 / -1; }
+  #long-grid td::before { content: attr(data-form); display: block; font-weight: 650; font-size: .8rem; margin-bottom: .4rem; }
 }

@@ -1,7 +1,7 @@
 "use strict";
 
 const byId = id => document.getElementById(id);
-const { forms, sections } = StudyPlanner;
+const { forms, longForms, sections } = StudyPlanner;
 let state = StudyPlanner.initial();
 let readGeneration = 0;
 
@@ -65,8 +65,20 @@ function renderHistory() {
   if (!state.reports.length) add("li", list, "Noch kein Protokoll.");
   for (const report of state.reports) {
     const type = report.end === "Offen – Zwischenstand" ? "Zwischenstand" : "Abschlussprotokoll";
-    const row = add("li", list, `${report.name} · Form ${report.form} · ${report.mode === "digital" ? "Digital" : "Papiernah"} · ${report.scope} · ${type}`);
-    if (report.materialId !== MINI_FORMS[report.form].materialId) add("span", row, " · Frühere Materialversion");
+    const row = add("li", list, `${report.name} · ${StudyPlanner.formLabel(report)} · ${StudyPlanner.modeLabel(report)} · ${report.scope} · ${type}`);
+    if (forms.includes(report.form) && report.materialId !== MINI_FORMS[report.form].materialId) add("span", row, " · Frühere Materialversion");
+    if (longForms.includes(report.form)) {
+      const detail = add("details", row, "", "report-evidence");
+      add("summary", detail, "Aufgaben und Originaldateien · " + report.id);
+      const tasks = add("ul", detail);
+      for (const [key, outcome] of Object.entries(report.tasks)) add("li", tasks, `${key} · ${outcome}`);
+      if (report.reviewed.length) add("p", detail, "Geöffnete Lösungen oder Leitfäden · " + report.reviewed.join(", "));
+      if (report.recordings.length) {
+        add("p", detail, "Verzeichnete Originalaufnahmen");
+        const list = add("ul", detail);
+        for (const name of report.recordings) add("li", list, name);
+      }
+    }
   }
   const observations = byId("observations");
   observations.replaceChildren();
@@ -74,13 +86,41 @@ function renderHistory() {
     const card = add("section", observations, "", "observation");
     add("h3", card, section);
     const report = StudyPlanner.latest(state, section);
-    add("p", card, report ? `Form ${report.form} · ${report.mode === "digital" ? "Digital" : "Papiernah"} · ${report.start.slice(0, 10)} · ${report.phases[section]} · ${report.name}` : "Noch kein Protokoll für diesen Teil.", "notice");
+    add("p", card, report ? `${StudyPlanner.formLabel(report)} · ${StudyPlanner.modeLabel(report)} · ${report.start.slice(0, 10)} · ${report.phases[section]} · ${report.name}` : "Noch kein Protokoll für diesen Teil.", "notice");
     const suggestions = StudyPlanner.priorSuggestion(state, section);
     if (suggestions.length) add("p", card, "Selbstpriorität aus Protokoll · " + suggestions.join(" / "));
     const label = add("label", card, `Eigener oder Coach-Befund · ${section}`, "field");
     const input = add("textarea", label, "", "short");
     input.value = state.observations[section];
     input.addEventListener("input", () => { state.observations[section] = input.value; });
+  }
+}
+
+function renderLongCoverage() {
+  const container = byId("long-coverage");
+  container.hidden = !state.reports.some(report => longForms.includes(report.form));
+  const grid = byId("long-grid");
+  grid.replaceChildren();
+  if (container.hidden) return;
+  const table = add("table", grid);
+  table.setAttribute("aria-label", "Abgegebene Phasen der längeren Übungen");
+  const header = add("tr", add("thead", table));
+  for (const label of ["Teil", ...longForms]) add("th", header, label).scope = "col";
+  const tbody = add("tbody", table);
+  for (const section of sections) {
+    const row = add("tr", tbody);
+    add("th", row, section).scope = "row";
+    for (const form of longForms) {
+      const cell = add("td", row);
+      cell.dataset.form = form;
+      const result = StudyPlanner.longCoverage(state, form, section);
+      if (!result) { add("p", cell, "Kein Protokoll"); continue; }
+      add("strong", cell, `${result.completed} von ${result.total} Phasen abgegeben`);
+      add("p", cell, `${result.report.start.slice(0, 10)} · ${result.report.phases[section]}`);
+      const delivery = StudyPlanner.deliveryLabel(result.report);
+      if (delivery) add("p", cell, delivery);
+      add("p", cell, "Versuchs-ID " + result.report.id, "notice");
+    }
   }
 }
 
@@ -127,6 +167,7 @@ function refresh() {
   for (const field of ["mode", "minutes", "priority", "reserve"]) byId(field).value = state[field];
   renderExposure();
   renderHistory();
+  renderLongCoverage();
   renderPlan();
 }
 
@@ -145,14 +186,14 @@ byId("reports").addEventListener("change", async event => {
   if (!files.length) return;
   showImport("Protokolle werden gelesen.");
   const parsed = await Promise.all(files.map(async file => {
-    try { return StudyPlanner.parse(file.name, await file.text()); }
-    catch { return { name: file.name, issue: "Datei konnte nicht gelesen werden." }; }
+    try { return StudyPlanner.parseFile(file.name, await file.text()); }
+    catch { return { reports: [], issues: [`${file.name} · Datei konnte nicht gelesen werden.`] }; }
   }));
   if (generation !== readGeneration) return;
   const before = state.reports.length;
-  state.reports = StudyPlanner.mergeReports(state.reports, parsed);
+  state.reports = StudyPlanner.mergeReports(state.reports, parsed.flatMap(result => result.reports));
   showImport(`${state.reports.length - before} neue Protokolle erfasst · ${state.reports.length} insgesamt.`,
-    parsed.filter(report => report.issue).map(report => `${report.name} · ${report.issue}`));
+    parsed.flatMap(result => result.issues));
   refresh();
 });
 

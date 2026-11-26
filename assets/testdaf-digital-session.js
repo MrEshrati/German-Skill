@@ -240,6 +240,10 @@ function complete() {
     add("a", actions, session.nextSection.label).href = rehearsalLink(session.nextSection.href);
   }
   add("a", actions, "Protokolle zusammenführen").href = rehearsalLink("../testdaf-rehearsal-review/index.html");
+  const planner = add("a", actions, "Lernplanung öffnen");
+  planner.href = "../testdaf-study-planner/index.html";
+  planner.target = "_blank";
+  planner.rel = "noopener";
   session.review?.(run, session.section, () => { exported = false; });
 }
 
@@ -258,6 +262,11 @@ function download(notes = "") {
     `- Beginn ${run.start.toISOString()}`, `- Ende ${run.end?.toISOString() || "Offener Zwischenstand"}`,
     ...(session.reportFiles?.(run.results) || []).map(name => "- Aufnahmedatei " + name),
     ...(session.describeRun?.(run) || []),
+    ...session.tasks.map(task => {
+      const record = run.results.find(result => result.task === task);
+      const state = record?.outcome || (current?.task === task ? "Offen" : "Nicht begonnen");
+      return `- Aufgabenstand · ${taskKey(task)} · ${state}`;
+    }),
     "", "## Arbeitsbedingungen und Vorwissen", "", run.notes || "Keine Angaben.", "",
   ];
   for (const record of run.results) {

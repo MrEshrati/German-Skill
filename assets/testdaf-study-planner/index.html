@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="../testdaf-mini-run/runner.css">
   <link rel="stylesheet" href="planner.css">
   <script defer src="../testdaf-mini-run/forms.js"></script>
+  <script defer src="../testdaf-rehearsal-review/reports.js"></script>
+  <script defer src="rehearsals.js"></script>
   <script defer src="planner.js"></script>
   <script defer src="app.js"></script>
 </head>
@@ -18,9 +20,9 @@
   <main>
     <section class="panel" aria-labelledby="history-title">
       <h1 id="history-title">Meine Lernplanung</h1>
-      <p>Planen Sie mit Ihren bisherigen Kurztraining-Protokollen. Ergänzen Sie Aufgaben oder Quellen, die Sie außerhalb des Runners kennengelernt haben. Dateien und Angaben bleiben lokal in diesem Fenster.</p>
+      <p>Planen Sie mit Ihren bisherigen Kurztraining-, Digitaltraining- und Papiertraining-Protokollen. Ergänzen Sie Aufgaben oder Quellen, die Sie außerhalb der Übungen kennengelernt haben. Dateien und Angaben bleiben lokal in diesem Fenster.</p>
       <div class="setup-grid">
-        <label class="field">Kurztraining-Protokolle hinzufügen (.md)
+        <label class="field">Übungs- und Sammelprotokolle hinzufügen (.md)
           <input id="reports" type="file" accept=".md,text/markdown" multiple>
         </label>
         <label class="field">Gespeicherten Lernstand laden (.json)
@@ -34,10 +36,15 @@
         <summary>Erfasste Protokolle</summary>
         <ul id="report-list"></ul>
       </details>
-      <h2>Bekannte Aufgaben und Quellen</h2>
+      <h2>Bekannte Kurztraining-Aufgaben und Quellen</h2>
       <p class="notice">Markieren Sie auch Aufgaben, deren Text, Audio oder Lösung Sie anderswo gesehen oder gehört haben. Eine begonnene Phase kann bereits Material offenbart haben.</p>
       <div id="exposure-grid" class="table"></div>
       <p id="cue-notice" class="notice" hidden>Das Sprechsignal ist in allen Kurztraining-Formen gleich. Prüfen Sie, ob Ihnen diese gemeinsame Instruktion bereits bekannt ist.</p>
+      <section id="long-coverage" aria-labelledby="long-title" hidden>
+        <h2 id="long-title">Längere Übungsprotokolle</h2>
+        <p class="notice">Die Übersicht zählt abgegebene Aufgabenphasen. Die Originaldateien werden für inhaltliche und sprachliche Rückmeldung weiterhin benötigt.</p>
+        <div id="long-grid" class="table"></div>
+      </section>
     </section>
 
     <section class="panel" aria-labelledby="plan-title">

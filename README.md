@@ -1,17 +1,17 @@
 # Coach German
 
-Current version: **2.1.0-dev.38** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0-dev.39** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-26**
 
-Release state **Development**. The latest update adds an offline study planner that tracks Kurztraining reports and known sources, preserves reserved forms and schedules focused fresh checks. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Development**. The latest update extends the offline study planner to Digitaltraining 1 and Papiertraining 1 reports, including combined reports and individual task outcomes. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
 ## Start here
 
 - For a short tutoring session, use a [guided lesson](references/testdaf-guided-lessons.md) and keep a [study record](assets/testdaf-study-record.md) to resume from the next check.
-- For ongoing Kurztraining practice, open the [offline study planner](assets/testdaf-study-planner/index.html), add your reports, mark known tasks, set the reliable minutes and reserve a form for a later round. Save the learner state to resume and download a Markdown plan to share with your coach.
+- For ongoing TestDaF practice, open the [offline study planner](assets/testdaf-study-planner/index.html), add your Kurztraining, Digitaltraining 1 or Papiertraining 1 reports (individual or combined), mark known short tasks, set the reliable minutes and reserve a short form for a later round. Save the learner state to resume and download a Markdown plan to share with your coach.
 - For digital or paper TestDaF, start the [four-section coaching path](references/testdaf-coaching-path.md). Use [starter and transfer drills](references/testdaf-starter-drills.md), targeted lessons, an adaptive plan and a four-section progress handoff.
 - For a shorter timed round, open [TestDaF Kurztraining](assets/testdaf-mini-run/index.html) from the full local skill folder. Choose A, B or C, then select one section or all four under **Übungsumfang**. Download the report and any first speaking recording. Share the available originals for feedback, and reserve unseen tasks for later. [Manual forms](references/testdaf-mini-rehearsal.md) · [Follow-up lesson](references/testdaf-mini-review.md)
 - After Kurztraining, use **Selbstcheck** to compare digital or paper final receptive answers with the evidence, then review the first text and original speaking recording with the matching task guides. Download your updated report with the repair priorities and keep the originals. [Receptive checks](references/testdaf-mini-rehearsal.md#check-the-first-receptive-answers) · [Productive checks](references/testdaf-mini-rehearsal.md#review-the-first-productive-responses)
@@ -257,6 +257,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0-dev.39 | 2026-11-26 | Development | Extends study planning to individual and combined longer rehearsal reports with task states, self-priorities and original-file references |
 | 2.1.0-dev.38 | 2026-11-26 | Development | Adds the offline Kurztraining study planner with report import, exposure tracking, time budgets, reserved forms and a portable coaching handoff |
 | 2.1.0-dev.37 | 2026-11-26 | Development | Adds paper-style receptive review and guided writing and speaking reviews for all three Kurztraining forms |
 | 2.1.0-dev.36 | 2026-11-26 | Development | Adds guided self-review of all fourteen longer rehearsal speaking tasks, original-audio confirmation and time-located repair priorities |

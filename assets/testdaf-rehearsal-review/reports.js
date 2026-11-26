@@ -37,7 +37,7 @@ const RehearsalReports = (() => {
             file.startsWith(`${expectedSlug}-sprechen-${id}-${timestamp}-`)) recordings.push(file);
       }
     }
-    return { name, text, format, id, section, checkpoint: end === "Offener Zwischenstand", recordings };
+    return { name, text, format, id, section, start, end, checkpoint: end === "Offener Zwischenstand", recordings };
   }
 
   function group(reports) {
