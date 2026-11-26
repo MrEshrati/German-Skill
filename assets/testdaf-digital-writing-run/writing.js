@@ -66,6 +66,8 @@ if (window.WRITING_TASKS) {
     readyNotice: task => `Sie haben ${task.duration / 60} Minuten. Das Material und das Schreibfeld erscheinen beim Start.`,
     prepare: prepareWriting,
     describe: describeWriting,
+    review: WritingReview.render,
+    describeReview: WritingReview.describe,
     describeDraft: record => record.start ? draftBlock(record, `### Offene Arbeitsfassung · Schreiben-D${record.task.number}`) : [],
     submitLabel: "Text abgeben",
     completionNotice: "Laden Sie das Schreibprotokoll herunter.",

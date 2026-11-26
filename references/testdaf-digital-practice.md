@@ -63,6 +63,12 @@ Lesen D2 counts the four directed adjacent links and keeps the original order, b
 
 Hören D1, D2 and D5 show the saved notes beside the expected meanings for a learner or coach to compare. Accept intelligible paraphrases that preserve the required content and consider the task's response instructions separately. The automatic checks apply to the original fixed-choice tasks. The explanations reuse the source evidence in these guides, including English notes. The report retains first answers and the list of opened keys.
 
+### Review the first writing responses offline
+
+At the end of the [offline writing section](../assets/testdaf-digital-writing-run/index.html), open **Schreiben · Selbstcheck**. Each submitted task has its own guide, with the original prompt, source information, first text and approximate word count. For D1 review the audience, argument, example and condition. For D2 check the two sample bases, meaning of the numerical change, the planning status and the limits of the findings. Both guides include language and organisation checks and short repair exercises.
+
+Select **Im ersten Text belegt** when you can identify the relevant passage, **Nacharbeiten** for a gap and **Noch offen** while unsure. Choose one priority and record a passage or concrete next step. Complete a fresh task from the [writing transfer route](testdaf-writing-transfer.md) after the repair. Download the report again to include your self-review and guide exposure time. The learner's selections are formative observations. Confirm them from the actual writing in a coaching session. Keep the revised work separate from the original report. For a continuous rehearsal, wait until debrief to open the guides.
+
 ## Private reading key
 
 ### D1 · Five gaps

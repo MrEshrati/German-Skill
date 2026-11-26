@@ -47,6 +47,12 @@ After the [offline Lesen and Hören runner](../assets/testdaf-paper-receptive-ru
 - In paper mode, confirm that you have the first transferred sheet and compare it with the displayed key. Keep the working notes handy to trace any differences. For P3, keep the two working versions separate.
 - Download the report again after checking. It keeps the first answers and records the tasks and times for which you opened the keys. Use those entries in the [four-section debrief](testdaf-rehearsal-review.md) when choosing fresh practice.
 
+### Review the first handwritten text offline
+
+After the [offline Schreiben and Sprechen runner](../assets/testdaf-paper-productive-run/index.html) closes, open **Schreiben · Selbstcheck** if you completed the writing phase. Confirm that all first final handwritten pages are available. The guide reopens the task and data table, then helps you check the graph description, sample limits, both proposals, your recommendation, example, objection, text coherence and language. Review the legibility of each page separately.
+
+Record your own observations using the three available choices and select one priority for the next short repair. Add a page reference or a concrete next step, keep any rewritten passages on separate paper, and download the updated report. Attach the original pages for the coach. Use the [writing transfer route](testdaf-writing-transfer.md) to test the repaired move on a fresh prompt. For a continuous rehearsal, open the guide during the debrief.
+
 ## Private reading key
 
 ### Aufgabe 1 · Matching

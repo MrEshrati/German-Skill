@@ -281,6 +281,7 @@ function download(notes = "") {
     }
     if (run.mode === "paper") lines.push("- Erster Papierbogen für die geöffneten Aufgaben selbst bestätigt.");
   }
+  lines.push(...(session.describeReview?.(run) || []));
   saveFile(new Blob([lines.join("\n") + "\n"], { type: "text/markdown;charset=utf-8" }),
     reportFilePrefix() + ".md");
   exported = Boolean(run.end);

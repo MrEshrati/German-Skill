@@ -27,7 +27,11 @@ function loadRehearsalKeys(path, getKeys) {
   return rehearsalKeyRequests.get(path);
 }
 
-function addRehearsalReviewControl(panel, title, confirmations, load, show) {
+function addRehearsalReviewControl(panel, title, confirmations, load, show, wording = {
+  name: "Lösungen",
+  loading: "Lösungen werden geladen.",
+  failure: "Die Lösungen konnten nicht geladen werden.",
+}) {
   const controls = confirmations.map(text => {
     const label = add("label", panel, "", "check");
     const checkbox = add("input", label);
@@ -35,7 +39,7 @@ function addRehearsalReviewControl(panel, title, confirmations, load, show) {
     label.append(text);
     return checkbox;
   });
-  const reveal = add("button", panel, `Lösungen für ${title} öffnen`, "quiet");
+  const reveal = add("button", panel, `${wording.name} für ${title} öffnen`, "quiet");
   reveal.type = "button";
   reveal.disabled = controls.length > 0;
   for (const checkbox of controls) {
@@ -49,17 +53,17 @@ function addRehearsalReviewControl(panel, title, confirmations, load, show) {
     reveal.disabled = true;
     for (const checkbox of controls) checkbox.disabled = true;
     status.hidden = false;
-    status.textContent = "Lösungen werden geladen.";
+    status.textContent = wording.loading;
     try {
       const key = await load();
       if (!panel.isConnected) return;
       if (!key) throw new Error("Missing task key");
       show(key);
       status.hidden = true;
-      reveal.textContent = `Lösungen für ${title} geöffnet`;
+      reveal.textContent = `${wording.name} für ${title} geöffnet`;
     } catch {
       if (!panel.isConnected) return;
-      status.textContent = "Die Lösungen konnten nicht geladen werden. Öffnen Sie die Übung aus dem vollständigen Ordner.";
+      status.textContent = wording.failure + " Öffnen Sie die Übung aus dem vollständigen Ordner.";
       for (const checkbox of controls) checkbox.disabled = false;
       reveal.disabled = false;
     }

@@ -116,7 +116,7 @@ button {
 button.quiet { color: #154d53; background: transparent; border-color: #99b6ad; }
 .utility button { font-size: .9rem; }
 .notice { color: #426567; }
-.receptive-review { border-top: 1px solid #c4d2c9; margin-top: 1.4rem; padding-top: .35rem; }
+.receptive-review, .writing-review { border-top: 1px solid #c4d2c9; margin-top: 1.4rem; padding-top: .35rem; }
 .review-panel + .review-panel { margin-top: 1.05rem; }
 .review-panel > summary { cursor: pointer; font-weight: 650; padding-block: .3rem; }
 .review-panel[open] > summary { margin-bottom: .45rem; }
@@ -125,6 +125,10 @@ button.quiet { color: #154d53; background: transparent; border-color: #99b6ad; }
 .review-items { padding-inline-start: 1.5rem; }
 .review-items li + li { margin-top: .85rem; }
 .review-items p { margin: .25rem 0; }
+.review-original { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; padding: 1rem; background: #f4f7f1; border-inline-start: .25rem solid #8bb1a4; }
+.review-items label.field { margin-top: .5rem; }
+.writing-review .review-items li + li { margin-top: 1.35rem; }
+.writing-review .review-panel > details { margin: .9rem 0; }
 audio { display: block; width: min(100%, 28rem); margin: .5rem 0 1rem; }
 @media (max-width: 36rem) {
   main { width: calc(100% - 1.25rem); margin: 1.2rem auto; }
