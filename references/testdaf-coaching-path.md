@@ -60,6 +60,14 @@ At each checkpoint give a compact handoff the learner can keep and paste into a 
 
 Use the [reusable study record](../assets/testdaf-study-record.md) when the learner wants an ongoing record. It carries first-response links, source exposure, assisted repairs, fresh checks and the next time budget. Read the supplied record on resumption and confirm only consequential changes before starting the next task. A missing record leaves earlier activity reported until its artifacts are supplied.
 
+### Plan focused Kurztraining sessions offline
+
+Open the [offline learner planner](../assets/testdaf-study-planner/index.html) with the local skill folder. Add the original Kurztraining Markdown reports from Forms A–C, including interrupted attempts and checkpoints. The planner reads their form, material ID, declared scope, phase overview and any recorded productive self-priority. It lists older material versions and treats a started or completed section as possible exposure, including across formats. Mark manually known prompts, sources and keys outside the runner; verify that each proposed task is truly fresh. Keep the common speaking cue exposure visible. Add your own or the coach's observations from longer rehearsals and other work in the four section fields.
+
+Select the practice format, reliable available minutes, a priority section if justified by evidence, and an optional form to reserve. The proposed blocks budget the task, setup and a brief debrief. Digital uses 12/12/20/10 minutes for the four sections, and paper-style uses 13/16/20/10, as original practice estimates. The planner fits whole blocks within the budget, prefers missing completed phases in the selected working mode after an explicit priority, keeps all four sections visible and leaves unavailable or deferred checks open. If the chosen form is already partly known, the remaining unseen tasks may still serve as focused checks. A whole-form reservation excludes every task of that form from the suggestions. Confirm prior learning and source familiarity before using a link that preselects the next task in the runner.
+
+Download **Lernstand speichern (.json)** and restore it in a later session to retain report references, manual exposure and current plan settings. Download the Markdown coaching handoff for a new chat. Supply the actual first responses and media when needed to verify the observations. The planner imports individual Kurztraining reports, while the [full study record](../assets/testdaf-study-record.md) and [longer rehearsal debrief](testdaf-rehearsal-review.md) retain broader learning history and results. Use the adaptive plan and readiness workflow for evaluation beyond these short local tasks.
+
 ```text
 Format / exam date / reliable weekly minutes / actual target:
 Lesen — last fresh task and date / conditions / evidence and gap / next check:

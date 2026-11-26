@@ -25,6 +25,8 @@ The Sprechen forms use a common response cue with separate contributions. When s
 
 If a track fails or cannot be heard, mark the technical failure. The final report lists the requested originals and asks for feedback on the chosen scope. Sections marked **Nicht gewählt** were outside the attempt. Send the report and available originals for the [short-attempt review](testdaf-mini-review.md). Reserve unseen tasks for later checks. For manual delivery, send only the selected excerpt from the form and reveal its listening statements after playback.
 
+After downloading the report, use **Lernplanung öffnen** to add it to your offline [study planner](../assets/testdaf-study-planner/index.html) and choose a focused follow-up while preserving the tasks you reserve.
+
 ### Check the first receptive answers
 
 After an attempt ends, **Selbstcheck** offers an independent solution button for each completed receptive section. In digital mode, compare the explanation with the first saved answers. The listening result separates recognised false statements, extra marks and the number of marks set. Confirm that you heard the complete recording clearly before opening Hören. Download the report after opening solutions so it includes which sections you reviewed.

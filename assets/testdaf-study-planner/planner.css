@@ -1,0 +1,32 @@
+.masthead a { color: #fff; }
+main { width: min(67rem, calc(100% - 2.5rem)); }
+.panel + .panel { margin-top: 1rem; }
+.panel h2 { margin-top: 1.45rem; }
+.setup-grid { align-items: end; }
+.field input[type=number] { appearance: textfield; color: inherit; background: #fff; border: 1px solid #76928a; border-radius: .4rem; padding: .5rem .65rem; min-width: 0; }
+.field input[type=file] { max-width: 100%; }
+summary { cursor: pointer; color: #154d53; }
+#report-list { overflow-wrap: anywhere; padding-inline-start: 1.5rem; }
+#report-list li + li { margin-top: .5rem; }
+#exposure-grid table { min-width: 34rem; }
+#exposure-grid th { vertical-align: top; font-weight: 650; }
+#exposure-grid td { vertical-align: top; min-width: 9rem; }
+.exposure-status { font-size: .88rem; display: block; margin-bottom: .4rem; }
+.exposure-status[data-known=true] { color: #154d53; font-weight: 650; }
+.exposure-status + .check { font-size: .83rem; }
+.exposure-status + .check input { flex: none; }
+.observations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem 1rem; }
+.observation { border: 1px solid #d4dfd6; border-radius: .6rem; padding: .85rem; min-width: 0; }
+.observation h3 { margin: 0 0 .35rem; font-size: 1rem; }
+.observation p { font-size: .86rem; overflow-wrap: anywhere; margin: .4rem 0 .55rem; }
+.observation label.field { margin-top: .5rem; }
+.plan-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem 1rem; }
+.plan-card { border: 1px solid #d4dfd6; border-radius: .6rem; padding: .85rem; min-width: 0; }
+.plan-card h3 { margin: 0; font-size: 1rem; }
+.plan-card p { margin: .4rem 0 .7rem; }
+.plan-card a { font-weight: 650; color: #145459; }
+.plan-total { font-weight: 700; background: #f4f7f1; padding: .65rem .85rem; border-radius: .45rem; }
+@media (max-width: 36rem) {
+  main { width: calc(100% - 1.25rem); }
+  .observations, .plan-grid { grid-template-columns: 1fr; }
+}

@@ -17,6 +17,7 @@ let timer;
 let player;
 let microphone;
 let exported = false;
+let plannedSetup = new URLSearchParams(window.location.search);
 
 function element(tag, value, parent, classes) {
   const node = document.createElement(tag);
@@ -71,6 +72,15 @@ function setup() {
   const scope = field(content, "Übungsumfang", "select", [
     ["all", "Alle vier Teile"], ...sections.map((section, index) => [String(index), section]),
   ]);
+  if (plannedSetup) {
+    const requestedForm = plannedSetup.get("form");
+    const requestedMode = plannedSetup.get("mode");
+    const requestedScope = plannedSetup.get("scope");
+    if (Object.hasOwn(MINI_FORMS, requestedForm)) form.value = requestedForm;
+    if (["digital", "paper"].includes(requestedMode)) mode.value = requestedMode;
+    if (["all", "0", "1", "2", "3"].includes(requestedScope)) scope.value = requestedScope;
+    plannedSetup = null;
+  }
   const notes = field(content, "Hilfsmittel, Anpassungen und bekannte Inhalte (optional)", "textarea");
   notes.className = "short";
   element("p", "Antworten und Browseraufnahmen bleiben lokal auf dieser Seite. Laden Sie beides vor dem Schließen herunter. Bewahren Sie gegebenenfalls auch Ihre Papierblätter auf.", content, "notice");
@@ -475,6 +485,10 @@ async function complete() {
     byId("form-label").textContent = "";
     setup();
   }, "quiet");
+  const planner = element("a", "Lernplanung öffnen", actions);
+  planner.href = "../testdaf-study-planner/index.html";
+  planner.target = "_blank";
+  planner.rel = "noopener";
 }
 
 function formatTime(value) {

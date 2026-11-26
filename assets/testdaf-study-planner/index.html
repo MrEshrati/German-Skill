@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TestDaF · Lernplanung</title>
+  <link rel="stylesheet" href="../testdaf-mini-run/runner.css">
+  <link rel="stylesheet" href="planner.css">
+  <script defer src="../testdaf-mini-run/forms.js"></script>
+  <script defer src="planner.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="mark" aria-hidden="true">T</span> TestDaF</div>
+    <a href="../testdaf-mini-run/index.html">Kurztraining</a>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="history-title">
+      <h1 id="history-title">Meine Lernplanung</h1>
+      <p>Planen Sie mit Ihren bisherigen Kurztraining-Protokollen. Ergänzen Sie Aufgaben oder Quellen, die Sie außerhalb des Runners kennengelernt haben. Dateien und Angaben bleiben lokal in diesem Fenster.</p>
+      <div class="setup-grid">
+        <label class="field">Kurztraining-Protokolle hinzufügen (.md)
+          <input id="reports" type="file" accept=".md,text/markdown" multiple>
+        </label>
+        <label class="field">Gespeicherten Lernstand laden (.json)
+          <input id="restore" type="file" accept=".json,application/json">
+        </label>
+      </div>
+      <p class="notice">Ein geladener Lernstand ersetzt die aktuelle Planung. Speichern Sie Ihren Arbeitsstand vor dem Schließen.</p>
+      <p id="import-status" role="status" class="notice">Noch keine Protokolle hinzugefügt.</p>
+      <ul id="import-issues" class="notice" hidden></ul>
+      <details id="report-history">
+        <summary>Erfasste Protokolle</summary>
+        <ul id="report-list"></ul>
+      </details>
+      <h2>Bekannte Aufgaben und Quellen</h2>
+      <p class="notice">Markieren Sie auch Aufgaben, deren Text, Audio oder Lösung Sie anderswo gesehen oder gehört haben. Eine begonnene Phase kann bereits Material offenbart haben.</p>
+      <div id="exposure-grid" class="table"></div>
+      <p id="cue-notice" class="notice" hidden>Das Sprechsignal ist in allen Kurztraining-Formen gleich. Prüfen Sie, ob Ihnen diese gemeinsame Instruktion bereits bekannt ist.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="plan-title">
+      <h2 id="plan-title">Nächste Lerneinheit</h2>
+      <div class="setup-grid">
+        <label class="field">Arbeitsweise
+          <select id="mode"><option value="digital">Digital</option><option value="paper">Papiernah</option></select>
+        </label>
+        <label class="field">Verlässliche verfügbare Minuten
+          <input id="minutes" type="number" min="0" max="10080" step="1" inputmode="numeric">
+        </label>
+        <label class="field">Teil mit Vorrang
+          <select id="priority"><option value="">Nach bisherigem Stand</option><option>Lesen</option><option>Hören</option><option>Schreiben</option><option>Sprechen</option></select>
+        </label>
+        <label class="field">Form für einen vollständigen späteren Versuch reservieren
+          <select id="reserve"><option value="">Keine</option><option value="A">Form A</option><option value="B">Form B</option><option value="C">Form C</option></select>
+        </label>
+      </div>
+      <p id="reserve-notice" class="notice" role="status" hidden></p>
+      <h2>Aktuelle Befunde oder Lernziele</h2>
+      <div id="observations" class="observations"></div>
+      <h2>Vorschlag für die verfügbaren Minuten</h2>
+      <p class="notice">Jeder Block enthält Zeit für Aufgabe, Vorbereitung und kurze Nachbesprechung. Prüfen Sie vor einem neuen Versuch selbst die Frische der Quellen. Die Zeiten sind Planungswerte.</p>
+      <p id="minutes-error" role="status" class="notice" hidden>Geben Sie eine ganze Zahl zwischen 0 und 10 080 Minuten ein.</p>
+      <div class="plan-grid" id="schedule" aria-live="polite"></div>
+      <p id="totals" role="status" class="plan-total"></p>
+      <div class="actions">
+        <button id="save-plan" type="button">Lernstand speichern (.json)</button>
+        <button id="save-handoff" type="button" class="quiet">Lernplan für Coaching herunterladen (.md)</button>
+      </div>
+    </section>
+    <footer><p class="notice">Bewahren Sie die ursprünglichen Protokolle, Aufnahmen und Papierseiten separat auf und teilen Sie sie bei der Nachbesprechung.</p></footer>
+  </main>
+</body>
+</html>

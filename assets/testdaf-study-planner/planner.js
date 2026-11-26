@@ -1,0 +1,191 @@
+"use strict";
+
+const StudyPlanner = (() => {
+  const forms = ["A", "B", "C"];
+  const sections = ["Lesen", "Hören", "Schreiben", "Sprechen"];
+  const statuses = ["Nicht gewählt", "Nicht begonnen", "Nicht vollständig", "Phasen abgeschlossen"];
+  const budgets = { digital: [12, 12, 20, 10], paper: [13, 16, 20, 10] };
+  const validMinutes = value => Number.isInteger(value) && value >= 0 && value <= 10080;
+  const validMode = value => Object.hasOwn(budgets, value);
+  const taskId = (form, section) => `${form}-${section}`;
+  const knownIds = forms.flatMap(form => sections.map(section => taskId(form, section)));
+
+  function initial() {
+    return { version: 1, mode: "digital", minutes: 60, priority: "", reserve: "", manual: [], reports: [],
+      observations: Object.fromEntries(sections.map(section => [section, ""])) };
+  }
+
+  function oneIndex(lines, heading) {
+    const found = lines.flatMap((line, index) => line === heading ? [index] : []);
+    return found.length === 1 ? found[0] : -1;
+  }
+
+  function reportedPriorities(lines, summaryEnd) {
+    let fence = "";
+    const visible = lines.map((line, index) => {
+      if (index < summaryEnd) return "";
+      if (fence) {
+        if (line === fence) fence = "";
+        return "";
+      }
+      if (/^~{3,}$/.test(line)) {
+        fence = line;
+        return "";
+      }
+      return line;
+    });
+    const start = oneIndex(visible, "## Schreiben und Sprechen · Selbstbeurteilung nach der Abgabe");
+    const end = oneIndex(visible, "## Für die Rückmeldung");
+    const result = {};
+    if (start < summaryEnd || end <= start) return result;
+    const block = visible.slice(start + 1, end);
+    for (const section of ["Schreiben", "Sprechen"]) {
+      const index = oneIndex(block, `### Selbstbeurteilung · ${section}`);
+      if (index < 0) continue;
+      const next = block.findIndex((line, current) => current > index && line.startsWith("### "));
+      const choices = block.slice(index + 1, next < 0 ? undefined : next)
+        .filter(line => line.startsWith("- Priorität für die nächste Übung · "));
+      if (choices.length !== 1) continue;
+      const value = choices[0].slice("- Priorität für die nächste Übung · ".length).trim();
+      if (value && value !== "Noch offen") result[section] = value;
+    }
+    return result;
+  }
+
+  function parse(name, text) {
+    const lines = text.replace(/^\uFEFF/, "").split(/\r?\n/);
+    const id = lines[2]?.match(/^- Versuchs-ID ([0-9TZ.\-]+)$/)?.[1];
+    const form = lines[3]?.match(/^- Original-Kurzübung ([ABC]) · (Digital|Papiernah)$/);
+    const scope = lines[4]?.match(/^- Übungsumfang (Alle vier Teile|Lesen|Hören|Schreiben|Sprechen)$/)?.[1];
+    const materialId = lines[5]?.match(/^- Material-ID ([0-9a-f]{12})$/)?.[1];
+    const start = lines[6]?.match(/^- Beginn (.+)$/)?.[1];
+    const end = lines[7]?.match(/^- Ende (.+)$/)?.[1];
+    if (lines[0] !== "# TestDaF Kurztraining · Protokoll" || !id || !form || !scope || !materialId ||
+        !start || !Number.isFinite(Date.parse(start)) || !end ||
+        (end !== "Offen – Zwischenstand" && (!Number.isFinite(Date.parse(end)) || Date.parse(end) < Date.parse(start)))) {
+      return { name, issue: "Kein vollständiger Kurztraining-Protokollkopf." };
+    }
+
+    // The report may contain arbitrary learner text. Require one unambiguous structured phase overview.
+    const candidates = [];
+    for (let index = 8; index < lines.length - 5; index++) {
+      if (lines[index] !== "## Phasenübersicht" || lines[index + 1] !== "") continue;
+      const values = sections.map((section, i) => {
+        const prefix = `- ${section} · `;
+        const line = lines[index + 2 + i];
+        return line?.startsWith(prefix) ? line.slice(prefix.length) : "";
+      });
+      if (values.every(value => statuses.includes(value))) candidates.push({ values, end: index + 6 });
+    }
+    if (candidates.length !== 1) return { name, issue: "Phasenübersicht fehlt oder ist mehrdeutig." };
+    const summary = candidates[0];
+    const matchesScope = sections.every((section, index) => (scope !== "Alle vier Teile" && scope !== section) === (summary.values[index] === "Nicht gewählt"));
+    if (!matchesScope) return { name, issue: "Übungsumfang und Phasenübersicht stimmen nicht überein." };
+    const priorities = reportedPriorities(lines, summary.end);
+    for (const section of sections) if (summary.values[sections.indexOf(section)] !== "Phasen abgeschlossen") delete priorities[section];
+    return { name, id, form: form[1], mode: form[2] === "Digital" ? "digital" : "paper", materialId, scope, start, end,
+      phases: Object.fromEntries(sections.map((section, i) => [section, summary.values[i]])), priorities };
+  }
+
+  function mergeReports(existing, imported) {
+    const unique = new Map(existing.map(report => [JSON.stringify(report), report]));
+    for (const report of imported) if (!report.issue) unique.set(JSON.stringify(report), report);
+    return [...unique.values()];
+  }
+
+  function validateState(state) {
+    if (!state || state.version !== 1 || !validMode(state.mode) || !validMinutes(state.minutes) ||
+        !["", ...sections].includes(state.priority) || !["", ...forms].includes(state.reserve) ||
+        !Array.isArray(state.manual) || !state.manual.every(id => knownIds.includes(id)) ||
+        !state.observations || !sections.every(section => typeof state.observations[section] === "string") ||
+        !Array.isArray(state.reports)) return false;
+    return state.reports.every(report => report && typeof report.name === "string" && typeof report.id === "string" && /^[0-9TZ.\-]+$/.test(report.id) &&
+      forms.includes(report.form) && validMode(report.mode) && /^[0-9a-f]{12}$/.test(report.materialId) &&
+      ["Alle vier Teile", ...sections].includes(report.scope) && Number.isFinite(Date.parse(report.start)) &&
+      (report.end === "Offen – Zwischenstand" || (Number.isFinite(Date.parse(report.end)) && Date.parse(report.end) >= Date.parse(report.start))) &&
+      report.phases && sections.every(section => statuses.includes(report.phases[section])) &&
+      sections.every(section => ((report.scope !== "Alle vier Teile" && report.scope !== section) === (report.phases[section] === "Nicht gewählt"))) &&
+      report.priorities && ["Schreiben", "Sprechen"].every(section => report.priorities[section] === undefined || typeof report.priorities[section] === "string"));
+  }
+
+  function exposure(state, form, section) {
+    const relevant = state.reports.filter(report => report.form === form &&
+      ["Nicht vollständig", "Phasen abgeschlossen"].includes(report.phases[section]));
+    const manual = state.manual.includes(taskId(form, section));
+    const complete = relevant.some(report => report.phases[section] === "Phasen abgeschlossen");
+    return { known: manual || relevant.length > 0, manual, complete, reports: relevant };
+  }
+
+  function latest(state, section) {
+    return state.reports.filter(report => ["Nicht vollständig", "Phasen abgeschlossen"].includes(report.phases[section]))
+      .sort((a, b) => Date.parse(b.start) - Date.parse(a.start) || Number(b.phases[section] === "Phasen abgeschlossen") - Number(a.phases[section] === "Phasen abgeschlossen"))[0];
+  }
+
+  function priorSuggestion(state, section) {
+    const latestReport = latest(state, section);
+    if (!latestReport) return [];
+    return [...new Set(state.reports.filter(report => report.id === latestReport.id && report.form === latestReport.form && report.mode === latestReport.mode && report.materialId === latestReport.materialId)
+      .map(report => report.priorities[section]).filter(Boolean))];
+  }
+
+  function plan(state) {
+    const used = Object.fromEntries(forms.map(form => [form, sections.filter(section => exposure(state, form, section).known).length]));
+    const hasComplete = section => state.reports.some(report => report.mode === state.mode && report.phases[section] === "Phasen abgeschlossen");
+    const order = [...sections].sort((a, b) => Number(b === state.priority) - Number(a === state.priority) || Number(hasComplete(a)) - Number(hasComplete(b)));
+    let remaining = state.minutes;
+    const rows = order.map(section => {
+      const form = forms.filter(form => form !== state.reserve && !exposure(state, form, section).known)
+        .sort((a, b) => used[b] - used[a])[0];
+      const minutes = budgets[state.mode][sections.indexOf(section)];
+      if (!form) return { section, minutes: 0, needsMaterial: true, reason: "Kein ungenutzter, unreservierter Kurztraining-Teil erfasst. Neues Material auswählen." };
+      if (minutes > remaining) return { section, minutes: 0, reason: `Für einen vollständigen Block sind etwa ${minutes} Minuten nötig. In die nächste Einheit übernehmen.` };
+      remaining -= minutes;
+      return { section, form, minutes, reason: "Vor dem Start prüfen, ob Aufgabe und Quellen noch unbekannt sind." };
+    });
+    return { rows, used: state.minutes - remaining, remaining };
+  }
+
+  function taskUrl(state, row) {
+    const params = new URLSearchParams({ form: row.form, mode: state.mode, scope: String(sections.indexOf(row.section)) });
+    return "../testdaf-mini-run/index.html?" + params.toString();
+  }
+
+  function markdownCell(value) {
+    return String(value || "—").replace(/[\r\n]+/g, " ").replaceAll("|", "\\|");
+  }
+
+  function handoff(state) {
+    const schedule = plan(state);
+    const lines = ["# TestDaF · Lernplan und Kurztraining-Stand", "",
+      `- Arbeitsweise · ${state.mode === "digital" ? "Digital" : "Papiernah"}`,
+      `- Verlässliche Lernzeit · ${state.minutes} Minuten`, `- Gewählte Priorität · ${state.priority || "Noch offen"}`,
+      `- Reservierte Form · ${state.reserve || "Keine"}`, "",
+      "## Bisherige Quellen", "", "| Teil | A | B | C |", "| --- | --- | --- | --- |"];
+    for (const section of sections) {
+      const cells = forms.map(form => {
+        const status = exposure(state, form, section);
+        return [status.complete ? "Phasen abgeschlossen" : status.reports.length ? "Teilweise bearbeitet" : "", status.manual ? "Manuell bekannt" : ""].filter(Boolean).join(" · ") || "Keine Nutzung erfasst";
+      });
+      lines.push(`| ${section} | ${cells.join(" | ")} |`);
+    }
+    lines.push("", "Vor dem nächsten Versuch bekannte Gesprächsthemen, Texte, Aufnahmen und Lösungen prüfen. Das Sprechsignal ist in A–C gleich.",
+      "", "## Letzter dokumentierter Stand", "", "| Teil | Letzter Versuch | Eigener oder Coach-Befund | Selbstpriorität aus Protokoll |", "| --- | --- | --- | --- |");
+    for (const section of sections) {
+      const report = latest(state, section);
+      lines.push(`| ${section} | ${markdownCell(report ? `${report.form} · ${report.mode === "digital" ? "Digital" : "Papiernah"} · ${report.start} · ${report.phases[section]} · ${report.name}` : "Noch kein Protokoll")} | ${markdownCell(state.observations[section])} | ${markdownCell(priorSuggestion(state, section).join(" / "))} |`);
+    }
+    lines.push("", "## Nächste Lerneinheit", "", "| Teil | Geplante Aufgabe | Minuten | Nächster Schritt |", "| --- | --- | ---: | --- |");
+    for (const row of schedule.rows) lines.push(`| ${row.section} | ${row.form ? `Kurztraining ${row.form} · ${row.section}` : "Offen"} | ${row.minutes} | ${row.reason} |`);
+    lines.push("", `- Geplant · ${schedule.used} Minuten`, `- Verbleibend · ${schedule.remaining} Minuten`, "",
+      "Die Zeiten sind Planungswerte. Bestätigen Sie die Frische der Quellen, bewahren Sie den ersten Versuch und getrennte Überarbeitungen auf, und prüfen Sie die Befunde mit dem Coach. Die Protokolle und Originale bleiben separate Dateien.");
+    if (state.reports.length) {
+      lines.push("", "## Erfasste Protokolle", "", "| Datei | Form und Arbeitsweise | Umfang | Material-ID | Beginn |", "| --- | --- | --- | --- | --- |");
+      for (const report of state.reports) lines.push(`| ${markdownCell(report.name)} | ${report.form} · ${report.mode === "digital" ? "Digital" : "Papiernah"} | ${report.scope} | ${report.materialId} | ${report.start} |`);
+    }
+    return lines.join("\n") + "\n";
+  }
+
+  return { forms, sections, initial, validMinutes, parse, mergeReports, validateState, exposure, latest, priorSuggestion, plan, taskId, taskUrl, handoff };
+})();
+
+if (typeof module !== "undefined") module.exports = StudyPlanner;
