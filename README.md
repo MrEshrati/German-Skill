@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0-dev.41** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.1.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-27**
 
-Release state **Development**. The latest update adds dated repair and independent recheck cycles to the offline study planner. Earlier stable-release checks are in the [2.0.0 evidence record](references/release-evidence-2.0.0.md). Each older source review retains its own date.
+Release state **Complete** for the documented coaching and adapted-practice scope. Version 2.1.0 integrates the four-section local practice runners, guided reviews, target/result journal, study planner and dated repair and recheck cycles. See the [2.1.0 release evidence](references/release-evidence-2.1.0.md) and the [preserved 2.0.0 evidence](references/release-evidence-2.0.0.md). Each older source review retains its own date. Official-equivalent TestDaF grading, real learner outcome calibration and guaranteed passing remain outside the supported scope.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -259,6 +259,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.1.0 | 2026-11-27 | Complete | Stable four-section tutoring, local original rehearsals and self-checks, evidence-based study planning and selected secondary C1/DSH coaching; bounded by the release evidence |
 | 2.1.0-dev.41 | 2026-11-27 | Development | Adds dated learning cycles, budgeted repairs, scheduled follow-up checks and the learner's original-response reference history |
 | 2.1.0-dev.40 | 2026-11-26 | Development | Adds four-section TDN targets, a separate recorded-result journal and result-informed priorities to the offline study planner |
 | 2.1.0-dev.39 | 2026-11-26 | Development | Extends study planning to individual and combined longer rehearsal reports with task states, self-priorities and original-file references |
