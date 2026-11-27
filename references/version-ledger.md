@@ -21,8 +21,8 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0-dev.40 |
-| Snapshot date | 2026-11-26 |
+| Version | 2.1.0-dev.41 |
+| Snapshot date | 2026-11-27 |
 | Release state | Development |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
@@ -89,6 +89,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.1.0-dev.41 | 2026-11-27 | Development | Adds dated learning cycles, budgeted repairs, scheduled follow-up checks and the learner's original-response reference history |
 | 2.1.0-dev.40 | 2026-11-26 | Development | Adds four-section TDN targets, a separate recorded-result journal and result-informed priorities to the offline study planner |
 | 2.1.0-dev.39 | 2026-11-26 | Development | Extends study planning to individual and combined longer rehearsal reports with task states, self-priorities and original-file references |
 | 2.1.0-dev.38 | 2026-11-26 | Development | Adds the offline Kurztraining study planner with report import, exposure tracking, time budgets, reserved forms and a portable coaching handoff |
@@ -286,6 +287,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-27 | 2.1.0-dev.41 |  | Adds [offline learning cycles and dated follow-up checks](testdaf-coaching-path.md#record-repairs-and-delayed-checks-offline) | Keep the first artifact, actual repairs, check conditions and observations separate. Budget due steps, track known sources and update the future date based on actual evidence. |
 | 2026-11-26 | 2.1.0-dev.40 |  | Adds the [offline target and result journal](testdaf-result-interpretation.md#offline-target-and-result-journal) from a focused current provider-source review | Keep each transcribed result profile, chosen targets and source reference separate from practice. Use below-target sections for the next study priority and retain incomplete sections as open. |
 | 2026-11-26 | 2.1.0-dev.39 |  | Adds longer rehearsal import to [offline study planning](testdaf-coaching-path.md#plan-focused-kurztraining-sessions-offline) | Retain each report's task states, attempt identity, delivery mode and original-file references. Use reported coverage for planning and inspect original work for feedback. |
 | 2026-11-26 | 2.1.0-dev.38 |  | Adds [offline Kurztraining study planning](testdaf-coaching-path.md#plan-focused-kurztraining-sessions-offline) | Import phase statuses and self-reported priorities, track manual exposure and reserve forms. Use reliable actual time and confirm the next task's freshness. |

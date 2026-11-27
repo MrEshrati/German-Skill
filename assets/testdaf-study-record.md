@@ -4,7 +4,7 @@ Copy this record for your own study and update it after each lesson. Keep links 
 
 After a Kurztraining attempt, save its report and original files. Record the form, attempt ID and section actually practised. Update only the rows supported by the [short-attempt review](../references/testdaf-mini-review.md). Track exposure by task so an unused task from the same form can still serve as a focused check. Reserve every task in a form you plan to use for a wholly unseen round.
 
-For a browser-assisted next cycle, open the [offline learner planner](testdaf-study-planner/index.html). Add the saved Kurztraining, Digitaltraining 1 and Papiertraining 1 reports, including combined reports, mark other known short sources, and keep the recorded examination profiles and personal targets in their own journal. Save the learner state and coaching handoff. Keep this fuller study record for official models, lesson work and verified programme requirements alongside the imported evidence.
+For a browser-assisted next cycle, open the [offline learner planner](testdaf-study-planner/index.html). Add the saved Kurztraining, Digitaltraining 1 and Papiertraining 1 reports, including combined reports, mark other known short sources, and keep the recorded examination profiles and personal targets in their own journal. Under **Lernzyklen und Nachchecks**, preserve the first observation, actual repair, later independent or familiar check and the planned date as distinct entries. Save the learner state and coaching handoff. Keep this fuller study record for official models, lesson work and verified programme requirements alongside the imported evidence.
 
 ## Target and time
 

@@ -107,7 +107,7 @@ const TestDaFResults = (() => {
     return `${record.date || "Datum offen"} · ${record.format === "digital" ? "Digital" : "Papierbasiert"} · ${kinds[record.kind]}`;
   }
 
-  return { sections, kinds, evidence, defaults, validDate, validState, checkRecord, selected, compare, labelLevel, labelRecord };
+  return { sections, kinds, evidence, defaults, validDate, today, validState, checkRecord, selected, compare, labelLevel, labelRecord };
 })();
 
 if (typeof module !== "undefined") module.exports = TestDaFResults;

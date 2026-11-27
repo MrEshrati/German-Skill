@@ -18,6 +18,7 @@ function describeExposure(form, section) {
   const parts = [];
   if (result.reports.length) parts.push(result.complete ? "Phasen abgeschlossen" : "Teilweise bearbeitet");
   if (result.manual) parts.push("Manuell bekannt");
+  if (result.journal) parts.push("Im Lernzyklus erfasst");
   if (result.reports.some(report => report.materialId !== MINI_FORMS[form].materialId)) parts.push("Frühere Materialversion");
   return { known: result.known, text: parts.join(" · ") || "Keine Nutzung erfasst" };
 }
@@ -125,8 +126,11 @@ function renderLongCoverage() {
 }
 
 function renderPlan() {
-  const valid = StudyPlanner.validMinutes(byId("minutes").valueAsNumber);
-  byId("minutes-error").hidden = valid;
+  const validMinutes = StudyPlanner.validMinutes(byId("minutes").valueAsNumber);
+  const validDate = TestDaFResults.validDate(byId("plan-date").value);
+  const valid = validMinutes && validDate;
+  byId("minutes-error").hidden = validMinutes;
+  byId("plan-date-error").hidden = validDate;
   byId("save-plan").disabled = byId("save-handoff").disabled = !valid;
   const target = byId("schedule");
   target.replaceChildren();
@@ -145,6 +149,8 @@ function renderPlan() {
   for (const row of result.rows) {
     const card = add("section", target, "", "plan-card");
     add("h3", card, row.section + " · " + row.minutes + " Min.");
+    if (row.goal) add("p", card, "Lernziel · " + row.goal, "cycle-goal");
+    if (row.repair) add("p", card, "Reparatur · " + row.repair);
     if (row.form) {
       add("p", card, `Form ${row.form} · ${state.mode === "digital" ? "Digital" : "Papiernah"}`);
       const link = add("a", card, `Form ${row.form} · ${row.section} öffnen`);
@@ -158,6 +164,11 @@ function renderPlan() {
       link.target = "_blank";
       link.rel = "noopener";
     }
+    if (row.cycleId) {
+      const link = add("a", card, "Lernzyklus ansehen");
+      link.href = "#cycle-" + row.cycleId;
+      link.addEventListener("click", () => { byId("cycle-" + row.cycleId).open = true; });
+    }
     add("p", card, row.reason, "notice");
   }
   totals.textContent = `${result.used} von ${state.minutes} Minuten geplant · ${result.remaining} Minuten verfügbar.`;
@@ -165,10 +176,12 @@ function renderPlan() {
 
 function refresh() {
   for (const field of ["mode", "minutes", "priority", "reserve"]) byId(field).value = state[field];
+  byId("plan-date").value = state.planDate;
   renderExposure();
   renderHistory();
   renderLongCoverage();
   refreshResults();
+  renderCycles();
   renderPlan();
 }
 
@@ -209,6 +222,7 @@ byId("restore").addEventListener("change", async event => {
     if (!StudyPlanner.validateState(loaded)) throw new Error("Invalid study record");
     state = StudyPlanner.restoreState(loaded);
     resetResultEditor();
+    resetCycleEditors();
     showImport(`Lernstand geladen · ${state.reports.length} Protokolle.`);
     refresh();
   } catch {
@@ -222,6 +236,10 @@ for (const field of ["mode", "priority", "reserve"]) byId(field).addEventListene
 });
 byId("minutes").addEventListener("input", event => {
   if (StudyPlanner.validMinutes(event.target.valueAsNumber)) state.minutes = event.target.valueAsNumber;
+  renderPlan();
+});
+byId("plan-date").addEventListener("input", event => {
+  if (TestDaFResults.validDate(event.target.value)) state.planDate = event.target.value;
   renderPlan();
 });
 
@@ -238,4 +256,5 @@ byId("save-plan").addEventListener("click", () => download(JSON.stringify(state,
 byId("save-handoff").addEventListener("click", () => download(StudyPlanner.handoff(state), "testdaf-lernplan.md", "text/markdown;charset=utf-8"));
 
 initializeResultsUI();
+initializeCyclesUI();
 refresh();

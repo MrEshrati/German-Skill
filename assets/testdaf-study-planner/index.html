@@ -10,8 +10,10 @@
   <script defer src="../testdaf-rehearsal-review/reports.js"></script>
   <script defer src="rehearsals.js"></script>
   <script defer src="results.js"></script>
+  <script defer src="cycles.js"></script>
   <script defer src="planner.js"></script>
   <script defer src="results-ui.js"></script>
+  <script defer src="cycles-ui.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -119,6 +121,9 @@
         <label class="field">Verlässliche verfügbare Minuten
           <input id="minutes" type="number" min="0" max="10080" step="1" inputmode="numeric">
         </label>
+        <label class="field">Geplanter Lerntag
+          <input id="plan-date" type="date">
+        </label>
         <label class="field">Teil mit Vorrang
           <select id="priority"><option value="">Nach bisherigem Stand</option><option>Lesen</option><option>Hören</option><option>Schreiben</option><option>Sprechen</option></select>
         </label>
@@ -129,9 +134,59 @@
       <p id="reserve-notice" class="notice" role="status" hidden></p>
       <h2>Aktuelle Befunde oder Lernziele</h2>
       <div id="observations" class="observations"></div>
+      <section id="learning-cycles" aria-labelledby="cycles-title">
+        <h2 id="cycles-title">Lernzyklen und Nachchecks</h2>
+        <p class="notice">Halten Sie einen konkreten Befund, die Reparaturübung und spätere Antworten auf vergleichbare neue Aufgaben fest. Geplante Schritte erscheinen für den gewählten Lerntag im Vorschlag.</p>
+        <button id="new-cycle" type="button" class="quiet">Neuen Lernzyklus anlegen</button>
+        <div id="cycle-list" class="cycle-list"></div>
+        <section id="cycle-editor" class="result-editor" aria-labelledby="cycle-editor-title" hidden>
+          <h3 id="cycle-editor-title">Erster Befund und Reparatur</h3>
+          <div class="setup-grid">
+            <label class="field">Teil des Lernzyklus<select id="cycle-section"><option>Lesen</option><option>Hören</option><option>Schreiben</option><option>Sprechen</option></select></label>
+            <label class="field">Beobachtungsdatum<input id="cycle-date" type="date"></label>
+          </div>
+          <label class="field">Zu übender Teilschritt<input id="cycle-goal" type="text" placeholder="z. B. Anzahl und Bezugsgruppe vergleichen"></label>
+          <label class="field">Erster Befund, Originalbeleg und Bedingungen<textarea id="cycle-evidence" class="short"></textarea></label>
+          <label class="field">Kurztraining des ersten Befunds (falls verwendet)<select id="cycle-original-form"><option value="">Andere Aufgabe</option><option>A</option><option>B</option><option>C</option></select></label>
+          <label class="field">Konkrete Reparaturübung<textarea id="cycle-repair" class="short"></textarea></label>
+          <div class="setup-grid">
+            <label class="field">Geplante Reparaturminuten<input id="cycle-minutes" type="number" min="1" max="10080" step="1" inputmode="numeric"></label>
+            <label class="field">Reparatur geplant für (optional)<input id="cycle-due" type="date"></label>
+          </div>
+          <p id="cycle-create-error" class="notice form-error" role="status" hidden></p>
+          <div class="actions"><button id="store-cycle" type="button">Lernzyklus speichern</button><button id="cancel-cycle" type="button" class="quiet">Abbrechen</button></div>
+        </section>
+        <section id="event-editor" class="result-editor" aria-labelledby="event-title" hidden>
+          <h3 id="event-title">Lernfortschritt eintragen</h3>
+          <p id="event-cycle-label"></p>
+          <div class="setup-grid">
+            <label class="field">Art des Eintrags<select id="event-kind"><option value="repair">Reparatur durchgeführt</option><option value="check">Nachcheck durchgeführt</option></select></label>
+            <label class="field">Tatsächlicher Lerntag<input id="event-date" type="date"></label>
+            <label class="field">Tatsächliche Minuten (optional)<input id="event-minutes" type="number" min="0" max="10080" step="1" inputmode="numeric"></label>
+          </div>
+          <label class="field">Durchgeführte Übung oder konkrete Beobachtung<textarea id="event-note" class="short"></textarea></label>
+          <div id="event-check-fields" hidden>
+            <label class="field">Bearbeitete Aufgabe oder Quelle<input id="event-task" type="text"></label>
+            <label class="field">Kurztraining-Form (falls verwendet)<select id="event-form"><option value="">Andere Aufgabe</option><option>A</option><option>B</option><option>C</option></select></label>
+            <label class="field">Erste Antwort, Aufnahme oder Zeitmarke (Beleg)<input id="event-artifact" type="text"></label>
+            <label class="field">Tatsächliche Bedingungen, Hilfen und Medien<textarea id="event-conditions" class="short"></textarea></label>
+            <div class="setup-grid">
+              <label class="field">Aufgabenkenntnis und Selbstständigkeit<select id="event-freshness"></select></label>
+              <label class="field">Beobachtung der Zielhandlung<select id="event-outcome"></select></label>
+            </div>
+          </div>
+          <div class="setup-grid">
+            <label class="field">Nächster Schritt nach diesem Eintrag<select id="event-next"></select></label>
+            <label class="field">Nächster Lerntermin (optional)<input id="event-due" type="date"></label>
+          </div>
+          <p id="event-error" class="notice form-error" role="status" hidden></p>
+          <div class="actions"><button id="store-event" type="button">Eintrag speichern</button><button id="cancel-event" type="button" class="quiet">Abbrechen</button></div>
+        </section>
+      </section>
       <h2>Vorschlag für die verfügbaren Minuten</h2>
       <p class="notice">Jeder Block enthält Zeit für Aufgabe, Vorbereitung und kurze Nachbesprechung. Prüfen Sie vor einem neuen Versuch selbst die Frische der Quellen. Die Zeiten sind Planungswerte.</p>
       <p id="minutes-error" role="status" class="notice" hidden>Geben Sie eine ganze Zahl zwischen 0 und 10 080 Minuten ein.</p>
+      <p id="plan-date-error" role="status" class="notice" hidden>Wählen Sie einen gültigen Lerntag.</p>
       <div class="plan-grid" id="schedule" aria-live="polite"></div>
       <p id="totals" role="status" class="plan-total"></p>
       <div class="actions">

@@ -43,6 +43,18 @@ summary { cursor: pointer; color: #154d53; }
 #result-history-grid table { min-width: 36rem; }
 #result-error { font-weight: 650; color: #8b4d24; }
 .field input[type=date] { font: inherit; color: inherit; background: #fff; border: 1px solid #76928a; border-radius: .4rem; padding: .5rem .65rem; min-width: 0; }
+.cycle-list { display: grid; gap: .65rem; margin-top: .85rem; }
+.cycle-card { border: 1px solid #d4dfd6; border-radius: .6rem; padding: .8rem 1rem; overflow-wrap: anywhere; }
+.cycle-card > summary { font-weight: 650; }
+.cycle-card p { margin: .5rem 0; }
+.cycle-history { padding-inline-start: 1.4rem; }
+.cycle-history li + li { margin-top: .7rem; }
+.cycle-history li p { margin: .2rem 0; }
+.cycle-schedule { border-top: 1px solid #d4dfd6; margin-top: .75rem; }
+.cycle-repair-fields { align-items: start; }
+.form-error { color: #8b4d24; font-weight: 650; }
+.plan-card .cycle-goal { font-weight: 650; }
+.plan-card a { display: block; margin: .35rem 0; }
 @media (max-width: 36rem) {
   main { width: calc(100% - 1.25rem); }
   .observations, .plan-grid { grid-template-columns: 1fr; }

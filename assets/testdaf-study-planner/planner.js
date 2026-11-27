@@ -3,6 +3,7 @@
 const StudyPlanner = (() => {
   const longer = typeof module !== "undefined" ? require("./rehearsals.js") : LongStudyReports;
   const resultTracker = typeof module !== "undefined" ? require("./results.js") : TestDaFResults;
+  const cycleTracker = typeof module !== "undefined" ? require("./cycles.js") : LearningCycles;
   const forms = ["A", "B", "C"];
   const sections = ["Lesen", "Hören", "Schreiben", "Sprechen"];
   const statuses = ["Nicht gewählt", "Nicht begonnen", "Nicht vollständig", "Phasen abgeschlossen"];
@@ -15,11 +16,11 @@ const StudyPlanner = (() => {
 
   function initial() {
     return { version: 1, mode: "digital", minutes: 60, priority: "", reserve: "", manual: [], reports: [],
-      observations: Object.fromEntries(sections.map(section => [section, ""])), ...resultTracker.defaults() };
+      observations: Object.fromEntries(sections.map(section => [section, ""])), ...resultTracker.defaults(), ...cycleTracker.defaults() };
   }
 
   function restoreState(state) {
-    return { ...resultTracker.defaults(), ...state };
+    return { ...resultTracker.defaults(), ...cycleTracker.defaults(), ...state };
   }
 
   function oneIndex(lines, heading) {
@@ -111,7 +112,7 @@ const StudyPlanner = (() => {
         !["", ...sections].includes(state.priority) || !["", ...forms].includes(state.reserve) ||
         !Array.isArray(state.manual) || !state.manual.every(id => knownIds.includes(id)) ||
         !state.observations || !sections.every(section => typeof state.observations[section] === "string") ||
-        !Array.isArray(state.reports) || !resultTracker.validState(restoreState(state))) return false;
+        !Array.isArray(state.reports) || !resultTracker.validState(restoreState(state)) || !cycleTracker.validState(restoreState(state))) return false;
     return state.reports.every(report => {
       if (!(report && typeof report.name === "string" && typeof report.id === "string" && validMode(report.mode) && Number.isFinite(Date.parse(report.start)) &&
       (report.end === "Offen – Zwischenstand" || (Number.isFinite(Date.parse(report.end)) && Date.parse(report.end) >= Date.parse(report.start))) &&
@@ -129,7 +130,8 @@ const StudyPlanner = (() => {
       ["Nicht vollständig", "Phasen abgeschlossen"].includes(report.phases[section]));
     const manual = state.manual.includes(taskId(form, section));
     const complete = relevant.some(report => report.phases[section] === "Phasen abgeschlossen");
-    return { known: manual || relevant.length > 0, manual, complete, reports: relevant };
+    const journal = cycleTracker.recordedExposure(state, form, section);
+    return { known: manual || journal || relevant.length > 0, manual, journal, complete, reports: relevant };
   }
 
   function latest(state, section) {
@@ -176,18 +178,31 @@ const StudyPlanner = (() => {
     const result = resultTracker.selected(state);
     const comparison = result && resultTracker.compare(result, state.targets, state.minimumFives);
     const belowTarget = section => comparison?.rows.some(row => row.section === section && row.status === "unter Ziel") || false;
+    const cycles = Object.fromEntries(sections.map(section => [section, cycleTracker.forSection(state, section)]));
     const order = [...sections].sort((a, b) => Number(b === state.priority) - Number(a === state.priority) ||
-      Number(belowTarget(b)) - Number(belowTarget(a)) || Number(hasComplete(a)) - Number(hasComplete(b)));
+      Number(belowTarget(b)) - Number(belowTarget(a)) || Number(Boolean(cycles[b]?.due)) - Number(Boolean(cycles[a]?.due)) ||
+      Number(hasComplete(a)) - Number(hasComplete(b)));
     let remaining = state.minutes;
     const rows = order.map(section => {
+      const active = cycles[section];
+      const gap = belowTarget(section) ? "Im ausgewählten Ergebnis unter dem Mindestziel. " : "";
+      if (active && !active.due) return { section, minutes: 0, cycleId: active.cycle.id,
+        goal: active.cycle.goal, reason: `${gap}Nächster Schritt im Lernzyklus ab ${active.availableFrom}.` };
+      const cycle = active?.cycle;
+      const cycleFields = cycle ? { cycleId: cycle.id, action: cycle.nextAction, goal: cycle.goal } : {};
+      if (cycle?.nextAction === "repair") {
+        const minutes = cycle.repairMinutes;
+        if (minutes > remaining) return { section, minutes: 0, ...cycleFields, reason: `${gap}Reparatur benötigt ${minutes} Minuten. In die nächste Einheit übernehmen.` };
+        remaining -= minutes;
+        return { section, minutes, ...cycleFields, repair: cycle.repair, reason: gap + "Reparatur durchführen und anschließend den neuen Nachcheck terminieren." };
+      }
       const form = forms.filter(form => form !== state.reserve && !exposure(state, form, section).known)
         .sort((a, b) => used[b] - used[a])[0];
       const minutes = budgets[state.mode][sections.indexOf(section)];
-      const gap = belowTarget(section) ? "Im ausgewählten Ergebnis unter dem Mindestziel. " : "";
-      if (!form) return { section, minutes: 0, needsMaterial: true, reason: gap + "Kein ungenutzter, unreservierter Kurztraining-Teil erfasst. Neues Material auswählen." };
-      if (minutes > remaining) return { section, minutes: 0, reason: `${gap}Für einen vollständigen Block sind etwa ${minutes} Minuten nötig. In die nächste Einheit übernehmen.` };
+      if (!form) return { section, minutes: 0, ...cycleFields, needsMaterial: true, reason: gap + "Kein ungenutzter, unreservierter Kurztraining-Teil erfasst. Neues Material auswählen." };
+      if (minutes > remaining) return { section, minutes: 0, ...cycleFields, reason: `${gap}Für einen vollständigen Block sind etwa ${minutes} Minuten nötig. In die nächste Einheit übernehmen.` };
       remaining -= minutes;
-      return { section, form, minutes, reason: gap + "Vor dem Start prüfen, ob Aufgabe und Quellen noch unbekannt sind." };
+      return { section, form, minutes, ...cycleFields, reason: gap + "Vor dem Start prüfen, ob Aufgabe und Quellen noch unbekannt sind." };
     });
     return { rows, used: state.minutes - remaining, remaining };
   }
@@ -207,6 +222,7 @@ const StudyPlanner = (() => {
     const lines = ["# TestDaF · Lernplan und Übungsstand", "",
       `- Arbeitsweise · ${state.mode === "digital" ? "Digital" : "Papiernah"}`,
       `- Verlässliche Lernzeit · ${state.minutes} Minuten`, `- Gewählte Priorität · ${state.priority || "Noch offen"}`,
+      `- Geplanter Lerntag · ${state.planDate}`,
       `- Reservierte Form · ${state.reserve || "Keine"}`, "",
       "## Persönliches Ziel und eingetragene Prüfungsergebnisse", "",
       `- Zieltermin · ${state.examDate || "Offen"}`,
@@ -235,7 +251,7 @@ const StudyPlanner = (() => {
     for (const section of sections) {
       const cells = forms.map(form => {
         const status = exposure(state, form, section);
-        return [status.complete ? "Phasen abgeschlossen" : status.reports.length ? "Teilweise bearbeitet" : "", status.manual ? "Manuell bekannt" : ""].filter(Boolean).join(" · ") || "Keine Nutzung erfasst";
+        return [status.complete ? "Phasen abgeschlossen" : status.reports.length ? "Teilweise bearbeitet" : "", status.manual ? "Manuell bekannt" : "", status.journal ? "Im Lernzyklus erfasst" : ""].filter(Boolean).join(" · ") || "Keine Nutzung erfasst";
       });
       lines.push(`| ${section} | ${cells.join(" | ")} |`);
     }
@@ -257,8 +273,23 @@ const StudyPlanner = (() => {
       const report = latest(state, section);
       lines.push(`| ${section} | ${markdownCell(report ? `${formLabel(report)} · ${modeLabel(report)} · ${report.start} · ${report.phases[section]} · ${report.name}` : "Noch kein Protokoll")} | ${markdownCell(state.observations[section])} | ${markdownCell(priorSuggestion(state, section).join(" / "))} |`);
     }
+    if (state.cycles.length) {
+      lines.push("", "## Lernzyklen, Reparaturen und Nachchecks", "");
+      for (const cycle of state.cycles) {
+        lines.push(`### ${cycle.section} · ${markdownCell(cycle.goal)}`, "", `- Erster Befund (${cycle.observedOn})${cycle.originalMiniForm ? " · Kurztraining " + cycle.originalMiniForm : ""} · ${markdownCell(cycle.evidence)}`,
+          `- Reparaturübung · ${markdownCell(cycle.repair)} · ${cycle.repairMinutes} geplante Minuten`,
+          `- Nächster Schritt · ${cycleTracker.actions[cycle.nextAction]} · ${cycle.dueDate || "Termin offen"}`,
+          `- Letzte protokollierte Beobachtung · ${cycleTracker.lastObservation(cycle)}`);
+        for (const event of cycle.events) lines.push("", ...cycleTracker.eventText(event).map((line, index) => `${index ? "  " : ""}- ${markdownCell(line)}`));
+        lines.push("");
+      }
+      lines.push("Die Bedingungen und Beobachtungen der Nachchecks sind eingetragene lokale Lernbelege. Prüfen Sie die Referenzen im Coaching.");
+    }
     lines.push("", "## Nächste Lerneinheit", "", "| Teil | Geplante Aufgabe | Minuten | Nächster Schritt |", "| --- | --- | ---: | --- |");
-    for (const row of schedule.rows) lines.push(`| ${row.section} | ${row.form ? `Kurztraining ${row.form} · ${row.section}` : "Offen"} | ${row.minutes} | ${row.reason} |`);
+    for (const row of schedule.rows) {
+      const task = row.form ? `Kurztraining ${row.form} · ${row.section}` : row.repair ? `Reparatur · ${row.repair}` : "Offen";
+      lines.push(`| ${row.section} | ${markdownCell(task)} | ${row.minutes} | ${markdownCell([row.goal, row.reason].filter(Boolean).join(" · "))} |`);
+    }
     lines.push("", `- Geplant · ${schedule.used} Minuten`, `- Verbleibend · ${schedule.remaining} Minuten`, "",
       "Die Zeiten sind Planungswerte. Bestätigen Sie die Frische der Quellen, bewahren Sie den ersten Versuch und getrennte Überarbeitungen auf, und prüfen Sie die Befunde mit dem Coach. Die Protokolle und Originale bleiben separate Dateien.");
     if (state.reports.length) {
