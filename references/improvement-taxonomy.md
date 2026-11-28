@@ -2,7 +2,7 @@
 
 **Status:** PR 1 framework for the proposed 2.2.0 release. Classification reference only; this does not activate report generation or expand the current coaching scope.
 
-Use this taxonomy with the [self-improvement protocol](self-improvement-protocol.md). Classify the obstacle encountered in a particular skill use, not the learner. Codes identify finding types independently of report format; the report schema will be specified separately.
+Use this taxonomy with the [self-improvement protocol](self-improvement-protocol.md). Classify the obstacle encountered in a particular skill use, not the learner. Codes identify finding types independently of report format; the [Markdown report standard](improvement-report-standard.md) defines how to record them.
 
 ## Finding categories
 
