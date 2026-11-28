@@ -136,7 +136,7 @@
     "scope": "Read-only deterministic source/dependency/status/arithmetic checks; no source truth, audio, calibration or readiness attestation."
   },
   "package_validation": {
-    "validator": "C:/Users/Arshia/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+    "validator": "REDACTED_HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
     "result": "PASS",
     "output": "Skill is valid!",
     "dependency": "Existing temporary PyYAML; no global installation change"

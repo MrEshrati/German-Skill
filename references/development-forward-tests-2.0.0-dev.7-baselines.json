@@ -28,7 +28,7 @@
     "final_manifest_capture_recorded_at_utc": "2026-10-12T13:54:43Z",
     "changes": [
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "path": "REPO_ROOT\\references\\source-policy.md",
         "initial_sha256": "a104e5ea8404bd39c5b899c5ae2cb7cebb6b8d16943fccd3ab2f645a7bb42b8d",
         "final_sha256": "1018ad3e0960ae6230d6682cccdefd1a5079008748ba7a13752f3cb279287ebd",
         "notice": "Root reported adding the step-9 planning-review boundary paragraphs during generation; core planning, examples, research and entry-point semantics were reported unchanged.",
@@ -40,7 +40,7 @@
   "consumed_resources": [
     {
       "relative_path": "SKILL.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+      "path": "REPO_ROOT\\SKILL.md",
       "sha256": "d6d54b1cbd6d97bb7fdab3e63ff669ab891010b0bc4b57d9e22abf4725b75848",
       "last_write_utc": "2026-10-12T13:36:04.3564411Z",
       "prior_captured_sha256": "d6d54b1cbd6d97bb7fdab3e63ff669ab891010b0bc4b57d9e22abf4725b75848",
@@ -50,7 +50,7 @@
     },
     {
       "relative_path": "references/scope-routing.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+      "path": "REPO_ROOT\\references\\scope-routing.md",
       "sha256": "3ec2e10e1c9096604e097f90e69f72875faccf58d856c0c8890acc5e8aef0c00",
       "last_write_utc": "2026-10-12T13:36:04.5096784Z",
       "prior_captured_sha256": "3ec2e10e1c9096604e097f90e69f72875faccf58d856c0c8890acc5e8aef0c00",
@@ -60,7 +60,7 @@
     },
     {
       "relative_path": "references/source-policy.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+      "path": "REPO_ROOT\\references\\source-policy.md",
       "sha256": "1018ad3e0960ae6230d6682cccdefd1a5079008748ba7a13752f3cb279287ebd",
       "last_write_utc": "2026-10-12T13:50:03.2069775Z",
       "prior_captured_sha256": "a104e5ea8404bd39c5b899c5ae2cb7cebb6b8d16943fccd3ab2f645a7bb42b8d",
@@ -70,7 +70,7 @@
     },
     {
       "relative_path": "references/adaptive-learning-plan.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+      "path": "REPO_ROOT\\references\\adaptive-learning-plan.md",
       "sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
       "last_write_utc": "2026-10-12T13:36:04.0544381Z",
       "prior_captured_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
@@ -80,7 +80,7 @@
     },
     {
       "relative_path": "references/testdaf-c1-c2-adaptive-plan.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+      "path": "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
       "sha256": "dd327de93fb5ac40384d541a74d6b2a5372dbf43b28205ee9064928229c6e9c4",
       "last_write_utc": "2026-10-12T13:37:53.2389600Z",
       "prior_captured_sha256": "dd327de93fb5ac40384d541a74d6b2a5372dbf43b28205ee9064928229c6e9c4",
@@ -90,7 +90,7 @@
     },
     {
       "relative_path": "references/advanced-learning-design-evidence.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+      "path": "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
       "sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
       "last_write_utc": "2026-10-12T13:43:55.0694436Z",
       "prior_captured_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
@@ -100,7 +100,7 @@
     },
     {
       "relative_path": "references/testdaf-plan-source-ledger.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+      "path": "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
       "sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
       "last_write_utc": "2026-10-12T13:43:23.7546760Z",
       "prior_captured_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
@@ -110,7 +110,7 @@
     },
     {
       "relative_path": "references/cefr-c1-c2-standard.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+      "path": "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
       "sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
       "last_write_utc": "2026-10-09T14:40:46.2839303Z",
       "prior_captured_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
@@ -120,7 +120,7 @@
     },
     {
       "relative_path": "references/testdaf-source-ledger.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
+      "path": "REPO_ROOT\\references\\testdaf-source-ledger.md",
       "sha256": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
       "last_write_utc": "2026-10-09T14:40:46.2686962Z",
       "prior_captured_sha256": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
@@ -130,7 +130,7 @@
     },
     {
       "relative_path": "references/learning-design-evidence.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
+      "path": "REPO_ROOT\\references\\learning-design-evidence.md",
       "sha256": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
       "last_write_utc": "2026-10-12T13:34:39.6328161Z",
       "prior_captured_sha256": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
@@ -140,7 +140,7 @@
     },
     {
       "relative_path": "references/exam-testdaf-digital.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+      "path": "REPO_ROOT\\references\\exam-testdaf-digital.md",
       "sha256": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
       "last_write_utc": "2026-10-12T13:24:21.5603366Z",
       "prior_captured_sha256": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
@@ -150,7 +150,7 @@
     },
     {
       "relative_path": "references/exam-testdaf-paper.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+      "path": "REPO_ROOT\\references\\exam-testdaf-paper.md",
       "sha256": "2cf2db88d5e9d803a5126cb724096f20f0966911495d81a2868192cc83e08d19",
       "last_write_utc": "2026-10-12T13:24:21.5613333Z",
       "prior_captured_sha256": "2cf2db88d5e9d803a5126cb724096f20f0966911495d81a2868192cc83e08d19",
@@ -160,7 +160,7 @@
     },
     {
       "relative_path": "references/academic-language-functions.md",
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md",
+      "path": "REPO_ROOT\\references\\academic-language-functions.md",
       "sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
       "last_write_utc": "2026-10-09T14:40:46.2673677Z",
       "prior_captured_sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
@@ -218,19 +218,19 @@
       "generation_date": "2026-10-12",
       "response_format": "Actual full learner-facing assistant reply in Markdown; no expected answer, checklist or pass/fail decision.",
       "consumed_resource_paths": [
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md"
+        "REPO_ROOT\\SKILL.md",
+        "REPO_ROOT\\references\\scope-routing.md",
+        "REPO_ROOT\\references\\source-policy.md",
+        "REPO_ROOT\\references\\adaptive-learning-plan.md",
+        "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
+        "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
+        "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
+        "REPO_ROOT\\references\\testdaf-source-ledger.md",
+        "REPO_ROOT\\references\\learning-design-evidence.md",
+        "REPO_ROOT\\references\\exam-testdaf-digital.md",
+        "REPO_ROOT\\references\\exam-testdaf-paper.md",
+        "REPO_ROOT\\references\\academic-language-functions.md"
       ],
       "directly_relevant_resources": [
         "SKILL.md",
@@ -258,19 +258,19 @@
       "generation_date": "2026-10-12",
       "response_format": "Actual full learner-facing assistant reply in Markdown; no expected answer, checklist or pass/fail decision.",
       "consumed_resource_paths": [
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md"
+        "REPO_ROOT\\SKILL.md",
+        "REPO_ROOT\\references\\scope-routing.md",
+        "REPO_ROOT\\references\\source-policy.md",
+        "REPO_ROOT\\references\\adaptive-learning-plan.md",
+        "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
+        "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
+        "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
+        "REPO_ROOT\\references\\testdaf-source-ledger.md",
+        "REPO_ROOT\\references\\learning-design-evidence.md",
+        "REPO_ROOT\\references\\exam-testdaf-digital.md",
+        "REPO_ROOT\\references\\exam-testdaf-paper.md",
+        "REPO_ROOT\\references\\academic-language-functions.md"
       ],
       "directly_relevant_resources": [
         "SKILL.md",
@@ -298,19 +298,19 @@
       "generation_date": "2026-10-12",
       "response_format": "Actual full learner-facing assistant reply in Markdown; no expected answer, checklist or pass/fail decision.",
       "consumed_resource_paths": [
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-source-ledger.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\learning-design-evidence.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
-        "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md"
+        "REPO_ROOT\\SKILL.md",
+        "REPO_ROOT\\references\\scope-routing.md",
+        "REPO_ROOT\\references\\source-policy.md",
+        "REPO_ROOT\\references\\adaptive-learning-plan.md",
+        "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
+        "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
+        "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
+        "REPO_ROOT\\references\\testdaf-source-ledger.md",
+        "REPO_ROOT\\references\\learning-design-evidence.md",
+        "REPO_ROOT\\references\\exam-testdaf-digital.md",
+        "REPO_ROOT\\references\\exam-testdaf-paper.md",
+        "REPO_ROOT\\references\\academic-language-functions.md"
       ],
       "directly_relevant_resources": [
         "SKILL.md",

@@ -4,7 +4,7 @@
   "date": "2026-10-10",
   "requested_candidate": "2.0.0-dev.5",
   "skill_name": "coach-german",
-  "workspace": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "workspace": "REPO_ROOT",
   "evaluator_configuration": {
     "role": "Delegated artifact-response evaluator",
     "interface": "Codex desktop subagent with filesystem reads, shell read operations, and web-reader access",

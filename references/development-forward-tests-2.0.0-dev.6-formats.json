@@ -4,7 +4,7 @@
   "generated_on": "2026-10-12",
   "first_observed_clock_utc": "2026-10-12 13:12:34 UTC",
   "pre_write_clock_utc": "2026-10-12 13:16:23 UTC",
-  "workspace": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "workspace": "REPO_ROOT",
   "evaluator_configuration": {
     "agent_task": "/root/step8_formats_resume",
     "system_identity": "Codex, based on GPT-6",

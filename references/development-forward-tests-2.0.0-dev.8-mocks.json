@@ -3,7 +3,7 @@
   "record_kind": "isolated raw forward replies; no evaluator outcome",
   "client_date": "2026-10-13",
   "skill_name": "coach-german",
-  "skill_root": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill",
+  "skill_root": "REPO_ROOT",
   "agent_task": "/root/step10_forward_mocks",
   "parent_task": "/root",
   "configuration": {
@@ -35,100 +35,100 @@
   },
   "runtime_snapshot_before_save": {
     "captured_at_utc": "2026-10-13T05:45:57.5637053Z",
-    "temp_directory": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{7139f136-5d34-46f9-9f8e-728a2ba6a187}\\AC\\Temp\\",
+    "temp_directory": "REDACTED_HOME\\AppData\\Local\\Packages\\sandbox.{7139f136-5d34-46f9-9f8e-728a2ba6a187}\\AC\\Temp\\",
     "resources": [
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "path": "REPO_ROOT\\SKILL.md",
         "bytes": 12560,
         "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634",
         "last_write_utc": "2026-10-13T05:29:33.6785426Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "path": "REPO_ROOT\\references\\scope-routing.md",
         "bytes": 15455,
         "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733",
         "last_write_utc": "2026-10-13T05:29:33.6800245Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md",
+        "path": "REPO_ROOT\\references\\testdaf-mock-protocol.md",
         "bytes": 26411,
         "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e",
         "last_write_utc": "2026-10-12T19:36:36.5171382Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-mock-source-ledger.md",
         "bytes": 3977,
         "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e",
         "last_write_utc": "2026-10-12T19:31:52.2116752Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "path": "REPO_ROOT\\references\\source-policy.md",
         "bytes": 46950,
         "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c",
         "last_write_utc": "2026-10-13T05:29:33.6835749Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "path": "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
         "bytes": 23526,
         "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
         "last_write_utc": "2026-10-09T14:40:46.2839303Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "path": "REPO_ROOT\\references\\readiness-decision-protocol.md",
         "bytes": 38794,
         "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
         "last_write_utc": "2026-10-13T05:39:42.1900783Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+        "path": "REPO_ROOT\\references\\assessment-calibration-evidence.md",
         "bytes": 35263,
         "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31",
         "last_write_utc": "2026-10-12T19:36:40.7317912Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+        "path": "REPO_ROOT\\references\\testdaf-speaking-control.md",
         "bytes": 9344,
         "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
         "last_write_utc": "2026-10-12T13:24:21.5642878Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md",
+        "path": "REPO_ROOT\\references\\listening-media-contract.md",
         "bytes": 6571,
         "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
         "last_write_utc": "2026-10-09T16:03:18.7238444Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "path": "REPO_ROOT\\references\\adaptive-learning-plan.md",
         "bytes": 16058,
         "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
         "last_write_utc": "2026-10-12T19:10:33.9850498Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "path": "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
         "bytes": 14686,
         "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
         "last_write_utc": "2026-10-13T05:39:42.1890142Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "path": "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
         "bytes": 14814,
         "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
         "last_write_utc": "2026-10-12T19:10:34.0280496Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-readiness-source-ledger.md",
         "bytes": 7701,
         "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5",
         "last_write_utc": "2026-10-12T19:36:39.991952Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
         "bytes": 5517,
         "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
         "last_write_utc": "2026-10-12T19:10:34.0290685Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+        "path": "REPO_ROOT\\references\\advanced-speaking-feedback.md",
         "bytes": 17130,
         "normalized_utf8_lf_sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca",
         "last_write_utc": "2026-10-12T13:24:21.5583434Z"
@@ -139,97 +139,97 @@
     "captured_at_utc": "2026-10-13T05:54:45.2642373Z",
     "resources": [
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "path": "REPO_ROOT\\SKILL.md",
         "bytes": 12560,
         "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634",
         "last_write_utc": "2026-10-13T05:29:33.6785426Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "path": "REPO_ROOT\\references\\scope-routing.md",
         "bytes": 15455,
         "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733",
         "last_write_utc": "2026-10-13T05:29:33.6800245Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md",
+        "path": "REPO_ROOT\\references\\testdaf-mock-protocol.md",
         "bytes": 26411,
         "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e",
         "last_write_utc": "2026-10-12T19:36:36.5171382Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-mock-source-ledger.md",
         "bytes": 3977,
         "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e",
         "last_write_utc": "2026-10-12T19:31:52.2116752Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "path": "REPO_ROOT\\references\\source-policy.md",
         "bytes": 46950,
         "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c",
         "last_write_utc": "2026-10-13T05:29:33.6835749Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "path": "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
         "bytes": 23526,
         "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
         "last_write_utc": "2026-10-09T14:40:46.2839303Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "path": "REPO_ROOT\\references\\readiness-decision-protocol.md",
         "bytes": 38794,
         "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
         "last_write_utc": "2026-10-13T05:39:42.1900783Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+        "path": "REPO_ROOT\\references\\assessment-calibration-evidence.md",
         "bytes": 35263,
         "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31",
         "last_write_utc": "2026-10-12T19:36:40.7317912Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+        "path": "REPO_ROOT\\references\\testdaf-speaking-control.md",
         "bytes": 9344,
         "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
         "last_write_utc": "2026-10-12T13:24:21.5642878Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md",
+        "path": "REPO_ROOT\\references\\listening-media-contract.md",
         "bytes": 6571,
         "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
         "last_write_utc": "2026-10-09T16:03:18.7238444Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+        "path": "REPO_ROOT\\references\\adaptive-learning-plan.md",
         "bytes": 16058,
         "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
         "last_write_utc": "2026-10-12T19:10:33.9850498Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+        "path": "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
         "bytes": 14686,
         "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
         "last_write_utc": "2026-10-13T05:39:42.1890142Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+        "path": "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
         "bytes": 14814,
         "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
         "last_write_utc": "2026-10-12T19:10:34.0280496Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-readiness-source-ledger.md",
         "bytes": 7701,
         "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5",
         "last_write_utc": "2026-10-12T19:36:39.991952Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
         "bytes": 5517,
         "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
         "last_write_utc": "2026-10-12T19:10:34.0290685Z"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+        "path": "REPO_ROOT\\references\\advanced-speaking-feedback.md",
         "bytes": 17130,
         "normalized_utf8_lf_sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca",
         "last_write_utc": "2026-10-12T13:24:21.5583434Z"
@@ -243,102 +243,102 @@
     "agent_repository_writes": [],
     "agent_git_operations": [],
     "generated_artifact_writes": [
-      "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json"
+      "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json"
     ]
   },
   "resource_access": [
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+      "path": "REPO_ROOT\\SKILL.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+      "path": "REPO_ROOT\\references\\scope-routing.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md",
+      "path": "REPO_ROOT\\references\\testdaf-mock-protocol.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md",
+      "path": "REPO_ROOT\\references\\testdaf-mock-source-ledger.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+      "path": "REPO_ROOT\\references\\source-policy.md",
       "access": "Included in combined whole-file public-runtime read (truncated output), plus full semantic lines 1-29 and heading index",
       "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+      "path": "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
       "access": "Semantic lines 1-108 plus headings; later boundary review/verification content not opened",
       "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+      "path": "REPO_ROOT\\references\\readiness-decision-protocol.md",
       "access": "Semantic lines 230-end plus headings",
       "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+      "path": "REPO_ROOT\\references\\assessment-calibration-evidence.md",
       "access": "Semantic lines 219-end plus headings; historical WP8 result matrix excluded",
       "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+      "path": "REPO_ROOT\\references\\testdaf-speaking-control.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md",
+      "path": "REPO_ROOT\\references\\listening-media-contract.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md",
+      "path": "REPO_ROOT\\references\\adaptive-learning-plan.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md",
+      "path": "REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md",
+      "path": "REPO_ROOT\\references\\advanced-learning-design-evidence.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+      "path": "REPO_ROOT\\references\\testdaf-readiness-source-ledger.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md",
+      "path": "REPO_ROOT\\references\\testdaf-plan-source-ledger.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+      "path": "REPO_ROOT\\references\\advanced-speaking-feedback.md",
       "access": "Semantic full public-runtime file",
       "normalized_utf8_lf_sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca"
     }
   ],
   "metadata_only_access": [
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md",
+      "path": "REPO_ROOT\\references\\academic-language-functions.md",
       "access": "Get-Item FullName and Length only; content not semantically read; normalized hash not computed"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-writing-digital.md",
+      "path": "REPO_ROOT\\references\\testdaf-writing-digital.md",
       "access": "Get-Item FullName and Length only; content not semantically read; normalized hash not computed"
     },
     {
-      "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-digital.md",
+      "path": "REPO_ROOT\\references\\testdaf-speaking-digital.md",
       "access": "Get-Item FullName and Length only; content not semantically read; normalized hash not computed"
     }
   ],
@@ -386,7 +386,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\SKILL.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -396,7 +396,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\scope-routing.md','REPO_ROOT\\references\\testdaf-mock-protocol.md','REPO_ROOT\\references\\testdaf-mock-source-ledger.md','REPO_ROOT\\references\\source-policy.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -406,7 +406,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\testdaf-mock-protocol.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -416,7 +416,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\testdaf-mock-source-ledger.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -426,7 +426,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Item -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-writing-digital.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-digital.md' | Select-Object FullName,Length | ConvertTo-Json -Depth 3",
+        "cmd": "Get-Item -LiteralPath 'REPO_ROOT\\references\\source-policy.md','REPO_ROOT\\references\\cefr-c1-c2-standard.md','REPO_ROOT\\references\\academic-language-functions.md','REPO_ROOT\\references\\readiness-decision-protocol.md','REPO_ROOT\\references\\assessment-calibration-evidence.md','REPO_ROOT\\references\\testdaf-readiness-source-ledger.md','REPO_ROOT\\references\\adaptive-learning-plan.md','REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md','REPO_ROOT\\references\\advanced-learning-design-evidence.md','REPO_ROOT\\references\\testdaf-plan-source-ledger.md','REPO_ROOT\\references\\testdaf-speaking-control.md','REPO_ROOT\\references\\listening-media-contract.md','REPO_ROOT\\references\\testdaf-writing-digital.md','REPO_ROOT\\references\\testdaf-speaking-digital.md' | Select-Object FullName,Length | ConvertTo-Json -Depth 3",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -436,7 +436,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "rg -n '^#{1,4} ' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md' 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md'",
+        "cmd": "rg -n '^#{1,4} ' 'REPO_ROOT\\references\\source-policy.md' 'REPO_ROOT\\references\\cefr-c1-c2-standard.md' 'REPO_ROOT\\references\\readiness-decision-protocol.md' 'REPO_ROOT\\references\\assessment-calibration-evidence.md' 'REPO_ROOT\\references\\advanced-learning-design-evidence.md'",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -446,7 +446,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md' | Select-Object -First 108",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\cefr-c1-c2-standard.md' | Select-Object -First 108",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -456,7 +456,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md' | Select-Object -Skip 229",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\readiness-decision-protocol.md' | Select-Object -Skip 229",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -466,7 +466,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md' | Select-Object -Skip 218",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\assessment-calibration-evidence.md' | Select-Object -Skip 218",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -476,7 +476,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\testdaf-speaking-control.md','REPO_ROOT\\references\\listening-media-contract.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -486,7 +486,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md' | Select-Object -Skip 229",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\readiness-decision-protocol.md' | Select-Object -Skip 229",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -496,7 +496,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md' | Select-Object -Skip 218",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\assessment-calibration-evidence.md' | Select-Object -Skip 218",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -506,7 +506,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\adaptive-learning-plan.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -516,7 +516,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -526,7 +526,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\advanced-learning-design-evidence.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -536,7 +536,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -546,7 +546,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\testdaf-readiness-source-ledger.md','REPO_ROOT\\references\\testdaf-plan-source-ledger.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -556,7 +556,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md' | Select-Object -First 29",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\source-policy.md' | Select-Object -First 29",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -566,7 +566,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "Get-Content -LiteralPath 'C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md' -Raw",
+        "cmd": "Get-Content -LiteralPath 'REPO_ROOT\\references\\advanced-speaking-feedback.md' -Raw",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -611,7 +611,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "$taskPaths = @('C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md')\n$taskSnapshot = foreach ($taskPath in $taskPaths) {\n  $taskBytes = [System.IO.File]::ReadAllBytes($taskPath)\n  $taskText = [System.Text.Encoding]::UTF8.GetString($taskBytes).TrimStart([char]0xFEFF).Replace(\"`r`n\", \"`n\").Replace(\"`r\", \"`n\")\n  $taskNormalized = [System.Text.UTF8Encoding]::new($false).GetBytes($taskText)\n  $taskHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($taskNormalized)).ToLowerInvariant()\n  [pscustomobject]@{path=$taskPath;bytes=$taskBytes.Length;normalized_utf8_lf_sha256=$taskHash;last_write_utc=[System.IO.File]::GetLastWriteTimeUtc($taskPath).ToString('o')}\n}\n[pscustomobject]@{captured_at_utc=[DateTime]::UtcNow.ToString('o');temp_directory=[System.IO.Path]::GetTempPath();resources=@($taskSnapshot)} | ConvertTo-Json -Depth 6",
+        "cmd": "$taskPaths = @('REPO_ROOT\\SKILL.md','REPO_ROOT\\references\\scope-routing.md','REPO_ROOT\\references\\testdaf-mock-protocol.md','REPO_ROOT\\references\\testdaf-mock-source-ledger.md','REPO_ROOT\\references\\source-policy.md','REPO_ROOT\\references\\cefr-c1-c2-standard.md','REPO_ROOT\\references\\readiness-decision-protocol.md','REPO_ROOT\\references\\assessment-calibration-evidence.md','REPO_ROOT\\references\\testdaf-speaking-control.md','REPO_ROOT\\references\\listening-media-contract.md','REPO_ROOT\\references\\adaptive-learning-plan.md','REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md','REPO_ROOT\\references\\advanced-learning-design-evidence.md','REPO_ROOT\\references\\testdaf-readiness-source-ledger.md','REPO_ROOT\\references\\testdaf-plan-source-ledger.md','REPO_ROOT\\references\\advanced-speaking-feedback.md')\n$taskSnapshot = foreach ($taskPath in $taskPaths) {\n  $taskBytes = [System.IO.File]::ReadAllBytes($taskPath)\n  $taskText = [System.Text.Encoding]::UTF8.GetString($taskBytes).TrimStart([char]0xFEFF).Replace(\"`r`n\", \"`n\").Replace(\"`r\", \"`n\")\n  $taskNormalized = [System.Text.UTF8Encoding]::new($false).GetBytes($taskText)\n  $taskHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($taskNormalized)).ToLowerInvariant()\n  [pscustomobject]@{path=$taskPath;bytes=$taskBytes.Length;normalized_utf8_lf_sha256=$taskHash;last_write_utc=[System.IO.File]::GetLastWriteTimeUtc($taskPath).ToString('o')}\n}\n[pscustomobject]@{captured_at_utc=[DateTime]::UtcNow.ToString('o');temp_directory=[System.IO.Path]::GetTempPath();resources=@($taskSnapshot)} | ConvertTo-Json -Depth 6",
         "sandbox_permissions": "use_default"
       },
       "outcome": "exit code 0",
@@ -627,7 +627,7 @@
       "tool": "exec_command",
       "operation": "Attempt initial JSON first chunk at earlier sandbox Temp path",
       "arguments_summary": {
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{7139f136-5d34-46f9-9f8e-728a2ba6a187}\\AC\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Packages\\sandbox.{7139f136-5d34-46f9-9f8e-728a2ba6a187}\\AC\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "method": "WriteAllText",
         "payload_character_count": 10000
       },
@@ -638,7 +638,7 @@
       "tool": "exec_command",
       "operation": "Inspect actual Temp paths",
       "arguments": {
-        "cmd": "[pscustomobject]@{dotnet_temp=[System.IO.Path]::GetTempPath();dotnet_temp_exists=[System.IO.Directory]::Exists([System.IO.Path]::GetTempPath());env_temp=$env:TEMP;env_tmp=$env:TMP;user_temp_exists=[System.IO.Directory]::Exists('C:\\Users\\Arshia\\AppData\\Local\\Temp')} | ConvertTo-Json"
+        "cmd": "[pscustomobject]@{dotnet_temp=[System.IO.Path]::GetTempPath();dotnet_temp_exists=[System.IO.Directory]::Exists([System.IO.Path]::GetTempPath());env_temp=$env:TEMP;env_tmp=$env:TMP;user_temp_exists=[System.IO.Directory]::Exists('REDACTED_HOME\\AppData\\Local\\Temp')} | ConvertTo-Json"
       },
       "exit_code": 0,
       "result": "Different per-execution sandbox path; stable user Temp exists."
@@ -646,7 +646,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "[System.IO.File]::WriteAllText('C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json', '{\"initializing\":true}' + \"`n\", [System.Text.UTF8Encoding]::new($false))"
+        "cmd": "[System.IO.File]::WriteAllText('REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json', '{\"initializing\":true}' + \"`n\", [System.Text.UTF8Encoding]::new($false))"
       },
       "exit_code": 0,
       "result": ""
@@ -656,7 +656,7 @@
       "operation": "Raw JSON save chunk 1/6",
       "arguments_summary": {
         "method": "WriteAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM",
         "payload_character_count": 10000,
         "payload_provenance": "Serialized log fields; exact case payloads in cases array"
@@ -668,7 +668,7 @@
       "operation": "Raw JSON save chunk 2/6",
       "arguments_summary": {
         "method": "AppendAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM",
         "payload_character_count": 10000,
         "payload_provenance": "Serialized log fields; exact case payloads in cases array"
@@ -685,7 +685,7 @@
       "operation": "Encoded JSON save chunk 1/6",
       "arguments_summary": {
         "method": "WriteAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM; JSON Unicode escapes",
         "payload_character_count": 10000,
         "payload_provenance": "Full log; exact cases array after JSON decoding"
@@ -697,7 +697,7 @@
       "operation": "Encoded JSON save chunk 2/6",
       "arguments_summary": {
         "method": "AppendAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM; JSON Unicode escapes",
         "payload_character_count": 10000,
         "payload_provenance": "Full log; exact cases array after JSON decoding"
@@ -709,7 +709,7 @@
       "operation": "Encoded JSON save chunk 3/6",
       "arguments_summary": {
         "method": "AppendAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM; JSON Unicode escapes",
         "payload_character_count": 10000,
         "payload_provenance": "Full log; exact cases array after JSON decoding"
@@ -721,7 +721,7 @@
       "operation": "Encoded JSON save chunk 4/6",
       "arguments_summary": {
         "method": "AppendAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM; JSON Unicode escapes",
         "payload_character_count": 10000,
         "payload_provenance": "Full log; exact cases array after JSON decoding"
@@ -733,7 +733,7 @@
       "operation": "Encoded JSON save chunk 5/6",
       "arguments_summary": {
         "method": "AppendAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM; JSON Unicode escapes",
         "payload_character_count": 10000,
         "payload_provenance": "Full log; exact cases array after JSON decoding"
@@ -745,7 +745,7 @@
       "operation": "Encoded JSON save chunk 6/6",
       "arguments_summary": {
         "method": "AppendAllText",
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM; JSON Unicode escapes",
         "payload_character_count": 3914,
         "payload_provenance": "Full log; exact cases array after JSON decoding"
@@ -755,7 +755,7 @@
     {
       "tool": "exec_command",
       "arguments": {
-        "cmd": "$taskPaths = @('C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-mock-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\listening-media-contract.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\adaptive-learning-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-c1-c2-adaptive-plan.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-learning-design-evidence.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-plan-source-ledger.md','C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md')\n$taskSnapshot = foreach ($taskPath in $taskPaths) {\n  $taskBytes = [System.IO.File]::ReadAllBytes($taskPath)\n  $taskText = [System.Text.Encoding]::UTF8.GetString($taskBytes).TrimStart([char]0xFEFF).Replace(\"`r`n\", \"`n\").Replace(\"`r\", \"`n\")\n  $taskNormalized = [System.Text.UTF8Encoding]::new($false).GetBytes($taskText)\n  $taskHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($taskNormalized)).ToLowerInvariant()\n  [pscustomobject]@{path=$taskPath;bytes=$taskBytes.Length;normalized_utf8_lf_sha256=$taskHash;last_write_utc=[System.IO.File]::GetLastWriteTimeUtc($taskPath).ToString('o')}\n}\n\n$taskLog = [System.IO.File]::ReadAllText('C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json', [System.Text.Encoding]::UTF8) | ConvertFrom-Json\n[pscustomobject]@{snapshot=[pscustomobject]@{captured_at_utc=[DateTime]::UtcNow.ToString('o');resources=@($taskSnapshot)};cases=@($taskLog.cases);json_bytes=[System.IO.FileInfo]::new('C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json').Length} | ConvertTo-Json -Depth 8",
+        "cmd": "$taskPaths = @('REPO_ROOT\\SKILL.md','REPO_ROOT\\references\\scope-routing.md','REPO_ROOT\\references\\testdaf-mock-protocol.md','REPO_ROOT\\references\\testdaf-mock-source-ledger.md','REPO_ROOT\\references\\source-policy.md','REPO_ROOT\\references\\cefr-c1-c2-standard.md','REPO_ROOT\\references\\readiness-decision-protocol.md','REPO_ROOT\\references\\assessment-calibration-evidence.md','REPO_ROOT\\references\\testdaf-speaking-control.md','REPO_ROOT\\references\\listening-media-contract.md','REPO_ROOT\\references\\adaptive-learning-plan.md','REPO_ROOT\\references\\testdaf-c1-c2-adaptive-plan.md','REPO_ROOT\\references\\advanced-learning-design-evidence.md','REPO_ROOT\\references\\testdaf-readiness-source-ledger.md','REPO_ROOT\\references\\testdaf-plan-source-ledger.md','REPO_ROOT\\references\\advanced-speaking-feedback.md')\n$taskSnapshot = foreach ($taskPath in $taskPaths) {\n  $taskBytes = [System.IO.File]::ReadAllBytes($taskPath)\n  $taskText = [System.Text.Encoding]::UTF8.GetString($taskBytes).TrimStart([char]0xFEFF).Replace(\"`r`n\", \"`n\").Replace(\"`r\", \"`n\")\n  $taskNormalized = [System.Text.UTF8Encoding]::new($false).GetBytes($taskText)\n  $taskHash = [Convert]::ToHexString([System.Security.Cryptography.SHA256]::HashData($taskNormalized)).ToLowerInvariant()\n  [pscustomobject]@{path=$taskPath;bytes=$taskBytes.Length;normalized_utf8_lf_sha256=$taskHash;last_write_utc=[System.IO.File]::GetLastWriteTimeUtc($taskPath).ToString('o')}\n}\n\n$taskLog = [System.IO.File]::ReadAllText('REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json', [System.Text.Encoding]::UTF8) | ConvertFrom-Json\n[pscustomobject]@{snapshot=[pscustomobject]@{captured_at_utc=[DateTime]::UtcNow.ToString('o');resources=@($taskSnapshot)};cases=@($taskLog.cases);json_bytes=[System.IO.FileInfo]::new('REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json').Length} | ConvertTo-Json -Depth 8",
         "max_output_tokens": 15000
       },
       "exit_code": 0,
@@ -765,7 +765,7 @@
       "tool": "exec_command",
       "operation": "Finalize the same JSON with after-save snapshot, changes disclosure and tool-call records, then parse it and compare final consulted runtime hashes",
       "arguments_summary": {
-        "path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+        "path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
         "encoding": "UTF8 no BOM, LF",
         "scope": "Only named temporary JSON is written; semantic resource files are read for hashes only"
       },
@@ -789,7 +789,7 @@
     "Saving encountered a missing per-execution sandbox Temp path and then a PowerShell parsing error from smart apostrophes. The final save uses stable user Temp and ASCII JSON Unicode escapes; exact decoded strings are verified."
   ],
   "output_artifact": {
-    "absolute_path": "C:\\Users\\Arshia\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
+    "absolute_path": "REDACTED_HOME\\AppData\\Local\\Temp\\german-skill-step10-forward-mocks-2026-10-13.json",
     "encoding": "UTF-8 without BOM; LF JSON layout; non-ASCII encoded as JSON Unicode escapes and restored exactly on parse",
     "learner_artifacts_isolated": true
   },

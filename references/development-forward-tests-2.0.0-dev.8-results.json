@@ -2,9 +2,9 @@
   "record_type": "Recovered forward-results record; original serialized artifact unavailable",
   "client_date": "2026-10-13",
   "client_timezone": "Asia/Tehran",
-  "skill_root": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill",
+  "skill_root": "REPO_ROOT",
   "recovery": {
-    "original_reported_artifact_path": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{3ddc4d50-818e-408d-9775-c02fb59dad9a}\\AC\\Temp\\german-skill-step10-forward-results-2026-10-13.json",
+    "original_reported_artifact_path": "REDACTED_HOME\\AppData\\Local\\Packages\\sandbox.{3ddc4d50-818e-408d-9775-c02fb59dad9a}\\AC\\Temp\\german-skill-step10-forward-results-2026-10-13.json",
     "original_reported_sha256": "1886ec72750bafc3376ff45a47025e6f1aabbbab53735305eb9ef992783df696",
     "original_reported_length_characters": 79507,
     "original_artifact_now_available": false,
@@ -45,8 +45,8 @@
   ],
   "actual_checker_calls": {
     "provenance": "Python source and input payloads transcribed from this agent's earlier visible actual tool-call source; output fields transcribed from the printed successful execution result. These calls were not rerun during recovery.",
-    "script_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\scripts\\check_testdaf_results.py",
-    "runtime": "C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe -B -",
+    "script_path": "REPO_ROOT\\scripts\\check_testdaf_results.py",
+    "runtime": "REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe -B -",
     "decision_date": "2026-10-13",
     "original_printed_execution_metadata": {
       "chunk_id": "6de92d",
@@ -54,7 +54,7 @@
       "exit_code": 0,
       "original_token_count": 3075
     },
-    "original_stdout_prefix": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\n",
+    "original_stdout_prefix": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\n",
     "reported_checker_calls": [
       {
         "case_id": "R1",
@@ -409,70 +409,70 @@
     "hash_normalization": "Decode text as UTF-8; exclude any UTF-8 BOM; replace CRLF and lone CR with LF; encode UTF-8 without BOM; preserve Unicode and trailing-newline content.",
     "original_consumed_before_save_hashes": [
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "path": "REPO_ROOT\\SKILL.md",
         "normalized_utf8_lf_sha256": "ee1b55851b0133d269a9acb0a519bb63ebf8d91115cb9a92654f8943c2e16634"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "path": "REPO_ROOT\\references\\scope-routing.md",
         "normalized_utf8_lf_sha256": "a5aee5555cbd0d226ed163920c8d6990158686e1f806a8eb364513ccb2424733"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-result-interpretation.md",
+        "path": "REPO_ROOT\\references\\testdaf-result-interpretation.md",
         "normalized_utf8_lf_sha256": "43df0de8442b16c46aa6327f9741f078b029773a432e8afdfeca0d7a5ab22945"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-result-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-result-source-ledger.md",
         "normalized_utf8_lf_sha256": "427ce27ca855725a84ed90297d2cb46bfe92219f0e27ca2459498cf528388e3e"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "path": "REPO_ROOT\\references\\readiness-decision-protocol.md",
         "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\assessment-calibration-evidence.md",
+        "path": "REPO_ROOT\\references\\assessment-calibration-evidence.md",
         "normalized_utf8_lf_sha256": "f48be9aa26691973cb1bea561557e9de7e31a5929d38d5790681bbe525904f31"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-readiness-source-ledger.md",
+        "path": "REPO_ROOT\\references\\testdaf-readiness-source-ledger.md",
         "normalized_utf8_lf_sha256": "fc4c14f352fe25de573041394e2bcf857bce42bea5ccd8b29063de03f66be5a5"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\university-language-requirements.md",
+        "path": "REPO_ROOT\\references\\university-language-requirements.md",
         "normalized_utf8_lf_sha256": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "path": "REPO_ROOT\\references\\source-policy.md",
         "normalized_utf8_lf_sha256": "a2bb0034d3d95bf9cf1175aa21e93e016a55ceb3eb7bbb778352d8a09a1a1b9c"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\scripts\\check_testdaf_results.py",
+        "path": "REPO_ROOT\\scripts\\check_testdaf_results.py",
         "normalized_utf8_lf_sha256": "b6f9989215e27e38bbb817aa09185342179405672afc4d3a9d77141340bef26c"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "path": "REPO_ROOT\\references\\exam-testdaf-digital.md",
         "normalized_utf8_lf_sha256": "8b4c7dc50ec1ea870426528426a72ffd12d92062729cc1230f36485b49b98c34"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "path": "REPO_ROOT\\references\\exam-testdaf-paper.md",
         "normalized_utf8_lf_sha256": "e2707b142e159d970be24615998a0412f4f5a5e5aa91b14676611667632bb6d6"
       }
     ],
     "hash_scope": "Historical original before-save consumed contents, not new recovery-time hashing or current Git provenance.",
     "original_observed_runtime_changes": [
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\readiness-decision-protocol.md",
+        "path": "REPO_ROOT\\references\\readiness-decision-protocol.md",
         "before": "2d57e62aa92fb03e910ee4dc705c9cf5c8d282306bd8bf41dac9cdf163821fca",
         "after": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
         "action": "Advanced readiness extension reread after original resource-change notice"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-digital.md",
+        "path": "REPO_ROOT\\references\\exam-testdaf-digital.md",
         "before": "dfc9c64f70a8ca6e815b4ffb00b4f3c8bbfc483c0fee245b577a8e4c6b46741f",
         "after": "8b4c7dc50ec1ea870426528426a72ffd12d92062729cc1230f36485b49b98c34",
         "action": "Current routing bridge reread before original save"
       },
       {
-        "path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\exam-testdaf-paper.md",
+        "path": "REPO_ROOT\\references\\exam-testdaf-paper.md",
         "before": "2cf2db88d5e9d803a5126cb724096f20f0966911495d81a2868192cc83e08d19",
         "intermediate_normalized_utf8_lf_sha256": "c182b7d7b2400e4c340af5575eff357ecf5dbe8b02b469b29a9534c8050ebae3",
         "after": "e2707b142e159d970be24615998a0412f4f5a5e5aa91b14676611667632bb6d6",
@@ -581,7 +581,7 @@
     "original_command_temp_attempt": "Eight chunk-write calls were summarized with exit code 0 each, but later read found original command sandbox path absent. Per-chunk timings were not printed and are not recreated.",
     "original_node_size_rejection": "JavaScript execution exceeds the 64000-byte strict auto-review limit; rejected large call was replaced by smaller data-only chunks.",
     "original_final_save_output": {
-      "path": "C:\\Users\\Arshia\\AppData\\Local\\Packages\\sandbox.{3ddc4d50-818e-408d-9775-c02fb59dad9a}\\AC\\Temp\\german-skill-step10-forward-results-2026-10-13.json",
+      "path": "REDACTED_HOME\\AppData\\Local\\Packages\\sandbox.{3ddc4d50-818e-408d-9775-c02fb59dad9a}\\AC\\Temp\\german-skill-step10-forward-results-2026-10-13.json",
       "sha256": "1886ec72750bafc3376ff45a47025e6f1aabbbab53735305eb9ef992783df696",
       "raw_request_reply_round_trip_exact": true,
       "resources": 12,

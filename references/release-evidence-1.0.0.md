@@ -660,7 +660,7 @@ Prompt source:
 | Work Package 10 base | `0866dcb39bc7dd042063c9630f157cd1c6c7017f` |
 | Frozen candidate | `3239c2489559b88a171d8bb86ede1e4d708c2e72`, clean and pushed to `origin/main` before the attestation run |
 | Candidate-range commits | 26 |
-| Author and committer audit | Every candidate-range commit records exactly `MrEshrati <arshiaeshrati1385@gmail.com>` as both author and committer |
+| Author and committer audit | Every candidate-range commit records exactly `MrEshrati <redacted-email>` as both author and committer |
 | Per-edit discipline | Every candidate-range commit changes exactly one repository file |
 | Prohibited attribution | No Codex, AI, OpenAI, assistant, bot, or co-author attribution appears in the audited author, committer, subject, or body metadata |
 | Attestation commit | The single commit containing this completed record; its own object ID is intentionally not embedded because changing the file to add that ID would create a different commit |

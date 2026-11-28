@@ -27,14 +27,14 @@
   ],
   "resources_read": {
     "files": [
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-language-functions.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/language-system-map.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/error-taxonomy.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/lexical-entry-contract.md",
-      "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md"
+      "REPO_ROOT/SKILL.md",
+      "REPO_ROOT/references/scope-routing.md",
+      "REPO_ROOT/references/cefr-c1-c2-standard.md",
+      "REPO_ROOT/references/academic-language-functions.md",
+      "REPO_ROOT/references/language-system-map.md",
+      "REPO_ROOT/references/error-taxonomy.md",
+      "REPO_ROOT/references/lexical-entry-contract.md",
+      "REPO_ROOT/references/source-policy.md"
     ],
     "external_lookups": [
       {

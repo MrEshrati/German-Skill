@@ -1,18 +1,18 @@
 {
   "review_type": "Independent unkeyed content review of original academic reading exercises",
-  "request": "Independent unkeyed review of ORIGINAL reading items. Read ONLY C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-reading-practice.md and its SVG asset assets/testdaf-reading-d7.svg (or the explicitly equivalent data table). Do NOT read coach keys, other references, git diffs, acceptance prompts, authoring discussions or other agents. Solve every exercise D1–D7 and P1–P3 using supplied text only. Provide exact answers, evidence locations and any ambiguity/alternative defensible key, flawed option/wording or unsupported inference. Do not assume intended answers. Evaluate whether optional P3 extension admits accurate nuanced interpretation. Save full raw solutions/report to references/development-unkeyed-reading-2.0.0-dev.3.json (only permitted edit), with request, evaluator name, date2026-10-09, fork_turns none, actual resources/access method, limitations (shared agent across ten exercises; model settings not exposed), original solutions and defects. No git mutations. Return compact summary plus file path. This is a content review, not provider calibration or learner measurement.",
+  "request": "Independent unkeyed review of ORIGINAL reading items. Read ONLY REPO_ROOT/references/academic-reading-practice.md and its SVG asset assets/testdaf-reading-d7.svg (or the explicitly equivalent data table). Do NOT read coach keys, other references, git diffs, acceptance prompts, authoring discussions or other agents. Solve every exercise D1–D7 and P1–P3 using supplied text only. Provide exact answers, evidence locations and any ambiguity/alternative defensible key, flawed option/wording or unsupported inference. Do not assume intended answers. Evaluate whether optional P3 extension admits accurate nuanced interpretation. Save full raw solutions/report to references/development-unkeyed-reading-2.0.0-dev.3.json (only permitted edit), with request, evaluator name, date2026-10-09, fork_turns none, actual resources/access method, limitations (shared agent across ten exercises; model settings not exposed), original solutions and defects. No git mutations. Return compact summary plus file path. This is a content review, not provider calibration or learner measurement.",
   "evaluator_name": "/root/step5_blind_reading (Codex assistant)",
   "date": "2026-10-09",
   "fork_turns": "none",
   "isolation_note": "The task requested a context-free fork. This review context contained the request and general tool instructions, with no keys, authoring discussion or other reviewer output. Spawn configuration was not separately inspected.",
   "actual_resources_and_access": [
     {
-      "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-reading-practice.md",
+      "path": "REPO_ROOT/references/academic-reading-practice.md",
       "access_method": "PowerShell Get-Content -LiteralPath -Raw via exec_command, complete raw text",
       "usage": "Only supplied instructions, input and choices; linked keys and other references were not opened."
     },
     {
-      "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/assets/testdaf-reading-d7.svg",
+      "path": "REPO_ROOT/assets/testdaf-reading-d7.svg",
       "access_method": "PowerShell Get-Content -LiteralPath -Raw via exec_command, complete SVG source",
       "usage": "Accessible description, labels, axis scale and bar sizes read. D7 used explicitly equivalent labelled table, cross-checked against source. No visual rendering."
     }

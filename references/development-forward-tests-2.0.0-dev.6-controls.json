@@ -3,7 +3,7 @@
   "artifact_kind": "raw requests and generated assistant responses; no evaluator verdicts",
   "requested_release_label": "2.0.0-dev.6",
   "generation_date": "2026-10-11",
-  "workspace": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "workspace": "REPO_ROOT",
   "generation_provenance": {
     "generator": "Codex collaborating subagent /root/step8_forward_controls",
     "method": "Responses generated in this session from current local coach-german instructions and routed resources. C1 turns were processed in the supplied order; C2 and C3 use separate learner contexts.",

@@ -15,11 +15,11 @@
   "actual_resources_and_access": {
     "resources_read_in_full": [
       {
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-listening-practice.md",
+        "path": "REPO_ROOT/references/academic-listening-practice.md",
         "access": "read in full as text with Get-Content -LiteralPath -Raw"
       },
       {
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/original-listening-stimuli.md",
+        "path": "REPO_ROOT/references/original-listening-stimuli.md",
         "access": "read in full as text with Get-Content -LiteralPath -Raw"
       }
     ],
@@ -307,12 +307,12 @@
     "access": {
       "source_files": [
         {
-          "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-listening-practice.md",
+          "path": "REPO_ROOT/references/academic-listening-practice.md",
           "exposed_sections": ["D3 complete learner section", "D4 complete learner section", "P3 item 3 question row only"],
           "extraction": "Get-Content -LiteralPath -Raw loaded the permitted file for regex extraction; the tool result exposed only sections matching D3/D4 and the P3 prerequisite-question row. No other current learner sections were surfaced to or reread by the reviewer."
         },
         {
-          "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/original-listening-stimuli.md",
+          "path": "REPO_ROOT/references/original-listening-stimuli.md",
           "exposed_sections": ["D3 complete intended stimulus", "D4 complete intended stimulus", "P3 complete intended stimulus"],
           "extraction": "Get-Content -LiteralPath -Raw loaded the permitted file for regex extraction; the tool result exposed only sections matching D3/D4/P3. No other current intended-stimulus sections were surfaced to or reread by the reviewer."
         }

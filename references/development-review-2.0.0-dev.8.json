@@ -620,32 +620,32 @@
             "CLI:valid": {
               "exit": 0,
               "stdout_nonempty": true,
-              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+              "stderr": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
             },
             "CLI:duplicate_nested_result": {
               "exit": 2,
               "stdout_nonempty": false,
-              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: duplicate JSON key: reading"
+              "stderr": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: duplicate JSON key: reading"
             },
             "CLI:duplicate_top": {
               "exit": 2,
               "stdout_nonempty": false,
-              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: duplicate JSON key: format"
+              "stderr": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: duplicate JSON key: format"
             },
             "CLI:malformed": {
               "exit": 2,
               "stdout_nonempty": false,
-              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: Expecting value: line 1 column 12 (char 11)"
+              "stderr": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: Expecting value: line 1 column 12 (char 11)"
             },
             "CLI:json_array": {
               "exit": 2,
               "stdout_nonempty": false,
-              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: input must be an object"
+              "stderr": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: input must be an object"
             },
             "CLI:nonfinite": {
               "exit": 2,
               "stdout_nonempty": false,
-              "stderr": "Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: reading must be a whole-number JSON integer in 0..20; no rounding"
+              "stderr": "Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe\nUnsupported or malformed result input: reading must be a whole-number JSON integer in 0..20; no rounding"
             }
           },
           "exploratory_contract_tensions": {

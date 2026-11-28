@@ -106,7 +106,7 @@
     "command": "python -X utf8 -B scripts/validate_release.py --as-of 2026-10-10 --json",
     "result": {
       "ok": true,
-      "root": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill",
+      "root": "REPO_ROOT",
       "as_of": "2026-10-10",
       "issues": []
     }

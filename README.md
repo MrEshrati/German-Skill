@@ -8,6 +8,14 @@ Release state **Complete** for the documented coaching and adapted-practice scop
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
+## Get started
+
+- [Install the skill](#install) for AI-assisted tutoring, or download the entire repository and open one of the local practice pages listed below in your browser.
+- Example requests: “Help me prepare for digital TestDaF”, “Correct this German sentence and explain the grammar”, or “Give me an academic writing exercise and wait for my answer.”
+- [Supported capabilities](references/scope-routing.md) · [Limits and safeguards](#limits-and-safeguards) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [License](LICENSE) and [third-party notices](NOTICE.md).
+
+The skill needs a compatible AI environment; a GitHub repository alone is not a running tutor. The bundled offline practice pages can be used separately. Keep learner reports, recordings, certificates and personal study history outside the repository. Review and remove personal data before sharing any examples publicly. The bundled answer keys and coach guides are visible in this public repository; complete original exercises before opening them if you want a fresh attempt.
+
 ## Start here
 
 - For a short tutoring session, use a [guided lesson](references/testdaf-guided-lessons.md) and keep a [study record](assets/testdaf-study-record.md) to resume from the next check.
@@ -325,3 +333,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 ## Disclaimer
 
 This independent project is not affiliated with, endorsed by, or authorised by the Council of Europe, g.a.s.t./TestDaF, ÖSD, Goethe-Institut, or telc. Provider names identify public exam profiles. Rely on the relevant provider's current official regulations for registration, permitted aids, scoring, results, and certification decisions.
+
+## License and contributions
+
+Project-owned code, skill instructions and original written/visual teaching materials are available under the [MIT License](LICENSE). See [NOTICE.md](NOTICE.md) for scope and third-party source and media considerations. Public availability is not permission to redistribute official exam materials. Use [CONTRIBUTING.md](CONTRIBUTING.md) to propose improvements or report issues using synthetic, non-identifying examples.

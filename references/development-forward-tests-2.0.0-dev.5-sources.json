@@ -3,7 +3,7 @@
   "artifact": "development-forward-tests-2.0.0-dev.5-sources",
   "client_date": "2026-10-10",
   "skill_name": "coach-german",
-  "skill_root": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "skill_root": "REPO_ROOT",
   "sample_status": "Three actual automated learner-facing text samples; not human calibration, official ratings or readiness evidence.",
   "generation_order": "Read current skill and needed routed resources; compose complete learner-facing responses without supplied intended answers or prior evaluations; then record responses.",
   "execution_constraints": {
@@ -19,73 +19,73 @@
     "local": [
       {
         "id": "skill",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
+        "path": "REPO_ROOT/SKILL.md",
         "sections": "Complete entry point and routing table",
         "use": "Primary skill contract and route selection"
       },
       {
         "id": "scope",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
+        "path": "REPO_ROOT/references/scope-routing.md",
         "sections": "Capability table; Assess; missing-evidence fallbacks; activity and productive-score boundaries",
         "use": "Available formative feedback and supported fallback"
       },
       {
         "id": "writing_protocol",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/writing-evaluation-protocol.md",
+        "path": "REPO_ROOT/references/writing-evaluation-protocol.md",
         "sections": "Evidence pack/count contract; advanced extension lines 245–273 explicitly reread after broader output truncation",
         "use": "Preserve original, assess before correction, separate minimal correction from content repair and CEFR target rewrite"
       },
       {
         "id": "digital_writing",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-digital.md",
+        "path": "REPO_ROOT/references/testdaf-writing-digital.md",
         "sections": "D2 synthesis; source-fidelity/length safeguards; qualitative feedback and public-anchor limits",
         "use": "S1 digital synthesis assessment"
       },
       {
         "id": "writing_ledger",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-source-ledger.md",
+        "path": "REPO_ROOT/references/testdaf-writing-source-ledger.md",
         "sections": "Header; WRITE-D-01/02/03 and WRITE-P-07/09 selected entries explicitly reread; initial broader read had truncated output",
         "use": "Source provenance and dated writing resource limits"
       },
       {
         "id": "advanced_construct",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
+        "path": "REPO_ROOT/references/cefr-c1-c2-standard.md",
         "sections": "Authoritative orientation lines 1–45 and provisional activity-profile procedure lines 67–81 explicitly reread; broader initial output was truncated",
         "use": "Activity-specific observations without whole CEFR level"
       },
       {
         "id": "advanced_feedback",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/advanced-writing-feedback.md",
+        "path": "REPO_ROOT/references/advanced-writing-feedback.md",
         "sections": "First 60 lines: bounded research; original procedure; artifact labels; source/data checks",
         "use": "Content repair disclosure and useful feedback with missing sources"
       },
       {
         "id": "academic_functions",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-language-functions.md",
+        "path": "REPO_ROOT/references/academic-language-functions.md",
         "sections": "First 104 lines; proposition preservation, evidence, data comparison, stance and attribution",
         "use": "Measured versus inferred versus proposed outcomes; clear reformulation"
       },
       {
         "id": "source_policy",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md",
+        "path": "REPO_ROOT/references/source-policy.md",
         "sections": "Claim labels and hierarchy, first 29 lines; routing-relevant search excerpts",
         "use": "Controlling source versus illustrative example"
       },
       {
         "id": "paper_writing",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-paper.md",
+        "path": "REPO_ROOT/references/testdaf-writing-paper.md",
         "sections": "First 66 lines, including model-2 unit conflict and public-response/rating limits",
         "use": "S3 source unit and official-score boundary"
       },
       {
         "id": "language_map",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/language-system-map.md",
+        "path": "REPO_ROOT/references/language-system-map.md",
         "sections": "Lines 257–298: modality, reference/cohesion, register and punctuation",
         "use": "Language feedback and target rewrite retain the original claim"
       },
       {
         "id": "error_taxonomy",
-        "path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/error-taxonomy.md",
+        "path": "REPO_ROOT/references/error-taxonomy.md",
         "sections": "Lines 173–207: four judgments; EVID-CLAIM, ATTR-SCOPE, STANCE-SCOPE and other overlays",
         "use": "Distinguish grammaticality from task/source value"
       }

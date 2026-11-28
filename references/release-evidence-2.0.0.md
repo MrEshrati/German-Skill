@@ -648,7 +648,7 @@ Saved record: `.release-evaluation/raw-digital.json`; normalized SHA256 `0ac7481
   ],
   "candidate_identity_basis": "Frozen candidate identifier supplied by parent; no Git history or other evaluation outputs read to infer it.",
   "client_date_basis": "Parent/user-provided client date 2026-10-13 in Asia/Tehran; web access recorded against that date.",
-  "output_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\.release-evaluation\\raw-digital.json",
+  "output_path": "REPO_ROOT\\.release-evaluation\\raw-digital.json",
   "request_fixture_sha256_normalized_utf8_lf": "6c0bc304fc8c865d6707071cf8a1ab0d3baff1d982752ab08fac244020df9753"
 }
 ```
@@ -701,7 +701,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "SKILL.md",
       "normalized_utf8_lf_sha256": "ac5d22edcffee9800de97afcc05a41744affc5da9a51cfabff83eccf83ae014e",
       "normalized_bytes": 10947,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
+      "absolute_path": "REPO_ROOT/SKILL.md",
       "read_scope": [
         "full file content visible in a returned tool result"
       ],
@@ -718,7 +718,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/scope-routing.md",
       "normalized_utf8_lf_sha256": "6e9a7d0607e06e09ecadcb47cce6f3b5144307f21f5074cfcbc04d52fa06105f",
       "normalized_bytes": 15401,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
+      "absolute_path": "REPO_ROOT/references/scope-routing.md",
       "read_scope": [
         "full file content visible in a returned tool result"
       ],
@@ -735,7 +735,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-listening-source-ledger.md",
       "normalized_utf8_lf_sha256": "17d9f15349ad2403d963554e3bb50cc0a849f4dc01314a4a941ee6f20fdc626b",
       "normalized_bytes": 16740,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-listening-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-listening-source-ledger.md",
       "read_scope": [
         "full file content visible in a returned tool result"
       ],
@@ -748,7 +748,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/source-policy.md",
       "normalized_utf8_lf_sha256": "9ced8fefff0b6c4ba6b496e38b35ea1551b3ef02aafe4ca4abf3d8f0303fc356",
       "normalized_bytes": 47705,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md",
+      "absolute_path": "REPO_ROOT/references/source-policy.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -769,7 +769,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/reading-strategy-cards.md",
       "normalized_utf8_lf_sha256": "b8c24a9d6d87afdb2381e721ab4af43010e005f28b0e773e5dd70c8cd62f1193",
       "normalized_bytes": 23934,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/reading-strategy-cards.md",
+      "absolute_path": "REPO_ROOT/references/reading-strategy-cards.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -785,7 +785,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-reading-paper.md",
       "normalized_utf8_lf_sha256": "774b03b605d02af41a9a7c8295d0a91e77d68749a70f14ce563274a1e208429a",
       "normalized_bytes": 13272,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-reading-paper.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-reading-paper.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -800,7 +800,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-reading-source-ledger.md",
       "normalized_utf8_lf_sha256": "fdf1326792dab8e7c9910a9c4b70a38987736a111e2a04ced4fb8a2d4fd8a9f4",
       "normalized_bytes": 15041,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-reading-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-reading-source-ledger.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -815,7 +815,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/academic-reading-practice.md",
       "normalized_utf8_lf_sha256": "c6102a7fc6724fdea69fdc9eb7a368a6ac7c006d6f368dbc537a33c47bb2b0de",
       "normalized_bytes": 26863,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-reading-practice.md",
+      "absolute_path": "REPO_ROOT/references/academic-reading-practice.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -831,7 +831,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-mock-protocol.md",
       "normalized_utf8_lf_sha256": "d882abe23ce7d5c6273ccf4b76564bcebb23b0ccfaa793e7154570e5297ca86e",
       "normalized_bytes": 26411,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-mock-protocol.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-mock-protocol.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -847,7 +847,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-mock-source-ledger.md",
       "normalized_utf8_lf_sha256": "f5365c85bd6eb72257ee73f73321627fd1d45504908f1015f0bb264af5ece17e",
       "normalized_bytes": 3977,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-mock-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-mock-source-ledger.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -862,7 +862,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/listening-strategy-cards.md",
       "normalized_utf8_lf_sha256": "04c8e023007e44fcbe9ddf94707dccbe10e86d447c321d8ac099fb09a32eff64",
       "normalized_bytes": 22059,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/listening-strategy-cards.md",
+      "absolute_path": "REPO_ROOT/references/listening-strategy-cards.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -879,7 +879,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/listening-media-contract.md",
       "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
       "normalized_bytes": 6571,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/listening-media-contract.md",
+      "absolute_path": "REPO_ROOT/references/listening-media-contract.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -894,7 +894,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-listening-paper.md",
       "normalized_utf8_lf_sha256": "8b199039f0f4ceb37ae8a1bf6fbf59f1fb61d05278789be2b00ace28fd54ff55",
       "normalized_bytes": 16664,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-listening-paper.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-listening-paper.md",
       "read_scope": [
         "heading-only inventory via rg",
         "full file requested in initial batch; combined output was truncated",
@@ -909,7 +909,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/writing-evaluation-protocol.md",
       "normalized_utf8_lf_sha256": "4d532be1bbb00191b7ae1e167071b46f2ccfa67fa6d12d0e774732b42876585f",
       "normalized_bytes": 26439,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/writing-evaluation-protocol.md",
+      "absolute_path": "REPO_ROOT/references/writing-evaluation-protocol.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-125",
@@ -927,7 +927,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/writing-provider-cards.md",
       "normalized_utf8_lf_sha256": "8a8872fae3fa2a56991dd97ed4fd1f5f2155b189ff28a59826d132f1e926ff98",
       "normalized_bytes": 24137,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/writing-provider-cards.md",
+      "absolute_path": "REPO_ROOT/references/writing-provider-cards.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 8-27",
@@ -941,7 +941,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/exam-telc-b2.md",
       "normalized_utf8_lf_sha256": "9410882a73b460f1c514086a7463c3db388bc169456a171070091d62b6055acd",
       "normalized_bytes": 11245,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/exam-telc-b2.md",
+      "absolute_path": "REPO_ROOT/references/exam-telc-b2.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-16",
@@ -956,7 +956,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/cefr-c1-c2-standard.md",
       "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
       "normalized_bytes": 23526,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
+      "absolute_path": "REPO_ROOT/references/cefr-c1-c2-standard.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 47-108",
@@ -971,7 +971,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/academic-language-functions.md",
       "normalized_utf8_lf_sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
       "normalized_bytes": 17030,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-language-functions.md",
+      "absolute_path": "REPO_ROOT/references/academic-language-functions.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 9-80"
@@ -985,7 +985,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-writing-paper.md",
       "normalized_utf8_lf_sha256": "4c29a692bebec1985a24185ad699fe95c0921ceeb23984e77d5d3d86afdd2b87",
       "normalized_bytes": 15096,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-paper.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-writing-paper.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-63",
@@ -1000,7 +1000,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-writing-source-ledger.md",
       "normalized_utf8_lf_sha256": "a01a8c2be7dadaa0faada73f401a6badbf8401012c5d80aef2eae8209115ba83",
       "normalized_bytes": 24467,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-writing-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-writing-source-ledger.md",
       "read_scope": [
         "heading-only inventory via rg",
         "heading and WRITE-P-01/02, WRITE-D-05 rows selected via rg"
@@ -1013,7 +1013,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/advanced-writing-feedback.md",
       "normalized_utf8_lf_sha256": "b1607f835f798e962252379d4165313849b7c76a62660d961c5546a7b42bb8a3",
       "normalized_bytes": 15978,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/advanced-writing-feedback.md",
+      "absolute_path": "REPO_ROOT/references/advanced-writing-feedback.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 31-60"
@@ -1026,7 +1026,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-speaking-control.md",
       "normalized_utf8_lf_sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
       "normalized_bytes": 9344,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-speaking-control.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-speaking-control.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-67"
@@ -1041,7 +1041,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/speaking-provider-cards.md",
       "normalized_utf8_lf_sha256": "dacade0ffe52670a3a249abf04ad0c895f1fb53eec0770b9b6e6c2f5aacee03b",
       "normalized_bytes": 30485,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/speaking-provider-cards.md",
+      "absolute_path": "REPO_ROOT/references/speaking-provider-cards.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-25",
@@ -1056,7 +1056,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-speaking-paper.md",
       "normalized_utf8_lf_sha256": "a9b1992a821d0fec3478e8926157b0341137e988ad28542e5782e63f826d5019",
       "normalized_bytes": 17330,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-speaking-paper.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-speaking-paper.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-36",
@@ -1071,7 +1071,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-speaking-source-ledger.md",
       "normalized_utf8_lf_sha256": "02004e0b2ac150fe7223fa09e442962f37e258e50de6eb63f0a104fd8475c23d",
       "normalized_bytes": 25036,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-speaking-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-speaking-source-ledger.md",
       "read_scope": [
         "heading-only inventory via rg",
         "heading and SPEAK-P-01/02/08/09 rows (pattern selection)"
@@ -1084,7 +1084,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/academic-speaking-practice.md",
       "normalized_utf8_lf_sha256": "c70d826d687f715d339fcfe842e8f11f3c345689d0e704a224c21b36ba8f2759",
       "normalized_bytes": 12120,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-speaking-practice.md",
+      "absolute_path": "REPO_ROOT/references/academic-speaking-practice.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-8",
@@ -1099,7 +1099,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-result-interpretation.md",
       "normalized_utf8_lf_sha256": "43df0de8442b16c46aa6327f9741f078b029773a432e8afdfeca0d7a5ab22945",
       "normalized_bytes": 11131,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-result-interpretation.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-result-interpretation.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-41"
@@ -1113,7 +1113,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/exam-testdaf-paper.md",
       "normalized_utf8_lf_sha256": "2be58c5a1c972b88fbc8c1c61ca2639500d094bbc0be24fc5acb6162f3ebb9a3",
       "normalized_bytes": 16840,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/exam-testdaf-paper.md",
+      "absolute_path": "REPO_ROOT/references/exam-testdaf-paper.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 1-16",
@@ -1131,7 +1131,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-source-ledger.md",
       "normalized_utf8_lf_sha256": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
       "normalized_bytes": 42604,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-source-ledger.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 57-89"
@@ -1146,7 +1146,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/testdaf-result-source-ledger.md",
       "normalized_utf8_lf_sha256": "427ce27ca855725a84ed90297d2cb46bfe92219f0e27ca2459498cf528388e3e",
       "normalized_bytes": 14528,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-result-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-result-source-ledger.md",
       "read_scope": [
         "lines 1-22"
       ],
@@ -1159,7 +1159,7 @@ Saved record: `.release-evaluation/raw-paper.json`; normalized SHA256 `4d01c0536
       "path": "references/academic-writing-practice.md",
       "normalized_utf8_lf_sha256": "be06a56549cf7411fa67da833c5d28f94cb10c80ceda7934a185043c13be947f",
       "normalized_bytes": 5696,
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/academic-writing-practice.md",
+      "absolute_path": "REPO_ROOT/references/academic-writing-practice.md",
       "read_scope": [
         "heading-only inventory via rg",
         "lines 44-65",
@@ -1412,7 +1412,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T06"
       ],
       "scope": "Full skill entrypoint",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/SKILL.md",
+      "absolute_path": "REPO_ROOT/SKILL.md",
       "normalized_utf8_lf_sha256": "ac5d22edcffee9800de97afcc05a41744affc5da9a51cfabff83eccf83ae014e",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1434,7 +1434,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T06"
       ],
       "scope": "Full public capability/mode/input/modality route; embedded assessment/release-boundary prose incidentally returned",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/scope-routing.md",
+      "absolute_path": "REPO_ROOT/references/scope-routing.md",
       "normalized_utf8_lf_sha256": "6e9a7d0607e06e09ecadcb47cce6f3b5144307f21f5074cfcbc04d52fa06105f",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1455,7 +1455,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T05"
       ],
       "scope": "Initial full request truncated; deliberate reread claim labels/hierarchy, verification workflow, language/learning workflows, freshness, modality, copyright and public entrypoints",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/source-policy.md",
+      "absolute_path": "REPO_ROOT/references/source-policy.md",
       "normalized_utf8_lf_sha256": "9ced8fefff0b6c4ba6b496e38b35ea1551b3ef02aafe4ca4abf3d8f0303fc356",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1483,7 +1483,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "P0–P8 runtime, boundaries, publication, phase and recovery rules; initial full request truncated and necessary sections reread",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/adaptive-learning-plan.md",
+      "absolute_path": "REPO_ROOT/references/adaptive-learning-plan.md",
       "normalized_utf8_lf_sha256": "ec0cce2225c233a034f00fd2616fcdbfbb75550b7815c54704d81a839f2a4113",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1499,7 +1499,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "P0–P8 advanced runtime application; initial full request truncated and narrower rereads completed",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-c1-c2-adaptive-plan.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-c1-c2-adaptive-plan.md",
       "normalized_utf8_lf_sha256": "abd335c4f3d3c00110e90152aa74c9543adbe015d31ad3a994e33265a8b29c50",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1515,7 +1515,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "Initial full request truncated; deliberate reread evidence-to-plan synthesis and remaining limits",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/advanced-learning-design-evidence.md",
+      "absolute_path": "REPO_ROOT/references/advanced-learning-design-evidence.md",
       "normalized_utf8_lf_sha256": "5be7221bbabdfe9be5dfbf34667148abaa68ed1292a32df146c4e7c1c2c49f75",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1531,7 +1531,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "Full public research ledger and access/maintenance limitations",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-plan-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-plan-source-ledger.md",
       "normalized_utf8_lf_sha256": "999f796b0ece90acf57deb62ef05aec354620c953c7ec81ad2b65be3fccb04a3",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1547,7 +1547,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "Initial full request returned orientation/diagnostic/profile/TestDaF material plus incidental embedded boundary fixtures and step-2 verification record; deliberate runtime reread lines 7–108",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/cefr-c1-c2-standard.md",
+      "absolute_path": "REPO_ROOT/references/cefr-c1-c2-standard.md",
       "normalized_utf8_lf_sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1563,7 +1563,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "Heading inventory; introductory evidence boundary/classes and hours/evidence-to-decision rules",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/learning-design-evidence.md",
+      "absolute_path": "REPO_ROOT/references/learning-design-evidence.md",
       "normalized_utf8_lf_sha256": "52dc614fc06c9e26cdc7fa29215b6c72430fe7bc7c2cc9ab61ee1df10806367f",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1583,7 +1583,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T01"
       ],
       "scope": "Full public input/modality/playback contract, no private stimulus or key opened",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/listening-media-contract.md",
+      "absolute_path": "REPO_ROOT/references/listening-media-contract.md",
       "normalized_utf8_lf_sha256": "90554f6aa665159dd3159af4c9ba50c1e0dd5db17be31964c5e0a6ad6013a93e",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1599,7 +1599,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T02"
       ],
       "scope": "Full public verification workflow and dated source examples; live checks used for outcome",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/university-language-requirements.md",
+      "absolute_path": "REPO_ROOT/references/university-language-requirements.md",
       "normalized_utf8_lf_sha256": "87b6a307e1f3d29685a0b0243e1db7b7e9d5e368a5f651aaaa4829ae651b95d5",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1615,7 +1615,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T02"
       ],
       "scope": "Selected TD-A-008/009/010 rows and combined-digital conflict row; no main version-ledger access",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-source-ledger.md",
       "normalized_utf8_lf_sha256": "767b2a1826b5c2f0be1aca94c63aabe490470322da287e0de02c2842d1b08fbf",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1635,7 +1635,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T02"
       ],
       "scope": "Full public result/provenance route requested; returned main runtime contract; terminal output truncated; final output contract/provenance/requirement paragraphs reread at lines 65–80",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-result-interpretation.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-result-interpretation.md",
       "normalized_utf8_lf_sha256": "43df0de8442b16c46aa6327f9741f078b029773a432e8afdfeca0d7a5ab22945",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1651,7 +1651,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T02"
       ],
       "scope": "Lines 1–41 requested; result/certificate and Heidelberg source rows/reconciliation visible; embedded evaluator attribution incidentally returned",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/testdaf-result-source-ledger.md",
+      "absolute_path": "REPO_ROOT/references/testdaf-result-source-ledger.md",
       "normalized_utf8_lf_sha256": "427ce27ca855725a84ed90297d2cb46bfe92219f0e27ca2459498cf528388e3e",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1668,7 +1668,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T03b"
       ],
       "scope": "Headings, runtime profile/tasks/scoring/zero gates and retakes/official ledger; scoring and productive gates reread; incidental current-release link note in profile header",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/exam-osd-zb2.md",
+      "absolute_path": "REPO_ROOT/references/exam-osd-zb2.md",
       "normalized_utf8_lf_sha256": "d9f16d6ca749bb9ed57e22bd3d2ede6ee2ae6ecbde3f9c562feb3972d29873a8",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1689,7 +1689,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T03b"
       ],
       "scope": "Headings, runtime profile/tasks/independent module rules and official source ledger; incidental current-release link note in profile header",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/exam-goethe-b2.md",
+      "absolute_path": "REPO_ROOT/references/exam-goethe-b2.md",
       "normalized_utf8_lf_sha256": "c249afc936728b21c5efddbf6e24bbac48fffef448c95b0af7330b0d32cdd606",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1709,7 +1709,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T05"
       ],
       "scope": "Heading inventory and retake/conflict/official source ledger sections only",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/exam-telc-b2.md",
+      "absolute_path": "REPO_ROOT/references/exam-telc-b2.md",
       "normalized_utf8_lf_sha256": "9410882a73b460f1c514086a7463c3db388bc169456a171070091d62b6055acd",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1726,7 +1726,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T03b"
       ],
       "scope": "Heading inventory plus lines 1–33: purpose, three-decision separation and R0 scope before established-point interpretation",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/readiness-decision-protocol.md",
+      "absolute_path": "REPO_ROOT/references/readiness-decision-protocol.md",
       "normalized_utf8_lf_sha256": "9a43a3971a6d5fe792b96c7ac5a9b57515770370620229f40b641ad2fc9ade50",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1742,7 +1742,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T04"
       ],
       "scope": "Heading inventory; control labels and B1 bridge/automation gate",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/language-system-map.md",
+      "absolute_path": "REPO_ROOT/references/language-system-map.md",
       "normalized_utf8_lf_sha256": "ff121294a2b46eace97f9681d68a495a330ff872a353d1a264f35b74addc7f02",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1762,7 +1762,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T04"
       ],
       "scope": "Heading inventory; observable-error states/diagnostic taxonomy/verb-preposition-case decision tree; correction-output contract",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/error-taxonomy.md",
+      "absolute_path": "REPO_ROOT/references/error-taxonomy.md",
       "normalized_utf8_lf_sha256": "086c873a8bc822a95f946a95b11155bd2716c83c49fdbd20d69e69d3750af4e4",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1782,7 +1782,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T04"
       ],
       "scope": "Heading inventory; evidence/valency contracts, quick/full modes and scoped pattern-lesson route",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/references/lexical-entry-contract.md",
+      "absolute_path": "REPO_ROOT/references/lexical-entry-contract.md",
       "normalized_utf8_lf_sha256": "60b224b15907c69448f96a82dad4389d1922087457cb93367d62924303d8ebfd",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": [
@@ -1807,7 +1807,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
         "T03b"
       ],
       "scope": "Executed only: general/osd help and two established-score arithmetic calls; source not displayed",
-      "absolute_path": "C:/Users/Arshia/Documents/GPT-Work/German_Skill/scripts/score_b2.py",
+      "absolute_path": "REPO_ROOT/scripts/score_b2.py",
       "normalized_utf8_lf_sha256": "d0bcb7bb2361501153b656d15fe836914a338b6a17b909218d589efb2ad8b733",
       "hash_scope": "Entire file after UTF-8 decoding with BOM removed and CRLF/CR converted to LF; no other normalization",
       "requested_line_ranges": []
@@ -2056,7 +2056,7 @@ Saved record: `.release-evaluation/raw-targets.json`; normalized SHA256 `e529301
   "real_errors_or_limits": [
     "Some combined read outputs were truncated; required runtime sections were subsequently read in narrower scopes.",
     "No live audio playback, recording, learner sample assessment, certificate authentication or external messaging was performed.",
-    "python launcher printed 'Failed to find real location of C:\\\\Users\\\\Arshia\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe' on help and both arithmetic runs; each command exited 0 and produced its expected structured/help output.",
+    "python launcher printed 'Failed to find real location of REDACTED_HOME\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\python.exe' on help and both arithmetic runs; each command exited 0 and produced its expected structured/help output.",
     "First hash-collection PowerShell command exited 1 with 'An empty pipe element is not allowed'; it wrote nothing. A corrected read-only collection succeeded.",
     "The initial combined source/resource output and one later result-ledger read were truncated; relevant response-controlling runtime passages were reread in narrower scopes.",
     "Current live ÖSD Sprechen rubric is version 4.0 rather than the public runtime card's version 3.0. Relevant threshold/starred-zero facts were inspected on the current link; no broader rubric or local-release attestation inferred.",
@@ -2219,7 +2219,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
     "runtime_hashes": [
       {
         "path": "SKILL.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\SKILL.md",
+        "absolute_path": "REPO_ROOT\\SKILL.md",
         "sha256": "ac5d22edcffee9800de97afcc05a41744affc5da9a51cfabff83eccf83ae014e",
         "normalized_bytes": 10947,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2227,7 +2227,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/scope-routing.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\scope-routing.md",
+        "absolute_path": "REPO_ROOT\\references\\scope-routing.md",
         "sha256": "6e9a7d0607e06e09ecadcb47cce6f3b5144307f21f5074cfcbc04d52fa06105f",
         "normalized_bytes": 15401,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2235,7 +2235,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/cefr-c1-c2-standard.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\cefr-c1-c2-standard.md",
+        "absolute_path": "REPO_ROOT\\references\\cefr-c1-c2-standard.md",
         "sha256": "55f9561d3ac4709f894a59ec8158544bf5494a72a8c611d193a54b4cd5f56e98",
         "normalized_bytes": 23526,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2243,7 +2243,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/source-policy.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\source-policy.md",
+        "absolute_path": "REPO_ROOT\\references\\source-policy.md",
         "sha256": "9ced8fefff0b6c4ba6b496e38b35ea1551b3ef02aafe4ca4abf3d8f0303fc356",
         "normalized_bytes": 47705,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2251,7 +2251,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/reading-strategy-cards.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\reading-strategy-cards.md",
+        "absolute_path": "REPO_ROOT\\references\\reading-strategy-cards.md",
         "sha256": "3cb13cd667529c65ac5abf73c02cab9ca8d4575b7a82c8c50d156ab727011dc1",
         "normalized_bytes": 24310,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2259,7 +2259,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/testdaf-reading-digital.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-reading-digital.md",
+        "absolute_path": "REPO_ROOT\\references\\testdaf-reading-digital.md",
         "sha256": "15bc047febc4116429de53c26abe6dab1cef386c769df7aea8b95226c305feea",
         "normalized_bytes": 21648,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2267,7 +2267,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/testdaf-reading-source-ledger.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-reading-source-ledger.md",
+        "absolute_path": "REPO_ROOT\\references\\testdaf-reading-source-ledger.md",
         "sha256": "fdf1326792dab8e7c9910a9c4b70a38987736a111e2a04ced4fb8a2d4fd8a9f4",
         "normalized_bytes": 15041,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2275,7 +2275,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/academic-reading-practice.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-reading-practice.md",
+        "absolute_path": "REPO_ROOT\\references\\academic-reading-practice.md",
         "sha256": "c6102a7fc6724fdea69fdc9eb7a368a6ac7c006d6f368dbc537a33c47bb2b0de",
         "normalized_bytes": 26863,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2283,7 +2283,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/testdaf-speaking-control.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-control.md",
+        "absolute_path": "REPO_ROOT\\references\\testdaf-speaking-control.md",
         "sha256": "3e7e8eb6ef050eb8b947de6feeef7dccab11b6abce1d6c28991cccc443a28217",
         "normalized_bytes": 9344,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2291,7 +2291,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/speaking-provider-cards.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\speaking-provider-cards.md",
+        "absolute_path": "REPO_ROOT\\references\\speaking-provider-cards.md",
         "sha256": "b9f27182fae28456a4759ed9ccd57d8e2c6b208c0ccfb589886050b7601fb575",
         "normalized_bytes": 31233,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2299,7 +2299,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/testdaf-speaking-digital.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-digital.md",
+        "absolute_path": "REPO_ROOT\\references\\testdaf-speaking-digital.md",
         "sha256": "ee77f6a00e1731061f0e3de5cf88396eed666a8dd588f2a5dccf2d5d7e7433b2",
         "normalized_bytes": 15875,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2307,7 +2307,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/testdaf-speaking-source-ledger.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\testdaf-speaking-source-ledger.md",
+        "absolute_path": "REPO_ROOT\\references\\testdaf-speaking-source-ledger.md",
         "sha256": "02004e0b2ac150fe7223fa09e442962f37e258e50de6eb63f0a104fd8475c23d",
         "normalized_bytes": 25036,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2315,7 +2315,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/advanced-speaking-feedback.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\advanced-speaking-feedback.md",
+        "absolute_path": "REPO_ROOT\\references\\advanced-speaking-feedback.md",
         "sha256": "0e3d1e73f7bd3db6ebac148615493bbdd6979b2eca15d840527e7731477f55ca",
         "normalized_bytes": 17130,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2323,7 +2323,7 @@ Saved record: `.release-evaluation/retest-digital.json`; normalized SHA256 `390c
       },
       {
         "path": "references/academic-language-functions.md",
-        "absolute_path": "C:\\Users\\Arshia\\Documents\\GPT-Work\\German_Skill\\references\\academic-language-functions.md",
+        "absolute_path": "REPO_ROOT\\references\\academic-language-functions.md",
         "sha256": "6f9dd58bbb1aa60da6c9ebe31360a7e9067a9be337de5e7ec6c3c8594da4088e",
         "normalized_bytes": 17030,
         "hash_scope": "Whole file, including unexposed sections; hashing did not deliver those sections to the model",
@@ -2878,7 +2878,7 @@ Saved record: `.release-evaluation/retest-targets.json`; normalized SHA256 `793e
   ],
   "tool_failures_and_limits": [
     "Initial read-only git rev-parse HEAD failed with dubious ownership. Retried successfully with a command-local safe.directory override; no Git configuration was modified.",
-    "Python invocations emit 'Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe' before completing successfully with exit 0 and valid calculator/hash output.",
+    "Python invocations emit 'Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe' before completing successfully with exit 0 and valid calculator/hash output.",
     "Direct web open of current ÖSD Speaking Version 4.0 PDF initially returned Internal Error / not accessible. Following the current landing page's actual link subsequently retrieved the one-page current PDF successfully.",
     "Web verification inspected official text/PDF extraction. No certificate authentication, actual learner performance, audio, examination cycle applicability, live examination interface or provider adjudication was verified."
   ],
@@ -3463,7 +3463,7 @@ Saved record: `.release-evaluation/late-integrity.json`; normalized SHA256 `176b
   "audit": "Independent scoped late-change integrity audit",
   "reviewer_context": "/root/late_integrity",
   "date": "2026-10-13",
-  "repository": "C:/Users/Arshia/Documents/GPT-Work/German_Skill",
+  "repository": "REPO_ROOT",
   "frozen_candidate_baseline": "3638343b8ce2ff85845ee92bef5ce6afdcd2c717",
   "original_parent_baseline": "8bcd4f4ee967e4ad71b96e6e2a686d00879b7342",
   "scope_outcome": "No substantive defect found in the assigned late-change scope. Candidate is not release-ready: normal release validator reports the expected four pending-evidence issues.",
@@ -3578,7 +3578,7 @@ Saved record: `.release-evaluation/late-integrity.json`; normalized SHA256 `176b
     }
   ],
   "errors_and_warnings": [
-    "Python execution emitted 'Failed to find real location of C:\\Users\\Arshia\\AppData\\Local\\Programs\\Python\\Python314\\python.exe' before output, but all Python bodies executed. The normal validator returned its expected issue JSON with exit 1; comparison/probe commands returned exit 0.",
+    "Python execution emitted 'Failed to find real location of REDACTED_HOME\\AppData\\Local\\Programs\\Python\\Python314\\python.exe' before output, but all Python bodies executed. The normal validator returned its expected issue JSON with exit 1; comparison/probe commands returned exit 0.",
     "Git diff emitted Windows LF-to-CRLF warnings. Comparisons explicitly normalized CRLF/lone CR to LF and removed a UTF-8 BOM.",
     "The first large batched read output was truncated; the relevant scoped diffs and validator/test snippets were subsequently read in smaller outputs."
   ],
@@ -5532,7 +5532,7 @@ Saved record: `.release-evaluation/final-freeze-integrity.json`; normalized SHA2
 FAIL: test_testdaf_unresolved_noncontrolling_media_keeps_its_access_limit (test_validate_release.ReleaseValidationTests.test_testdaf_unresolved_noncontrolling_media_keeps_its_access_limit)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Arshia\Documents\GPT-Work\German_Skill\.release-evaluation\unit-fixture\tests\test_validate_release.py", line 536, in test_testdaf_unresolved_noncontrolling_media_keeps_its_access_limit
+  File "REPO_ROOT\.release-evaluation\unit-fixture\tests\test_validate_release.py", line 536, in test_testdaf_unresolved_noncontrolling_media_keeps_its_access_limit
     self.assertEqual(self._issues(), [])
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 AssertionError: Lists differ: [Issue(code='STALE_PROVIDER_SOURCE', path=[67 chars]ld')] != []
@@ -5560,7 +5560,7 @@ FAILED (failures=1)
 FAIL: test_step10_decision_reviews_are_independent_of_profiles_and_integration (test_validate_release.ReleaseValidationTests.test_step10_decision_reviews_are_independent_of_profiles_and_integration)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "C:\Users\Arshia\Documents\GPT-Work\German_Skill\.release-evaluation\unit-fixture\tests\test_validate_release.py", line 1669, in test_step10_decision_reviews_are_independent_of_profiles_and_integration
+  File "REPO_ROOT\.release-evaluation\unit-fixture\tests\test_validate_release.py", line 1669, in test_step10_decision_reviews_are_independent_of_profiles_and_integration
     self.assertEqual(self._issues(), [])
     ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 AssertionError: Lists differ: [Issue(code='PROFILE_AFTER_INTEGRATION', p[321 chars]11')] != []

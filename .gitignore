@@ -1,1 +1,26 @@
 .release-evaluation/
+
+# Local environments and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Never commit private learner data or downloaded personal reports.
+/local-private/
+/learner-data/
+/testdaf-lernstand.json
+/testdaf-lernplan.md
+/testdaf-sammelprotokoll-*.md
+/testdaf-kurztraining-*.md
+/testdaf-kurztraining-*-sprechen.*
+/digitaltraining-1-*.md
+/digitaltraining-1-*-sprechen-*
+/papiertraining-1-*.md
+/papiertraining-1-*-sprechen-*
+/coach-german-feedback-*.md
