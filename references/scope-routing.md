@@ -53,6 +53,12 @@ The whole-exam profiles marked `Research-only` provide dated context. Use the ca
 
 Complete the primary mode's valid contract before switching roles. Keep teaching outside examiner mode and feedback after the diagnostic attempt.
 
+## Completion and improvement reporting
+
+For every completed skill-assisted use in any primary mode, including a partial or clarification-only response or a safe refusal, follow the [self-improvement protocol](self-improvement-protocol.md), [taxonomy](improvement-taxonomy.md) and [Markdown report standard](improvement-report-standard.md) after determining the ordinary answer. Deliver a separate `.md` report (or complete copyable Markdown fallback if file delivery is unavailable), including a no-actionable-findings report where appropriate. It concerns skill improvement rather than learner performance. Do not route an unrelated request into the coach merely to create a report. Do not create a report when explicitly declined.
+
+Active timed practice and examiner-mode turns, pauses/recovery checkpoints, score locks and withholding of keys take precedence. Do not include reporting-status notices in examiner or recovery responses. Defer one report for a contiguous active attempt until a safe terminal feedback/exit boundary; honour an immediate stop before any report work, and omit reporting if interaction ends or safe context is unavailable. A normal non-exam exercise prompt is a completed use, but its report must not reveal any withheld answer or model. Sharing is voluntary and no report modifies the scope table, sends telemetry or authorizes a new capability.
+
 ## Input and clarification
 
 Use conversation context before asking again. Collect only what the current scope needs:

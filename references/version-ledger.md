@@ -21,10 +21,12 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.1.0 |
-| Snapshot date | 2026-11-27 |
-| Release state | Complete |
-| Release evidence | [2.1.0 stable-release record](release-evidence-2.1.0.md) |
+| Version | 2.2.0-dev.1 |
+| Snapshot date | 2026-11-29 |
+| Release state | Development |
+| Release evidence | [2.1.0 stable-release record](release-evidence-2.1.0.md) remains the latest stable attestation; 2.2.0 reporting is a development milestone |
+| Improvement reporting | [Per-use workflow](self-improvement-protocol.md) and [schema 1.0](improvement-report-standard.md) activated; user-controlled delivery, no external transmission; report import, aggregation, maintenance and stable behavioral validation pending |
+| Improvement reporting evidence | [Bounded PR 3 development checks](development-evidence-2.2.0-dev.1.md): sampled actual report artifacts, no-findings, capability candidate, text fallback, stop/recovery (repaired and retested) and opt-out; no stable-release certification |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
 | Primary exam target | TestDaF ≥TDN 4 in each named section; preserve explicit user targets |
@@ -90,6 +92,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.2.0-dev.1 | 2026-11-29 | Development | Activates schema-1.0 per-use improvement reporting, with candidate/observation separation, privacy and exam/stop boundaries; no source-rule change or stable-release claim |
 | 2.1.0 | 2026-11-27 | Complete | Stable four-section tutoring, local original rehearsals and self-checks, evidence-based study planning and selected secondary C1/DSH coaching; bounded by the release evidence |
 | 2.1.0-dev.41 | 2026-11-27 | Development | Adds dated learning cycles, budgeted repairs, scheduled follow-up checks and the learner's original-response reference history |
 | 2.1.0-dev.40 | 2026-11-26 | Development | Adds four-section TDN targets, a separate recorded-result journal and result-informed priorities to the offline study planner |
@@ -289,6 +292,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2.2.0-dev.1 |  | Activates [continuous skill improvement reporting](self-improvement-protocol.md) from the PR 1 taxonomy and PR 2 schema | Coaching/provider/scoring/capability rules and all prior source dates are unchanged. Integration date only; generated findings are unvalidated maintainer-review candidates, not amended claims. |
 | 2026-11-27 | 2.1.0 | TD-C-01, TD-D-01, TD-D-02, TD-D-09, TD-P-01, TD-P-02, TD-P-04, TD-A-001, TD-A-002, TD-A-005, RESULT-C-01, RESULT-C-02, RESULT-C-03, RESULT-C-05, RESULT-C-06, RESULT-C-07, RESULT-A-HD-02, GOETHE-PO-2025, GOETHE-DFB-2025, GOETHE-MODEL-A-2025, GOETHE-MODEL-Y-2025, OSD-REG-2026, OSD-EXEC-2023, OSD-WRITE-2024, OSD-SPEAK-2026, OSD-RESULT-2026, TELC-REG-2025, TELC-MODEL-2021 | Stable scope and [controlling-source closure](exam-preparation-research.md#stable-210-controlling-source-closure-2026-11-27) | Unchanged scoped rules and boundaries, except documented RO-DT link-only repair. Preserve source-specific dates, provider isolation, and the distinct assessment limits. |
 | 2026-11-27 | 2.1.0-dev.41 | TD-A-001, RESULT-C-05 | Repairs [RO-DT and DSH registration access](exam-preparation-research.md#ro-dt-access-repair-2026-11-27) during stable-release preparation | URL replacement, rule unchanged. Preserve the independently dated source records and use the matching 2025 KMK-hosted framework; no new source-snapshot or stable-release attestation. |
 | 2026-11-27 | 2.1.0-dev.41 |  | Adds [offline learning cycles and dated follow-up checks](testdaf-coaching-path.md#record-repairs-and-delayed-checks-offline) | Keep the first artifact, actual repairs, check conditions and observations separate. Budget due steps, track known sources and update the future date based on actual evidence. |

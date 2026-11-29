@@ -9,7 +9,7 @@ Use GitHub's private vulnerability reporting option for this repository if avail
 ## Protect your own data
 
 - Download personal learner reports, recordings, result files and study-state exports outside the repository. If you need local files in the checkout, use the ignored `local-private/` directory, and inspect staged changes before committing.
-- Review any AI-generated improvement report before sharing. The planned feedback mechanism is voluntary; do not include identifiable learner work or private conversation history in public issues.
+- Review any AI-generated improvement report before sharing. The development reporting workflow gives the report to the current user only; sharing remains voluntary. Do not include identifiable learner work or private conversation history in public issues.
 - A local browser practice page is not a guarantee that data remains local when hosted elsewhere, opened through a third-party environment or shared with an AI service. Check the runtime's permissions and privacy settings, and share only the artifacts you intend to disclose.
 - If a secret may have been committed, revoke or rotate it and notify the maintainer promptly; deleting a file in a new commit does not remove its historical copies.
 

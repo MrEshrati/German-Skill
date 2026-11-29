@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.1.0** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.2.0-dev.1** ([`VERSION`](VERSION) is the source of truth)
 
-Source snapshot: **2026-11-27**
+Source snapshot: **2026-11-29**
 
-Release state **Complete** for the documented coaching and adapted-practice scope. Version 2.1.0 integrates the four-section local practice runners, guided reviews, target/result journal, study planner and dated repair and recheck cycles. See the [2.1.0 release evidence](references/release-evidence-2.1.0.md) and the [preserved 2.0.0 evidence](references/release-evidence-2.0.0.md). Each older source review retains its own date. Official-equivalent TestDaF grading, real learner outcome calibration and guaranteed passing remain outside the supported scope.
+Release state **Development** for the new Continuous Skill Improvement reporting workflow. The latest stable release is 2.1.0, which integrates the four-section local practice runners, guided reviews, target/result journal, study planner and dated repair and recheck cycles. See the [2.1.0 release evidence](references/release-evidence-2.1.0.md) and [preserved 2.0.0 evidence](references/release-evidence-2.0.0.md). The current snapshot is an integration date, not a new review of provider sources. Each older source review retains its own date. Official-equivalent TestDaF grading, real learner outcome calibration and guaranteed passing remain outside the supported scope.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -15,6 +15,16 @@ Coach German is a research-grounded skill for German learning and academic devel
 - [Supported capabilities](references/scope-routing.md) · [Limits and safeguards](#limits-and-safeguards) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [License](LICENSE) and [third-party notices](NOTICE.md).
 
 The skill needs a compatible AI environment; a GitHub repository alone is not a running tutor. The bundled offline practice pages can be used separately. Keep learner reports, recordings, certificates and personal study history outside the repository. Review and remove personal data before sharing any examples publicly. The bundled answer keys and coach guides are visible in this public repository; complete original exercises before opening them if you want a fresh attempt.
+
+## Continuous Skill Improvement (development)
+
+After each completed AI-assisted use, Coach German now checks for encountered gaps, outdated information, instruction or teaching weaknesses, and technical/usability limitations. It provides a separate self-improvement Markdown report by default, including `No actionable findings` when no candidate qualifies. The report rates observed evidence and possible improvements, not the learner. It is separate from study-plan and exam-practice reports.
+
+- Example filename: `coach-german-feedback-2.2.0-dev.1-csi-0123456789abcdef0123456789abcdef.md`. A compatible host creates and delivers the actual file when supported; otherwise the answer includes complete copyable Markdown with the filename. The report records the skill version actually available to the tutor or `unknown`.
+- Review the report yourself. If useful, you may choose to share a sanitized report with the maintainer; it is never submitted, uploaded or published automatically. Do not share private learner material. You can say "Don't generate an improvement report for this response" or opt out for the session.
+- During timed or examiner-led attempts the report is deferred to a safe completion boundary, never shown mid-exam or allowed to delay a stop. Reports are candidate observations, not proof of defects, independent assessment, or a promise that the model detects every limitation.
+
+See the [reporting protocol](references/self-improvement-protocol.md), [schema 1.0](references/improvement-report-standard.md), [report template](assets/improvement-report-template.md), and [security/privacy guidance](SECURITY.md). The reporting instruction is available in this development version; actual model adherence and file support depend on the AI environment. Report import, aggregation, maintenance workflow and stable 2.2.0 validation are pending. A separate existing installation must be updated to use the new behavior.
 
 ## Start here
 
@@ -267,6 +277,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.2.0-dev.1 | 2026-11-29 | Development | Activates schema-1.0 per-use improvement reporting with evidence, privacy, optional sharing, host-file fallback and exam/stop guards; maintainer import and stable evaluation pending |
 | 2.1.0 | 2026-11-27 | Complete | Stable four-section tutoring, local original rehearsals and self-checks, evidence-based study planning and selected secondary C1/DSH coaching; bounded by the release evidence |
 | 2.1.0-dev.41 | 2026-11-27 | Development | Adds dated learning cycles, budgeted repairs, scheduled follow-up checks and the learner's original-response reference history |
 | 2.1.0-dev.40 | 2026-11-26 | Development | Adds four-section TDN targets, a separate recorded-result journal and result-informed priorities to the offline study planner |
