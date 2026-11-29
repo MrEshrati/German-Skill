@@ -66,6 +66,24 @@ CORE_FILES = (
     "tests/test_score_b2.py",
 )
 
+CSI_FILES = (
+    "references/self-improvement-protocol.md",
+    "references/improvement-taxonomy.md",
+    "references/improvement-report-standard.md",
+    "assets/improvement-report-template.md",
+    "references/improvement-report-analysis.md",
+    "references/improvement-maintenance-workflow.md",
+    "references/improvement-backlog.md",
+    "assets/improvement-case-template.md",
+    "scripts/validate_improvement_report.py",
+    "scripts/analyze_improvement_reports.py",
+    "scripts/manage_improvement_backlog.py",
+    "tests/test_improvement_report_standard.py",
+    "tests/test_improvement_reports.py",
+    "tests/test_improvement_backlog.py",
+    "references/release-source-review-2.2.0.md",
+)
+
 PROFILE_SPECS = {
     "references/exam-osd-zb2.md": ("osd", "OSD-"),
     "references/exam-goethe-b2.md": ("goethe", "G-"),
@@ -1811,6 +1829,49 @@ def _validate_decision_coverage(
         issues.append(Issue("COMPARISON_REVIEW_FROM_FUTURE", "references/testdaf-requirement-comparison.md", str(reviewed)))
 
 
+def _validate_csi(root: pathlib.Path, texts: dict[str, str], issues: list[Issue]) -> None:
+    """Check installed CSI routes and the distributed public tracker, not report truth."""
+    for path in CSI_FILES:
+        if path not in texts or not texts[path].strip():
+            issues.append(Issue("CSI_RESOURCE_REQUIRED", path, "required CSI resource is missing or empty"))
+    skill = texts["SKILL.md"]
+    for path in CSI_FILES[:11]:
+        if path == "assets/improvement-case-template.md":
+            # The maintainer reference, not the learner entry point, owns the case template.
+            continue
+        if f"`{path}`" not in skill:
+            issues.append(Issue("CSI_ROUTE_REQUIRED", "SKILL.md", path))
+    acceptance = texts["references/acceptance-prompts.md"]
+    for prefix, count in (("CSI-R", 14), ("CSI-A", 10), ("CSI-M", 9), ("CSI-E", 7)):
+        for index in range(1, count + 1):
+            case = f"{prefix}{index:02}"
+            if not re.search(rf"^\| {case} \|", acceptance, re.MULTILINE):
+                issues.append(Issue("CSI_ACCEPTANCE_REQUIRED", "references/acceptance-prompts.md", case))
+
+    # Only parse the fixed, distributed tracker, using the trusted local checker.
+    # Do not follow submitted report locators or include matched private values in errors.
+    public = "references/improvement-backlog.md"
+    if (root / public).is_file():
+        script_dir = str(pathlib.Path(__file__).resolve().parent)
+        sys.path.insert(0, script_dir)
+        try:
+            from manage_improvement_backlog import MAX_BYTES, ReportError, parse_backlog
+            try:
+                with (root / public).open("rb") as stream:
+                    parse_backlog(stream.read(MAX_BYTES + 1), root=root, require_public=True)
+            except (OSError, ReportError):
+                issues.append(Issue("CSI_PUBLIC_BACKLOG", public,
+                                    "public tracker failed structure or privacy review; inspect privately"))
+        finally:
+            sys.path.pop(0)
+
+    # Raw per-use reports belong outside the distributed skill, even if sanitized.
+    for folder in ("assets", "references", "scripts", "tests"):
+        if any((root / folder).rglob("coach-german-feedback-*.md")):
+            issues.append(Issue("CSI_DISTRIBUTED_REPORT", folder,
+                                "per-use feedback files must not be distributed"))
+
+
 def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     """Return every deterministic release issue found beneath *root*."""
 
@@ -1832,6 +1893,9 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
         required.add(LEGACY_EVIDENCE)
     if parsed and parsed.major >= 2:
         required.update(UPGRADE_FILES)
+    csi_required = parsed and (parsed.major, parsed.minor) >= (2, 2)
+    if csi_required:
+        required.update(CSI_FILES)
     staged_files = {"references/testdaf-source-ledger.md", *TESTDAF_PROFILES}
     if any((root / path).is_file() for path in staged_files):
         required.update(staged_files)
@@ -1919,6 +1983,8 @@ def validate(root: pathlib.Path, as_of: dt.date | None = None) -> list[Issue]:
     _validate_provider_profiles(texts, issues)
     _validate_provider_cards(texts, source_ids, issues)
     _validate_acceptance(texts["references/acceptance-prompts.md"], issues)
+    if csi_required:
+        _validate_csi(root, texts, issues)
     _validate_release_evidence(root, version, parsed, snapshot, issues)
     return sorted(set(issues))
 

@@ -21,15 +21,15 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.2.0-dev.3 |
+| Version | 2.2.0 |
 | Snapshot date | 2026-11-29 |
-| Release state | Development |
-| Release evidence | [2.1.0 stable-release record](release-evidence-2.1.0.md) remains the latest stable attestation; 2.2.0 reporting is a development milestone |
-| Improvement reporting | [Per-use workflow](self-improvement-protocol.md), [schema 1.0](improvement-report-standard.md), [local report validation/analysis](improvement-report-analysis.md) and [human-supervised maintainer lifecycle](improvement-maintenance-workflow.md) available; user-controlled delivery, explicitly selected files, no external transmission; stable behavioral validation pending |
+| Release state | Complete |
+| Release evidence | [2.2.0 stable-release record](release-evidence-2.2.0.md); stable only with complete attestation and successful final CI; [2.1.0 preserved record](release-evidence-2.1.0.md) |
+| Improvement reporting | [Per-use workflow](self-improvement-protocol.md), [schema 1.0](improvement-report-standard.md), [local report validation/analysis](improvement-report-analysis.md) and [human-supervised maintainer lifecycle](improvement-maintenance-workflow.md) available; user-controlled delivery, explicitly selected files, no external transmission; scoped release evidence in the 2.2.0 attestation |
 | Improvement reporting evidence | [Bounded PR 3 development checks](development-evidence-2.2.0-dev.1.md): sampled actual report artifacts, no-findings, capability candidate, text fallback, stop/recovery (repaired and retested) and opt-out; no stable-release certification |
 | Report intake evidence | [PR 4 development checks](development-evidence-2.2.0-dev.2.md): schema/privacy/identity controls, actual generated report compatibility, mixed-batch CLI and fresh-context maintainer-review summary; groups remain unvalidated |
 | Maintainer workflow evidence | [PR 5 development checks](development-evidence-2.2.0-dev.3.md): private case drafting and validation gates, rejected/failed/review rework, independent sampled case intake and unsupported-release guard; public tracker intentionally empty |
-| Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
+| Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md); [2.2.0 scoped live recheck](release-source-review-2.2.0.md) |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
 | Primary exam target | TestDaF ≥TDN 4 in each named section; preserve explicit user targets |
 | Current advanced scope | Academic objectives, language/functions, reading, conditional listening, formative writing/speaking, original practice and activity feedback, separately evidenced C2 interaction, and dedicated adaptive TestDaF/C1–C2 plans |
@@ -94,6 +94,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.2.0 | 2026-11-29 | Stable | CSI integrated release with four-stream evaluation, preserved provider/source scope, and complete attestation required |
 | 2.2.0-dev.3 | 2026-11-29 | Development | Adds private Reported case drafting, evidence/approval and lifecycle checks, sanitized publication guard and empty public backlog; no source update or stable-release claim |
 | 2.2.0-dev.2 | 2026-11-29 | Development | Adds read-only CSI report validation and candidate analysis, duplicate/ID conflict handling, limited privacy flags and conservative scope/version grouping; no source update or stable-release claim |
 | 2.2.0-dev.1 | 2026-11-29 | Development | Activates schema-1.0 per-use improvement reporting, with candidate/observation separation, privacy and exam/stop boundaries; no source-rule change or stable-release claim |
@@ -296,6 +297,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2.2.0 |  | [CSI stable release evaluation](release-evidence-2.2.0.md) and [source recheck](release-source-review-2.2.0.md) | No provider claim, source review date, scoring constant or practice-model change. Stable gate requires complete attestation and final CI. |
 | 2026-11-29 | 2.2.0-dev.3 |  | Adds [CSI human-supervised maintainer workflow](improvement-maintenance-workflow.md) and [empty public backlog](improvement-backlog.md) | Independent verification and explicit plan/publication approvals precede any changes; case status is gated by actual evidence, testing and stable release metadata. Prior provider/scoring/source records remain unchanged. |
 | 2026-11-29 | 2.2.0-dev.2 |  | Adds [local CSI report validation and analysis](improvement-report-analysis.md) | Only explicitly selected, eligible reports are analyzed; outputs are unvalidated, not authenticated or approved improvements. Coaching/provider/scoring rules and all source dates remain unchanged. |
 | 2026-11-29 | 2.2.0-dev.1 |  | Activates [continuous skill improvement reporting](self-improvement-protocol.md) from the PR 1 taxonomy and PR 2 schema | Coaching/provider/scoring/capability rules and all prior source dates are unchanged. Integration date only; generated findings are unvalidated maintainer-review candidates, not amended claims. |

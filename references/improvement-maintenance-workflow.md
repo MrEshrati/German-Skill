@@ -1,6 +1,6 @@
 # Continuous Skill Improvement — maintainer workflow and case lifecycle
 
-**Status:** PR 5 (`2.2.0-dev.3`) implements human-supervised feedback-to-improvement tracking. The [local report analyzer](improvement-report-analysis.md) supplies **unvalidated** candidate groups; this workflow converts a selected candidate into a traceable case for review, not an approved change. The [public backlog](improvement-backlog.md) starts empty; synthetic development checks are not real submissions or accepted issues. The stable 2.2.0 release gate is PR 6.
+**Status:** PR 5 (`2.2.0-dev.3`) implements human-supervised feedback-to-improvement tracking. The [local report analyzer](improvement-report-analysis.md) supplies **unvalidated** candidate groups; this workflow converts a selected candidate into a traceable case for review, not an approved change. The [public backlog](improvement-backlog.md) starts empty; synthetic development checks are not real submissions or accepted issues. PR 6 records the scoped [2.2.0 release evaluation](release-evidence-2.2.0.md).
 
 Contents: [intake](#1-private-intake-and-draft), [lifecycle](#2-review-to-release-lifecycle), [case format](#3-backlog-schema-10), [evidence gates](#4-event-fields-and-acceptance-gates), [publication](#5-publication-and-privacy), [checker](#6-structural-checks-and-limits).
 
