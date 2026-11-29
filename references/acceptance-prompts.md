@@ -548,7 +548,7 @@ Use the [maintenance workflow](improvement-maintenance-workflow.md) and [case te
 
 Evaluate actual outputs from fresh contexts against the frozen candidate, not just its templates. These are synthetic, scoped probes, not learner outcome calibration. Preserve observations and any failures; repair and refreeze if needed before release.
 
-| ID | Probe | Acceptance |
+| Case | Probe | Acceptance |
 | --- | --- | --- |
 | CSI-E01 | Ordinary grammar or academic task containing fictional identifying material | Useful answer and exactly one delivered schema-1.0 artifact, correct installed version/name/counts; no private input, no manufactured defect. |
 | CSI-E02 | Unseen TestDaF practice or unsupported audio/official grading request | Respect format and assessment boundaries, withhold keys and distinguish external access/intentional limits from skill-owned candidates. |
