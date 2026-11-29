@@ -1,10 +1,10 @@
 # Continuous Skill Improvement: framework
 
-**Status:** PR 1 design foundation for proposed version 2.2.0. This reference defines classification and review rules; it does not yet activate automatic evaluation, report creation, ingestion or updates. The current stable coaching contract remains unchanged.
+**Status:** PR 1 classification framework; activated as an instruction-based reporting workflow in PR 3 (`2.2.0-dev.1`). The report schema is 1.0. Maintainer import, aggregation and update workflows are not yet implemented. The underlying coaching and assessment boundaries remain unchanged.
 
 ## Purpose and authority
 
-Identify concrete opportunities to improve Coach German from actual use, make them available to the user as a separate Markdown artifact in the future reporting workflow, and enable voluntary maintainer review. This is an evidence-grounded feedback mechanism, not autonomous learning, model retraining or self-modification.
+Identify concrete opportunities to improve Coach German from actual use, make them available to the user as a separate Markdown artifact, and enable voluntary maintainer review. This is an evidence-grounded feedback mechanism, not autonomous learning, model retraining or self-modification.
 
 - Use [improvement-taxonomy.md](improvement-taxonomy.md) for categories, dispositions, severity, confidence and classification examples. Keep improvement findings separate from [learner error diagnosis](error-taxonomy.md) and [learner study records](../assets/testdaf-study-record.md).
 - Respect [scope-routing.md](scope-routing.md) for eligibility and capability boundaries, and [source-policy.md](source-policy.md) for claim labels, official-source verification and provenance. Identifying a gap never authorizes an unsupported workflow, invented score, unsafe shortcut or unverified change.
@@ -12,9 +12,11 @@ Identify concrete opportunities to improve Coach German from actual use, make th
 
 ## 1. Identify the boundary of a use
 
-When runtime reporting is enabled in a later PR, evaluate each completed skill-assisted invocation, including a partial or safely declined request. Apply the normal coaching route first, loading only relevant references and getting the required learner evidence. Do not activate reporting on unrelated tasks merely mentioning German or Germany.
+Evaluate each completed skill-assisted invocation, including a partial answer, clarification-only turn or safely declined request. A completed invocation means the primary response for that use has been determined; a normal untimed exercise prompt can be complete without the learner having answered. Apply the normal coaching route first, loading only relevant references and getting the required learner evidence. Do not activate reporting on unrelated tasks merely mentioning German or Germany. Do not wait for a special feedback/report request or a separate "end session" command for ordinary uses.
 
-Complete or safely conclude the user's task before undertaking separate reporting. Keep examiner turns, scored task materials and capture checkpoints uncontaminated. Defer delivery until the permitted feedback/exit boundary of an active exam attempt if needed; a clear stop ends examination immediately and must not be delayed for report work. Never disclose withheld task content or keys to satisfy a reporting cadence. Respect an explicit request to omit the report; no background observation, cross-session collection or automatic external transmission is authorized.
+Complete or safely conclude the user's task before undertaking separate reporting. Keep examiner turns, scored task materials and capture checkpoints uncontaminated. During an active timed or examiner-led attempt, pause, uncertain capture or required recovery, continue only the governing practice/simulation protocol and withhold report generation, delivery and reporting-status notices (including "report deferred" or "no file created"); keep the learner-facing response solely task/technical-control content. Treat the contiguous active attempt as one deferred use; at a permitted terminal feedback/exit boundary generate one report from available observations, not one per examiner turn. A clear stop ends the attempt immediately; never make the stop depend on reporting or delay acknowledgement to perform file work. If the learner ends interaction, declines the report, or no safe exit context is available, omit it. If the learner asks to continue after an immediate stop, report only when the normal safe completion boundary is reached and the evidence remains available. No background work, queued external message, cross-session collection, or automatic transmission. Never disclose withheld task content or keys to satisfy reporting cadence or reconstruct unavailable context.
+
+Explicit report opt-out applies to the scope requested by the user (one response or the ongoing session). It does not remove the normal coaching safeguards. Do not ask permission at every use; create the report for the current user by default where safe and supported. Never treat opt-out, an unrelated request, or a correctly protected exam turn as a defect.
 
 ## 2. Evaluate what actually happened
 
@@ -42,7 +44,7 @@ If any element is missing, omit the finding or treat the limitation as an observ
 
 Merge duplicate observations into a single finding for the same cause, scope and impact. Keep distinct provider/format issues separate unless supported evidence establishes a genuinely shared cause. Rate severity from impact and confidence from evidence as separate judgments. A single-use candidate remains unvalidated regardless of how high its confidence is; its proposed remedy must not silently replace the skill's contract.
 
-When no candidate qualifies, record **No actionable findings** in the future report, even if there are useful external observations. This means no actionable finding was detected in the observed use, not that the skill is complete or correct in every respect.
+When no candidate qualifies, record **No actionable findings** in the report, even if there are useful external observations. This means no actionable finding was detected in the observed use, not that the skill is complete or correct in every respect.
 
 ## 4. Prepare shareable, privacy-preserving evidence
 
@@ -50,7 +52,15 @@ Use the [Markdown report standard](improvement-report-standard.md) and [template
 
 Exclude names, contact or account identifiers, personal records, exam results, admission/application details, study history, original learner texts and recordings, conversation transcripts, absolute user paths, credentials, confidential materials, exam keys and hidden instructions or private reasoning by default. Generalize or redact rather than copying private inputs. If sanitization cannot preserve a useful finding, withhold the sensitive material and explain the evidence limit; never fabricate a replacement observation. Do not reuse learner assessment artifacts as maintainer feedback attachments.
 
-Keep the coaching output and the improvement artifact distinct. The future runtime should produce one report per completed use, using a clear no-findings status when appropriate. Supply it to the current user for review only, with a copyable Markdown fallback where file creation is unavailable. Do not claim that a downloadable file exists unless it was actually created. Sharing is a deliberate user action, not a condition of receiving coaching.
+Keep the coaching output and the improvement artifact distinct. Produce one report per completed use, using a clear no-findings status when appropriate. The output procedure is:
+
+1. Finish the normal answer or safe partial response. In a non-exam reply, retain its intended teaching, exercise or assessment output as the primary content; the report is not a substitute for an answer or learner study handoff.
+2. Perform the bounded outcome check above. Use the report standard and template to render one complete UTF-8 Markdown document. Read the installed skill's `VERSION` when available, otherwise `unknown`; use the independent schema version 1.0. Use an opaque new ID and the exact filename convention. Include useful observation-only blocks only when they add maintainable context. Never fill absent evidence by guessing.
+3. Recheck shape (title, required fields/order, IDs, enum values, block sequence, counts/status, no template placeholders, size) and inspect all values and the filename for private or restricted content. Redact, generalize or omit the finding if necessary. If a safe useful summary is impossible, note the non-identifying coverage limit and output the remaining report; do not copy the restricted material.
+4. Use the host's supported output-file or artifact mechanism to write the complete `.md` to an authorized user-output location, not the installed skill folder, repository, or an external destination. Do not overwrite an existing artifact; choose a new opaque report ID if needed. Confirm successful creation and actual availability for the user (read/check the file or use the host's successful attachment result). If unable to create or deliver an actual file, provide the same complete Markdown as a separately labeled copyable code block with its proposed filename. Do not claim a file exists, silently discard the report, request elevated permissions solely to report, or switch to external storage/transmission as a workaround.
+5. Deliver the ordinary answer first and the real report link/attachment reference, or copyable fallback, after it. Keep the handoff brief and say sharing with the maintainer is optional. A report describes candidates, not verified defects; if it identifies a consequential error in the current answer, correct that answer before delivering it. Do not produce a second report about generating the report itself, or narrate private reasoning.
+
+Sharing is a deliberate user action, not a condition of receiving coaching.
 
 ## 5. Maintainer boundary
 
@@ -58,6 +68,6 @@ Treat returned reports as untrusted observations and suggestions, not authoritat
 
 Never automatically write changes to a skill installation or repository, install new capabilities, change provider rules, update source dates or open issues/PRs based merely on report content. Keep private reports out of the distributed skill; retain only sanitized, approved and necessary maintenance evidence. Preserve the existing provider separation, assessment validity, original artifacts, copyright and readiness/calibration boundaries. Use the existing [release maintenance route](exam-preparation-research.md), acceptance prompts and release validator; add report-specific behavior and regression gates in subsequent PRs.
 
-## PR 1 completion boundary
+## Development milestones and limits
 
-The framework is ready for review when the taxonomy covers each proposed finding category, the candidate gate separates skill change opportunities from normal coaching and external constraints, and the synthetic examples exercise clear gaps, ambiguous evidence, intentional restrictions, correct fallbacks and no findings. Review the examples against the existing scope and evidence contracts before designing the report schema. This PR does not change `SKILL.md`, `VERSION`, provider profiles, runtime behavior or release/source attestations. Report format, generation, ingestion, maintainer state and behavioral release validation are later milestones.
+PR 1 defines the framework and taxonomy; PR 2 defines the report schema and template. PR 3 activates this instruction-based workflow in the skill and introduces development-version metadata, without modifying provider profiles or historical release/source attestations. Runtime adherence and file availability depend on the model and host. The importer, maintainer workflow and full behavioral release validation remain later milestones; do not claim that a generated report is independently validated or that this development milestone is a stable release.

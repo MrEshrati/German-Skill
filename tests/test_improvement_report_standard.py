@@ -34,6 +34,7 @@ CATEGORIES = set(re.findall(r"^\| `([A-Z_]+)` \|", TAXONOMY, re.M)) - {
 }
 MODES = {"Learn", "Practise", "Simulate", "Assess", "Explain official results / requirement",
          "Decide readiness", "Plan", "Research / update", "unknown"}
+FIXTURE_VERSION = r"(?:unknown|\d+\.\d+\.\d+(?:-[A-Za-z0-9.-]+)?(?:\+[A-Za-z0-9.-]+)?)"
 
 
 class ImprovementReportStandardTests(unittest.TestCase):
@@ -54,13 +55,13 @@ class ImprovementReportStandardTests(unittest.TestCase):
         self.assertEqual(h["Schema version"], "1.0")
         self.assertEqual(h["Skill"], "coach-german")
         self.assertRegex(h["Report ID"], r"^csi-[0-9a-f]{32}$")
-        self.assertRegex(h["Skill version"], r"^(?:unknown|\d+\.\d+\.\d+)$")
+        self.assertRegex(h["Skill version"], rf"^{FIXTURE_VERSION}$")
         self.assertRegex(h["Report date"], r"^(?:unknown|\d{4}-\d{2}-\d{2})$")
         if h["Report date"] != "unknown":
             date.fromisoformat(h["Report date"])
         self.assertIn(h["Primary mode"], MODES)
         filename = f'coach-german-feedback-{h["Skill version"]}-{h["Report ID"]}.md'
-        self.assertRegex(filename, r"^coach-german-feedback-(?:unknown|\d+\.\d+\.\d+)-csi-[0-9a-f]{32}\.md$")
+        self.assertRegex(filename, rf"^coach-german-feedback-{FIXTURE_VERSION}-csi-[0-9a-f]{{32}}\.md$")
         for section, name, prefix, count_key, labels, disposition in (
             (findings, "Finding", "F", "Candidate count", FINDING_FIELDS, "CANDIDATE"),
             (observations, "Observation", "O", "Observation count", OBSERVATION_FIELDS, "OBSERVATION_ONLY"),
@@ -162,6 +163,11 @@ class ImprovementReportStandardTests(unittest.TestCase):
             self.assertNotRegex(example, r"(?i)(?:[A-Z]:[/\\]+Users[/\\]|/home/|/Users/)")
             self.assertNotIn("Account ID:", example)
             self.assertNotIn("Conversation ID:", example)
+
+    def test_current_installed_version_in_report_metadata_and_filename(self):
+        version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+        example = EXAMPLES[0].replace("Skill version: 2.1.0", f"Skill version: {version}")
+        self.assertEqual(self.check_example(example)["Skill version"], version)
 
 
 if __name__ == "__main__":
