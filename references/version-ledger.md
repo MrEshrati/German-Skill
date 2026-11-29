@@ -21,13 +21,14 @@ Historical release/source rows and retrieval dates remain intact. The [TestDaF s
 
 | Field | Value |
 | --- | --- |
-| Version | 2.2.0-dev.2 |
+| Version | 2.2.0-dev.3 |
 | Snapshot date | 2026-11-29 |
 | Release state | Development |
 | Release evidence | [2.1.0 stable-release record](release-evidence-2.1.0.md) remains the latest stable attestation; 2.2.0 reporting is a development milestone |
-| Improvement reporting | [Per-use workflow](self-improvement-protocol.md), [schema 1.0](improvement-report-standard.md) and [local report validation/analysis](improvement-report-analysis.md) available; user-controlled delivery, explicitly selected files, no external transmission; maintenance and stable behavioral validation pending |
+| Improvement reporting | [Per-use workflow](self-improvement-protocol.md), [schema 1.0](improvement-report-standard.md), [local report validation/analysis](improvement-report-analysis.md) and [human-supervised maintainer lifecycle](improvement-maintenance-workflow.md) available; user-controlled delivery, explicitly selected files, no external transmission; stable behavioral validation pending |
 | Improvement reporting evidence | [Bounded PR 3 development checks](development-evidence-2.2.0-dev.1.md): sampled actual report artifacts, no-findings, capability candidate, text fallback, stop/recovery (repaired and retested) and opt-out; no stable-release certification |
 | Report intake evidence | [PR 4 development checks](development-evidence-2.2.0-dev.2.md): schema/privacy/identity controls, actual generated report compatibility, mixed-batch CLI and fresh-context maintainer-review summary; groups remain unvalidated |
+| Maintainer workflow evidence | [PR 5 development checks](development-evidence-2.2.0-dev.3.md): private case drafting and validation gates, rejected/failed/review rework, independent sampled case intake and unsupported-release guard; public tracker intentionally empty |
 | Current research | [B2 controls and practice links](b2-source-review-2026-11-21.md) and [November TestDaF source and delivery review](exam-preparation-research.md) |
 | Snapshot meaning | Integration date; independent source retrievals and provider checks are not refreshed |
 | Primary exam target | TestDaF ≥TDN 4 in each named section; preserve explicit user targets |
@@ -93,6 +94,7 @@ This historical table describes the last stable release and its original dates, 
 
 | Version | Date | State | Integrated change |
 | --- | --- | --- | --- |
+| 2.2.0-dev.3 | 2026-11-29 | Development | Adds private Reported case drafting, evidence/approval and lifecycle checks, sanitized publication guard and empty public backlog; no source update or stable-release claim |
 | 2.2.0-dev.2 | 2026-11-29 | Development | Adds read-only CSI report validation and candidate analysis, duplicate/ID conflict handling, limited privacy flags and conservative scope/version grouping; no source update or stable-release claim |
 | 2.2.0-dev.1 | 2026-11-29 | Development | Activates schema-1.0 per-use improvement reporting, with candidate/observation separation, privacy and exam/stop boundaries; no source-rule change or stable-release claim |
 | 2.1.0 | 2026-11-27 | Complete | Stable four-section tutoring, local original rehearsals and self-checks, evidence-based study planning and selected secondary C1/DSH coaching; bounded by the release evidence |
@@ -294,6 +296,7 @@ The `LANG-*` additions are narrow step-4 records, not a refresh of the 91 histor
 
 | Date | Version | Claim IDs | Change | Conflict or supersession decision |
 | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2.2.0-dev.3 |  | Adds [CSI human-supervised maintainer workflow](improvement-maintenance-workflow.md) and [empty public backlog](improvement-backlog.md) | Independent verification and explicit plan/publication approvals precede any changes; case status is gated by actual evidence, testing and stable release metadata. Prior provider/scoring/source records remain unchanged. |
 | 2026-11-29 | 2.2.0-dev.2 |  | Adds [local CSI report validation and analysis](improvement-report-analysis.md) | Only explicitly selected, eligible reports are analyzed; outputs are unvalidated, not authenticated or approved improvements. Coaching/provider/scoring rules and all source dates remain unchanged. |
 | 2026-11-29 | 2.2.0-dev.1 |  | Activates [continuous skill improvement reporting](self-improvement-protocol.md) from the PR 1 taxonomy and PR 2 schema | Coaching/provider/scoring/capability rules and all prior source dates are unchanged. Integration date only; generated findings are unvalidated maintainer-review candidates, not amended claims. |
 | 2026-11-27 | 2.1.0 | TD-C-01, TD-D-01, TD-D-02, TD-D-09, TD-P-01, TD-P-02, TD-P-04, TD-A-001, TD-A-002, TD-A-005, RESULT-C-01, RESULT-C-02, RESULT-C-03, RESULT-C-05, RESULT-C-06, RESULT-C-07, RESULT-A-HD-02, GOETHE-PO-2025, GOETHE-DFB-2025, GOETHE-MODEL-A-2025, GOETHE-MODEL-Y-2025, OSD-REG-2026, OSD-EXEC-2023, OSD-WRITE-2024, OSD-SPEAK-2026, OSD-RESULT-2026, TELC-REG-2025, TELC-MODEL-2021 | Stable scope and [controlling-source closure](exam-preparation-research.md#stable-210-controlling-source-closure-2026-11-27) | Unchanged scoped rules and boundaries, except documented RO-DT link-only repair. Preserve source-specific dates, provider isolation, and the distinct assessment limits. |

@@ -6,6 +6,8 @@ Contributions can include German-language explanations, original practice materi
 
 Check the [README](README.md), [capability table](references/scope-routing.md), [source policy](references/source-policy.md), and existing [issues](https://github.com/MrEshrati/German-Skill/issues). Explain the expected and actual behavior and specify the affected skill version, provider, format and task if applicable. Use a minimal fictional or sanitized example rather than a learner's real submission.
 
+For an improvement report, follow the [maintainer lifecycle](references/improvement-maintenance-workflow.md): report-based candidates require independent verification, explicit approval of a scoped implementation and separate sanitized-publication approval. Review the [public backlog](references/improvement-backlog.md) for already approved cases; don't post private report traces.
+
 **Do not upload private materials**: learner recordings, personal identifiers, certificates, admission documents, personal study records, full AI conversation logs, credentials, or confidential/recalled exam questions. For private security and privacy concerns follow [SECURITY.md](SECURITY.md).
 
 ## Proposing changes
