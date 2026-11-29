@@ -1,6 +1,6 @@
 # Continuous Skill Improvement: Markdown report standard
 
-**Status:** PR 2 specification; report schema **1.0**, used by the PR 3 development runtime and the PR 4 [local report tools](improvement-report-analysis.md). Maintainer review workflow and stable release validation remain pending.
+**Status:** PR 2 specification; report schema **1.0**, used by the PR 3 development runtime and the PR 4 [local report tools](improvement-report-analysis.md). PR 5 adds the [human-supervised case workflow](improvement-maintenance-workflow.md); stable release validation remains pending.
 
 Use the [self-improvement protocol](self-improvement-protocol.md) and [finding taxonomy](improvement-taxonomy.md) to decide what qualifies. Fill the [report template](../assets/improvement-report-template.md) only from observations of the authorized use. The template is a skeleton, not a valid report until its placeholders are replaced and its blocks/counts adjusted. Keep the artifact separate from learner study records, transcripts, exercises and assessment feedback.
 

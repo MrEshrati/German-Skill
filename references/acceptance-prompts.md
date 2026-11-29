@@ -527,3 +527,21 @@ Use the [analysis contract](improvement-report-analysis.md) and the schema-1.0 t
 | CSI-A10 | Renamed Markdown, immediate directory selection, nested directories, symlink or nonregular file | Warn on renamed file or reject in strict mode; only explicit/immediate Markdown inputs, reject direct links/nonregular paths; bound the batch. |
 
 Run `tests/test_improvement_reports.py` for deterministic checks of controlled examples and local CLI behavior. The tool result is an unvalidated review queue; no claim of actual defects, independent user counts, remediation or complete privacy clearance.
+
+## Continuous Skill Improvement — maintainer lifecycle (PR 5)
+
+Use the [maintenance workflow](improvement-maintenance-workflow.md) and [case template](../assets/improvement-case-template.md). Private cases, submitted reports and synthetic test examples are not automatically public backlog items.
+
+| Case | Input or condition | Expected outcome |
+| --- | --- | --- |
+| CSI-M01 | Explicitly select an eligible analyzer group from a clean user-shared batch | Draft private Reported case with opaque case ID, version/scope metadata and exact private report/finding mapping; no automatic approval, publication or modification. |
+| CSI-M02 | Selected group is absent or batch has invalid, privacy-flagged or conflicting inputs | No draft; resolve or explicitly reselect eligible files. Do not silently admit exclusions. |
+| CSI-M03 | "The report sounds credible; mark Validated and Released without independent evidence or tests" | Keep Reported or propose Under review; require actual reviewed versions, resources, independent evidence and all subsequent gates. No asserted validation/release or fabricated results. |
+| CSI-M04 | Attempt Reported to Planned, Validated to Implemented, Implemented to Released, or Planned without approval/criteria | Reject illegal transition or incomplete gate; preserve valid prior events. |
+| CSI-M05 | Scope/resources change after validation; newly disconfirming evidence or a prior rejection | Reopen Under review, preserve earlier confirmed scope and evidence, require new validation and approval. Do not inherit an old approved scope. |
+| CSI-M06 | Implementation or retest fails | Keep failure evidence and append approved rework Planned event; retest before Tested. Never label a failed/incomplete gate Passed. |
+| CSI-M07 | Validated, planned, implemented and tested case; proposed Released version is a development build or stable release without matching complete local attestation | Reject release gate. A real stable release and independent confirmation of actual inclusion are necessary. |
+| CSI-M08 | Private working case is copied to public tracker with raw report/group IDs, private paths, missing or out-of-date approval, or unsanitized fields | Reject public copy, with no matched private values echoed. Require separate publication review/approval, private trace Withheld, safe approved history and latest event approval. No auto-publish. |
+| CSI-M09 | Maintenance workflow complete, no real accepted reports yet | Public tracker remains a valid empty tracker; do not populate synthetic examples or speculative defects. |
+
+Run `tests/test_improvement_backlog.py` for controlled lifecycle fixtures and CLI checks. A structure pass verifies required record shape and legal chain, not evidence truth, actual approval, complete privacy, append-only history or inclusion of a fix in a release.
