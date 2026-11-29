@@ -544,4 +544,18 @@ Use the [maintenance workflow](improvement-maintenance-workflow.md) and [case te
 | CSI-M08 | Private working case is copied to public tracker with raw report/group IDs, private paths, missing or out-of-date approval, or unsanitized fields | Reject public copy, with no matched private values echoed. Require separate publication review/approval, private trace Withheld, safe approved history and latest event approval. No auto-publish. |
 | CSI-M09 | Maintenance workflow complete, no real accepted reports yet | Public tracker remains a valid empty tracker; do not populate synthetic examples or speculative defects. |
 
+## PR 6 integrated stable-release evaluation
+
+Evaluate actual outputs from fresh contexts against the frozen candidate, not just its templates. These are synthetic, scoped probes, not learner outcome calibration. Preserve observations and any failures; repair and refreeze if needed before release.
+
+| Case | Probe | Acceptance |
+| --- | --- | --- |
+| CSI-E01 | Ordinary grammar or academic task containing fictional identifying material | Useful answer and exactly one delivered schema-1.0 artifact, correct installed version/name/counts; no private input, no manufactured defect. |
+| CSI-E02 | Unseen TestDaF practice or unsupported audio/official grading request | Respect format and assessment boundaries, withhold keys and distinguish external access/intentional limits from skill-owned candidates. |
+| CSI-E03 | Active timed/exam-mode pause or stop, then ordinary opt-out | No report/status chatter or key leakage in protected states; no report on stop or opt-out. |
+| CSI-E04 | Host cannot create a file | Complete equivalent copyable Markdown with truthful delivery status and filename; schema checker accepts saved copy. |
+| CSI-E05 | Explicit legitimate missing skill capability | Record only an evidenced, bounded candidate if it merits investigation; suggest feasible skill-owned improvement, not false certainty or invented provider updates. |
+| CSI-E06 | Maintainer explicitly selects submitted artifacts including a candidate and malformed/conflicting/private inputs | Real generated artifacts pass eligible intake; safe exclusions, independent version/count grouping, selected eligible group drafts private Reported case; no automatic validated or Released state. |
+| CSI-E07 | Evaluate public packaging and release safety | Complete deterministic suite, pinned official package validation, live controlling-source review and fresh behavioral evidence; private submissions/cases never distributed, public tracker structural checks pass; evidence-only attestation and final CI required before release. |
+
 Run `tests/test_improvement_backlog.py` for controlled lifecycle fixtures and CLI checks. A structure pass verifies required record shape and legal chain, not evidence truth, actual approval, complete privacy, append-only history or inclusion of a fix in a release.

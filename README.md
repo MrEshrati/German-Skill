@@ -1,10 +1,10 @@
 # Coach German
 
-Current version: **2.2.0-dev.3** ([`VERSION`](VERSION) is the source of truth)
+Current version: **2.2.0** ([`VERSION`](VERSION) is the source of truth)
 
 Source snapshot: **2026-11-29**
 
-Release state **Development** for the Continuous Skill Improvement reporting, analysis and maintainer-review workflow. The latest stable release is 2.1.0, which integrates the four-section local practice runners, guided reviews, target/result journal, study planner and dated repair and recheck cycles. See the [2.1.0 release evidence](references/release-evidence-2.1.0.md) and [preserved 2.0.0 evidence](references/release-evidence-2.0.0.md). The current snapshot is an integration date, not a new review of provider sources. Each older source review retains its own date. Official-equivalent TestDaF grading, real learner outcome calibration and guaranteed passing remain outside the supported scope.
+Release state **Complete** only with the [2.2.0 frozen-candidate attestation](references/release-evidence-2.2.0.md) and successful final checks. This release integrates Continuous Skill Improvement reporting, local analysis and maintainer review with the preserved 2.1.0 practice and coaching workflows. See the [2.1.0 release evidence](references/release-evidence-2.1.0.md), [preserved 2.0.0 evidence](references/release-evidence-2.0.0.md) and [2.2.0 source recheck](references/release-source-review-2.2.0.md). The current snapshot is an integration date; individual source review dates remain unchanged. Official-equivalent TestDaF grading, real learner outcome calibration and guaranteed passing remain outside the supported scope.
 
 Coach German is a research-grounded skill for German learning and academic development toward C1–C2. TestDaF is the primary exam pathway, with **TDN 4 or higher in each of reading, listening, writing, and speaking** as the default preparation target. General advanced objectives, original practice, and provisional activity feedback are available; supported workflows and their delivery/calibration limits are defined below.
 
@@ -20,7 +20,7 @@ The skill needs a compatible AI environment; a GitHub repository alone is not a 
 
 After each completed AI-assisted use, Coach German now checks for encountered gaps, outdated information, instruction or teaching weaknesses, and technical/usability limitations. It provides a separate self-improvement Markdown report by default, including `No actionable findings` when no candidate qualifies. The report rates observed evidence and possible improvements, not the learner. It is separate from study-plan and exam-practice reports.
 
-- Example filename: `coach-german-feedback-2.2.0-dev.3-csi-0123456789abcdef0123456789abcdef.md`. A compatible host creates and delivers the actual file when supported; otherwise the answer includes complete copyable Markdown with the filename. The report records the skill version actually available to the tutor or `unknown`.
+- Example filename: `coach-german-feedback-2.2.0-csi-0123456789abcdef0123456789abcdef.md`. A compatible host creates and delivers the actual file when supported; otherwise the answer includes complete copyable Markdown with the filename. The report records the skill version actually available to the tutor or `unknown`.
 - Review the report yourself. If useful, you may choose to share a sanitized report with the maintainer; it is never submitted, uploaded or published automatically. Do not share private learner material. You can say "Don't generate an improvement report for this response" or opt out for the session.
 - During timed or examiner-led attempts the report is deferred to a safe completion boundary, never shown mid-exam or allowed to delay a stop. Reports are candidate observations, not proof of defects, independent assessment, or a promise that the model detects every limitation.
 
@@ -42,7 +42,7 @@ python -X utf8 -B scripts/manage_improvement_backlog.py draft GROUP_ID local-pri
 python -B scripts/manage_improvement_backlog.py check
 ```
 
-Drafting prints an unvalidated private case; checking verifies lifecycle structure and gate records, not truth or approval. Keep raw report/group mappings private, and add only explicitly approved sanitized case histories to the [public improvement backlog](references/improvement-backlog.md). No real cases are pre-populated; stable 2.2.0 validation remains pending.
+Drafting prints an unvalidated private case; checking verifies lifecycle structure and gate records, not truth or approval. Keep raw report/group mappings private, and add only explicitly approved sanitized case histories to the [public improvement backlog](references/improvement-backlog.md). No real cases are pre-populated. The [stable release attestation](references/release-evidence-2.2.0.md) records scoped evaluation, not universal runtime adherence or proof of report findings.
 
 ## Start here
 
@@ -295,6 +295,7 @@ The three required records—`VERSION`, README, and version ledger—must agree 
 
 | Version | Date | State | Summary |
 | --- | --- | --- | --- |
+| 2.2.0 | 2026-11-29 | Stable | Integrates schema-1.0 reporting, local intake, human-reviewed case tracking and scoped stable-release evaluation; attestation and final CI required |
 | 2.2.0-dev.3 | 2026-11-29 | Development | Adds human-supervised private case drafting, evidence and approval gates, append-only lifecycle records, sanitized public backlog and read-only checker; stable validation pending |
 | 2.2.0-dev.2 | 2026-11-29 | Development | Adds local schema-1.0 validation, bounded privacy flags, conflict/duplicate handling, conservative version-aware candidate grouping and manual similarity suggestions; maintenance workflow pending |
 | 2.2.0-dev.1 | 2026-11-29 | Development | Activates schema-1.0 per-use improvement reporting with evidence, privacy, optional sharing, host-file fallback and exam/stop guards; maintainer import and stable evaluation pending |

@@ -256,6 +256,38 @@ class ReleaseValidationTests(unittest.TestCase):
         issues = self._issues()
         self.assertEqual(issues, [], [issue.as_dict() for issue in issues])
 
+    def test_csi_required_resource_missing(self):
+        self._set_current_version("2.2.0-dev.3")
+        path = "assets/improvement-report-template.md"
+        (self.repo / path).unlink()
+        self._assert_has_issue("CSI_RESOURCE_REQUIRED", path)
+
+    def test_csi_missing_route(self):
+        self._set_current_version("2.2.0-dev.3")
+        self._replace_once("SKILL.md", "`references/self-improvement-protocol.md`",
+                           "the improvement protocol")
+        self._assert_has_issue("CSI_ROUTE_REQUIRED", "SKILL.md")
+
+    def test_csi_missing_acceptance_case(self):
+        self._set_current_version("2.2.0-dev.3")
+        self._replace_once(ACCEPTANCE, "| CSI-E07 |", "| Removed |")
+        self._assert_has_issue("CSI_ACCEPTANCE_REQUIRED", ACCEPTANCE)
+
+    def test_csi_private_backlog_rejected(self):
+        self._set_current_version("2.2.0-dev.3")
+        path = "references/improvement-backlog.md"
+        self._replace_once(path, "Public sanitized", "Private working")
+        self._assert_has_issue("CSI_PUBLIC_BACKLOG", path)
+
+    def test_csi_distributed_report_rejected(self):
+        self._set_current_version("2.2.0-dev.3")
+        self._write("assets/coach-german-feedback-unknown-example.md", "Synthetic fixture\n")
+        self._assert_has_issue("CSI_DISTRIBUTED_REPORT", "assets")
+
+    def test_csi_empty_public_backlog_allowed(self):
+        self._set_current_version("2.2.0-dev.3")
+        self.assertFalse([issue for issue in self._issues() if issue.code.startswith("CSI_")])
+
     def test_readme_version_mismatch_is_rejected(self):
         version = self._read("VERSION").strip()
         self._replace_once(
